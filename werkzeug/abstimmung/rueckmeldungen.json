@@ -1216,6 +1216,15 @@
    "kommentar": "Das Kästchen „Core Data Warehouse“ ist jetzt deutlich größer (höher und breiter; ODS und CMS/DMS rücken dafür etwas nach rechts), der weiße Kasten „Data Lake“ ist in der Höhe verkleinert. Pfeile und Beschriftungen sind unverändert. Abb. 5.38 und Abb. 5.56 wurden ohne Auftrag nicht geändert; bei einer späteren Überarbeitung werden Benennung und Anordnung der Kästchen an Abb. 5.32 angeglichen.",
    "auftrag": "fc5085a0bc55",
    "zeit": "2026-11-26T10:57"
+  },
+  {
+   "id": "2026-12-03-abb-5-32-1",
+   "schluessel": "abb-5-32",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Die Spalte „Self-Service BI“ am linken Rand ist entfernt. Die Abbildung ist dadurch etwas schmaler; alle übrigen Kästen, Pfeile und Beschriftungen sind unverändert. Abb. 5.38 zeigt „Self-Service BI“ weiterhin, dort wurde ohne Auftrag nichts geändert.",
+   "auftrag": "c3132c80d878",
+   "zeit": "2026-12-03T10:57"
   }
  ],
  "neue_zeilen": [

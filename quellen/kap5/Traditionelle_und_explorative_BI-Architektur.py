@@ -1,6 +1,7 @@
 """Abb. 5.32 – Traditionelle und explorative BI-Architektur."""
 # Muster: drei Ebenen als Bänder mit Titel oben links wie Abb. 5.16 (gleiche Ebenen und Texte); „Self-Service BI“
-# (im Original Blockpfeil über alle Ebenen) als gestrichelte Querschnittsspalte links; Traditionelle BI (links) und
+# (im Original Blockpfeil über alle Ebenen) als gestrichelte Querschnittsspalte links – nur noch in Abb. 5.38, in
+# Abb. 5.32 nach Revision DS 02.12.2026 gestrichen; Traditionelle BI (links) und
 # Explorative BI (rechts) durch eine gestrichelte Trennlinie geteilt, Spaltentitel unten; der Blockpfeil „Big Data“
 # als Pfeil unter beiden Spalten. Blau verlaufender Bereich → gestrichelter Container „Daten-Virtualisierung“.
 # Ersetzt: Würfel, Zylinder und Symbole durch beschriftete Boxen; Rollen nach Abstimmung Kapitel 5: Quellsysteme box,
@@ -101,7 +102,15 @@ def zeichne(theme, variante="traditionell"):
     ybd = ycol + 6.4                            # Pfeil Big Data
     H = round(ybd + 2.0, 1)
 
-    f = Fig(W, H, theme, STEM if not sb else "Explorative_BI_Cloud_Computing_Sandboxing_und_Self-Service_BI")
+    # Revision DS 02.12.2026 (Abb. 5.32): Querschnittsspalte „Self-Service BI“ links entfällt; die Abbildung wird um
+    # die Spalte schmaler, alles Übrige rückt unverändert nach links. Abb. 5.38 behält die Spalte.
+    vx = 0.0 if sb else XB0 - XSS
+    f = Fig(W - vx, H, theme, STEM if not sb else "Explorative_BI_Cloud_Computing_Sandboxing_und_Self-Service_BI")
+    if vx:
+        _box, _text, _poly = f.box, f.text, f.poly
+        f.box = lambda x, *a, **k: _box(x - vx, *a, **k)
+        f.text = lambda x, *a, **k: _text(x - vx, *a, **k)
+        f.poly = lambda pts, *a, **k: _poly([(px - vx, py) for px, py in pts], *a, **k)
     A = f.arrow
 
     # ------------------------------------------------------------ Bänder
@@ -114,8 +123,9 @@ def zeichne(theme, variante="traditionell"):
     f.band(XB0, y1, XB1 - XB0, h1, "1. Datenanbindung")
 
     # ------------------------------------------------------------ Querschnittsspalte Self-Service BI
-    f.box(XSS, y3, WSS, y1 + h1 - y3, [P("Self-Service BI", bold=True)], role="container", rot=270,
-          name="Self-Service BI")
+    if sb:
+        f.box(XSS, y3, WSS, y1 + h1 - y3, [P("Self-Service BI", bold=True)], role="container", rot=270,
+              name="Self-Service BI")
 
     # ------------------------------------------------------------ Ebene 3
     AN = B(XA, y3 + TOP, XR - XA, ah)

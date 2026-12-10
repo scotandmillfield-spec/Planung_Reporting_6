@@ -2288,6 +2288,46 @@
    ],
    "alt": "Drei Ergebnisobjekthierarchien – Produkt-, Kunden- und Profitcenter-Hierarchie – mit je drei Ebenen (Gesamt, Gruppe, Einzelobjekt) und ein Platzhalter für weitere Hierarchien. Darunter ein Kennzahlenbericht in Mio. € von der Gesamtleistung bis zum DB 1 mit Vorjahr, Plan, Ist, absoluten Abweichungen, Vorjahresabweichung in Prozent als Balken und Planerfüllung, der für jeden Knoten jeder Hierarchie geplant und berichtet werden kann."
   },
+  "3.85": {
+   "status": "pruefung",
+   "datei": "Erfolgsanalyse",
+   "kommentare": [
+    "Cockpitseite auf dem gemeinsamen Datenmodell neu gebaut: DB-Rechnung Januar–Juni 2027 (Gesamtleistung 132,0, DB I 21,0, Betriebsergebnis 4,9 Mio. €) – dieselben Werte wie im Start-Cockpit; die Zahlen des Originals (Gesamtleistung 132, DB I 21) sind als Anker übernommen, Datum 06-2025 → Stand 30.06.2027.",
+    "Schema folgt der DB-Rechnung des Modells bis DB III (Ergebnis Business Unit), zentrale Kosten, sonstige Erträge, Betriebsergebnis; die Sonderzeilen „kalk. Ergebnis“, „Abw. BU-GK“ und „Abw. Restl. GK“ des Originals gibt es im Modell nicht (keine kalkulatorischen Gemeinkosten) und entfallen.",
+    "Abweichungen nach Wirkung (Kostenanstieg rot) statt nach Vorzeichen; Rot-Gelb-Grün-Skala der Planerfüllung durch ΔPL-Balken und ΔPL % ersetzt; % der Gesamtleistung als Zahl statt blauer Balken; DB-I- und DB-III-Quote als Bullet-Charts statt farbiger Zeilen am Tabellenende.",
+    "Layout umgestellt: Tabelle links, Quoten und Diagramme rechts (bei 6 pt Mindestschrift passen 19 Zeilen nicht unter drei Diagramme). Die Diagramme zeigen Gesamtleistung je Monat und kumuliert mit Forecast Juli–Dezember; Klick auf eine Zeile zeigt deren Verlauf.",
+    "Datenschnitte: Business Unit, Monat, Zeitraum (Monat/kumuliert). Produktgruppe, Region und Kundengruppe des Originals entfallen hier, weil Gemeinkosten unterhalb des DB I nicht auf Kunden und Artikel zuordenbar sind – sie stehen in Abb. 3.87.",
+    "Frage an den Autor: Soll „DB III (Ergebnis Business Unit)“ im Text der 6. Auflage die Bezeichnung „DB Business Unit“ des Originals ersetzen?"
+   ],
+   "alt": "Cockpitseite Erfolgsanalyse der Leitung: links die Deckungsbeitragsrechnung Januar bis Juni 2027 von der Gesamtleistung (132,0 Mio. €) über DB I (21,0) bis zum Betriebsergebnis (4,9) mit Vorjahr, Plan, Ist und Abweichungsbalken nach Wirkung; rechts die DB-I- und DB-III-Quote als Bullet-Charts sowie die Gesamtleistung je Monat und kumuliert mit Plan, Vorjahr und Forecast. Aussage: Der DB I liegt 5,5 Mio. € unter Plan, weil Gesamtleistung fehlt und die variablen Kosten steigen."
+  },
+  "3.88": {
+   "status": "pruefung",
+   "datei": "Betriebswirtschaftliche_Analyse",
+   "kommentare": [
+    "BWA nach Kostenarten auf dem gemeinsamen Datenmodell neu gebaut, abgestimmt auf die GuV: Gesamtleistung 132.000 Tsd. € (wie Start-Cockpit, vor Skonti und Boni), Rohergebnis 54.559, Betriebsergebnis 4.858 Tsd. €. Die Werte des Originals (Gesamtleistung 825, Betriebsergebnis 230 Tsd. €; Filter „Jun 24“ bei Kopf 06-2025) passten nicht zu den übrigen Seiten und sind ersetzt.",
+    "Zeilen folgen den Kostenarten des Modells: Energie zählt zum Materialaufwand (Zeile „Energie, Hilfsstoffe, Werkzeuge“), Leiharbeit und Reisekosten sind eigene Zeilen, Miete und Leasing sind zusammengefasst; Provisionen und Fortbildungskosten des Originals führt das Modell nicht gesondert. Neu ist die Zeile Erlösschmälerungen, damit die Gesamtleistung zum Start-Cockpit passt.",
+    "Aufwand als positive Beträge, Abweichungen nach Wirkung (Mehraufwand rot) statt nach Vorzeichen; Farbskala der Planerfüllung und Flächenbalken „% Total Output“ entfallen (ΔPL-Balken, ΔPL %, % GL als Zahl).",
+    "Layout umgestellt: Tabelle links, Diagramme (je Monat, kumuliert) rechts. Ohne Auswahl zeigen sie das Betriebsergebnis; Klick auf eine Zeile zeigt deren Verlauf (im Original war Materialaufwand grau markiert). Forecast Juli–Dezember statt stehender Ist-Säule.",
+    "Datenschnitt Organisation: Unternehmen, Werk Nord (inkl. Zentrale, Vertrieb, Objektprojekte), Werk Süd – Zuordnung im Bereichsmodul bereich_leitung_a.py beschrieben; dazu Monat und Zeitraum (Monat/kumuliert).",
+    "Frage an den Autor: Einheit Tsd. € wie im Original beibehalten (übrige Leitungsseiten Mio. €) – so gewünscht?"
+   ],
+   "alt": "Cockpitseite Betriebswirtschaftliche Analyse der Leitung: links die BWA Januar bis Juni 2027 nach Kostenarten von der Gesamtleistung (132.000 Tsd. €) über das Rohergebnis bis zum Betriebsergebnis (4.858 Tsd. €) mit Vorjahr, Plan, Ist, Abweichungen nach Wirkung und Anteil an der Gesamtleistung; rechts das Betriebsergebnis je Monat und kumuliert mit Plan, Vorjahr und Forecast. Aussage: Das Betriebsergebnis liegt 6.147 Tsd. € unter Plan, vor allem wegen fehlender Gesamtleistung, Leiharbeit und Material."
+  },
+  "3.97": {
+   "status": "pruefung",
+   "datei": "Strategische_Planung_-_Start-Cockpit",
+   "kommentare": [
+    "Nachhaltige Ziele: Status quo und Vision stehen als Punkte auf einer Skala 1–10 mit der Lücke dazwischen (statt rot-gelb-grüner Zellen); Bewertungen des Originals übernommen (7→8, 5→7, 2→5), Texte gekürzt, Vision auf 2030 datiert.",
+    "Sechs Kennzahlen als Bullet-Charts in einem Visual (Ist, Plan bzw. Ziel, Vorjahr) statt sechs Einzeldiagrammen mit roter Linie; alle Werte aus dem Cockpit-Modell: ROI 10,5 % und Umsatzwachstum 8,5 % wie im Original, soziales Engagement 1,0 Mio. €, Mitarbeiterzufriedenheit 72,3 %.",
+    "Abweichung vom Original: Energie und CO₂ steigen im Modell (Energieintensität +13,0 %, CO₂ +18,6 % zum Vorjahr; Ziele −5 % und −2 %), das Original zeigte −5 % und −2 % als erreichte Werte. Folge der hohen Auslastung im Modell – bitte prüfen, ob das zur Erzählung im Text passt.",
+    "Umsatzwachstum wird wie im Startmenü (Abb. 3.79) gegen den Plan 2027 (12,3 %) gestellt; das Zielwachstum bis 2030 (5 % p. a.) steht im Tooltip.",
+    "Neuer Datenschnitt „Dimension der Nachhaltigkeit“ (wirkt auf beide Visuals); Filter Firma, BU/SGE, Funktionsbereich und Jahr entfallen, weil die Kennzahlen nur für das Unternehmen vorliegen.",
+    "Navigation: Analysen 3.98–3.107 aus seiten.json, zusätzlich „Strategische Instrumente“ mit Links auf Abb. 3.2–3.5 (BCR-Card, Projektroadmap, Projektzeitplan, Projektportfolio) wie im Original; „Risikomanagement“ und „ESG-/CSR-Management“ haben keine eigene Seite und entfallen.",
+    "Kurztitel von Abb. 3.106 für die Navigationsspalte auf „Lebenszyklus, Erfahrungskurve“ gekürzt (seiten.json-Titel ist 200 px zu lang und enthält den Tippfehler „Produktlebenzyklus“)."
+   ],
+   "alt": "Start-Cockpit der strategischen Leitung zum 30.06.2027. Oben die drei nachhaltigen Ziele (wirtschaftlich, ökologisch, sozial) mit Status quo und Vision 2030 auf einer Skala von 1 bis 10; die größte Lücke besteht bei den sozialen Zielen. Darunter sechs Kennzahlen als Bullet-Charts – ROI, Umsatzwachstum, Energieintensität, CO₂-Emissionen, soziales Engagement und Mitarbeiterzufriedenheit –, die alle Plan bzw. Ziel verfehlen; rechts die Navigation zu den Analysen."
+  },
   "3.9X": {
    "status": "pruefung",
    "datei": "Die_Sustainable_Development_Goals_-_UN_SDGs",
@@ -2299,6 +2339,20 @@
     "Caption-Formel jetzt „In Anlehnung an United Nations 2024“, da neu gestaltet (Inventur)."
    ],
    "alt": "Raster aus 18 gleich großen Kacheln in drei Reihen: 17 Kacheln nennen die Ziele für nachhaltige Entwicklung der Vereinten Nationen mit Nummer und Kurznamen, von 1 Keine Armut bis 17 Partnerschaften zur Erreichung der Ziele. Die 18. Kachel benennt das Zielsystem als Agenda 2030 der Vereinten Nationen."
+  },
+  "3.98": {
+   "status": "pruefung",
+   "datei": "Strategische_Planung",
+   "kommentare": [
+    "Aufbau des Originals erhalten (je BCR-Feld: Kriterien des Status quo → strategische Ziele → Projekte), aber als zwei verknüpfte Tabellen im gemeinsamen Zeilenraster: links Stärke/Schwäche und Bewertung 1–10 mit Balken, rechts Ziel, Priorität, Projekt und Fertigstellung mit Balken – statt Ampelfarben für Bewertung und Priorität.",
+    "Texte auf eine Zeile gekürzt; BCR-Felder wie in Abb. 3.2 benannt (Finanzen; Markt, Kunde, Produkt; Prozesse; Organisation; Mitarbeiter).",
+    "Projekte und Fertigstellungsgrade stammen jetzt aus der Projektroadmap (Abb. 3.3–3.5, Stand 30.06.2027, 19 Projekte) statt der abweichenden Werte des Originals (z. B. Rationalisierung dort 82,3 %, in der Roadmap noch Idee). Zwei Ziele haben kein Projekt und sind so ausgewiesen („regelmäßiger Austausch“ und „Weiterbildung“ des Originals sind keine Roadmap-Projekte).",
+    "Widersprüche zum Cockpit-Modell aufgelöst: „Umsatzwachstum stagniert“ → „unter Plan“ (8,5 % statt 12,3 %); „Sehr gute Liefertreue“ → „Liefertreue gesunken“ (85,1 %, Ziel 95 %); „Stakeholderrenditen 10 %“ → „Eigenkapitalquote solide“ (46,4 %); neu „Kunden zahlen später“ (Debitorenziel 39,6 Tage).",
+    "Firmenname des Zukaufs („Digital GmbH“) entfällt; Zielwerte auf 2030 datiert (Umsatz 5 % p. a., ROI 25 %).",
+    "Datenschnitte BCR-Feld und Priorität wirken auf beide Tabellen; Klick auf ein Kriterium zeigt seine Ziele und Projekte und umgekehrt. Die sechs Schaltflächen am Fuß ersetzt die Navigation der Lernplattform.",
+    "Frage an den Autor: „Gebäudesanierung Werk 2“ heißt in der Roadmap so, das Cockpit kennt Werk Nord und Werk Süd – Projektname in Abb. 3.3–3.5 anpassen?"
+   ],
+   "alt": "Strategische Planung zum 30.06.2027 in zwei verknüpften Tabellen. Links zwanzig Kriterien des Status quo, gegliedert nach fünf BCR-Feldern, jeweils als Stärke oder Schwäche mit einer Bewertung von 1 bis 10; es überwiegen die Schwächen, am schwächsten ist das Feld Prozesse. Rechts siebzehn strategische Ziele mit Priorität und die neunzehn zugeordneten Projekte mit Fertigstellungsgrad; im Mittel sind die begonnenen Projekte zu 43 % fertig, zwei Ziele haben noch kein Projekt."
   },
   "3.101": {
    "status": "pruefung",
@@ -2313,6 +2367,86 @@
    ],
    "alt": "Wertkette nach Porter: Oben vier Unterstützungstätigkeiten – Unternehmensinfrastruktur, Personalmanagement, Technologieentwicklung und Beschaffung – mit Beispielen, darunter die fünf primären Tätigkeiten Eingangslogistik, Produktion, Auslieferungslogistik, Marketing und Vertrieb sowie Dienstleistung und Service mit ihren Aktivitäten. Rechts schließt ein Pfeil mit der Marge die Kette ab."
   },
+  "3.108": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Start-Cockpit",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem gemeinsamen Cockpit-Modell neu gebaut; Datenschnitt Region (des Kunden). Umsatz kum. 128,0 Mio. € wie im Start-Cockpit der Leitung (Original: 34 Mio. €), Hochrechnung 2027 252,5 Mio. € gegen Plan 265,0.",
+    "Fünf Einzeldiagramme mit roter Linie unklarer Bedeutung ersetzt durch sechs Bullet-Charts in einem Visual (Ist, Vorjahr, Plan/Ziel als Strich; ΔPL und ΔVJ nach Wirkung): Umsatz, DB I, Liefertreue, Umsatz je Mitarbeiter, Vertriebskostenquote, Reklamationsquote.",
+    "„Ziel-DB-Erreichung 150 T€“ → DB I kumuliert gegen Plan-DB (20,4 von 26,2 Mio. € = 78 %); DB I des Vertriebs = DB I der Business Units, ohne 0,6 Mio. € aktivierte Eigenleistungen der Zentrale (Leitung: 21,0 Mio. €).",
+    "Nicht übernommene Originalwerte: Liefertreue 44,4 % → 85,1 % (Ziel 95 %, Modellanker), Reklamationsquote 5,7 % → 3,4 ‰ der Absatzmenge (Plan 2,5 ‰), Vertriebskosten/Umsatz 5,6 % → 3,25 % (Kostenstellen Vertrieb + Ausgangsfrachten), Umsatz/Mitarbeiter 81,6 T€ → 111,0 T€ je FTE (Januar–Juni).",
+    "Umsatz kum.: Plan als Rahmen-, Ist/Forecast als Vollsäule, Vorjahr als Strich statt Säulen plus blauer und gelber Linie; Jahresendwerte Plan und Vorjahr direkt beschriftet.",
+    "Navigation: Reiter und 14 Schaltflächen ersetzt durch Linkliste (3.109–3.122, weitere Bereiche, Startmenü); „Kosten“ und „Kommentar“ ohne eigene Abbildung entfallen. Kurztitel „Neu- und Bestandskundenanalyse“ passt nicht in die 200-px-Spalte und ist nur in dieser Liste auf „Neu- und Bestandskunden“ gekürzt (Wunsch an den Rahmen: Kurztitel in seiten.json kürzen).",
+    "Frage an den Autor: Soll die Reklamationsquote in ‰ bleiben (Werte unter 1 %) oder in % mit zwei Nachkommastellen stehen?"
+   ],
+   "alt": "Start-Cockpit des Vertriebs für Januar bis Juni 2027: sechs Bullet-Charts für Umsatz kumuliert (128,0 Mio. €), DB I (20,4 Mio. €), Liefertreue (85,1 %), Umsatz je Mitarbeiter (111,0 T€), Vertriebskostenquote (3,25 %) und Reklamationsquote (3,4 ‰) mit Abweichungen zu Plan bzw. Ziel und Vorjahr; der Umsatz liegt 8,5 % über Vorjahr, DB I und Liefertreue liegen deutlich unter dem Ziel. Darunter der kumulierte Umsatz 2027 als Säulen gegen Plan und Vorjahr mit Forecast bis Dezember (252,5 Mio. € gegenüber 265,0 Mio. € Plan). Rechts eine Linkliste zu den Analyseseiten des Vertriebs und den übrigen Bereichen."
+  },
+  "3.109": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Umsatzanalyse",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut: Umsatz je Monat und kumuliert 2027 (Plan als Rahmen, Ist/Forecast gefüllt, Vorjahr als Strich) und Matrix Produktgruppe › Artikelgruppe › Artikel mit VJ, Plan, Ist, ΔVJ %, ΔPL % für Monat und kumuliert.",
+    "Rot-Gelb-Grün gefüllte Zellen und Mini-Balken ersetzt durch Abweichungsbalken nach Wirkung mit festem Maßstab ±20 % (größere Werte gekappt, Kerbe); absolute Abweichungen stehen im Tooltip. „ΩPL%“ (Planerfüllung) ist als ΔPL % dargestellt.",
+    "Hierarchie per Dreieck auf-/zuklappbar (im Druck: Produktgruppen, Schubkastenführungen aufgeklappt); Klick auf eine Zeile filtert die Diagramme, Spaltenköpfe sortieren innerhalb der Ebenen.",
+    "Echte Bezeichnungen aus dem Modell statt „Produktgruppe A / Artikel A1.1“; die Objektprojekte bilden eine eigene Produktgruppe (Artikelgruppe = Gebäudetyp, Artikel = Projekt), damit Gesamt = 128,0 Mio. € wie im Start-Cockpit und in der GuV.",
+    "Widersprüche des Originals aufgelöst: Diagramme (rund 40 Tsd. € je Monat) passten nicht zur Tabelle (1.129 Tsd. €), Artikel ergaben nicht die Gruppensummen.",
+    "Filter: Region, Kundengruppe, Kundentyp (Key Account/Standard statt Privat), Monat; Firma („BI-C GmbH“), Jahr, Kennzahl, Standort und Verkäufer entfallen (Verkäufer: eigene Seite 3.119)."
+   ],
+   "alt": "Umsatzanalyse des Vertriebs: zwei Säulendiagramme zeigen den Umsatz 2027 je Monat und kumuliert (Ist bis Juni, Forecast bis Dezember, Plan als Rahmen, Vorjahr als Strich); kumuliert bis Juni 128,0 Mio. €, 3,4 % unter Plan. Darunter eine aufklappbare Matrix der Produkthierarchie mit Vorjahr, Plan, Ist und Abweichungsbalken für Juni und Januar bis Juni: zehn von elf Produktgruppen liegen unter Plan, die größte Lücke haben die Schubkastenführungen (−963 Tsd. €), die Objektprojekte liegen deutlich über Vorjahr."
+  },
+  "3.110": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Erfolgsanalyse",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut: Ziel-DB-Erreichung als Bullet-Chart (DB I gegen Plan-DB und Vorjahr), Umsatzspanne als Wasserfall, Produkthierarchie als aufklappbare Matrix; Datenschnitte Region, Kundengruppe, Kundentyp, Zeitraum (Juni / Januar–Juni).",
+    "Wasserfall und Matrix um Erlösschmälerungen (Skonti, Boni, Ausgangsfrachten) und die Bestandsveränderung der Objektprojekte ergänzt, damit der DB I dem DB-Schema des Cockpits entspricht: Januar–Juni DB I 20,4 Mio. € = DB I der Business Units (Unternehmen inkl. aktivierter Eigenleistungen 21,0 Mio. €).",
+    "Quote „DB %“ heißt „DB I in % vom Umsatz“ (15,9 %; Plan 19,7 %) – Kunden und Artikel haben keine Gesamtleistung, daher nicht die DB-I-Quote der Leitung; zusätzlich Spalte ΔPL in %-Pkt. als Abweichungsbalken nach Wirkung (±10 %-Pkt., gekappt).",
+    "Rot-Gelb-Grün-Skala der DB-Quote und blaue/rote Balken ersetzt durch anthrazit Balken ab der Nulllinie; Wasserfall: Summen anthrazit, Abzüge grau statt violett/orange. Spalte „Rabatte“ (absolut) steht im Tooltip, Rabatt % bleibt.",
+    "Widerspruch des Originals: Diagramm (DB 150) und Tabelle (DB 435, Umsatz brutto 7.800) passten nicht zusammen; ersetzt durch Modellwerte (Umsatz brutto 143,2 Mio. €, Umsatz 128,0 Mio. €).",
+    "Geschichte des Modells sichtbar: Zinkdruckgussbeschläge mit negativem DB I (−4,6 % vom Umsatz, Zinkpreis), Objektprojekte 4,7 %.",
+    "Frage an den Autor: Ist „Erlösschmälerungen“ als zusätzliche Stufe gewünscht oder soll die Darstellung beim Schema des Originals (ohne Skonti/Boni/Frachten) bleiben?"
+   ],
+   "alt": "Erfolgsanalyse des Vertriebs für Januar bis Juni 2027: Ein Bullet-Chart zeigt den DB I von 20,4 Mio. € gegenüber dem Ziel von 26,2 Mio. € (78 % erreicht) und dem Vorjahr von 23,7 Mio. €. Ein Wasserfall führt vom Bruttoumsatz von 143,2 Mio. € über Rabatte, Erlösschmälerungen, Material, Fremdleistung und Fertigung zum DB I; vom Umsatz von 128,0 Mio. € bleiben 15,9 %. Die aufklappbare Matrix der Produkthierarchie zeigt dieselben Stufen je Produktgruppe mit der DB-I-Marge als Balken und ihrer Abweichung zum Plan; die Zinkdruckgussbeschläge haben einen negativen DB I."
+  },
+  "3.123": {
+   "status": "pruefung",
+   "datei": "Start-Cockpit_des_operativen_Produktions-Controllings",
+   "kommentare": [
+    "Fünf Einzeldiagramme mit Ampelfarben → ein Bullet-Chart-Visual (Ist, Plan als Strich, Vorjahr grau, ΔPL/ΔVJ nach Wirkung); „Produktionsergebnis DB 1“ als kumulierte Säulen Ist/Forecast vor Plan, Vorjahr als Strich.",
+    "Werte aus dem Cockpit-Modell: OEE 46,3 %, Anlagenauslastungsgrad 58,9 %, Produktivquote 72,1 %, Fehlerquote 1,6 %, Termintreue 35,0 % wie im Original; DB I der Produktion 19,9 Mio. € (Jan–Jun) statt 34 Mio. € – Teil des DB I von 21,0 Mio. € im Start-Cockpit der Leitung.",
+    "Termintreue hat kein Plan-Szenario: als Vergleich dient das Ziel 90 % (im Bullet als „Plan = Ziel“ beschriftet); Fertigungsaufträge neu im Bereichsmodul bereich_produktion_a.py.",
+    "Neu: Datenschnitt Werk (Alle, Werk Nord, Werk Süd) wirkt auf alle Kennzahlen und den DB I; Reiter „Operativ/Strategisch/Planung“ und Schaltfläche „Kommentar“ entfallen.",
+    "Navigation als Liste in Buchreihenfolge (Abb. 3.124–3.137); lange Kurztitel aus seiten.json lokal für die 200-px-Spalte gekürzt (z. B. „Anlagen: Leerzeiten“) – Wunsch an den Rahmen: Kurztitel für die Navigationsspalte in seiten.json.",
+    "Schaltfläche „Umwelt/Sicherheit“ des Originals hat keine Zielseite im Bereich Produktion (ESG liegt bei der strategischen Leitung) – bitte bestätigen."
+   ],
+   "alt": "Start-Cockpit der Produktion mit Datenschnitt Werk: oben fünf Kernkennzahlen Januar–Juni 2027 als Bullet-Charts mit Abweichung zu Plan und Vorjahr (Gesamtanlageneffektivität 46,3 %, Anlagenauslastungsgrad 58,9 %, Produktivquote 72,1 %, Produktionsfehlerquote 1,6 %, Termintreue 35,0 % bei Ziel 90 %), darunter der kumulierte DB I der Produktion 2027 als Säulen gegen Plan und Vorjahr (19,9 Mio. € bis Juni, Hochrechnung 38,2 statt 50,0 Mio. €). Rechts die Navigation zu den Analyseseiten der Produktion und den übrigen Bereichen."
+  },
+  "3.124": {
+   "status": "pruefung",
+   "datei": "Produktionsprogrammanalyse",
+   "kommentare": [
+    "Säulen-Wasserfall mit elf roten/violetten Stufen → waagerechte Brücke Gesamtleistung → DB I → DB II; je Kostenart kalkulatorischer Teil grau, Abweichung zur Plankalkulation rot/blaugrün, Werte direkt beschriftet.",
+    "Balken „Ziel-DB-Erreichung 140 T€“ → Bullet-Charts DB I, DB-I-Quote, DB II (Ist, Plan, Vorjahr); im Original stand 140 im Titel, der Balken endete bei 160.",
+    "Tabelle: zehn Produktgruppen, Artikelgruppen/Artikel über den Datenschnitt Produktgruppe (statt abgeschnittener Mischliste); kalk. Material/FL/FEK zu „Kosten kalk.“ zusammengefasst, Δ-Spalten als Abweichungsbalken nach Wirkung statt Ampelskala der DB-I-Quote; „HK d. Produktion/HK der EB Lager“ → Spalte Bestand (zu variablen Herstellkosten), Stückzahlen im Tooltip.",
+    "Zahlen aus dem Cockpit-Modell: Gesamtleistung 120,2 Mio. €, DB I 19,9 Mio. € (16,5 %, Plan 20,2 %), DB II 9,3 Mio. € = DB-Rechnung der produzierenden Business Units; „kalk. Umsatz“ des Originals heißt hier Gesamtleistung (Umsatz + Bestandsveränderung), zusätzlich Stufe Erlösschmälerungen.",
+    "Kalkulatorische Kosten = Gutmenge × Plan-Stückkosten 2027; Mehrkosten 3,4 Mio. €, davon Fertigung 2,5 Mio. € (Leiharbeit, Mehrarbeit); Zinkdruckgussbeschläge mit negativem DB I.",
+    "Filter Firma/Produkt entfallen (ein Unternehmen; Artikel über Zeilenklick); Periode fest Januar–Juni 2027."
+   ],
+   "alt": "Produktionsprogrammanalyse Januar–Juni 2027: links Bullet-Charts für DB I (19,9 Mio. €, 20,1 % unter Plan), DB-I-Quote (16,5 %) und DB II (9,3 Mio. €), rechts eine waagerechte Brücke von der Gesamtleistung (120,2 Mio. €) über Erlösschmälerungen, Material, Fremdleistung und Fertigung zum DB I und über die Gemeinkosten zum DB II mit den Abweichungen zur Plankalkulation. Darunter eine Matrix der zehn Produktgruppen mit Gutmenge, Leistung, kalkulatorischen Kosten, Abweichungsbalken je Kostenart, DB I, DB-I-Quote, DB II und Bestand; die Zinkdruckgussbeschläge haben die niedrigste DB-I-Quote (−4,5 %)."
+  },
+  "3.125": {
+   "status": "pruefung",
+   "datei": "Produktionsprogrammplanung_-_3-Monats-Forecast",
+   "kommentare": [
+    "Diagramm: Absatz und Produktion als Linien oben, Fertigwarenbestand als Säulen darunter (gleiche Zeitachse, getrennte Maßstäbe); Ist anthrazit, Forecast grau statt gelber Planmonate; Legendeneinträge „Absatz Ist/Produktion Ist“ des Originals galten auch für Forecast-Monate.",
+    "Neu im Blatt: Auslastungsgrad der sechs Anlagengruppen im Planquartal (ersetzt die Schaltfläche „Anlagenauslastung“); die Schaltflächen „Optimales Produktionsprogramm“ und „Produktionsplanung 3-Monats-FC“ entfallen.",
+    "Matrix von 17 auf 12 Spalten: Ø Absatz, offener Planabsatz, Mindestmenge, Standardlosgröße und Zahl der Fertigungsaufträge im Tooltip; „Opt. Programm“ entfällt, weil kein Engpass besteht (höchstens 82 % Auslastung) – geplante Produktion = Forecast des Cockpit-Modells. Bitte prüfen, ob eine Optimierungsspalte fachlich gewünscht ist.",
+    "Zeilen: Produktgruppen (nach DB-I-Quote absteigend wie im Original, sortierbar), Artikel über den Datenschnitt Produktgruppe; Einheit Tsd. Stück bzw. Stück je Ansicht.",
+    "Zeitraum Juli–September 2027 (Original 3Q-2025); Mengen aus dem Modell: Absatz-Forecast 4,47 Mio. Stück, Produktion 4,52 Mio., Bestand 1,55 → 1,60 Mio. Stück; nur 14 % des Forecasts als Kundenaufträge disponiert (kurze Lieferzeiten).",
+    "Bedarf = Absatz-Forecast + Mindestbestand − Anfangsbestand (je Artikel, nicht negativ); Filter Firma/Produkttyp entfallen."
+   ],
+   "alt": "Produktionsprogrammplanung für Juli bis September 2027: oben links Absatz und Produktion 2027 als Linien über dem Fertigwarenbestand als Säulen (Ist bis Juni, danach Forecast; Bestand steigt von 1,55 auf 1,60 Mio. Stück), oben rechts der Auslastungsgrad der sechs Anlagengruppen im Planquartal (höchstens 82 %, kein Engpass). Unten die Planungsmatrix je Produktgruppe mit Anfangsbestand, disponierten Kundenaufträgen, Absatz-Forecast, Auftragsdeckung, Bedarf, DB-I-Quote, geplanter Produktion je Monat und Endbestand."
+  },
   "3.126": {
    "status": "pruefung",
    "datei": "Abweichungen_in_der_flexiblen_Plankostenrechnung_auf_Vollkostenbasis",
@@ -2324,6 +2458,45 @@
     "Frage: K_f (Fixkosten) wird in K_l und K_n verwendet, aber nicht erklärt – Eintrag „K_f Fixkosten (= K_pf)“ ergänzen?"
    ],
    "alt": "Kostendiagramm der flexiblen Plankostenrechnung mit der Beschäftigung auf der waagerechten und den Kosten auf der senkrechten Achse: Die verrechneten Plankosten steigen vom Ursprung, die Sollkosten von den Fixkosten aus bis zu den Plankosten bei Planbeschäftigung; dazu kommen Fixkosten- und Nutzkostenlinie. Bei Istbeschäftigung zerlegen gestapelte Flächen den Abstand zwischen Istkosten zu Istpreisen und verrechneten Plankosten in Preis-, Verbrauchs- und Beschäftigungsabweichung (Verbrauchs- und Beschäftigungsabweichung bilden die Mengenabweichung, die Beschäftigungsabweichung entspricht den Leerkosten); eine Symbolliste erklärt alle Größen und Formeln."
+  },
+  "3.138": {
+   "status": "pruefung",
+   "datei": "Einkauf_Start-Cockpit",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 mit Navigationsspalte wie 3.80 neu gebaut; alle Werte aus dem Cockpit-Modell und dem Bereichsmodul Einkauf (_cockpit/bereich_einkauf_a.py). Anker des Originals: Saving-Quote 3,1 % (Original 3,0 %), Liefertreue 73,5 % (72,2 %), Lieferzeit 20,1 Tage (20,2).",
+    "Nicht übernommen: 209 T€ EK-Volumen je Mitarbeiter und 8,42 € Kosten je Bestellvorgang – beides passt nicht zu 71,5 Mio. € EK-Volumen im Halbjahr. Neu: EK-Volumen je FTE 6,97 Mio. € (Kostenstelle Einkauf, 10,25 FTE) und Kosten je Bestellung 497 € (Kosten der Kostenstelle Einkauf / 894 Bestellungen). Frage an den Autor: Ist die Größenordnung 497 € je Bestellvorgang gewünscht, oder soll nur der operative Anteil der Einkaufskosten angesetzt werden?",
+    "Fünf Einzeldiagramme mit roter Linie unklarer Bedeutung ersetzt durch Bullet-Charts in einem Visual (Ist, Vorjahr, Plan bzw. Ziel als Strich) mit ΔPL und ΔVJ nach Wirkung; für Liefertreue, Lieferzeit und Saving-Quote gilt das Ziel 2027 als Plan (90 %, 18 Tage, 3 %).",
+    "EK-Volumen kumuliert: Plan als Rahmen-, Ist als Vollsäule, Forecast Juli–Dezember grau (neu, im Bereichsmodul aus Zugang × Preis abgeleitet), Vorjahr als Strich; Plan- und Vorjahreswert des Jahres direkt beschriftet. Im Original Plan als Linie, kein Forecast, Größenordnung 32 Mio. € im Jahr.",
+    "Datenschnitt Warengruppe neu (EK-Volumen je FTE und Kosten je Bestellung gelten für den gesamten Einkauf).",
+    "Navigation: Reiter „Operativ/Strategisch/Planung“ und 13 Schaltflächen ersetzt durch die Linkliste (Analysen 3.139–3.149, weitere Bereiche, Startmenü); „Kosten“ und „Kommentar“ haben keine eigene Abbildung und entfallen. Stempel, Info-Symbol, Verläufe entfallen."
+   ],
+   "alt": "Start-Cockpit des Einkaufs für Januar bis Juni 2027: fünf Bullet-Charts für EK-Volumen je FTE (6,97 Mio. €), Saving-Quote (3,1 %), Kosten je Bestellung (497 €), Liefertreue der Lieferanten (73,5 %) und Lieferzeit (20,1 Tage) mit Abweichungen zu Plan bzw. Ziel und Vorjahr; Liefertreue und Lieferzeit verfehlen das Ziel deutlich, die Saving-Quote liegt im Ziel. Darunter das kumulierte EK-Volumen 2027 als Säulen gegen Plan und Vorjahr: 71,5 Mio. € bis Juni (2,3 % über Plan), Hochrechnung 136,7 Mio. € bei 139,1 Mio. € Plan. Rechts eine Linkliste zu den Einkaufsanalysen und den übrigen Bereichen."
+  },
+  "3.139": {
+   "status": "pruefung",
+   "datei": "Einkauf_Einkaufsanalyse",
+   "kommentare": [
+    "Als Dashboard neu gebaut auf dem Cockpit-Modell: EK-Volumen Juni 2027 10,2 Mio. €, Januar–Juni 71,5 Mio. € (Plan 69,8, Vorjahr 58,9), Hochrechnung 136,7 Mio. €. Die Werte des Originals (Juni 1.225 in der Tabelle, 40 im Diagramm, kumuliert 5.960 bzw. 240 Tsd. €) passten weder zueinander noch zum Start-Cockpit.",
+    "Diagramme: Plan als Rahmen-, Ist/Forecast als Vollsäule, Vorjahr als Strich, vollständige Achse Januar–Dezember (im Original begann die Monatsachse im März und lief versetzt). Forecast Juli–Dezember ergänzt.",
+    "Tabelle Warengruppe › Einkaufsartikel mit echten Bezeichnungen (7 Warengruppen, 28 Artikel) statt „Warengruppe A / Artikel A1.1“; zehn statt 14 Spalten: Monat (Ist, ΔPL, ΔVJ %) und kumuliert (Ist, Plan, Vorjahr, ΔPL, ΔPL %, ΔVJ %). ΔPL als Abweichungsbalken statt Rot-Gelb-Grün-Skala; Artikel klappen je Warengruppe auf (Metalle im Druck offen, ab sechs Artikeln die größten vier und „übrige“).",
+    "Wirkung: EK-Volumen als Kostenblock – über Plan/Vorjahr rot, darunter blaugrün (das Original färbte Mehrvolumen grün). Bitte bestätigen; ΔVJ % ist bei +8,5 % Umsatzwachstum dadurch überwiegend rot.",
+    "Filter: Einkäufer, Lager, Lieferantenland, Monat als Datenschnitte; Firma, Organisation, Bestelltyp, Produktgruppe, Lieferantengruppe und Jahr des Originals entfallen (im Modell nicht geführt bzw. nur ein Wert). Lager je Einkaufsartikel im Bereichsmodul zugeordnet (Werk mit dem größeren Bedarf; Fremdleistungen und Handelswaren ohne Lager).",
+    "Aussage: Gesamt +1.628 T€ über Plan, größte Abweichung Metalle +1.463 T€ (+9,0 %), davon Zinklegierung +1.402 T€ – passt zur Geschichte des Modells (Zinkpreis)."
+   ],
+   "alt": "Einkaufsanalyse für 2027: zwei Säulendiagramme zeigen das EK-Volumen je Monat und kumuliert (Ist bis Juni, Forecast bis Dezember) neben Plan und Vorjahr; im Juni 10,2 Mio. € (5,9 % unter Plan), Januar bis Juni 71,5 Mio. € (2,3 % über Plan). Darunter eine Tabelle der sieben Warengruppen mit aufgeklappten Artikeln der Metalle für Juni und Januar–Juni mit Ist, Plan, Vorjahr und Abweichungen als Balken. Die größte Planüberschreitung liegt bei den Metallen (+1.463 T€), fast vollständig bei der Zinklegierung."
+  },
+  "3.140": {
+   "status": "pruefung",
+   "datei": "Einkauf_ABC-Analyse",
+   "kommentare": [
+    "Vier Ranglisten wie im Original, aber auf einer Zahlenbasis (EK-Volumen Januar–Juni 2027: 71,5 Mio. €): Einkaufsartikel (28), Lieferanten (29), Warengruppen (7), Einkäufer (6). Im Original summierten sich die vier Tabellen auf 9,5 / 9,3 / 9,3 / 11,7 Mio. €.",
+    "Klassengrenzen einheitlich A bis 80 %, B bis 95 % kumuliert (im Bereichsmodul festgelegt, auch für die Lieferantenklassen in 3.142); Klasse als Buchstabe mit Trennlinie statt grün/gelb/rot gefüllter Zellen. Frage: Sollen die Grenzen wie in Abb. 3.22 (A 80 %, B weitere 10 %) lauten?",
+    "Die ersten neun Ränge einzeln, der Rest je Klasse verdichtet („übrige 3 A-Artikel“, „9 B-Artikel“, „7 C-Artikel“) – damit reicht jede Liste bis 100 % (Original: 14 Zeilen bis 97,5 %). Spalte „kum. EK-Volumen abs.“ entfällt, Anteil zusätzlich als Balken, Trend als Säulen Januar–Juni ohne schwarzen Hintergrund.",
+    "Lager-Rangliste ersetzt durch Warengruppen (das Modell hat zwei Rohstofflager); Lager und XYZ-Klasse (Original „Warentyp X-Artikel“) sind Datenschnitte. Renner/Penner als Schalter, der die Rangfolge umkehrt. Kennzahl zusätzlich „Bestellungen“.",
+    "Interaktion: Klick auf eine Zeile filtert die anderen drei Ranglisten (z. B. Lieferanten und Artikel einer Warengruppe).",
+    "Ergebnis: 12 von 28 Artikeln und 14 von 29 Lieferanten bilden Klasse A – die Konzentration ist im Modell schwächer als im Original (5 von 14). Bei Bedarf müsste das Basismodell stärker konzentrieren."
+   ],
+   "alt": "ABC-Analyse des Einkaufs nach EK-Volumen Januar bis Juni 2027 in vier Ranglisten: Einkaufsartikel, Lieferanten, Warengruppen und Einkäufer, jeweils mit Klasse, Wert in T€, Anteil als Balken, kumuliertem Anteil und Monatstrend. 12 von 28 Artikeln und 14 von 29 Lieferanten gehören zur Klasse A und bringen gut 80 % des EK-Volumens; größter Artikel ist die Zinklegierung mit 13,1 %, größte Warengruppe sind Fremdleistungen mit 30,5 %. Die ersten neun Ränge stehen einzeln, die übrigen sind je Klasse zusammengefasst."
   },
   "3.9.8.a": {
    "status": "pruefung",

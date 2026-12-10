@@ -1266,6 +1266,22 @@
    "kommentar": "Rückfrage: Die Abbildung ist bereits unverändert als Screenshot des Stadionmodells aus der 5. Auflage geführt, mit der Unterschrift „Geo-Visualisierung eines Stadions mit Tabelle (Quelle: Cubeware Bildergalerie 2011)“; geändert wurde deshalb nichts. Ist darüber hinaus noch etwas gewünscht (z. B. eine Neuzeichnung im Buchstil oder eine andere Unterschrift), oder kann die Abbildung so freigegeben werden?",
    "auftrag": "b67d789bff90",
    "zeit": "2026-12-10T10:56"
+  },
+  {
+   "id": "2026-12-10-abb-3-79-neu",
+   "schluessel": "abb-3-79",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-10T12:02"
+  },
+  {
+   "id": "2026-12-10-abb-3-80-neu",
+   "schluessel": "abb-3-80",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-10T12:02"
   }
  ],
  "neue_zeilen": [

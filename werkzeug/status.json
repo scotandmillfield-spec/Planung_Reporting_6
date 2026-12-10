@@ -2248,6 +2248,33 @@
     "Abb. 3.79–3.177 (Kap. 3.9) liegen in einer eigenen PowerPoint-Datei – noch nicht geliefert"
    ]
   },
+  "3.79": {
+   "status": "pruefung",
+   "datei": "Startmenue_des_BI-gestuetzten_Controlling-Cockpits",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 neu gebaut, Daten aus dem gemeinsamen Cockpit-Modell (quellen/kap3/_cockpit), Kopf mit Brotkrume „Controlling-Cockpit › Startmenü“ und Stand 30.06.2027.",
+    "Leitlinien als Text unverändert übernommen; die Schaltfläche „zum gesamten Leitbild“ (ohne Ziel) entfällt.",
+    "Acht Schaltflächen der Benutzergruppen ersetzt durch die sieben Bereiche als Linkliste mit Inhalten und je einer Leitkennzahl (Ist, Plan bzw. Ziel oder Vorjahr, Abweichung nach Wirkung); „Erfolg“ und „Finanzen“ sind Analysen der Leitung (operativ).",
+    "Die Gesamtleistung zeigt jetzt das Unternehmen statt „BU HB 1“ (132,0 Mio. € bis Juni, gruppierte Säulen statt Säulen mit farbigen Linien); Produktivität 68,3 % und „unfallfrei seit 256 Tagen“ bleiben erhalten.",
+    "Stempel „BI-Controlling“, Info-/Haussymbol, Pfeil und Verlaufsflächen entfallen; in der HTML-Fassung führen die Bereichsnamen und die Navigationsleiste zu den Start-Cockpits (relative Links).",
+    "Frage an den Autor: Sollen Ziele für Liefertreue (95 %), Lieferanten-Liefertreue (90 %) und Projekt-DB-Quote (12 %) so stehen bleiben?"
+   ],
+   "alt": "Startmenü des Controlling-Cockpits: links die fünf Leitlinien des Unternehmens, rechts eine Liste der sieben Bereiche (Leitung operativ und strategisch, Vertrieb, Produktion, Einkauf, Projekte, Personal) mit je einer Leitkennzahl für Januar bis Juni 2027 im Vergleich zu Plan bzw. Ziel. Darunter die kumulierte Gesamtleistung 2027 als Säulen für Ist, Forecast, Plan und Vorjahr; sechs von sieben Leitkennzahlen liegen ungünstiger als geplant, die Gesamtleistung bis Juni bei 132 Mio. €."
+  },
+  "3.80": {
+   "status": "pruefung",
+   "datei": "Start-Cockpit_fuer_die_Leitung_operatives_Controlling",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 neu gebaut; alle Werte aus dem gemeinsamen Cockpit-Modell, Anker des Originals erhalten: ROI 10,5 %, Umsatz kum. 128,0 Mio. €, DB-I-Quote 15,9 % (21,0 von 132,0 Mio. € Gesamtleistung), Produktivität 68,3 %, Auslastungsgrad 91,6 %.",
+    "Fünf Einzeldiagramme mit roter Linie unklarer Bedeutung ersetzt durch Bullet-Charts in einem Visual (Ist anthrazit, Vorjahr grau, Plan als Strich) mit Ist, ΔPL und ΔVJ nach Wirkung; „BU HB 1“ wird zum Datenschnitt Business Unit (ROI, Produktivität und Auslastungsgrad gelten für das Unternehmen).",
+    "DB I kum. mit Break-even: Plan als Rahmen-, Ist/Forecast als Vollsäule, Vorjahr als Strich, Fixkosten des Jahres als Linie; Break-even im Oktober statt August. Im Original blieb die Ist-Säule ab Juli konstant und die Fixkosten (50 Mio. €) passten nicht zum übrigen Zahlenwerk.",
+    "Plan- und Vorjahreswerte neu: Plan-DB-I-Quote 19,8 % statt 27–28 %, ROI Plan 25,5 %, Vorjahr 21,5 % – das Original war in sich widersprüchlich (DB-Lücke 11 %-Pkt., ROI-Lücke 5 %-Pkt.).",
+    "Navigation: Reiter „Operativ/Strategie/Planung“ und 17 Schaltflächen ersetzt durch eine Linkliste (Analysen 3.81–3.96, weitere Bereiche, Startmenü), in der HTML-Fassung verlinkt; „Asset-Management“ und „Kommentar“ haben keine eigene Abbildung und entfallen.",
+    "Stempel „BI-Controlling“, Info-Symbol und Verläufe entfallen.",
+    "Wertbeschriftungen stehen über Säule und Vorjahresstrich und weichen der Fixkostenlinie nach oben aus (Revision Koordination)."
+   ],
+   "alt": "Start-Cockpit der Leitung für Januar bis Juni 2027: fünf Bullet-Charts für ROI (10,5 %), Umsatz kumuliert (128,0 Mio. €), DB-I-Quote (15,9 %), Produktivität (68,3 %) und Auslastungsgrad (91,6 %) mit Abweichungen zu Plan und Vorjahr; Umsatz und Leistungskennzahlen liegen über Vorjahr, ROI und DB-I-Quote deutlich unter Plan. Darunter der kumulierte DB I 2027 als Säulen gegen Plan, Vorjahr und die Fixkosten von 32,0 Mio. €; der Break-even wird voraussichtlich erst im Oktober erreicht. Rechts eine Linkliste zu den Analyseseiten und den übrigen Bereichen."
+  },
   "3.84": {
    "status": "pruefung",
    "datei": "Ergebnisobjekthierarchien",

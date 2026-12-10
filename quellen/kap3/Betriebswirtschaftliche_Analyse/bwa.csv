@@ -1,0 +1,1441 @@
+﻿Szenario;Jahr;Monat;Art;Organisation;Zeile;Wert_TEUR
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Gesamtleistung;12081,7
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);468,3
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Sonstige betriebliche Erträge;29,1
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Material und Fremdleistungen;6314,8
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;430,1
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Rohergebnis;4897,6
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Personalaufwand;4157,9
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Leiharbeit;812,1
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Abschreibungen;209,2
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Miete und Leasing;108,1
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Fremdinstandhaltung;105,2
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;EDV-Kosten;64,3
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Werbung und Messen;30,5
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Reisekosten;36,7
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Beratung;24,6
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Versicherungen;26,4
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Kfz-Kosten;33,7
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Ausgangsfrachten;213,1
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Sonstige Kosten;42,1
+Ist/Forecast 2027;2027;1;Ist;Werk Nord;Betriebsergebnis;-966,3
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Gesamtleistung;7803,9
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);381,4
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Material und Fremdleistungen;3780,5
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;37,4
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Rohergebnis;3604,6
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Personalaufwand;1249,6
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Leiharbeit;384,9
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Miete und Leasing;56,3
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Fremdinstandhaltung;6,6
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Ausgangsfrachten;159,4
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;1;Ist;Werk Süd;Betriebsergebnis;1716,0
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Gesamtleistung;13433,4
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);494,8
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Sonstige betriebliche Erträge;33,5
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Material und Fremdleistungen;7197,8
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;462,8
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Rohergebnis;5311,5
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Personalaufwand;4206,6
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Leiharbeit;810,2
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Abschreibungen;209,2
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Miete und Leasing;107,3
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Fremdinstandhaltung;109,1
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;EDV-Kosten;70,1
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Werbung und Messen;31,3
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Reisekosten;38,9
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Beratung;24,5
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Versicherungen;28,1
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Kfz-Kosten;34,8
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Ausgangsfrachten;228,2
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Sonstige Kosten;44,2
+Ist/Forecast 2027;2027;2;Ist;Werk Nord;Betriebsergebnis;-631,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Gesamtleistung;8628,6
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);408,4
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Material und Fremdleistungen;4288,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;41,6
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Rohergebnis;3890,6
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Personalaufwand;1265,7
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Leiharbeit;379,3
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Miete und Leasing;59,2
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Fremdinstandhaltung;7,9
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Ausgangsfrachten;169,4
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;2;Ist;Werk Süd;Betriebsergebnis;1977,2
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Gesamtleistung;13569,0
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);558,9
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Sonstige betriebliche Erträge;40,7
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Material und Fremdleistungen;7139,8
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;462,8
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Rohergebnis;5448,2
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Personalaufwand;4281,9
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Leiharbeit;859,3
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Miete und Leasing;107,5
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Fremdinstandhaltung;103,1
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;EDV-Kosten;70,0
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Werbung und Messen;102,5
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Reisekosten;39,4
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Beratung;24,0
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Versicherungen;26,9
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Kfz-Kosten;33,1
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Ausgangsfrachten;258,2
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Sonstige Kosten;44,1
+Ist/Forecast 2027;2027;3;Ist;Werk Nord;Betriebsergebnis;-720,2
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Gesamtleistung;8674,5
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);464,9
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Material und Fremdleistungen;4177,3
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;41,8
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Rohergebnis;3990,5
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Personalaufwand;1293,2
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Leiharbeit;407,1
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Miete und Leasing;57,6
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Fremdinstandhaltung;6,7
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Ausgangsfrachten;192,8
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;3;Ist;Werk Süd;Betriebsergebnis;2001,2
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Gesamtleistung;13759,9
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);527,1
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Sonstige betriebliche Erträge;52,8
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Material und Fremdleistungen;7562,5
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;473,1
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Rohergebnis;5250,0
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Personalaufwand;4328,8
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Leiharbeit;897,6
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Miete und Leasing;110,0
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Fremdinstandhaltung;107,4
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;EDV-Kosten;68,0
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Werbung und Messen;30,8
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Reisekosten;39,4
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Beratung;24,7
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Versicherungen;29,6
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Kfz-Kosten;34,5
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Ausgangsfrachten;241,9
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Sonstige Kosten;43,5
+Ist/Forecast 2027;2027;4;Ist;Werk Nord;Betriebsergebnis;-924,7
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Gesamtleistung;8671,5
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);430,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Material und Fremdleistungen;4317,2
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;40,1
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Rohergebnis;3884,2
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Personalaufwand;1308,1
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Leiharbeit;424,2
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Miete und Leasing;58,8
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Fremdinstandhaltung;7,9
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Ausgangsfrachten;179,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;4;Ist;Werk Süd;Betriebsergebnis;1874,4
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Gesamtleistung;14373,8
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);528,8
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Sonstige betriebliche Erträge;27,9
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Material und Fremdleistungen;8044,2
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;473,9
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Rohergebnis;5354,9
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Personalaufwand;4280,0
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Leiharbeit;797,1
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Miete und Leasing;105,2
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Fremdinstandhaltung;111,8
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;EDV-Kosten;65,2
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Werbung und Messen;31,3
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Reisekosten;38,0
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Beratung;23,3
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Versicherungen;26,9
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Kfz-Kosten;34,9
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Ausgangsfrachten;244,9
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Sonstige Kosten;43,4
+Ist/Forecast 2027;2027;5;Ist;Werk Nord;Betriebsergebnis;-665,4
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Gesamtleistung;9021,3
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);444,4
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Material und Fremdleistungen;4552,7
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;42,5
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Rohergebnis;3981,8
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Personalaufwand;1291,2
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Leiharbeit;375,8
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Miete und Leasing;60,9
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Fremdinstandhaltung;7,9
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Ausgangsfrachten;185,2
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;5;Ist;Werk Süd;Betriebsergebnis;2028,8
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Gesamtleistung;13625,6
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);568,9
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Sonstige betriebliche Erträge;49,6
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Material und Fremdleistungen;7478,5
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;429,0
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Rohergebnis;5198,7
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Personalaufwand;5524,6
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Leiharbeit;911,7
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Miete und Leasing;104,3
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Fremdinstandhaltung;106,1
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;EDV-Kosten;63,6
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Werbung und Messen;28,4
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Reisekosten;39,2
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Beratung;23,5
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Versicherungen;28,9
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Kfz-Kosten;32,6
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Ausgangsfrachten;261,0
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Sonstige Kosten;43,0
+Ist/Forecast 2027;2027;6;Ist;Werk Nord;Betriebsergebnis;-2186,6
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Gesamtleistung;8356,9
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);475,6
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Material und Fremdleistungen;4095,8
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;39,3
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Rohergebnis;3746,3
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Personalaufwand;1664,2
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Leiharbeit;434,7
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Miete und Leasing;59,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Fremdinstandhaltung;7,1
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Ausgangsfrachten;195,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;6;Ist;Werk Süd;Betriebsergebnis;1354,3
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Gesamtleistung;11645,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Erlösschmälerungen (Skonti, Boni);478,4
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Sonstige betriebliche Erträge;29,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Material und Fremdleistungen;6404,4
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;380,3
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Rohergebnis;4412,4
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Personalaufwand;4068,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Leiharbeit;649,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Miete und Leasing;106,5
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Fremdinstandhaltung;91,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;EDV-Kosten;69,6
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Werbung und Messen;30,3
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Reisekosten;40,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Beratung;24,6
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Versicherungen;30,4
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Kfz-Kosten;33,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Ausgangsfrachten;229,3
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Sonstige Kosten;43,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Betriebsergebnis;-1222,4
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Gesamtleistung;7053,2
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Erlösschmälerungen (Skonti, Boni);398,3
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Material und Fremdleistungen;3308,2
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;33,9
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Rohergebnis;3312,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Personalaufwand;1221,6
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Leiharbeit;313,5
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Miete und Leasing;58,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Fremdinstandhaltung;5,8
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Ausgangsfrachten;171,9
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Betriebsergebnis;1509,4
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Gesamtleistung;12968,2
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Erlösschmälerungen (Skonti, Boni);412,8
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Sonstige betriebliche Erträge;33,3
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Material und Fremdleistungen;7479,6
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;445,7
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Rohergebnis;4663,4
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Personalaufwand;4033,8
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Leiharbeit;627,8
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Miete und Leasing;108,1
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Fremdinstandhaltung;104,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;EDV-Kosten;71,3
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Werbung und Messen;30,1
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Reisekosten;39,6
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Beratung;25,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Versicherungen;28,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Kfz-Kosten;34,2
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Ausgangsfrachten;199,1
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Sonstige Kosten;43,8
+Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Betriebsergebnis;-899,8
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Gesamtleistung;7985,1
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Erlösschmälerungen (Skonti, Boni);349,8
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Material und Fremdleistungen;4095,5
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;40,4
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Rohergebnis;3499,4
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Personalaufwand;1210,1
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Leiharbeit;304,3
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Miete und Leasing;56,9
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Fremdinstandhaltung;7,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Ausgangsfrachten;150,4
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Betriebsergebnis;1738,8
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Gesamtleistung;13678,8
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Erlösschmälerungen (Skonti, Boni);515,3
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Sonstige betriebliche Erträge;30,7
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Material und Fremdleistungen;7531,2
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;440,5
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Rohergebnis;5222,5
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Personalaufwand;4189,4
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Leiharbeit;732,1
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Miete und Leasing;108,8
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Fremdinstandhaltung;109,2
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;EDV-Kosten;65,2
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Werbung und Messen;104,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Reisekosten;40,5
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Beratung;25,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Versicherungen;28,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Kfz-Kosten;35,1
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Ausgangsfrachten;246,3
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Sonstige Kosten;42,5
+Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Betriebsergebnis;-721,9
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Gesamtleistung;8600,6
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Erlösschmälerungen (Skonti, Boni);430,1
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Material und Fremdleistungen;4212,5
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;42,3
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Rohergebnis;3915,7
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Personalaufwand;1262,2
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Leiharbeit;348,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Miete und Leasing;61,6
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Fremdinstandhaltung;7,4
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Ausgangsfrachten;185,6
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Betriebsergebnis;2019,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Gesamtleistung;12971,3
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Erlösschmälerungen (Skonti, Boni);519,1
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Sonstige betriebliche Erträge;22,3
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Material und Fremdleistungen;6906,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;427,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Rohergebnis;5141,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Personalaufwand;4193,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Leiharbeit;695,5
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Abschreibungen;218,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Miete und Leasing;104,2
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Fremdinstandhaltung;102,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;EDV-Kosten;66,1
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Werbung und Messen;30,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Reisekosten;39,5
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Beratung;24,5
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Versicherungen;27,2
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Kfz-Kosten;34,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Ausgangsfrachten;250,2
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Sonstige Kosten;43,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Betriebsergebnis;-687,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Gesamtleistung;8446,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Erlösschmälerungen (Skonti, Boni);439,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Material und Fremdleistungen;4077,8
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;41,4
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Rohergebnis;3888,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Personalaufwand;1263,7
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Leiharbeit;331,9
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Miete und Leasing;59,9
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Fremdinstandhaltung;7,3
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Ausgangsfrachten;189,6
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Betriebsergebnis;2003,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Gesamtleistung;11820,4
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Erlösschmälerungen (Skonti, Boni);505,9
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Sonstige betriebliche Erträge;40,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Material und Fremdleistungen;6078,9
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;410,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Rohergebnis;4864,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Personalaufwand;5340,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Leiharbeit;752,1
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Abschreibungen;211,2
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Miete und Leasing;107,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Fremdinstandhaltung;94,3
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;EDV-Kosten;70,4
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Werbung und Messen;31,3
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Reisekosten;40,6
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Beratung;23,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Versicherungen;27,2
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Kfz-Kosten;34,5
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Ausgangsfrachten;243,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Sonstige Kosten;42,4
+Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Betriebsergebnis;-2154,7
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Gesamtleistung;7876,7
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Erlösschmälerungen (Skonti, Boni);430,6
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Material und Fremdleistungen;3792,9
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;38,5
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Rohergebnis;3614,7
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Personalaufwand;1605,9
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Leiharbeit;352,2
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Miete und Leasing;56,9
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Fremdinstandhaltung;6,8
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Ausgangsfrachten;185,5
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Betriebsergebnis;1375,5
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Gesamtleistung;11235,4
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Erlösschmälerungen (Skonti, Boni);463,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Sonstige betriebliche Erträge;30,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Material und Fremdleistungen;5797,8
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;400,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Rohergebnis;4604,5
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Personalaufwand;4096,6
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Leiharbeit;665,1
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Abschreibungen;211,2
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Miete und Leasing;111,5
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Fremdinstandhaltung;96,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;EDV-Kosten;63,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Werbung und Messen;27,1
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Reisekosten;37,2
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Beratung;24,3
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Versicherungen;28,5
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Kfz-Kosten;32,6
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Ausgangsfrachten;223,2
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Sonstige Kosten;43,1
+Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Betriebsergebnis;-1055,8
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Gesamtleistung;7615,2
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Erlösschmälerungen (Skonti, Boni);389,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Material und Fremdleistungen;3719,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;36,6
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Rohergebnis;3468,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Personalaufwand;1231,7
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Leiharbeit;320,2
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Abschreibungen;31,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Miete und Leasing;62,4
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Fremdinstandhaltung;6,2
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;EDV-Kosten;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Werbung und Messen;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Reisekosten;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Beratung;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Versicherungen;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Kfz-Kosten;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Ausgangsfrachten;168,9
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Sonstige Kosten;0,0
+Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Betriebsergebnis;1647,6
+Plan 2027;2027;1;Plan;Werk Nord;Gesamtleistung;12217,0
+Plan 2027;2027;1;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);466,5
+Plan 2027;2027;1;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;1;Plan;Werk Nord;Material und Fremdleistungen;6291,3
+Plan 2027;2027;1;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;384,3
+Plan 2027;2027;1;Plan;Werk Nord;Rohergebnis;5104,9
+Plan 2027;2027;1;Plan;Werk Nord;Personalaufwand;4100,0
+Plan 2027;2027;1;Plan;Werk Nord;Leiharbeit;614,9
+Plan 2027;2027;1;Plan;Werk Nord;Abschreibungen;209,2
+Plan 2027;2027;1;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;1;Plan;Werk Nord;Fremdinstandhaltung;78,8
+Plan 2027;2027;1;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;1;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;1;Plan;Werk Nord;Reisekosten;38,8
+Plan 2027;2027;1;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;1;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;1;Plan;Werk Nord;Kfz-Kosten;33,8
+Plan 2027;2027;1;Plan;Werk Nord;Ausgangsfrachten;205,9
+Plan 2027;2027;1;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;1;Plan;Werk Nord;Betriebsergebnis;-473,8
+Plan 2027;2027;1;Plan;Werk Süd;Gesamtleistung;7988,9
+Plan 2027;2027;1;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);386,8
+Plan 2027;2027;1;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Material und Fremdleistungen;3935,4
+Plan 2027;2027;1;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;35,6
+Plan 2027;2027;1;Plan;Werk Süd;Rohergebnis;3631,1
+Plan 2027;2027;1;Plan;Werk Süd;Personalaufwand;1257,0
+Plan 2027;2027;1;Plan;Werk Süd;Leiharbeit;290,6
+Plan 2027;2027;1;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;1;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;1;Plan;Werk Süd;Fremdinstandhaltung;5,6
+Plan 2027;2027;1;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Ausgangsfrachten;154,7
+Plan 2027;2027;1;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;1;Plan;Werk Süd;Betriebsergebnis;1833,0
+Plan 2027;2027;2;Plan;Werk Nord;Gesamtleistung;13368,3
+Plan 2027;2027;2;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);498,7
+Plan 2027;2027;2;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;2;Plan;Werk Nord;Material und Fremdleistungen;6954,7
+Plan 2027;2027;2;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;419,7
+Plan 2027;2027;2;Plan;Werk Nord;Rohergebnis;5525,2
+Plan 2027;2027;2;Plan;Werk Nord;Personalaufwand;4137,6
+Plan 2027;2027;2;Plan;Werk Nord;Leiharbeit;610,6
+Plan 2027;2027;2;Plan;Werk Nord;Abschreibungen;209,2
+Plan 2027;2027;2;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;2;Plan;Werk Nord;Fremdinstandhaltung;83,0
+Plan 2027;2027;2;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;2;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;2;Plan;Werk Nord;Reisekosten;39,0
+Plan 2027;2027;2;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;2;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;2;Plan;Werk Nord;Kfz-Kosten;34,0
+Plan 2027;2027;2;Plan;Werk Nord;Ausgangsfrachten;219,5
+Plan 2027;2027;2;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;2;Plan;Werk Nord;Betriebsergebnis;-104,9
+Plan 2027;2027;2;Plan;Werk Süd;Gesamtleistung;8796,4
+Plan 2027;2027;2;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);412,9
+Plan 2027;2027;2;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Material und Fremdleistungen;4388,1
+Plan 2027;2027;2;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;38,6
+Plan 2027;2027;2;Plan;Werk Süd;Rohergebnis;3956,9
+Plan 2027;2027;2;Plan;Werk Süd;Personalaufwand;1269,6
+Plan 2027;2027;2;Plan;Werk Süd;Leiharbeit;288,9
+Plan 2027;2027;2;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;2;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;2;Plan;Werk Süd;Fremdinstandhaltung;5,9
+Plan 2027;2027;2;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Ausgangsfrachten;165,6
+Plan 2027;2027;2;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;2;Plan;Werk Süd;Betriebsergebnis;2136,7
+Plan 2027;2027;3;Plan;Werk Nord;Gesamtleistung;13761,5
+Plan 2027;2027;3;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);563,9
+Plan 2027;2027;3;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;3;Plan;Werk Nord;Material und Fremdleistungen;6975,1
+Plan 2027;2027;3;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;411,3
+Plan 2027;2027;3;Plan;Werk Nord;Rohergebnis;5841,2
+Plan 2027;2027;3;Plan;Werk Nord;Personalaufwand;4192,5
+Plan 2027;2027;3;Plan;Werk Nord;Leiharbeit;647,6
+Plan 2027;2027;3;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;3;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;3;Plan;Werk Nord;Fremdinstandhaltung;82,1
+Plan 2027;2027;3;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;3;Plan;Werk Nord;Werbung und Messen;96,0
+Plan 2027;2027;3;Plan;Werk Nord;Reisekosten;39,2
+Plan 2027;2027;3;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;3;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;3;Plan;Werk Nord;Kfz-Kosten;34,2
+Plan 2027;2027;3;Plan;Werk Nord;Ausgangsfrachten;248,3
+Plan 2027;2027;3;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;3;Plan;Werk Nord;Betriebsergebnis;14,7
+Plan 2027;2027;3;Plan;Werk Süd;Gesamtleistung;8978,9
+Plan 2027;2027;3;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);464,2
+Plan 2027;2027;3;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Material und Fremdleistungen;4303,8
+Plan 2027;2027;3;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;38,0
+Plan 2027;2027;3;Plan;Werk Süd;Rohergebnis;4172,8
+Plan 2027;2027;3;Plan;Werk Süd;Personalaufwand;1287,9
+Plan 2027;2027;3;Plan;Werk Süd;Leiharbeit;306,8
+Plan 2027;2027;3;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;3;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;3;Plan;Werk Süd;Fremdinstandhaltung;5,8
+Plan 2027;2027;3;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Ausgangsfrachten;186,7
+Plan 2027;2027;3;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;3;Plan;Werk Süd;Betriebsergebnis;2295,3
+Plan 2027;2027;4;Plan;Werk Nord;Gesamtleistung;13750,7
+Plan 2027;2027;4;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);530,0
+Plan 2027;2027;4;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;4;Plan;Werk Nord;Material und Fremdleistungen;7143,0
+Plan 2027;2027;4;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;410,4
+Plan 2027;2027;4;Plan;Werk Nord;Rohergebnis;5697,3
+Plan 2027;2027;4;Plan;Werk Nord;Personalaufwand;4231,9
+Plan 2027;2027;4;Plan;Werk Nord;Leiharbeit;672,5
+Plan 2027;2027;4;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;4;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;4;Plan;Werk Nord;Fremdinstandhaltung;82,0
+Plan 2027;2027;4;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;4;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;4;Plan;Werk Nord;Reisekosten;39,3
+Plan 2027;2027;4;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;4;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;4;Plan;Werk Nord;Kfz-Kosten;34,3
+Plan 2027;2027;4;Plan;Werk Nord;Ausgangsfrachten;233,4
+Plan 2027;2027;4;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;4;Plan;Werk Nord;Betriebsergebnis;-111,8
+Plan 2027;2027;4;Plan;Werk Süd;Gesamtleistung;8858,6
+Plan 2027;2027;4;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);440,6
+Plan 2027;2027;4;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Material und Fremdleistungen;4316,9
+Plan 2027;2027;4;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;38,1
+Plan 2027;2027;4;Plan;Werk Süd;Rohergebnis;4062,9
+Plan 2027;2027;4;Plan;Werk Süd;Personalaufwand;1301,1
+Plan 2027;2027;4;Plan;Werk Süd;Leiharbeit;319,5
+Plan 2027;2027;4;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;4;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;4;Plan;Werk Süd;Fremdinstandhaltung;5,9
+Plan 2027;2027;4;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Ausgangsfrachten;176,7
+Plan 2027;2027;4;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;4;Plan;Werk Süd;Betriebsergebnis;2169,7
+Plan 2027;2027;5;Plan;Werk Nord;Gesamtleistung;14189,7
+Plan 2027;2027;5;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);535,1
+Plan 2027;2027;5;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;5;Plan;Werk Nord;Material und Fremdleistungen;7428,0
+Plan 2027;2027;5;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;422,7
+Plan 2027;2027;5;Plan;Werk Nord;Rohergebnis;5833,9
+Plan 2027;2027;5;Plan;Werk Nord;Personalaufwand;4197,0
+Plan 2027;2027;5;Plan;Werk Nord;Leiharbeit;594,8
+Plan 2027;2027;5;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;5;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;5;Plan;Werk Nord;Fremdinstandhaltung;83,5
+Plan 2027;2027;5;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;5;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;5;Plan;Werk Nord;Reisekosten;39,3
+Plan 2027;2027;5;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;5;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;5;Plan;Werk Nord;Kfz-Kosten;34,3
+Plan 2027;2027;5;Plan;Werk Nord;Ausgangsfrachten;236,2
+Plan 2027;2027;5;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;5;Plan;Werk Nord;Betriebsergebnis;133,1
+Plan 2027;2027;5;Plan;Werk Süd;Gesamtleistung;9148,6
+Plan 2027;2027;5;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);448,7
+Plan 2027;2027;5;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Material und Fremdleistungen;4484,3
+Plan 2027;2027;5;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;39,2
+Plan 2027;2027;5;Plan;Werk Süd;Rohergebnis;4176,4
+Plan 2027;2027;5;Plan;Werk Süd;Personalaufwand;1289,5
+Plan 2027;2027;5;Plan;Werk Süd;Leiharbeit;282,2
+Plan 2027;2027;5;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;5;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;5;Plan;Werk Süd;Fremdinstandhaltung;6,0
+Plan 2027;2027;5;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Ausgangsfrachten;180,1
+Plan 2027;2027;5;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;5;Plan;Werk Süd;Betriebsergebnis;2328,5
+Plan 2027;2027;6;Plan;Werk Nord;Gesamtleistung;14086,8
+Plan 2027;2027;6;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);559,4
+Plan 2027;2027;6;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;6;Plan;Werk Nord;Material und Fremdleistungen;7211,6
+Plan 2027;2027;6;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;407,9
+Plan 2027;2027;6;Plan;Werk Nord;Rohergebnis;5937,8
+Plan 2027;2027;6;Plan;Werk Nord;Personalaufwand;5427,8
+Plan 2027;2027;6;Plan;Werk Nord;Leiharbeit;679,9
+Plan 2027;2027;6;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;6;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;6;Plan;Werk Nord;Fremdinstandhaltung;81,7
+Plan 2027;2027;6;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;6;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;6;Plan;Werk Nord;Reisekosten;39,3
+Plan 2027;2027;6;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;6;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;6;Plan;Werk Nord;Kfz-Kosten;34,3
+Plan 2027;2027;6;Plan;Werk Nord;Ausgangsfrachten;247,7
+Plan 2027;2027;6;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;6;Plan;Werk Nord;Betriebsergebnis;-1088,5
+Plan 2027;2027;6;Plan;Werk Süd;Gesamtleistung;8928,7
+Plan 2027;2027;6;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);468,2
+Plan 2027;2027;6;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Material und Fremdleistungen;4276,2
+Plan 2027;2027;6;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;37,9
+Plan 2027;2027;6;Plan;Werk Süd;Rohergebnis;4146,5
+Plan 2027;2027;6;Plan;Werk Süd;Personalaufwand;1666,9
+Plan 2027;2027;6;Plan;Werk Süd;Leiharbeit;323,3
+Plan 2027;2027;6;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;6;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;6;Plan;Werk Süd;Fremdinstandhaltung;5,8
+Plan 2027;2027;6;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Ausgangsfrachten;187,8
+Plan 2027;2027;6;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;6;Plan;Werk Süd;Betriebsergebnis;1872,3
+Plan 2027;2027;7;Plan;Werk Nord;Gesamtleistung;12876,6
+Plan 2027;2027;7;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);524,6
+Plan 2027;2027;7;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;7;Plan;Werk Nord;Material und Fremdleistungen;6631,9
+Plan 2027;2027;7;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;370,4
+Plan 2027;2027;7;Plan;Werk Nord;Rohergebnis;5379,7
+Plan 2027;2027;7;Plan;Werk Nord;Personalaufwand;4108,1
+Plan 2027;2027;7;Plan;Werk Nord;Leiharbeit;601,4
+Plan 2027;2027;7;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;7;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;7;Plan;Werk Nord;Fremdinstandhaltung;77,3
+Plan 2027;2027;7;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;7;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;7;Plan;Werk Nord;Reisekosten;39,0
+Plan 2027;2027;7;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;7;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;7;Plan;Werk Nord;Kfz-Kosten;34,0
+Plan 2027;2027;7;Plan;Werk Nord;Ausgangsfrachten;231,7
+Plan 2027;2027;7;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;7;Plan;Werk Nord;Betriebsergebnis;-227,3
+Plan 2027;2027;7;Plan;Werk Süd;Gesamtleistung;8020,6
+Plan 2027;2027;7;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);436,4
+Plan 2027;2027;7;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Material und Fremdleistungen;3778,7
+Plan 2027;2027;7;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;34,7
+Plan 2027;2027;7;Plan;Werk Süd;Rohergebnis;3770,9
+Plan 2027;2027;7;Plan;Werk Süd;Personalaufwand;1260,0
+Plan 2027;2027;7;Plan;Werk Süd;Leiharbeit;289,7
+Plan 2027;2027;7;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;7;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;7;Plan;Werk Süd;Fremdinstandhaltung;5,5
+Plan 2027;2027;7;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Ausgangsfrachten;174,7
+Plan 2027;2027;7;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;7;Plan;Werk Süd;Betriebsergebnis;1950,6
+Plan 2027;2027;8;Plan;Werk Nord;Gesamtleistung;13418,2
+Plan 2027;2027;8;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);455,9
+Plan 2027;2027;8;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;8;Plan;Werk Nord;Material und Fremdleistungen;7266,7
+Plan 2027;2027;8;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;411,3
+Plan 2027;2027;8;Plan;Werk Nord;Rohergebnis;5314,3
+Plan 2027;2027;8;Plan;Werk Nord;Personalaufwand;4073,2
+Plan 2027;2027;8;Plan;Werk Nord;Leiharbeit;582,1
+Plan 2027;2027;8;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;8;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;8;Plan;Werk Nord;Fremdinstandhaltung;82,1
+Plan 2027;2027;8;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;8;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;8;Plan;Werk Nord;Reisekosten;38,6
+Plan 2027;2027;8;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;8;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;8;Plan;Werk Nord;Kfz-Kosten;33,7
+Plan 2027;2027;8;Plan;Werk Nord;Ausgangsfrachten;201,8
+Plan 2027;2027;8;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;8;Plan;Werk Nord;Betriebsergebnis;-212,7
+Plan 2027;2027;8;Plan;Werk Süd;Gesamtleistung;8520,7
+Plan 2027;2027;8;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);378,7
+Plan 2027;2027;8;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Material und Fremdleistungen;4336,0
+Plan 2027;2027;8;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;38,3
+Plan 2027;2027;8;Plan;Werk Süd;Rohergebnis;3767,7
+Plan 2027;2027;8;Plan;Werk Süd;Personalaufwand;1248,6
+Plan 2027;2027;8;Plan;Werk Süd;Leiharbeit;281,5
+Plan 2027;2027;8;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;8;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;8;Plan;Werk Süd;Fremdinstandhaltung;5,9
+Plan 2027;2027;8;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Ausgangsfrachten;152,2
+Plan 2027;2027;8;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;8;Plan;Werk Süd;Betriebsergebnis;1989,4
+Plan 2027;2027;9;Plan;Werk Nord;Gesamtleistung;14305,3
+Plan 2027;2027;9;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);556,3
+Plan 2027;2027;9;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;9;Plan;Werk Nord;Material und Fremdleistungen;7367,1
+Plan 2027;2027;9;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;430,3
+Plan 2027;2027;9;Plan;Werk Nord;Rohergebnis;5981,7
+Plan 2027;2027;9;Plan;Werk Nord;Personalaufwand;4229,1
+Plan 2027;2027;9;Plan;Werk Nord;Leiharbeit;678,8
+Plan 2027;2027;9;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;9;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;9;Plan;Werk Nord;Fremdinstandhaltung;84,4
+Plan 2027;2027;9;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;9;Plan;Werk Nord;Werbung und Messen;96,0
+Plan 2027;2027;9;Plan;Werk Nord;Reisekosten;39,2
+Plan 2027;2027;9;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;9;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;9;Plan;Werk Nord;Kfz-Kosten;34,2
+Plan 2027;2027;9;Plan;Werk Nord;Ausgangsfrachten;246,0
+Plan 2027;2027;9;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;9;Plan;Werk Nord;Betriebsergebnis;87,4
+Plan 2027;2027;9;Plan;Werk Süd;Gesamtleistung;9440,6
+Plan 2027;2027;9;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);467,3
+Plan 2027;2027;9;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Material und Fremdleistungen;4611,9
+Plan 2027;2027;9;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;40,0
+Plan 2027;2027;9;Plan;Werk Süd;Rohergebnis;4321,4
+Plan 2027;2027;9;Plan;Werk Süd;Personalaufwand;1300,8
+Plan 2027;2027;9;Plan;Werk Süd;Leiharbeit;322,5
+Plan 2027;2027;9;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;9;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;9;Plan;Werk Süd;Fremdinstandhaltung;6,1
+Plan 2027;2027;9;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Ausgangsfrachten;187,6
+Plan 2027;2027;9;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;9;Plan;Werk Süd;Betriebsergebnis;2414,3
+Plan 2027;2027;10;Plan;Werk Nord;Gesamtleistung;13981,8
+Plan 2027;2027;10;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);566,6
+Plan 2027;2027;10;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;10;Plan;Werk Nord;Material und Fremdleistungen;7022,9
+Plan 2027;2027;10;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;426,7
+Plan 2027;2027;10;Plan;Werk Nord;Rohergebnis;5995,7
+Plan 2027;2027;10;Plan;Werk Nord;Personalaufwand;4233,2
+Plan 2027;2027;10;Plan;Werk Nord;Leiharbeit;645,4
+Plan 2027;2027;10;Plan;Werk Nord;Abschreibungen;218,4
+Plan 2027;2027;10;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;10;Plan;Werk Nord;Fremdinstandhaltung;84,0
+Plan 2027;2027;10;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;10;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;10;Plan;Werk Nord;Reisekosten;39,3
+Plan 2027;2027;10;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;10;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;10;Plan;Werk Nord;Kfz-Kosten;34,3
+Plan 2027;2027;10;Plan;Werk Nord;Ausgangsfrachten;251,5
+Plan 2027;2027;10;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;10;Plan;Werk Nord;Betriebsergebnis;192,3
+Plan 2027;2027;10;Plan;Werk Süd;Gesamtleistung;9431,0
+Plan 2027;2027;10;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);480,3
+Plan 2027;2027;10;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Material und Fremdleistungen;4549,9
+Plan 2027;2027;10;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;39,7
+Plan 2027;2027;10;Plan;Werk Süd;Rohergebnis;4361,1
+Plan 2027;2027;10;Plan;Werk Süd;Personalaufwand;1302,4
+Plan 2027;2027;10;Plan;Werk Süd;Leiharbeit;306,6
+Plan 2027;2027;10;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;10;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;10;Plan;Werk Süd;Fremdinstandhaltung;6,0
+Plan 2027;2027;10;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Ausgangsfrachten;192,6
+Plan 2027;2027;10;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;10;Plan;Werk Süd;Betriebsergebnis;2463,3
+Plan 2027;2027;11;Plan;Werk Nord;Gesamtleistung;12854,3
+Plan 2027;2027;11;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);558,9
+Plan 2027;2027;11;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;11;Plan;Werk Nord;Material und Fremdleistungen;6189,4
+Plan 2027;2027;11;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;400,8
+Plan 2027;2027;11;Plan;Werk Nord;Rohergebnis;5735,2
+Plan 2027;2027;11;Plan;Werk Nord;Personalaufwand;5391,6
+Plan 2027;2027;11;Plan;Werk Nord;Leiharbeit;698,3
+Plan 2027;2027;11;Plan;Werk Nord;Abschreibungen;211,2
+Plan 2027;2027;11;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;11;Plan;Werk Nord;Fremdinstandhaltung;80,9
+Plan 2027;2027;11;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;11;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;11;Plan;Werk Nord;Reisekosten;39,2
+Plan 2027;2027;11;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;11;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;11;Plan;Werk Nord;Kfz-Kosten;34,2
+Plan 2027;2027;11;Plan;Werk Nord;Ausgangsfrachten;247,4
+Plan 2027;2027;11;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;11;Plan;Werk Nord;Betriebsergebnis;-1264,8
+Plan 2027;2027;11;Plan;Werk Süd;Gesamtleistung;8883,4
+Plan 2027;2027;11;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);467,5
+Plan 2027;2027;11;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Material und Fremdleistungen;4244,9
+Plan 2027;2027;11;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;37,7
+Plan 2027;2027;11;Plan;Werk Süd;Rohergebnis;4133,2
+Plan 2027;2027;11;Plan;Werk Süd;Personalaufwand;1656,1
+Plan 2027;2027;11;Plan;Werk Süd;Leiharbeit;330,0
+Plan 2027;2027;11;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;11;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;11;Plan;Werk Süd;Fremdinstandhaltung;5,8
+Plan 2027;2027;11;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Ausgangsfrachten;188,2
+Plan 2027;2027;11;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;11;Plan;Werk Süd;Betriebsergebnis;1862,9
+Plan 2027;2027;12;Plan;Werk Nord;Gesamtleistung;12128,7
+Plan 2027;2027;12;Plan;Werk Nord;Erlösschmälerungen (Skonti, Boni);508,0
+Plan 2027;2027;12;Plan;Werk Nord;Sonstige betriebliche Erträge;30,0
+Plan 2027;2027;12;Plan;Werk Nord;Material und Fremdleistungen;5898,3
+Plan 2027;2027;12;Plan;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;394,2
+Plan 2027;2027;12;Plan;Werk Nord;Rohergebnis;5358,2
+Plan 2027;2027;12;Plan;Werk Nord;Personalaufwand;4136,3
+Plan 2027;2027;12;Plan;Werk Nord;Leiharbeit;618,3
+Plan 2027;2027;12;Plan;Werk Nord;Abschreibungen;211,2
+Plan 2027;2027;12;Plan;Werk Nord;Miete und Leasing;106,7
+Plan 2027;2027;12;Plan;Werk Nord;Fremdinstandhaltung;80,2
+Plan 2027;2027;12;Plan;Werk Nord;EDV-Kosten;66,7
+Plan 2027;2027;12;Plan;Werk Nord;Werbung und Messen;28,8
+Plan 2027;2027;12;Plan;Werk Nord;Reisekosten;38,6
+Plan 2027;2027;12;Plan;Werk Nord;Beratung;24,2
+Plan 2027;2027;12;Plan;Werk Nord;Versicherungen;28,3
+Plan 2027;2027;12;Plan;Werk Nord;Kfz-Kosten;33,7
+Plan 2027;2027;12;Plan;Werk Nord;Ausgangsfrachten;225,3
+Plan 2027;2027;12;Plan;Werk Nord;Sonstige Kosten;42,5
+Plan 2027;2027;12;Plan;Werk Nord;Betriebsergebnis;-282,5
+Plan 2027;2027;12;Plan;Werk Süd;Gesamtleistung;8593,7
+Plan 2027;2027;12;Plan;Werk Süd;Erlösschmälerungen (Skonti, Boni);431,0
+Plan 2027;2027;12;Plan;Werk Süd;Sonstige betriebliche Erträge;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Material und Fremdleistungen;4170,0
+Plan 2027;2027;12;Plan;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;37,2
+Plan 2027;2027;12;Plan;Werk Süd;Rohergebnis;3955,5
+Plan 2027;2027;12;Plan;Werk Süd;Personalaufwand;1270,4
+Plan 2027;2027;12;Plan;Werk Süd;Leiharbeit;297,6
+Plan 2027;2027;12;Plan;Werk Süd;Abschreibungen;31,9
+Plan 2027;2027;12;Plan;Werk Süd;Miete und Leasing;58,3
+Plan 2027;2027;12;Plan;Werk Süd;Fremdinstandhaltung;5,8
+Plan 2027;2027;12;Plan;Werk Süd;EDV-Kosten;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Werbung und Messen;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Reisekosten;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Beratung;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Versicherungen;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Kfz-Kosten;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Ausgangsfrachten;173,1
+Plan 2027;2027;12;Plan;Werk Süd;Sonstige Kosten;0,0
+Plan 2027;2027;12;Plan;Werk Süd;Betriebsergebnis;2118,4
+Ist 2026;2026;1;Ist;Werk Nord;Gesamtleistung;11324,5
+Ist 2026;2026;1;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);446,9
+Ist 2026;2026;1;Ist;Werk Nord;Sonstige betriebliche Erträge;18,5
+Ist 2026;2026;1;Ist;Werk Nord;Material und Fremdleistungen;5522,3
+Ist 2026;2026;1;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;342,7
+Ist 2026;2026;1;Ist;Werk Nord;Rohergebnis;5030,9
+Ist 2026;2026;1;Ist;Werk Nord;Personalaufwand;4005,2
+Ist 2026;2026;1;Ist;Werk Nord;Leiharbeit;767,2
+Ist 2026;2026;1;Ist;Werk Nord;Abschreibungen;215,9
+Ist 2026;2026;1;Ist;Werk Nord;Miete und Leasing;103,1
+Ist 2026;2026;1;Ist;Werk Nord;Fremdinstandhaltung;68,7
+Ist 2026;2026;1;Ist;Werk Nord;EDV-Kosten;64,9
+Ist 2026;2026;1;Ist;Werk Nord;Werbung und Messen;28,0
+Ist 2026;2026;1;Ist;Werk Nord;Reisekosten;35,2
+Ist 2026;2026;1;Ist;Werk Nord;Beratung;24,0
+Ist 2026;2026;1;Ist;Werk Nord;Versicherungen;29,2
+Ist 2026;2026;1;Ist;Werk Nord;Kfz-Kosten;33,5
+Ist 2026;2026;1;Ist;Werk Nord;Ausgangsfrachten;194,6
+Ist 2026;2026;1;Ist;Werk Nord;Sonstige Kosten;42,3
+Ist 2026;2026;1;Ist;Werk Nord;Betriebsergebnis;-580,8
+Ist 2026;2026;1;Ist;Werk Süd;Gesamtleistung;7277,8
+Ist 2026;2026;1;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);362,3
+Ist 2026;2026;1;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Material und Fremdleistungen;3398,8
+Ist 2026;2026;1;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;30,3
+Ist 2026;2026;1;Ist;Werk Süd;Rohergebnis;3486,4
+Ist 2026;2026;1;Ist;Werk Süd;Personalaufwand;1206,9
+Ist 2026;2026;1;Ist;Werk Süd;Leiharbeit;364,1
+Ist 2026;2026;1;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;1;Ist;Werk Süd;Miete und Leasing;56,1
+Ist 2026;2026;1;Ist;Werk Süd;Fremdinstandhaltung;5,0
+Ist 2026;2026;1;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Ausgangsfrachten;143,2
+Ist 2026;2026;1;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;1;Ist;Werk Süd;Betriebsergebnis;1679,2
+Ist 2026;2026;2;Ist;Werk Nord;Gesamtleistung;12127,3
+Ist 2026;2026;2;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);480,3
+Ist 2026;2026;2;Ist;Werk Nord;Sonstige betriebliche Erträge;47,9
+Ist 2026;2026;2;Ist;Werk Nord;Material und Fremdleistungen;5930,4
+Ist 2026;2026;2;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;374,5
+Ist 2026;2026;2;Ist;Werk Nord;Rohergebnis;5390,0
+Ist 2026;2026;2;Ist;Werk Nord;Personalaufwand;4034,4
+Ist 2026;2026;2;Ist;Werk Nord;Leiharbeit;722,5
+Ist 2026;2026;2;Ist;Werk Nord;Abschreibungen;215,9
+Ist 2026;2026;2;Ist;Werk Nord;Miete und Leasing;106,5
+Ist 2026;2026;2;Ist;Werk Nord;Fremdinstandhaltung;73,4
+Ist 2026;2026;2;Ist;Werk Nord;EDV-Kosten;62,0
+Ist 2026;2026;2;Ist;Werk Nord;Werbung und Messen;27,9
+Ist 2026;2026;2;Ist;Werk Nord;Reisekosten;39,2
+Ist 2026;2026;2;Ist;Werk Nord;Beratung;22,7
+Ist 2026;2026;2;Ist;Werk Nord;Versicherungen;26,2
+Ist 2026;2026;2;Ist;Werk Nord;Kfz-Kosten;32,1
+Ist 2026;2026;2;Ist;Werk Nord;Ausgangsfrachten;207,8
+Ist 2026;2026;2;Ist;Werk Nord;Sonstige Kosten;40,8
+Ist 2026;2026;2;Ist;Werk Nord;Betriebsergebnis;-221,2
+Ist 2026;2026;2;Ist;Werk Süd;Gesamtleistung;8103,0
+Ist 2026;2026;2;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);375,7
+Ist 2026;2026;2;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Material und Fremdleistungen;3893,3
+Ist 2026;2026;2;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;33,7
+Ist 2026;2026;2;Ist;Werk Süd;Rohergebnis;3800,3
+Ist 2026;2026;2;Ist;Werk Süd;Personalaufwand;1214,3
+Ist 2026;2026;2;Ist;Werk Süd;Leiharbeit;342,0
+Ist 2026;2026;2;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;2;Ist;Werk Süd;Miete und Leasing;56,1
+Ist 2026;2026;2;Ist;Werk Süd;Fremdinstandhaltung;4,8
+Ist 2026;2026;2;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Ausgangsfrachten;150,4
+Ist 2026;2026;2;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;2;Ist;Werk Süd;Betriebsergebnis;2000,9
+Ist 2026;2026;3;Ist;Werk Nord;Gesamtleistung;12085,9
+Ist 2026;2026;3;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);549,5
+Ist 2026;2026;3;Ist;Werk Nord;Sonstige betriebliche Erträge;39,1
+Ist 2026;2026;3;Ist;Werk Nord;Material und Fremdleistungen;5614,0
+Ist 2026;2026;3;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;370,0
+Ist 2026;2026;3;Ist;Werk Nord;Rohergebnis;5591,4
+Ist 2026;2026;3;Ist;Werk Nord;Personalaufwand;4115,7
+Ist 2026;2026;3;Ist;Werk Nord;Leiharbeit;809,1
+Ist 2026;2026;3;Ist;Werk Nord;Abschreibungen;215,9
+Ist 2026;2026;3;Ist;Werk Nord;Miete und Leasing;101,5
+Ist 2026;2026;3;Ist;Werk Nord;Fremdinstandhaltung;73,1
+Ist 2026;2026;3;Ist;Werk Nord;EDV-Kosten;67,7
+Ist 2026;2026;3;Ist;Werk Nord;Werbung und Messen;89,4
+Ist 2026;2026;3;Ist;Werk Nord;Reisekosten;38,3
+Ist 2026;2026;3;Ist;Werk Nord;Beratung;24,5
+Ist 2026;2026;3;Ist;Werk Nord;Versicherungen;28,8
+Ist 2026;2026;3;Ist;Werk Nord;Kfz-Kosten;31,7
+Ist 2026;2026;3;Ist;Werk Nord;Ausgangsfrachten;234,2
+Ist 2026;2026;3;Ist;Werk Nord;Sonstige Kosten;41,6
+Ist 2026;2026;3;Ist;Werk Nord;Betriebsergebnis;-280,1
+Ist 2026;2026;3;Ist;Werk Süd;Gesamtleistung;8295,0
+Ist 2026;2026;3;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);434,4
+Ist 2026;2026;3;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Material und Fremdleistungen;3807,3
+Ist 2026;2026;3;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;35,0
+Ist 2026;2026;3;Ist;Werk Süd;Rohergebnis;4018,3
+Ist 2026;2026;3;Ist;Werk Süd;Personalaufwand;1242,9
+Ist 2026;2026;3;Ist;Werk Süd;Leiharbeit;383,8
+Ist 2026;2026;3;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;3;Ist;Werk Süd;Miete und Leasing;54,9
+Ist 2026;2026;3;Ist;Werk Süd;Fremdinstandhaltung;4,6
+Ist 2026;2026;3;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Ausgangsfrachten;173,2
+Ist 2026;2026;3;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;3;Ist;Werk Süd;Betriebsergebnis;2126,9
+Ist 2026;2026;4;Ist;Werk Nord;Gesamtleistung;12045,7
+Ist 2026;2026;4;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);498,6
+Ist 2026;2026;4;Ist;Werk Nord;Sonstige betriebliche Erträge;43,0
+Ist 2026;2026;4;Ist;Werk Nord;Material und Fremdleistungen;5767,9
+Ist 2026;2026;4;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;368,1
+Ist 2026;2026;4;Ist;Werk Nord;Rohergebnis;5454,2
+Ist 2026;2026;4;Ist;Werk Nord;Personalaufwand;4098,4
+Ist 2026;2026;4;Ist;Werk Nord;Leiharbeit;732,8
+Ist 2026;2026;4;Ist;Werk Nord;Abschreibungen;215,9
+Ist 2026;2026;4;Ist;Werk Nord;Miete und Leasing;104,0
+Ist 2026;2026;4;Ist;Werk Nord;Fremdinstandhaltung;73,7
+Ist 2026;2026;4;Ist;Werk Nord;EDV-Kosten;65,8
+Ist 2026;2026;4;Ist;Werk Nord;Werbung und Messen;28,2
+Ist 2026;2026;4;Ist;Werk Nord;Reisekosten;38,4
+Ist 2026;2026;4;Ist;Werk Nord;Beratung;24,4
+Ist 2026;2026;4;Ist;Werk Nord;Versicherungen;25,9
+Ist 2026;2026;4;Ist;Werk Nord;Kfz-Kosten;33,5
+Ist 2026;2026;4;Ist;Werk Nord;Ausgangsfrachten;216,9
+Ist 2026;2026;4;Ist;Werk Nord;Sonstige Kosten;42,9
+Ist 2026;2026;4;Ist;Werk Nord;Betriebsergebnis;-246,7
+Ist 2026;2026;4;Ist;Werk Süd;Gesamtleistung;7981,9
+Ist 2026;2026;4;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);411,3
+Ist 2026;2026;4;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Material und Fremdleistungen;3694,5
+Ist 2026;2026;4;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;33,0
+Ist 2026;2026;4;Ist;Werk Süd;Rohergebnis;3843,0
+Ist 2026;2026;4;Ist;Werk Süd;Personalaufwand;1235,5
+Ist 2026;2026;4;Ist;Werk Süd;Leiharbeit;346,8
+Ist 2026;2026;4;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;4;Ist;Werk Süd;Miete und Leasing;53,3
+Ist 2026;2026;4;Ist;Werk Süd;Fremdinstandhaltung;4,6
+Ist 2026;2026;4;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Ausgangsfrachten;163,0
+Ist 2026;2026;4;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;4;Ist;Werk Süd;Betriebsergebnis;2007,9
+Ist 2026;2026;5;Ist;Werk Nord;Gesamtleistung;12629,1
+Ist 2026;2026;5;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);519,4
+Ist 2026;2026;5;Ist;Werk Nord;Sonstige betriebliche Erträge;18,2
+Ist 2026;2026;5;Ist;Werk Nord;Material und Fremdleistungen;6191,7
+Ist 2026;2026;5;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;384,4
+Ist 2026;2026;5;Ist;Werk Nord;Rohergebnis;5551,8
+Ist 2026;2026;5;Ist;Werk Nord;Personalaufwand;4071,5
+Ist 2026;2026;5;Ist;Werk Nord;Leiharbeit;675,9
+Ist 2026;2026;5;Ist;Werk Nord;Abschreibungen;215,9
+Ist 2026;2026;5;Ist;Werk Nord;Miete und Leasing;102,2
+Ist 2026;2026;5;Ist;Werk Nord;Fremdinstandhaltung;73,1
+Ist 2026;2026;5;Ist;Werk Nord;EDV-Kosten;68,7
+Ist 2026;2026;5;Ist;Werk Nord;Werbung und Messen;27,7
+Ist 2026;2026;5;Ist;Werk Nord;Reisekosten;37,5
+Ist 2026;2026;5;Ist;Werk Nord;Beratung;23,2
+Ist 2026;2026;5;Ist;Werk Nord;Versicherungen;26,1
+Ist 2026;2026;5;Ist;Werk Nord;Kfz-Kosten;33,2
+Ist 2026;2026;5;Ist;Werk Nord;Ausgangsfrachten;223,0
+Ist 2026;2026;5;Ist;Werk Nord;Sonstige Kosten;41,8
+Ist 2026;2026;5;Ist;Werk Nord;Betriebsergebnis;-68,0
+Ist 2026;2026;5;Ist;Werk Süd;Gesamtleistung;8225,4
+Ist 2026;2026;5;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);410,6
+Ist 2026;2026;5;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Material und Fremdleistungen;3883,6
+Ist 2026;2026;5;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;34,4
+Ist 2026;2026;5;Ist;Werk Süd;Rohergebnis;3896,9
+Ist 2026;2026;5;Ist;Werk Süd;Personalaufwand;1226,4
+Ist 2026;2026;5;Ist;Werk Süd;Leiharbeit;318,3
+Ist 2026;2026;5;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;5;Ist;Werk Süd;Miete und Leasing;56,1
+Ist 2026;2026;5;Ist;Werk Süd;Fremdinstandhaltung;5,2
+Ist 2026;2026;5;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Ausgangsfrachten;161,2
+Ist 2026;2026;5;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;5;Ist;Werk Süd;Betriebsergebnis;2097,8
+Ist 2026;2026;6;Ist;Werk Nord;Gesamtleistung;12247,2
+Ist 2026;2026;6;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);546,9
+Ist 2026;2026;6;Ist;Werk Nord;Sonstige betriebliche Erträge;22,8
+Ist 2026;2026;6;Ist;Werk Nord;Material und Fremdleistungen;5815,0
+Ist 2026;2026;6;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;359,8
+Ist 2026;2026;6;Ist;Werk Nord;Rohergebnis;5548,3
+Ist 2026;2026;6;Ist;Werk Nord;Personalaufwand;5285,6
+Ist 2026;2026;6;Ist;Werk Nord;Leiharbeit;814,1
+Ist 2026;2026;6;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;6;Ist;Werk Nord;Miete und Leasing;104,2
+Ist 2026;2026;6;Ist;Werk Nord;Fremdinstandhaltung;72,5
+Ist 2026;2026;6;Ist;Werk Nord;EDV-Kosten;65,7
+Ist 2026;2026;6;Ist;Werk Nord;Werbung und Messen;26,3
+Ist 2026;2026;6;Ist;Werk Nord;Reisekosten;36,5
+Ist 2026;2026;6;Ist;Werk Nord;Beratung;23,2
+Ist 2026;2026;6;Ist;Werk Nord;Versicherungen;28,6
+Ist 2026;2026;6;Ist;Werk Nord;Kfz-Kosten;33,2
+Ist 2026;2026;6;Ist;Werk Nord;Ausgangsfrachten;236,4
+Ist 2026;2026;6;Ist;Werk Nord;Sonstige Kosten;41,7
+Ist 2026;2026;6;Ist;Werk Nord;Betriebsergebnis;-1429,0
+Ist 2026;2026;6;Ist;Werk Süd;Gesamtleistung;7945,4
+Ist 2026;2026;6;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);425,8
+Ist 2026;2026;6;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Material und Fremdleistungen;3642,5
+Ist 2026;2026;6;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;32,6
+Ist 2026;2026;6;Ist;Werk Süd;Rohergebnis;3844,5
+Ist 2026;2026;6;Ist;Werk Süd;Personalaufwand;1591,9
+Ist 2026;2026;6;Ist;Werk Süd;Leiharbeit;388,1
+Ist 2026;2026;6;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;6;Ist;Werk Süd;Miete und Leasing;60,6
+Ist 2026;2026;6;Ist;Werk Süd;Fremdinstandhaltung;4,9
+Ist 2026;2026;6;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Ausgangsfrachten;169,0
+Ist 2026;2026;6;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;6;Ist;Werk Süd;Betriebsergebnis;1598,0
+Ist 2026;2026;7;Ist;Werk Nord;Gesamtleistung;11071,4
+Ist 2026;2026;7;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);490,2
+Ist 2026;2026;7;Ist;Werk Nord;Sonstige betriebliche Erträge;34,2
+Ist 2026;2026;7;Ist;Werk Nord;Material und Fremdleistungen;5413,4
+Ist 2026;2026;7;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;329,7
+Ist 2026;2026;7;Ist;Werk Nord;Rohergebnis;4872,3
+Ist 2026;2026;7;Ist;Werk Nord;Personalaufwand;3997,2
+Ist 2026;2026;7;Ist;Werk Nord;Leiharbeit;748,8
+Ist 2026;2026;7;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;7;Ist;Werk Nord;Miete und Leasing;108,8
+Ist 2026;2026;7;Ist;Werk Nord;Fremdinstandhaltung;69,1
+Ist 2026;2026;7;Ist;Werk Nord;EDV-Kosten;64,1
+Ist 2026;2026;7;Ist;Werk Nord;Werbung und Messen;28,1
+Ist 2026;2026;7;Ist;Werk Nord;Reisekosten;38,5
+Ist 2026;2026;7;Ist;Werk Nord;Beratung;22,3
+Ist 2026;2026;7;Ist;Werk Nord;Versicherungen;25,9
+Ist 2026;2026;7;Ist;Werk Nord;Kfz-Kosten;34,5
+Ist 2026;2026;7;Ist;Werk Nord;Ausgangsfrachten;210,6
+Ist 2026;2026;7;Ist;Werk Nord;Sonstige Kosten;41,9
+Ist 2026;2026;7;Ist;Werk Nord;Betriebsergebnis;-726,8
+Ist 2026;2026;7;Ist;Werk Süd;Gesamtleistung;7159,3
+Ist 2026;2026;7;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);390,4
+Ist 2026;2026;7;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Material und Fremdleistungen;3268,4
+Ist 2026;2026;7;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;28,6
+Ist 2026;2026;7;Ist;Werk Süd;Rohergebnis;3471,8
+Ist 2026;2026;7;Ist;Werk Süd;Personalaufwand;1204,3
+Ist 2026;2026;7;Ist;Werk Süd;Leiharbeit;360,4
+Ist 2026;2026;7;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;7;Ist;Werk Süd;Miete und Leasing;56,4
+Ist 2026;2026;7;Ist;Werk Süd;Fremdinstandhaltung;4,8
+Ist 2026;2026;7;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Ausgangsfrachten;155,1
+Ist 2026;2026;7;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;7;Ist;Werk Süd;Betriebsergebnis;1659,0
+Ist 2026;2026;8;Ist;Werk Nord;Gesamtleistung;11979,1
+Ist 2026;2026;8;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);420,1
+Ist 2026;2026;8;Ist;Werk Nord;Sonstige betriebliche Erträge;22,6
+Ist 2026;2026;8;Ist;Werk Nord;Material und Fremdleistungen;6363,4
+Ist 2026;2026;8;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;364,2
+Ist 2026;2026;8;Ist;Werk Nord;Rohergebnis;4854,0
+Ist 2026;2026;8;Ist;Werk Nord;Personalaufwand;3945,8
+Ist 2026;2026;8;Ist;Werk Nord;Leiharbeit;662,3
+Ist 2026;2026;8;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;8;Ist;Werk Nord;Miete und Leasing;105,1
+Ist 2026;2026;8;Ist;Werk Nord;Fremdinstandhaltung;74,1
+Ist 2026;2026;8;Ist;Werk Nord;EDV-Kosten;63,7
+Ist 2026;2026;8;Ist;Werk Nord;Werbung und Messen;28,2
+Ist 2026;2026;8;Ist;Werk Nord;Reisekosten;37,0
+Ist 2026;2026;8;Ist;Werk Nord;Beratung;22,4
+Ist 2026;2026;8;Ist;Werk Nord;Versicherungen;26,3
+Ist 2026;2026;8;Ist;Werk Nord;Kfz-Kosten;32,8
+Ist 2026;2026;8;Ist;Werk Nord;Ausgangsfrachten;180,8
+Ist 2026;2026;8;Ist;Werk Nord;Sonstige Kosten;40,7
+Ist 2026;2026;8;Ist;Werk Nord;Betriebsergebnis;-574,3
+Ist 2026;2026;8;Ist;Werk Süd;Gesamtleistung;7653,1
+Ist 2026;2026;8;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);340,0
+Ist 2026;2026;8;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Material und Fremdleistungen;3796,1
+Ist 2026;2026;8;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;33,5
+Ist 2026;2026;8;Ist;Werk Süd;Rohergebnis;3483,5
+Ist 2026;2026;8;Ist;Werk Süd;Personalaufwand;1181,2
+Ist 2026;2026;8;Ist;Werk Süd;Leiharbeit;318,3
+Ist 2026;2026;8;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;8;Ist;Werk Süd;Miete und Leasing;56,7
+Ist 2026;2026;8;Ist;Werk Süd;Fremdinstandhaltung;4,7
+Ist 2026;2026;8;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Ausgangsfrachten;135,3
+Ist 2026;2026;8;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;8;Ist;Werk Süd;Betriebsergebnis;1755,4
+Ist 2026;2026;9;Ist;Werk Nord;Gesamtleistung;13046,6
+Ist 2026;2026;9;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);520,7
+Ist 2026;2026;9;Ist;Werk Nord;Sonstige betriebliche Erträge;30,2
+Ist 2026;2026;9;Ist;Werk Nord;Material und Fremdleistungen;6737,2
+Ist 2026;2026;9;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;377,9
+Ist 2026;2026;9;Ist;Werk Nord;Rohergebnis;5441,0
+Ist 2026;2026;9;Ist;Werk Nord;Personalaufwand;4137,6
+Ist 2026;2026;9;Ist;Werk Nord;Leiharbeit;810,3
+Ist 2026;2026;9;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;9;Ist;Werk Nord;Miete und Leasing;105,1
+Ist 2026;2026;9;Ist;Werk Nord;Fremdinstandhaltung;72,9
+Ist 2026;2026;9;Ist;Werk Nord;EDV-Kosten;62,0
+Ist 2026;2026;9;Ist;Werk Nord;Werbung und Messen;91,1
+Ist 2026;2026;9;Ist;Werk Nord;Reisekosten;36,5
+Ist 2026;2026;9;Ist;Werk Nord;Beratung;23,9
+Ist 2026;2026;9;Ist;Werk Nord;Versicherungen;27,0
+Ist 2026;2026;9;Ist;Werk Nord;Kfz-Kosten;34,7
+Ist 2026;2026;9;Ist;Werk Nord;Ausgangsfrachten;225,4
+Ist 2026;2026;9;Ist;Werk Nord;Sonstige Kosten;43,0
+Ist 2026;2026;9;Ist;Werk Nord;Betriebsergebnis;-437,8
+Ist 2026;2026;9;Ist;Werk Süd;Gesamtleistung;8373,7
+Ist 2026;2026;9;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);424,7
+Ist 2026;2026;9;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Material und Fremdleistungen;3952,1
+Ist 2026;2026;9;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;33,9
+Ist 2026;2026;9;Ist;Werk Süd;Rohergebnis;3963,0
+Ist 2026;2026;9;Ist;Werk Süd;Personalaufwand;1246,2
+Ist 2026;2026;9;Ist;Werk Süd;Leiharbeit;386,3
+Ist 2026;2026;9;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;9;Ist;Werk Süd;Miete und Leasing;56,3
+Ist 2026;2026;9;Ist;Werk Süd;Fremdinstandhaltung;5,3
+Ist 2026;2026;9;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Ausgangsfrachten;169,2
+Ist 2026;2026;9;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;9;Ist;Werk Süd;Betriebsergebnis;2067,7
+Ist 2026;2026;10;Ist;Werk Nord;Gesamtleistung;13126,0
+Ist 2026;2026;10;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);517,6
+Ist 2026;2026;10;Ist;Werk Nord;Sonstige betriebliche Erträge;186,6
+Ist 2026;2026;10;Ist;Werk Nord;Material und Fremdleistungen;6799,0
+Ist 2026;2026;10;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;363,6
+Ist 2026;2026;10;Ist;Werk Nord;Rohergebnis;5632,4
+Ist 2026;2026;10;Ist;Werk Nord;Personalaufwand;4158,5
+Ist 2026;2026;10;Ist;Werk Nord;Leiharbeit;806,4
+Ist 2026;2026;10;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;10;Ist;Werk Nord;Miete und Leasing;102,8
+Ist 2026;2026;10;Ist;Werk Nord;Fremdinstandhaltung;74,9
+Ist 2026;2026;10;Ist;Werk Nord;EDV-Kosten;60,6
+Ist 2026;2026;10;Ist;Werk Nord;Werbung und Messen;26,1
+Ist 2026;2026;10;Ist;Werk Nord;Reisekosten;38,6
+Ist 2026;2026;10;Ist;Werk Nord;Beratung;23,3
+Ist 2026;2026;10;Ist;Werk Nord;Versicherungen;28,3
+Ist 2026;2026;10;Ist;Werk Nord;Kfz-Kosten;31,6
+Ist 2026;2026;10;Ist;Werk Nord;Ausgangsfrachten;228,6
+Ist 2026;2026;10;Ist;Werk Nord;Sonstige Kosten;41,1
+Ist 2026;2026;10;Ist;Werk Nord;Betriebsergebnis;-197,4
+Ist 2026;2026;10;Ist;Werk Süd;Gesamtleistung;8315,2
+Ist 2026;2026;10;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);418,7
+Ist 2026;2026;10;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Material und Fremdleistungen;3934,2
+Ist 2026;2026;10;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;35,4
+Ist 2026;2026;10;Ist;Werk Süd;Rohergebnis;3927,0
+Ist 2026;2026;10;Ist;Werk Süd;Personalaufwand;1253,3
+Ist 2026;2026;10;Ist;Werk Süd;Leiharbeit;384,8
+Ist 2026;2026;10;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;10;Ist;Werk Süd;Miete und Leasing;58,1
+Ist 2026;2026;10;Ist;Werk Süd;Fremdinstandhaltung;4,8
+Ist 2026;2026;10;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Ausgangsfrachten;168,9
+Ist 2026;2026;10;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;10;Ist;Werk Süd;Betriebsergebnis;2025,2
+Ist 2026;2026;11;Ist;Werk Nord;Gesamtleistung;12476,5
+Ist 2026;2026;11;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);517,6
+Ist 2026;2026;11;Ist;Werk Nord;Sonstige betriebliche Erträge;32,7
+Ist 2026;2026;11;Ist;Werk Nord;Material und Fremdleistungen;6346,6
+Ist 2026;2026;11;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;356,3
+Ist 2026;2026;11;Ist;Werk Nord;Rohergebnis;5288,7
+Ist 2026;2026;11;Ist;Werk Nord;Personalaufwand;5224,7
+Ist 2026;2026;11;Ist;Werk Nord;Leiharbeit;794,5
+Ist 2026;2026;11;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;11;Ist;Werk Nord;Miete und Leasing;100,8
+Ist 2026;2026;11;Ist;Werk Nord;Fremdinstandhaltung;70,1
+Ist 2026;2026;11;Ist;Werk Nord;EDV-Kosten;62,7
+Ist 2026;2026;11;Ist;Werk Nord;Werbung und Messen;27,6
+Ist 2026;2026;11;Ist;Werk Nord;Reisekosten;38,0
+Ist 2026;2026;11;Ist;Werk Nord;Beratung;23,6
+Ist 2026;2026;11;Ist;Werk Nord;Versicherungen;26,2
+Ist 2026;2026;11;Ist;Werk Nord;Kfz-Kosten;32,5
+Ist 2026;2026;11;Ist;Werk Nord;Ausgangsfrachten;226,7
+Ist 2026;2026;11;Ist;Werk Nord;Sonstige Kosten;42,2
+Ist 2026;2026;11;Ist;Werk Nord;Betriebsergebnis;-1589,9
+Ist 2026;2026;11;Ist;Werk Süd;Gesamtleistung;8068,1
+Ist 2026;2026;11;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);421,1
+Ist 2026;2026;11;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Material und Fremdleistungen;3808,3
+Ist 2026;2026;11;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;32,1
+Ist 2026;2026;11;Ist;Werk Süd;Rohergebnis;3806,6
+Ist 2026;2026;11;Ist;Werk Süd;Personalaufwand;1566,4
+Ist 2026;2026;11;Ist;Werk Süd;Leiharbeit;373,3
+Ist 2026;2026;11;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;11;Ist;Werk Süd;Miete und Leasing;58,9
+Ist 2026;2026;11;Ist;Werk Süd;Fremdinstandhaltung;5,3
+Ist 2026;2026;11;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Ausgangsfrachten;167,5
+Ist 2026;2026;11;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;11;Ist;Werk Süd;Betriebsergebnis;1603,2
+Ist 2026;2026;12;Ist;Werk Nord;Gesamtleistung;11581,0
+Ist 2026;2026;12;Ist;Werk Nord;Erlösschmälerungen (Skonti, Boni);471,3
+Ist 2026;2026;12;Ist;Werk Nord;Sonstige betriebliche Erträge;18,3
+Ist 2026;2026;12;Ist;Werk Nord;Material und Fremdleistungen;6029,8
+Ist 2026;2026;12;Ist;Werk Nord;Energie, Hilfsstoffe, Werkzeuge;341,3
+Ist 2026;2026;12;Ist;Werk Nord;Rohergebnis;4756,9
+Ist 2026;2026;12;Ist;Werk Nord;Personalaufwand;4006,8
+Ist 2026;2026;12;Ist;Werk Nord;Leiharbeit;698,8
+Ist 2026;2026;12;Ist;Werk Nord;Abschreibungen;209,2
+Ist 2026;2026;12;Ist;Werk Nord;Miete und Leasing;101,4
+Ist 2026;2026;12;Ist;Werk Nord;Fremdinstandhaltung;67,4
+Ist 2026;2026;12;Ist;Werk Nord;EDV-Kosten;60,7
+Ist 2026;2026;12;Ist;Werk Nord;Werbung und Messen;30,2
+Ist 2026;2026;12;Ist;Werk Nord;Reisekosten;38,0
+Ist 2026;2026;12;Ist;Werk Nord;Beratung;23,5
+Ist 2026;2026;12;Ist;Werk Nord;Versicherungen;27,8
+Ist 2026;2026;12;Ist;Werk Nord;Kfz-Kosten;32,6
+Ist 2026;2026;12;Ist;Werk Nord;Ausgangsfrachten;205,7
+Ist 2026;2026;12;Ist;Werk Nord;Sonstige Kosten;41,0
+Ist 2026;2026;12;Ist;Werk Nord;Betriebsergebnis;-786,3
+Ist 2026;2026;12;Ist;Werk Süd;Gesamtleistung;7351,2
+Ist 2026;2026;12;Ist;Werk Süd;Erlösschmälerungen (Skonti, Boni);391,2
+Ist 2026;2026;12;Ist;Werk Süd;Sonstige betriebliche Erträge;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Material und Fremdleistungen;3462,2
+Ist 2026;2026;12;Ist;Werk Süd;Energie, Hilfsstoffe, Werkzeuge;31,0
+Ist 2026;2026;12;Ist;Werk Süd;Rohergebnis;3466,7
+Ist 2026;2026;12;Ist;Werk Süd;Personalaufwand;1202,3
+Ist 2026;2026;12;Ist;Werk Süd;Leiharbeit;339,5
+Ist 2026;2026;12;Ist;Werk Süd;Abschreibungen;31,9
+Ist 2026;2026;12;Ist;Werk Süd;Miete und Leasing;58,2
+Ist 2026;2026;12;Ist;Werk Süd;Fremdinstandhaltung;4,9
+Ist 2026;2026;12;Ist;Werk Süd;EDV-Kosten;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Werbung und Messen;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Reisekosten;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Beratung;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Versicherungen;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Kfz-Kosten;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Ausgangsfrachten;157,3
+Ist 2026;2026;12;Ist;Werk Süd;Sonstige Kosten;0,0
+Ist 2026;2026;12;Ist;Werk Süd;Betriebsergebnis;1672,6

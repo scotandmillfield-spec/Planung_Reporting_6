@@ -334,6 +334,7 @@ def _kommentar(p, r, nl_namen):
     kats = [x["kategorie"] for x in p["risiken"]]
     db2_fc = p["erfolg"]["db2"][5]
     tnr = 27000 + int(p["id"][1:]) % 1000 * 10
+    dez = lambda v: f"{v:.2f}".replace(".", ",")
     def massnahme(text, wer, monat, status):
         mass.append({"ticket": f"T{tnr + len(mass) + 1}", "text": text, "wer": wer, "termin": monat, "status": status})
     if p["status"] == "abgeschlossen":
@@ -344,13 +345,13 @@ def _kommentar(p, r, nl_namen):
             massnahme("Zahlungseingang der Schlussrechnung klären", "Finanzbuchhaltung", "07/2027", "offen")
         if db2_fc < 0:
             sätze.append("Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.")
-            massnahme("Nachkalkulation auswerten, Kalkulationssätze anpassen", PROJEKTCONTROLLER, "08/2027", "in Arbeit")
+            massnahme("Nachkalkulation auswerten", PROJEKTCONTROLLER, "08/2027", "in Arbeit")
         return sätze, mass
     if cpi < 0.97:
-        ursache = ("Fehllieferungen und fehlende Wareneingangsprüfung" if 0 in kats else
+        ursache = ("Fehllieferungen und fehlender Wareneingangsprüfung" if 0 in kats else
                    "unklarer Leistungsumfang und spät angemeldete Nachträge" if 4 in kats else
                    "Mehraufwand der Montage durch Vorgewerke" if 2 in kats else "Mehrmengen beim Material")
-        sätze.append(f"Kosten über Soll (CPI {cpi:.2f}) wegen {ursache}.".replace(".", ",", 1).replace(",)", ")"))
+        sätze.append(f"Kosten über Soll (CPI {dez(cpi)}) wegen {ursache}.")
         if 0 in kats:
             massnahme("Regress beim Lieferanten prüfen", "Einkauf", "08/2027", "in Arbeit")
             massnahme("Wareneingangsprüfung nach Prüfplan", p["info"]["bauleiter"], "07/2027", "offen")
@@ -360,10 +361,10 @@ def _kommentar(p, r, nl_namen):
         ende = date(2024, 1, 1).toordinal() + p["ende_fc"]
         d = date.fromordinal(ende)
         sätze.append(f"Abnahme voraussichtlich am {d.day:02d}.{d.month:02d}.{d.year}, {verz} Tage nach Plan.")
-        massnahme("Zusätzliches Montageteam für den nächsten Bauabschnitt", p["info"]["bauleiter"], "07/2027",
+        massnahme("Zusätzliches Montageteam einsetzen", p["info"]["bauleiter"], "07/2027",
                   "in Arbeit" if verz > 40 else "offen")
     if spi < 0.95 and verz <= 14:
-        sätze.append(f"Leistung hinter dem Terminplan (SPI {spi:.2f}), Endtermin noch zu halten.".replace(".", ",", 1))
+        sätze.append(f"Leistung hinter dem Terminplan (SPI {dez(spi)}), Endtermin noch zu halten.")
     if fin["ueberfaellig"][1] + fin["ueberfaellig"][2] > 0:
         sätze.append("Teilschlussrechnung mehr als 30 Tage überfällig.")
         massnahme("Mahnung und Zahlungsplan mit dem Kunden", "Finanzbuchhaltung", "07/2027", "offen")
@@ -379,82 +380,102 @@ def _kommentar(p, r, nl_namen):
 
 def _ressourcen(G, M, PJ, nl_ids):
     """Stunden des Montageservice (Kostenstelle 5100) je Niederlassung × Berufsgruppe × Monat.
-    Produktive Stunden je Niederlassung = Montagestunden ihrer Projekte (Summe = Kostenstelle); die übrigen
-    Stundenarten der Kostenstelle werden nach eingesetzter Kapazität verteilt. Kapazitätsanteil einer
-    Niederlassung = 75 % ihres Anteils an den produktiven Stunden (gleitend über drei Monate) + 25 % ihres
-    Anteils an den Montagestunden 2026–2027 (Stammteam); Berufsmix wie in der Kostenstelle."""
+    Der Montageservice ist ein Pool, dessen Teams in den Niederlassungen eingesetzt werden. Produktive Stunden je
+    Niederlassung = Montagestunden ihrer Projekte (Summe = Kostenstelle). Leerzeit (Wartezeit, Fahrten), indirekte
+    Stunden, Mehrarbeit und Abwesenheit der Kostenstelle werden mit niederlassungsspezifischen Gewichten verteilt;
+    Sollstunden = Ist-Stunden + Urlaub + Krankheit + Sonstiges − Mehrarbeit. Alle Summen = Kostenstelle 5100."""
     S = M["stamm"]
     ki = [i for i, x in enumerate(S["kostenstellen"]) if x["db_gruppe"] == "PROJ"][0]
     PM = M["personal"]["monate"]
-    n_nl = len(nl_ids)
-    NL = {s: i for i, s in enumerate(nl_ids)}
-    # Berufsmix (FTE) der Kostenstelle zum Stichtag
+    n_nl, n_b = len(nl_ids), len(BERUFE)
     mit = [x for x in M["personal"]["mitarbeitende"] if x["kst"] == ki and x["austritt"] is None]
     fte_b = [sum(x["fte"] for x in mit if x["beruf"] == b[1]) for b in BERUFE]
-    mix = [f / sum(fte_b) for f in fte_b]
+    mix = [f / sum(fte_b) for f in fte_b]                    # Berufsmix (FTE) der Kostenstelle zum Stichtag
     felder = ["soll", "urlaub", "krank", "sonstige", "mehrarbeit", "ist", "produktiv", "indirekt", "leerzeit",
               "zuschlag", "fte"]
-    krank_f = [1.05, 0.92, 1.12, 0.97, 0.88, 1.0, 1.08]      # Unterschiede im Krankenstand je Niederlassung
+    # Gewichte je Niederlassung (Reihenfolge wie nl_ids: Hamburg, Köln, Frankfurt, Berlin, München, Wien, Zürich)
+    leer_f = [0.70, 0.85, 1.00, 1.30, 0.90, 1.45, 1.60]      # Leerzeit: Anfahrt, Wartezeit auf Vorgewerke
+    krank_f = [1.05, 0.92, 1.12, 0.97, 0.88, 1.00, 1.08]     # Krankenstand
+    mehr_f = [1.25, 0.90, 1.10, 0.80, 1.15, 0.95, 0.85]      # Mehrarbeit
+    w_prod, w_ind, w_leer, w_mehr = (1.0, 1.0, 0.6), (0.5, 0.5, 3.0), (1.0, 1.0, 1.4), (1.0, 1.0, 0.7)
     gt_zuschlag = {0: 0.05, 1: 0.03, 2: 0.015, 3: 0.01, 4: 0.035, 5: 0.015}   # Nacht-/Wochenendmontage je Gebäudetyp
 
-    def prod_nl(sz, m):
-        key = "h" if sz == "ist" else "hp"
-        w = [0.0] * n_nl
-        for p in PJ:
-            w[p["nl"]] += p["_reihen"][key][m]
-        return w
+    def teile(wert, gewichte):
+        s = sum(gewichte)
+        return [wert * g / s if s else 0.0 for g in gewichte]
 
-    def zuschlagsatz(sz, m):
-        key = "h" if sz == "ist" else "hp"
-        z, h = [0.0] * n_nl, [0.0] * n_nl
-        for p in PJ:
-            z[p["nl"]] += p["_reihen"][key][m] * gt_zuschlag[p["gt"]]
-            h[p["nl"]] += p["_reihen"][key][m]
-        return [z[i] / h[i] if h[i] else 0.02 for i in range(n_nl)]
-
-    stamm = [0.0] * n_nl
-    for p in PJ:
-        for m in range(24, 48):
-            stamm[p["nl"]] += p["_reihen"]["h"][m]
-    stamm = [x / sum(stamm) for x in stamm]
     out = {}
     for sz, monate in (("ist", range(36, 42)), ("plan", range(36, 42)), ("vj", range(24, 30))):
-        q = "plan" if sz == "plan" else "ist"
+        q, key = ("plan", "hp") if sz == "plan" else ("ist", "h")
         zelle = {f: [[[0.0] * len(monate) for _ in BERUFE] for _ in range(n_nl)] for f in felder}
         for j, m in enumerate(monate):
-            K = {f: PM[q][f][ki][m] for f in ("soll", "urlaub", "krank", "sonstige", "mehrarbeit", "produktiv",
+            K = {f: PM[q][f][ki][m] for f in ("soll", "urlaub", "krank", "sonstige", "mehrarbeit", "ist", "produktiv",
                                               "indirekt", "fte")}
-            gl = [0.0] * n_nl
-            for mm in (m - 1, m, m + 1):
-                w = prod_nl(q, mm)
-                gl = [a + b for a, b in zip(gl, w)]
-            sg = sum(gl) or 1.0
-            anteil = [0.75 * gl[i] / sg + 0.25 * stamm[i] for i in range(n_nl)]
-            prod = prod_nl(q, m)
-            fak = sum(prod) and K["produktiv"] / sum(prod)            # Rundungsausgleich (= 1)
-            prod = [x * fak for x in prod]
-            last = [prod[i] / (anteil[i] * K["soll"]) if anteil[i] else 0 for i in range(n_nl)]
-            kr = [anteil[i] * krank_f[i] for i in range(n_nl)]
-            kr = [x / sum(kr) for x in kr]
-            mh = [anteil[i] * last[i] ** 2 for i in range(n_nl)]
-            mh = [x / sum(mh) for x in mh]
-            zs = zuschlagsatz(q, m)
+            prod, zs = [0.0] * n_nl, [0.0] * n_nl
+            for p in PJ:
+                prod[p["nl"]] += p["_reihen"][key][m]
+                zs[p["nl"]] += p["_reihen"][key][m] * gt_zuschlag[p["gt"]]
+            zs = [zs[i] / prod[i] if prod[i] else 0.0 for i in range(n_nl)]
+            prod = teile(K["produktiv"], prod)                # Rundungsausgleich auf die Kostenstelle
+            lf = [f ** 0.5 for f in leer_f] if sz == "plan" else leer_f
+            leer = teile(K["ist"] - K["produktiv"] - K["indirekt"], [prod[i] * lf[i] for i in range(n_nl)])
+            ind = teile(K["indirekt"], prod)
+            mehr = teile(K["mehrarbeit"], [prod[i] * (mehr_f[i] if sz != "plan" else 1.0) for i in range(n_nl)])
             for i in range(n_nl):
-                for b, (_, _, wp, wi) in enumerate(BERUFE):
-                    c = anteil[i] * mix[b]
-                    soll, url, son = K["soll"] * c, K["urlaub"] * c, K["sonstige"] * c
-                    kra = K["krank"] * kr[i] * mix[b]
-                    meh = K["mehrarbeit"] * mh[i] * mix[b]
-                    ist = soll - url - kra - son + meh
-                    pr = prod[i] * mix[b] * wp / sum(mix[x] * BERUFE[x][2] for x in range(len(BERUFE)))
-                    ind = K["indirekt"] * anteil[i] * mix[b] * wi / sum(mix[x] * BERUFE[x][3] for x in range(len(BERUFE)))
-                    for f, v in (("soll", soll), ("urlaub", url), ("krank", kra), ("sonstige", son),
-                                 ("mehrarbeit", meh), ("ist", ist), ("produktiv", pr), ("indirekt", ind),
-                                 ("leerzeit", ist - pr - ind), ("zuschlag", meh * 0.6 + pr * zs[i]),
-                                 ("fte", K["fte"] * c)):
-                        zelle[f][i][b][j] = v
+                pb = teile(prod[i], [mix[b] * w_prod[b] for b in range(n_b)])
+                ib = teile(ind[i], [mix[b] * w_ind[b] for b in range(n_b)])
+                lb = teile(leer[i], [mix[b] * w_leer[b] for b in range(n_b)])
+                mb = teile(mehr[i], [mix[b] * w_mehr[b] for b in range(n_b)])
+                for b in range(n_b):
+                    zelle["produktiv"][i][b][j], zelle["indirekt"][i][b][j] = pb[b], ib[b]
+                    zelle["leerzeit"][i][b][j], zelle["mehrarbeit"][i][b][j] = lb[b], mb[b]
+                    zelle["ist"][i][b][j] = pb[b] + ib[b] + lb[b]
+                    zelle["zuschlag"][i][b][j] = mb[b] * 0.6 + pb[b] * zs[i]
+            ist_ges = sum(zelle["ist"][i][b][j] for i in range(n_nl) for b in range(n_b))
+            kr_g = sum(zelle["ist"][i][b][j] * (krank_f[i] if sz != "plan" else 1.0) for i in range(n_nl) for b in range(n_b))
+            for i in range(n_nl):
+                for b in range(n_b):
+                    a = zelle["ist"][i][b][j]
+                    url, son = K["urlaub"] * a / ist_ges, K["sonstige"] * a / ist_ges
+                    kra = K["krank"] * a * (krank_f[i] if sz != "plan" else 1.0) / kr_g
+                    soll = a + url + kra + son - zelle["mehrarbeit"][i][b][j]
+                    zelle["urlaub"][i][b][j], zelle["sonstige"][i][b][j], zelle["krank"][i][b][j] = url, son, kra
+                    zelle["soll"][i][b][j] = soll
+                    zelle["fte"][i][b][j] = K["fte"] * soll / K["soll"]
         out[sz] = {f: [[[round(v, 1) for v in reihe] for reihe in nl] for nl in zelle[f]] for f in felder}
     return out
+
+
+def rahmen(G, stem):
+    """Rahmendaten der Seite; der Navigationstitel von Abb. 3.152 wird gekürzt (passt sonst nicht in die
+    200 px breite Navigationsspalte des Start-Cockpits)."""
+    r = G["rahmen_daten"](stem)
+    for s in r["seiten"]:
+        if s["titel"] == "Projektübersicht mit Kontextmenü":
+            s["titel"] = "Übersicht mit Kontextmenü"
+    return r
+
+
+def kurz(p):
+    """Kompakter Projektsatz für die Seiten (Kennzahlen zum Stichtag 30.06.2027, Geld in T€)."""
+    e, ev, f = p["erfolg"], p["eva"], p["finanzen"]
+    r = lambda x, n=1: None if x is None else round(x, n)
+    return {"id": p["id"], "name": p["name"], "gt": p["gt"], "nl": p["nl"], "pl": p["pl"], "kunde": p["kunde"],
+            "kg": p["kg"], "status": p["status"], "laufend": p["laufend_2027"], "aw": p["aw"], "nt": p["nt"],
+            "gw": p["gw"], "az": p["az"], "fg": r(p["fg_ist"], 4), "fgp": r(p["fg_plan"], 4),
+            "spi": r(ev["spi"], 3), "cpi": r(ev["cpi"], 3), "verzug": p["verzug"],
+            "db1fc": r(e["db1"][5]), "db2fc": r(e["db2"][5]), "db2pl": r(e["db2"][2]), "leistung": r(e["gesamtleistung"][3]),
+            "fakt": r(f["fakturiert"]), "erhalten": r(f["erhalten"]), "offen": r(f["offen"]), "cf": r(f["cf_kum"]),
+            "ueber": [r(x) for x in f["ueberfaellig"]],
+            "pv": r(ev["pv"]), "ev": r(ev["ev"]), "ac": r(ev["ac"]),
+            "rb": sum(x["index_brutto"] for x in p["risiken"]), "rn": sum(x["index_netto"] for x in p["risiken"]),
+            "bp": p["beginn_plan"], "bi": p["beginn_ist"], "ep": p["ende_plan"], "ef": p["ende_fc"],
+            "bauleiter": p["info"]["bauleiter"]}
+
+
+def de(x, nk=1):
+    """Zahl für CSV: deutsches Dezimalkomma."""
+    return "" if x is None else (f"{x:.{nk}f}" if isinstance(x, float) else str(x)).replace(".", ",")
 
 
 def kontrollen(G, M, PJ):

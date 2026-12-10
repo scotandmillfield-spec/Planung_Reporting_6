@@ -1,0 +1,343 @@
+﻿Jahr;Monat;Warengruppe;Einkaufsartikel;XYZ_Klasse;Lager;Lieferant;Einkaeufer;EK_Volumen_TEUR;Bestellungen
+2027;1;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 202;Herr Maier;885,98;4
+2027;1;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;736,65;4
+2027;1;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 206;Herr Maier;695,43;4
+2027;1;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;375,76;4
+2027;1;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 201;Herr Maier;79,35;2
+2027;1;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;103,46;2
+2027;1;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 202;Herr Maier;53,78;2
+2027;1;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 201;Herr Maier;80,83;2
+2027;1;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 204;Herr Maier;64,33;2
+2027;1;Metalle;Messingteile;Z;RHB-Lager Werk Nord;Lieferant 204;Herr Maier;118,13;2
+2027;1;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 208;Frau Sippel;96,94;2
+2027;1;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 211;Frau Sippel;97,09;2
+2027;1;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 210;Frau Sippel;44,36;2
+2027;1;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 208;Frau Sippel;155,81;4
+2027;1;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 210;Frau Sippel;343,15;4
+2027;1;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 207;Frau Sippel;135,66;2
+2027;1;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 209;Frau Sippel;107,5;2
+2027;1;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;295,7;4
+2027;1;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 215;Herr Schulz;438,99;4
+2027;1;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 216;Frau Dorn;184,58;4
+2027;1;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;128,77;2
+2027;1;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;168,38;4
+2027;1;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;384,07;4
+2027;1;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;381,3;4
+2027;1;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 214;Frau Dorn;7,87;1
+2027;1;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;8,97;1
+2027;1;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 218;Frau Dorn;16,17;1
+2027;1;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;106,97;2
+2027;1;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;90,58;2
+2027;1;Elektrokomponenten;Sensor;Z;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;120,02;2
+2027;1;Elektrokomponenten;Akku-Pack;Z;RHB-Lager Werk Süd;Lieferant 218;Frau Dorn;35,87;1
+2027;1;Elektrokomponenten;Funkmodul;Z;RHB-Lager Werk Nord;Lieferant 212;Frau Dorn;111,73;2
+2027;1;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;133,72;2
+2027;1;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;133,56;2
+2027;1;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;105,71;2
+2027;1;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;73,59;2
+2027;1;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;123,69;2
+2027;1;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;40,73;2
+2027;1;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;41,65;2
+2027;1;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;54,01;2
+2027;1;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 222;Herr Maier;58,7;2
+2027;1;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 219;Herr Maier;68,25;2
+2027;1;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;200,37;4
+2027;1;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;371,74;4
+2027;1;Verpackung;Paletten;Z;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;16,79;1
+2027;1;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;47,48;2
+2027;1;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;114,18;2
+2027;1;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;40,03;2
+2027;1;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;357,08;4
+2027;1;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;279,69;4
+2027;1;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;430,01;4
+2027;1;Fremdleistungen;Galvanik;Z;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;630,21;4
+2027;1;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;283,57;4
+2027;1;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;318,92;4
+2027;1;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 226;Frau Lindner;372,58;4
+2027;1;Fremdleistungen;Montage-Subunternehmer;Z;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;520,01;4
+2027;1;Handelswaren;Objektausstattung Zukauf;Z;ohne Lager (Direktbezug);Lieferant 231;Frau Sippel;635,56;4
+2027;2;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 202;Herr Maier;823,68;4
+2027;2;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;684,85;4
+2027;2;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 206;Herr Maier;631,07;4
+2027;2;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;340,98;4
+2027;2;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 201;Herr Maier;69,15;2
+2027;2;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;90,16;2
+2027;2;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 202;Herr Maier;48,62;2
+2027;2;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 201;Herr Maier;73,06;2
+2027;2;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 204;Herr Maier;58,15;2
+2027;2;Metalle;Messingteile;Z;RHB-Lager Werk Nord;Lieferant 204;Herr Maier;103,25;2
+2027;2;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 208;Frau Sippel;87,96;2
+2027;2;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 211;Frau Sippel;88,1;2
+2027;2;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 210;Frau Sippel;40,26;2
+2027;2;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 208;Frau Sippel;139,45;2
+2027;2;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 210;Frau Sippel;307,11;4
+2027;2;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 207;Frau Sippel;122,06;2
+2027;2;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 209;Frau Sippel;96,72;2
+2027;2;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;269,09;4
+2027;2;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 215;Herr Schulz;399,5;4
+2027;2;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 216;Frau Dorn;164,59;4
+2027;2;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;114,83;2
+2027;2;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;150,15;4
+2027;2;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;342,8;4
+2027;2;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;340,33;4
+2027;2;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 214;Frau Dorn;6,62;1
+2027;2;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;7,55;1
+2027;2;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 218;Frau Dorn;13,61;1
+2027;2;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;97,73;2
+2027;2;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;82,76;2
+2027;2;Elektrokomponenten;Sensor;Z;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;109,74;2
+2027;2;Elektrokomponenten;Akku-Pack;Z;RHB-Lager Werk Süd;Lieferant 218;Frau Dorn;31,91;1
+2027;2;Elektrokomponenten;Funkmodul;Z;RHB-Lager Werk Nord;Lieferant 212;Frau Dorn;98,53;2
+2027;2;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;120,14;2
+2027;2;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;120,0;2
+2027;2;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;94,98;2
+2027;2;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;66,14;2
+2027;2;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;111,17;2
+2027;2;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;35,75;1
+2027;2;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;36,56;1
+2027;2;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;47,41;2
+2027;2;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 222;Herr Maier;53,04;2
+2027;2;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 219;Herr Maier;61,67;2
+2027;2;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;177,88;4
+2027;2;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;330,01;4
+2027;2;Verpackung;Paletten;Z;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;14,87;1
+2027;2;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;42,67;2
+2027;2;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;102,61;2
+2027;2;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;35,98;1
+2027;2;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;412,09;4
+2027;2;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;322,78;4
+2027;2;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;496,25;4
+2027;2;Fremdleistungen;Galvanik;Z;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;717,54;4
+2027;2;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;321,44;4
+2027;2;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;361,51;4
+2027;2;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 226;Frau Lindner;422,33;4
+2027;2;Fremdleistungen;Montage-Subunternehmer;Z;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;550,13;4
+2027;2;Handelswaren;Objektausstattung Zukauf;Z;ohne Lager (Direktbezug);Lieferant 231;Frau Sippel;672,39;4
+2027;3;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 202;Herr Maier;902,11;4
+2027;3;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;750,06;4
+2027;3;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 206;Herr Maier;635,6;4
+2027;3;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;343,43;4
+2027;3;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 201;Herr Maier;75,52;2
+2027;3;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;98,47;2
+2027;3;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 202;Herr Maier;50,66;2
+2027;3;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 201;Herr Maier;76,13;2
+2027;3;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 204;Herr Maier;60,59;2
+2027;3;Metalle;Messingteile;Z;RHB-Lager Werk Nord;Lieferant 204;Herr Maier;109,01;2
+2027;3;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 208;Frau Sippel;89,58;2
+2027;3;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 211;Frau Sippel;89,72;2
+2027;3;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 210;Frau Sippel;41,0;2
+2027;3;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 208;Frau Sippel;149,31;2
+2027;3;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 210;Frau Sippel;328,83;4
+2027;3;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 207;Frau Sippel;124,18;2
+2027;3;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 209;Frau Sippel;98,4;2
+2027;3;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;288,55;4
+2027;3;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 215;Herr Schulz;428,38;4
+2027;3;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 216;Frau Dorn;170,79;4
+2027;3;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;119,15;2
+2027;3;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;155,79;4
+2027;3;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;367,8;4
+2027;3;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;365,14;4
+2027;3;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 214;Frau Dorn;7,02;1
+2027;3;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;8,0;1
+2027;3;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 218;Frau Dorn;14,42;1
+2027;3;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;102,88;2
+2027;3;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;87,12;2
+2027;3;Elektrokomponenten;Sensor;Z;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;118,96;2
+2027;3;Elektrokomponenten;Akku-Pack;Z;RHB-Lager Werk Süd;Lieferant 218;Frau Dorn;32,35;1
+2027;3;Elektrokomponenten;Funkmodul;Z;RHB-Lager Werk Nord;Lieferant 212;Frau Dorn;109,76;2
+2027;3;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;124,81;2
+2027;3;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;124,66;2
+2027;3;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;98,67;2
+2027;3;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;67,85;2
+2027;3;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;114,04;2
+2027;3;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;38,31;1
+2027;3;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;39,17;1
+2027;3;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;50,8;2
+2027;3;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 222;Herr Maier;54,98;2
+2027;3;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 219;Herr Maier;63,92;2
+2027;3;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;186,88;4
+2027;3;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;346,72;4
+2027;3;Verpackung;Paletten;Z;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;16,13;1
+2027;3;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;45,2;2
+2027;3;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;108,7;2
+2027;3;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;38,11;1
+2027;3;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;392,06;4
+2027;3;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;307,09;4
+2027;3;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;472,13;4
+2027;3;Fremdleistungen;Galvanik;Z;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;699,96;4
+2027;3;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;313,98;4
+2027;3;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;353,12;4
+2027;3;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 226;Frau Lindner;412,52;4
+2027;3;Fremdleistungen;Montage-Subunternehmer;Z;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;610,86;4
+2027;3;Handelswaren;Objektausstattung Zukauf;Z;ohne Lager (Direktbezug);Lieferant 231;Frau Sippel;746,6;4
+2027;4;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 202;Herr Maier;998,73;4
+2027;4;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;830,39;4
+2027;4;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 206;Herr Maier;692,97;4
+2027;4;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;374,43;4
+2027;4;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 201;Herr Maier;80,26;2
+2027;4;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;104,65;2
+2027;4;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 202;Herr Maier;53,6;2
+2027;4;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 201;Herr Maier;80,55;2
+2027;4;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 204;Herr Maier;64,1;2
+2027;4;Metalle;Messingteile;Z;RHB-Lager Werk Nord;Lieferant 204;Herr Maier;116,95;2
+2027;4;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 208;Frau Sippel;96,17;2
+2027;4;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 211;Frau Sippel;96,33;2
+2027;4;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 210;Frau Sippel;44,02;2
+2027;4;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 208;Frau Sippel;157,86;4
+2027;4;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 210;Frau Sippel;347,67;4
+2027;4;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 207;Frau Sippel;135,51;2
+2027;4;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 209;Frau Sippel;107,38;2
+2027;4;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;301,94;4
+2027;4;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 215;Herr Schulz;448,26;4
+2027;4;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 216;Frau Dorn;181,1;4
+2027;4;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;126,35;2
+2027;4;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;165,21;4
+2027;4;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;385,53;4
+2027;4;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;382,75;4
+2027;4;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 214;Frau Dorn;7,53;1
+2027;4;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;8,58;1
+2027;4;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 218;Frau Dorn;15,47;1
+2027;4;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;108,66;2
+2027;4;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;92,02;2
+2027;4;Elektrokomponenten;Sensor;Z;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;122,34;2
+2027;4;Elektrokomponenten;Akku-Pack;Z;RHB-Lager Werk Süd;Lieferant 218;Frau Dorn;34,59;1
+2027;4;Elektrokomponenten;Funkmodul;Z;RHB-Lager Werk Nord;Lieferant 212;Frau Dorn;112,7;2
+2027;4;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;133,9;2
+2027;4;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;133,74;2
+2027;4;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;105,86;2
+2027;4;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;73,89;2
+2027;4;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;124,19;2
+2027;4;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;40,77;2
+2027;4;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;41,69;2
+2027;4;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;54,06;2
+2027;4;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 222;Herr Maier;58,43;2
+2027;4;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 219;Herr Maier;67,93;2
+2027;4;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;201,2;4
+2027;4;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;373,29;4
+2027;4;Verpackung;Paletten;Z;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;17,3;1
+2027;4;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;47,62;2
+2027;4;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;114,51;2
+2027;4;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;40,15;2
+2027;4;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;406,14;4
+2027;4;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;318,12;4
+2027;4;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;489,09;4
+2027;4;Fremdleistungen;Galvanik;Z;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;714,54;4
+2027;4;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;322,82;4
+2027;4;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;363,06;4
+2027;4;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 226;Frau Lindner;424,14;4
+2027;4;Fremdleistungen;Montage-Subunternehmer;Z;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;722,4;4
+2027;4;Handelswaren;Objektausstattung Zukauf;Z;ohne Lager (Direktbezug);Lieferant 231;Frau Sippel;882,94;4
+2027;5;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 202;Herr Maier;839,91;4
+2027;5;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;698,35;4
+2027;5;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 206;Herr Maier;575,32;4
+2027;5;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;310,86;4
+2027;5;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 201;Herr Maier;64,57;2
+2027;5;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;84,19;2
+2027;5;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 202;Herr Maier;44,37;2
+2027;5;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 201;Herr Maier;66,68;2
+2027;5;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 204;Herr Maier;53,06;2
+2027;5;Metalle;Messingteile;Z;RHB-Lager Werk Nord;Lieferant 204;Herr Maier;95,91;2
+2027;5;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 208;Frau Sippel;81,7;2
+2027;5;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 211;Frau Sippel;81,83;2
+2027;5;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 210;Frau Sippel;37,39;1
+2027;5;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 208;Frau Sippel;132,18;2
+2027;5;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 210;Frau Sippel;291,11;4
+2027;5;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 207;Frau Sippel;114,27;2
+2027;5;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 209;Frau Sippel;90,55;2
+2027;5;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;252,85;4
+2027;5;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 215;Herr Schulz;375,39;4
+2027;5;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 216;Frau Dorn;149,54;2
+2027;5;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;104,33;2
+2027;5;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;136,41;2
+2027;5;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;318,63;4
+2027;5;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;316,33;4
+2027;5;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 214;Frau Dorn;6,32;1
+2027;5;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;7,2;1
+2027;5;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 218;Frau Dorn;12,97;1
+2027;5;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;91,3;2
+2027;5;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;77,32;2
+2027;5;Elektrokomponenten;Sensor;Z;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;102,0;2
+2027;5;Elektrokomponenten;Akku-Pack;Z;RHB-Lager Werk Süd;Lieferant 218;Frau Dorn;29,32;1
+2027;5;Elektrokomponenten;Funkmodul;Z;RHB-Lager Werk Nord;Lieferant 212;Frau Dorn;93,59;2
+2027;5;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;112,92;2
+2027;5;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;112,78;2
+2027;5;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;89,27;2
+2027;5;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;62,05;2
+2027;5;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;104,3;2
+2027;5;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;33,91;1
+2027;5;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;34,67;1
+2027;5;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;44,97;2
+2027;5;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 222;Herr Maier;48,55;2
+2027;5;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 219;Herr Maier;56,45;2
+2027;5;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;166,57;4
+2027;5;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;309,04;4
+2027;5;Verpackung;Paletten;Z;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;13,88;1
+2027;5;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;40,37;2
+2027;5;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;97,08;2
+2027;5;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;34,04;1
+2027;5;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;425,5;4
+2027;5;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;333,28;4
+2027;5;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;512,4;4
+2027;5;Fremdleistungen;Galvanik;Z;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;751,45;4
+2027;5;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;342,32;4
+2027;5;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;384,99;4
+2027;5;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 226;Frau Lindner;449,76;4
+2027;5;Fremdleistungen;Montage-Subunternehmer;Z;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;789,72;4
+2027;5;Handelswaren;Objektausstattung Zukauf;Z;ohne Lager (Direktbezug);Lieferant 231;Frau Sippel;965,21;4
+2027;6;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 202;Herr Maier;668,62;4
+2027;6;Metalle;Zinklegierung;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;555,93;4
+2027;6;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 206;Herr Maier;433,98;4
+2027;6;Metalle;Stahlband;X;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;234,49;4
+2027;6;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 201;Herr Maier;52,15;2
+2027;6;Metalle;Aluminiumprofil;Y;RHB-Lager Werk Nord;Lieferant 203;Herr Maier;67,99;2
+2027;6;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 202;Herr Maier;35,16;1
+2027;6;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 201;Herr Maier;52,83;2
+2027;6;Metalle;Stahlrohr;Y;RHB-Lager Werk Süd;Lieferant 204;Herr Maier;42,05;2
+2027;6;Metalle;Messingteile;Z;RHB-Lager Werk Nord;Lieferant 204;Herr Maier;75,52;2
+2027;6;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 208;Frau Sippel;61,69;2
+2027;6;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 211;Frau Sippel;61,79;2
+2027;6;Kunststoffe;POM-Granulat;Y;RHB-Lager Werk Nord;Lieferant 210;Frau Sippel;28,23;1
+2027;6;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 208;Frau Sippel;103,09;2
+2027;6;Kunststoffe;Kunststoffgehäuse;X;RHB-Lager Werk Süd;Lieferant 210;Frau Sippel;227,04;4
+2027;6;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 207;Frau Sippel;84,33;2
+2027;6;Kunststoffe;Dämpferkörper;Y;RHB-Lager Werk Nord;Lieferant 209;Frau Sippel;66,83;2
+2027;6;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;197,37;4
+2027;6;Elektrokomponenten;Gleichstrommotor klein;X;RHB-Lager Werk Süd;Lieferant 215;Herr Schulz;293,02;4
+2027;6;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 216;Frau Dorn;120,03;2
+2027;6;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;83,74;2
+2027;6;Elektrokomponenten;Gleichstrommotor groß;X;RHB-Lager Werk Süd;Lieferant 214;Frau Dorn;109,49;2
+2027;6;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;247,8;4
+2027;6;Elektrokomponenten;Steuerplatine;X;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;246,01;4
+2027;6;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 214;Frau Dorn;4,89;1
+2027;6;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;5,57;1
+2027;6;Elektrokomponenten;Netzteil;Y;RHB-Lager Werk Nord;Lieferant 218;Frau Dorn;10,04;1
+2027;6;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 217;Herr Schulz;70,84;2
+2027;6;Elektrokomponenten;Kabelsatz;Y;RHB-Lager Werk Süd;Lieferant 213;Herr Schulz;59,99;2
+2027;6;Elektrokomponenten;Sensor;Z;RHB-Lager Werk Nord;Lieferant 216;Frau Dorn;76,57;2
+2027;6;Elektrokomponenten;Akku-Pack;Z;RHB-Lager Werk Süd;Lieferant 218;Frau Dorn;23,05;1
+2027;6;Elektrokomponenten;Funkmodul;Z;RHB-Lager Werk Nord;Lieferant 212;Frau Dorn;70,52;2
+2027;6;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;86,57;2
+2027;6;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;86,47;2
+2027;6;Normteile;Schrauben;X;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;68,44;2
+2027;6;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;46,84;2
+2027;6;Normteile;Kugellager;Y;RHB-Lager Werk Nord;Lieferant 220;Herr Maier;78,72;2
+2027;6;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 221;Herr Maier;26,4;1
+2027;6;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 222;Herr Maier;27,0;1
+2027;6;Normteile;Federn;X;RHB-Lager Werk Nord;Lieferant 219;Herr Maier;35,01;1
+2027;6;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 222;Herr Maier;39,21;1
+2027;6;Normteile;Zahnräder;X;RHB-Lager Werk Süd;Lieferant 219;Herr Maier;45,59;2
+2027;6;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;128,78;2
+2027;6;Verpackung;Faltkarton;X;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;238,93;4
+2027;6;Verpackung;Paletten;Z;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;11,15;1
+2027;6;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 224;Frau Sippel;30,48;1
+2027;6;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 223;Frau Sippel;73,3;2
+2027;6;Verpackung;Stretchfolie;Y;RHB-Lager Werk Nord;Lieferant 225;Frau Sippel;25,7;1
+2027;6;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;384,19;4
+2027;6;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;300,93;4
+2027;6;Fremdleistungen;Lohnbeschichtung;Y;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;462,66;4
+2027;6;Fremdleistungen;Galvanik;Z;ohne Lager (Direktbezug);Lieferant 228;Frau Lindner;673,36;4
+2027;6;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;304,64;4
+2027;6;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 229;Herr Ahrens;342,61;4
+2027;6;Fremdleistungen;Lohnfertigung Mechanik;Y;ohne Lager (Direktbezug);Lieferant 226;Frau Lindner;400,25;4
+2027;6;Fremdleistungen;Montage-Subunternehmer;Z;ohne Lager (Direktbezug);Lieferant 230;Frau Lindner;807,72;4
+2027;6;Handelswaren;Objektausstattung Zukauf;Z;ohne Lager (Direktbezug);Lieferant 231;Frau Sippel;987,22;4

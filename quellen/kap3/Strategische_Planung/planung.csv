@@ -1,0 +1,42 @@
+﻿Satzart;BCR_Feld;Kriterium;Staerke_Schwaeche;Bewertung_1_10;Beleg;Ziel;Prioritaet;Projekt;Status;Fertigstellung_Prozent;Verantwortung;Plan_Kosten_TEUR
+Kriterium;Finanzen;Umsatzwachstum unter Plan;Schwäche;4;Umsatz +8,5 % statt +12,3 % im Plan;;;;;;;
+Kriterium;Finanzen;Rendite zu gering;Schwäche;3;ROI 10,5 % (Plan 25,5 %);;;;;;;
+Kriterium;Finanzen;Eigenkapitalquote solide;Stärke;7;Eigenkapitalquote 46,4 %;;;;;;;
+Kriterium;Finanzen;Kunden zahlen später;Schwäche;3;Debitorenziel 39,6 Tage (Vorjahr 30,8);;;;;;;
+Kriterium;Markt, Kunde, Produkt;Technologieführer bei LT20;Stärke;8;Unternehmensanalyse: Produktqualität;;;;;;;
+Kriterium;Markt, Kunde, Produkt;Internationale Präsenz;Stärke;8;Unternehmensanalyse: Vertriebsorganisation;;;;;;;
+Kriterium;Markt, Kunde, Produkt;Kaum Online-Vertrieb, CRM;Schwäche;2;Unternehmensanalyse: Vertriebswege, online;;;;;;;
+Kriterium;Markt, Kunde, Produkt;Wenig digitale Produkte;Schwäche;3;Einschätzung der Leitung;;;;;;;
+Kriterium;Markt, Kunde, Produkt;Hohe Variantenvielfalt;Schwäche;2;Einschätzung der Leitung;;;;;;;
+Kriterium;Markt, Kunde, Produkt;Koordination Subunternehmer;Schwäche;4;Einschätzung der Leitung;;;;;;;
+Kriterium;Prozesse;Service, After-Sales schwach;Schwäche;3;Unternehmensanalyse: After-Sales-Service;;;;;;;
+Kriterium;Prozesse;Anlagen veraltet, Energie;Schwäche;2;Energieintensität +13,0 % zum Vorjahr;;;;;;;
+Kriterium;Prozesse;Liefertreue gesunken;Schwäche;5;Liefertreue 85,1 % (Ziel 95 %);;;;;;;
+Kriterium;Organisation;Hierarchische Organisation;Stärke;6;Unternehmensanalyse: Organisation;;;;;;;
+Kriterium;Organisation;Gut ausgebildete Manager;Stärke;8;Einschätzung der Leitung;;;;;;;
+Kriterium;Organisation;Ruhestand von Führungskräften;Schwäche;3;Einschätzung der Leitung;;;;;;;
+Kriterium;Mitarbeiter;Leistungsorientierte Vergütung;Stärke;7;Einschätzung der Leitung;;;;;;;
+Kriterium;Mitarbeiter;Treppen und Barrieren;Schwäche;5;Einschätzung der Leitung;;;;;;;
+Kriterium;Mitarbeiter;Know-how teils lückenhaft;Schwäche;3;Einschätzung der Leitung;;;;;;;
+Kriterium;Mitarbeiter;Viele Stellen unbesetzt;Schwäche;2;Fremdeinsatzquote 16,5 %;;;;;;;
+Ziel und Projekt;Finanzen;Umsatzwachstum unter Plan;;;;Umsatz 5 % p. a. bis 2030;1;Übernahme Digitalanbieter;Umsetzung;34;Frau Brandt;4720
+Ziel und Projekt;Finanzen;Umsatzwachstum unter Plan;;;;Umsatz 5 % p. a. bis 2030;1;Vertriebsausbau DACH;Umsetzung;82;Herr Yilmaz;3430
+Ziel und Projekt;Finanzen;Umsatzwachstum unter Plan;;;;Umsatz 5 % p. a. bis 2030;1;Markteintritt Osteuropa;Planung;12;Herr Lange;5340
+Ziel und Projekt;Finanzen;Rendite zu gering;;;;ROI 25 % bis 2030;1;Rationalisierung Montage;Idee;;Frau Dehmel;2300
+Ziel und Projekt;Finanzen;Rendite zu gering;;;;ROI 25 % bis 2030;1;Fixkosten Altanlagen;Umsetzung;91;Frau Zepper;1600
+Ziel und Projekt;Finanzen;Kunden zahlen später;;;;Debitorenziel 30 Tage;2;Digitales Mahnwesen;erledigt;100;Herr Sieg;60
+Ziel und Projekt;Markt, Kunde, Produkt;Kaum Online-Vertrieb, CRM, Internationale Präsenz;;;;Vertrieb über CRM steuern;1;CRM-Einführung;Umsetzung;54;Frau Konrad;3600
+Ziel und Projekt;Markt, Kunde, Produkt;Kaum Online-Vertrieb, CRM;;;;Marktanteil online steigern;1;Online-Akquiseplattform;Planung;8;Frau Tamm;1030
+Ziel und Projekt;Markt, Kunde, Produkt;Wenig digitale Produkte, Technologieführer bei LT20;;;;Vier digitale Produkte;1;Produktlinie AT20;Umsetzung;22;Frau Leicht;1150
+Ziel und Projekt;Markt, Kunde, Produkt;Wenig digitale Produkte, Technologieführer bei LT20;;;;Vier digitale Produkte;1;Produktlinie AT40;Idee;;Herr West;2300
+Ziel und Projekt;Markt, Kunde, Produkt;Hohe Variantenvielfalt;;;;Produkte modularisieren;2;Modularisierung GT1;Umsetzung;64;Herr Tal;5400
+Ziel und Projekt;Markt, Kunde, Produkt;Koordination Subunternehmer;;;;Subunternehmer einbinden;2;;;;;
+Ziel und Projekt;Prozesse;Service, After-Sales schwach;;;;Serviceprozess digitalisieren;2;Digitaler Serviceprozess;Umsetzung;75;Frau Schwarz;960
+Ziel und Projekt;Prozesse;Service, After-Sales schwach;;;;After-Sales ausbauen;2;Ersatzteil-Webshop;Planung;6;Herr Schwerdt;750
+Ziel und Projekt;Prozesse;Anlagen veraltet, Energie;;;;Energiesparende Anlagen;1;Energiesparende Anlagen;Idee;;Frau Lotz;1060
+Ziel und Projekt;Prozesse;Liefertreue gesunken;;;;Prozesse standardisieren;2;Prozessstandardisierung;Umsetzung;42;Herr Schön;800
+Ziel und Projekt;Organisation;Hierarchische Organisation;;;;Projektgruppen etablieren;2;Projektmanagement-Office;Umsetzung;65;Herr Schröder;120
+Ziel und Projekt;Organisation;Ruhestand von Führungskräften, Gut ausgebildete Manager;;;;Junge Führungskräfte aufbauen;1;Führungskräfteentwicklung;Umsetzung;15;Frau Morgen;263
+Ziel und Projekt;Mitarbeiter;Treppen und Barrieren;;;;Barrierefreiheit herstellen;3;Gebäudesanierung Werk 2;Planung;5;Herr Schubert;360
+Ziel und Projekt;Mitarbeiter;Know-how teils lückenhaft;;;;Know-how-Transfer verstärken;2;;;;;
+Ziel und Projekt;Mitarbeiter;Viele Stellen unbesetzt, Leistungsorientierte Vergütung;;;;Personal gewinnen;1;Recruiting Fachkräfte;Planung;10;Frau Koslowski;80

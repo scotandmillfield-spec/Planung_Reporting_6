@@ -1,0 +1,673 @@
+﻿Jahr;Monat;Einkaufsartikel;Warengruppe;Lager;Einheit;Verbrauch_Menge;Verbrauchswert_TEUR
+2025;7;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;348,23;957,63
+2025;8;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;417,27;1151,67
+2025;9;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;437,12;1197,71
+2025;10;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;398,0;1086,54
+2025;11;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;436,66;1187,72
+2025;12;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;391,71;1061,53
+2026;1;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;394,38;1064,83
+2026;2;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;423,9;1153,01
+2026;3;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;467,16;1284,69
+2026;4;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;463,49;1288,5
+2026;5;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;446,05;1248,94
+2026;6;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;409,02;1157,53
+2026;7;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;379,16;1080,61
+2026;8;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;398,75;1148,4
+2026;9;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;461,21;1337,51
+2026;10;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;465,18;1362,98
+2026;11;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;407,33;1205,7
+2026;12;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;355,71;1067,13
+2027;1;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;381,81;1202,7
+2027;2;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;464,92;1543,53
+2027;3;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;425,94;1482,27
+2027;4;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;458,95;1670,58
+2027;5;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;469,26;1736,26
+2027;6;Zinklegierung;Metalle;RHB-Lager Werk Nord;t;395,89;1512,3
+2025;7;Stahlband;Metalle;RHB-Lager Werk Nord;t;664,11;713,48
+2025;8;Stahlband;Metalle;RHB-Lager Werk Nord;t;765,73;821,58
+2025;9;Stahlband;Metalle;RHB-Lager Werk Nord;t;791,12;847,42
+2025;10;Stahlband;Metalle;RHB-Lager Werk Nord;t;824,16;892,31
+2025;11;Stahlband;Metalle;RHB-Lager Werk Nord;t;783,84;839,21
+2025;12;Stahlband;Metalle;RHB-Lager Werk Nord;t;746,02;804,57
+2026;1;Stahlband;Metalle;RHB-Lager Werk Nord;t;731,94;794,26
+2026;2;Stahlband;Metalle;RHB-Lager Werk Nord;t;791,29;860,8
+2026;3;Stahlband;Metalle;RHB-Lager Werk Nord;t;834,5;899,84
+2026;4;Stahlband;Metalle;RHB-Lager Werk Nord;t;776,55;847,43
+2026;5;Stahlband;Metalle;RHB-Lager Werk Nord;t;926,75;1015,28
+2026;6;Stahlband;Metalle;RHB-Lager Werk Nord;t;880,15;962,17
+2026;7;Stahlband;Metalle;RHB-Lager Werk Nord;t;675,11;739,71
+2026;8;Stahlband;Metalle;RHB-Lager Werk Nord;t;866,33;954,5
+2026;9;Stahlband;Metalle;RHB-Lager Werk Nord;t;801,35;885,17
+2026;10;Stahlband;Metalle;RHB-Lager Werk Nord;t;808,07;900,57
+2026;11;Stahlband;Metalle;RHB-Lager Werk Nord;t;755,08;842,81
+2026;12;Stahlband;Metalle;RHB-Lager Werk Nord;t;770,93;863,54
+2027;1;Stahlband;Metalle;RHB-Lager Werk Nord;t;721,61;806,79
+2027;2;Stahlband;Metalle;RHB-Lager Werk Nord;t;951,83;1080,85
+2027;3;Stahlband;Metalle;RHB-Lager Werk Nord;t;821,18;930,54
+2027;4;Stahlband;Metalle;RHB-Lager Werk Nord;t;733,65;841,28
+2027;5;Stahlband;Metalle;RHB-Lager Werk Nord;t;925,66;1055,95
+2027;6;Stahlband;Metalle;RHB-Lager Werk Nord;t;743,91;855,77
+2025;7;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;17619,26;122,8
+2025;8;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;24707,93;173,66
+2025;9;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;24147,22;168,98
+2025;10;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;5628,38;40,07
+2025;11;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;7652,61;54,07
+2025;12;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;21065,78;150,24
+2026;1;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;19413,86;137,39
+2026;2;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;21580,25;154,15
+2026;3;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;16493,67;117,95
+2026;4;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;16894,58;120,5
+2026;5;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;11616,56;82,85
+2026;6;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;24372,06;174,47
+2026;7;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;14084,35;101,92
+2026;8;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;14949,27;109,52
+2026;9;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;8718,46;63,32
+2026;10;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;23856,56;175,04
+2026;11;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;33649,8;249,29
+2026;12;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;14050,09;105,09
+2027;1;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;20010,01;151,07
+2027;2;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;26970,37;204,45
+2027;3;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;14216,97;107,48
+2027;4;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;16123,52;122,21
+2027;5;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;25447,12;194,15
+2027;6;Aluminiumprofil;Metalle;RHB-Lager Werk Nord;m;18193,49;141,68
+2025;7;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;28623,78;122,49
+2025;8;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;40878,82;174,97
+2025;9;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;27713,21;119,62
+2025;10;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;31454,28;136,01
+2025;11;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;25415,9;109,25
+2025;12;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;41880,88;180,4
+2026;1;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;48529,1;208,92
+2026;2;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;36710,0;158,5
+2026;3;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;20011,64;86,88
+2026;4;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;13322,44;57,54
+2026;5;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;68200,56;294,84
+2026;6;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;22817,83;99,2
+2026;7;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;26410,05;115,65
+2026;8;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;61905,24;273,52
+2026;9;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;43398,71;192,23
+2026;10;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;31024,59;138,04
+2026;11;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;32206,88;142,82
+2026;12;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;12008,82;53,71
+2027;1;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;37526,71;168,46
+2027;2;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;35443,18;160,24
+2027;3;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;54545,23;249,81
+2027;4;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;26022,91;118,29
+2027;5;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;35943,16;165,43
+2027;6;Stahlrohr;Metalle;RHB-Lager Werk Süd;m;33963,17;155,81
+2025;7;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;177343,13;76,72
+2025;8;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;310574,34;134,11
+2025;9;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;199831,78;86,37
+2025;10;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;362068,26;156,16
+2025;11;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;175249,33;75,66
+2025;12;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;1;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;2;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;3;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;659328,25;288,13
+2026;4;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;5;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;652619,4;287,35
+2026;6;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;7;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;8;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;381429,98;169,32
+2026;9;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;433122,46;193,39
+2026;10;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;11;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;414338,39;188,32
+2026;12;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;1;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;2;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;3;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;1007449,21;462,52
+2027;4;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;275134,29;128,21
+2027;5;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;6;Messingteile;Metalle;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;7;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;58426,67;134,13
+2025;8;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;94529,25;216,94
+2025;9;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;87494,83;201,67
+2025;10;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;64664,88;149,6
+2025;11;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;72728,57;168,24
+2025;12;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;79392,38;185,4
+2026;1;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;51998,84;122,85
+2026;2;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;82620,62;195,52
+2026;3;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;93867,4;219,74
+2026;4;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;110833,07;263,08
+2026;5;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;70530,98;166,37
+2026;6;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;83673,45;199,19
+2026;7;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;71069,85;167,94
+2026;8;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;54029,52;128,6
+2026;9;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;90036,69;214,75
+2026;10;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;75828,79;181,16
+2026;11;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;88181,76;211,75
+2026;12;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;83429,07;200,2
+2027;1;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;93156,82;227,41
+2027;2;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;130760,37;325,55
+2027;3;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;52955,56;132,87
+2027;4;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;90754,66;226,99
+2027;5;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;81175,49;207,14
+2027;6;POM-Granulat;Kunststoffe;RHB-Lager Werk Nord;kg;31801,77;81,55
+2025;7;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;181396,64;306,87
+2025;8;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;207180,15;351,75
+2025;9;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;207737,5;352,68
+2025;10;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;226194,65;381,12
+2025;11;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;198098,69;333,02
+2025;12;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;191993,96;325,89
+2026;1;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;210559,98;361,57
+2026;2;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;232041,5;400,18
+2026;3;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;215504,79;373,12
+2026;4;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;195741,39;340,04
+2026;5;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;241480,79;415,01
+2026;6;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;205067,93;352,25
+2026;7;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;195251,07;339,15
+2026;8;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;212920,8;373,4
+2026;9;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;208067,47;361,37
+2026;10;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;215386,09;375,01
+2026;11;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;246198,15;435,97
+2026;12;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;192788,25;341,49
+2027;1;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;231565,57;415,17
+2027;2;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;238907,79;430,23
+2027;3;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;238373,13;432,34
+2027;4;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;224942,34;412,75
+2027;5;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;226075,99;420,43
+2027;6;Kunststoffgehäuse;Kunststoffe;RHB-Lager Werk Süd;Stk;217774,75;407,76
+2025;7;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;293372,96;220,06
+2025;8;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;309706,6;233,74
+2025;9;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;140440,59;105,34
+2025;10;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;344447,69;261,99
+2025;11;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;156314,84;118,0
+2025;12;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;176838,82;133,6
+2026;1;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;312161,49;240,36
+2026;2;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;146519,16;112,59
+2026;3;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;233452,29;178,94
+2026;4;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;451007,22;345,65
+2026;5;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;147323,84;113,76
+2026;6;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;245868,34;190,87
+2026;7;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;179054,61;138,07
+2026;8;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;328093,98;255,72
+2026;9;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;275518,98;215,35
+2026;10;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;327217,6;256,6
+2026;11;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;298070,58;235,59
+2026;12;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;34296,48;26,83
+2027;1;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;268521,71;214,71
+2027;2;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;106106,93;85,62
+2027;3;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;314269,08;257,13
+2027;4;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;233904,59;193,44
+2027;5;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;338482,65;280,74
+2027;6;Dämpferkörper;Kunststoffe;RHB-Lager Werk Nord;Stk;246496,29;206,49
+2025;7;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;51023,05;501,93
+2025;8;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;55361,27;543,88
+2025;9;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;57617,89;560,68
+2025;10;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;58904,7;578,14
+2025;11;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;52047,51;505,09
+2025;12;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;57614,29;560,14
+2026;1;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;53148,17;523,26
+2026;2;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;60895,37;593,11
+2026;3;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;57689,0;566,01
+2026;4;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;57556,88;560,04
+2026;5;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;65300,34;640,26
+2026;6;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;61393,78;602,87
+2026;7;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;47907,81;468,36
+2026;8;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;64342,07;634,55
+2026;9;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;61543,65;601,11
+2026;10;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;61867,46;605,71
+2026;11;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;58105,32;568,85
+2026;12;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;50136,59;494,59
+2027;1;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;56498,29;564,92
+2027;2;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;60697,95;614,63
+2027;3;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;57180,65;584,54
+2027;4;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;63490,55;646,09
+2027;5;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;64990,17;670,4
+2027;6;Gleichstrommotor klein;Elektrokomponenten;RHB-Lager Werk Süd;Stk;65943,06;687,11
+2025;7;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;12945,88;264,59
+2025;8;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;16338,32;331,95
+2025;9;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17850,79;364,76
+2025;10;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17436,86;354,27
+2025;11;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;14944,8;303,51
+2025;12;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;16887,06;340,27
+2026;1;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;15515,79;317,0
+2026;2;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;18547,0;380,72
+2026;3;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17818,27;365,73
+2026;4;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;16233,89;333,21
+2026;5;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17441,44;358,07
+2026;6;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;18022,33;365,67
+2026;7;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;14996,25;307,99
+2026;8;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17625,93;362,16
+2026;9;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;19016,34;388,76
+2026;10;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;18797,72;387,64
+2026;11;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;16853,27;344,6
+2026;12;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;15463,23;321,05
+2027;1;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17607,45;368,51
+2027;2;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;18958,48;400,4
+2027;3;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;17305,01;369,39
+2027;4;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;18421,44;391,56
+2027;5;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;20589,02;439,34
+2027;6;Gleichstrommotor groß;Elektrokomponenten;RHB-Lager Werk Süd;Stk;18659,54;406,51
+2025;7;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;63307,08;512,27
+2025;8;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;70180,56;562,03
+2025;9;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;75299,34;600,35
+2025;10;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;68984,79;551,22
+2025;11;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;64400,38;511,08
+2025;12;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;62643,0;499,14
+2026;1;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;66269,23;535,36
+2026;2;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;72601,59;579,67
+2026;3;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;72650,25;580,89
+2026;4;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;76239,27;606,16
+2026;5;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;72388,66;570,81
+2026;6;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;74592,58;590,52
+2026;7;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;67020,5;531,69
+2026;8;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;71153,8;566,22
+2026;9;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;71520,3;563,54
+2026;10;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;76521,86;606,76
+2026;11;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;76495,55;604,86
+2026;12;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;62595,85;499,23
+2027;1;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;65069,86;532,42
+2027;2;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;85250,74;699,8
+2027;3;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;78881,03;651,35
+2027;4;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;80473,2;667,4
+2027;5;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;85212,75;707,96
+2027;6;Steuerplatine;Elektrokomponenten;RHB-Lager Werk Süd;Stk;68834,56;576,92
+2025;7;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2331,19;14,61
+2025;8;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2063,44;12,93
+2025;9;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2997,99;18,7
+2025;10;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4223,94;26,68
+2025;11;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4438,0;27,79
+2025;12;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;5075,62;31,78
+2026;1;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;3638,58;22,93
+2026;2;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;3738,96;23,57
+2026;3;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4803,52;30,21
+2026;4;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4037,62;25,56
+2026;5;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2004,33;12,63
+2026;6;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4539,93;28,4
+2026;7;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2912,0;18,28
+2026;8;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;5610,72;35,5
+2026;9;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;5235,21;32,95
+2026;10;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;3487,57;21,93
+2026;11;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2866,94;18,2
+2026;12;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;2214,45;14,11
+2027;1;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;5332,97;34,66
+2027;2;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4025,97;26,05
+2027;3;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;6260,04;40,99
+2027;4;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;4481,1;29,31
+2027;5;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;1576,57;10,48
+2027;6;Netzteil;Elektrokomponenten;RHB-Lager Werk Nord;Stk;3291,15;22,07
+2025;7;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;69604,54;142,17
+2025;8;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;60600,27;125,22
+2025;9;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;91036,35;188,55
+2025;10;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;34421,95;71,57
+2025;11;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;36853,33;76,83
+2025;12;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;93410,74;193,11
+2026;1;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;42178,43;89,34
+2026;2;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;78856,67;165,92
+2026;3;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;86702,68;184,24
+2026;4;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;88581,42;188,48
+2026;5;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;39253,27;84,26
+2026;6;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;75915,24;163,35
+2026;7;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;61007,86;130,55
+2026;8;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;60932,47;131,98
+2026;9;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;86872,13;188,28
+2026;10;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;68958,92;151,05
+2026;11;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;77238,39;169,19
+2026;12;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;46410,08;103,56
+2027;1;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;48684,36;110,22
+2027;2;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;59596,68;137,25
+2027;3;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;63250,05;147,68
+2027;4;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;98364,07;230,7
+2027;5;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;122876,27;291,38
+2027;6;Kabelsatz;Elektrokomponenten;RHB-Lager Werk Süd;Stk;39379,59;94,21
+2025;7;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;45123,2;134,14
+2025;8;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;39165,51;116,49
+2025;9;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;49838,62;146,2
+2025;10;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;11;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;36559,86;107,12
+2025;12;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;1;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;2;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;24285,48;71,55
+2026;3;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;93389,64;274,27
+2026;4;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;66681,0;196,23
+2026;5;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;6;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;7;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;47745,93;138,25
+2026;8;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;9;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;31393,98;91,9
+2026;10;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;25495,57;74,03
+2026;11;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;25098,18;73,22
+2026;12;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;49928,93;146,02
+2027;1;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;2;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;59864,81;181,11
+2027;3;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;40324,72;122,73
+2027;4;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;53583,53;162,73
+2027;5;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;46444,52;141,4
+2027;6;Sensor;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;7;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2254,52;34,13
+2025;8;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;0,0;0,0
+2025;9;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2110,31;31,7
+2025;10;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;0,0;0,0
+2025;11;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;3512,86;52,63
+2025;12;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2649,37;39,5
+2026;1;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2013,12;30,34
+2026;2;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;3044,35;45,95
+2026;3;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2199,19;32,98
+2026;4;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2004,99;30,08
+2026;5;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;0,0;0,0
+2026;6;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;1980,73;29,55
+2026;7;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;886,28;13,16
+2026;8;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;1643,81;24,7
+2026;9;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;1385,73;20,7
+2026;10;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2657,8;39,95
+2026;11;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2101,8;31,82
+2026;12;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2455,35;37,28
+2027;1;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;1953,18;30,0
+2027;2;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;3868,24;59,7
+2027;3;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;0,0;0,0
+2027;4;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;0,0;0,0
+2027;5;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;3857,49;61,06
+2027;6;Akku-Pack;Elektrokomponenten;RHB-Lager Werk Süd;Stk;2290,54;36,35
+2025;7;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;40389,23;161,99
+2025;8;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;9;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;10;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;74528,73;295,89
+2025;11;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;12;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;1;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;44478,97;179,21
+2026;2;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;15412,96;62,1
+2026;3;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;4;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;10533,51;42,16
+2026;5;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;53532,81;212,71
+2026;6;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;7;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;24542,76;96,34
+2026;8;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;45802,91;180,66
+2026;9;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;10;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;11;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;12;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;51925,55;206,17
+2027;1;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;63473,77;259,35
+2027;2;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;40221,61;165,4
+2027;3;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;33569,96;138,93
+2027;4;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;5;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;6;Funkmodul;Elektrokomponenten;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;7;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;18485,9;229,21
+2025;8;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;21203,85;264,04
+2025;9;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;23831,42;298,75
+2025;10;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;23130,09;291,63
+2025;11;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;21467,23;270,99
+2025;12;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;19805,84;247,64
+2026;1;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;22552,75;286,95
+2026;2;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;25955,59;330,0
+2026;3;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;22569,53;290,49
+2026;4;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;22567,29;289,24
+2026;5;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;23088,01;296,64
+2026;6;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;20829,84;268,39
+2026;7;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;20405,19;263,74
+2026;8;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;21343,81;278,89
+2026;9;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;23785,15;310,08
+2026;10;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;24798,42;324,17
+2026;11;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;21237,79;280,62
+2026;12;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;19982,28;263,85
+2027;1;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;20765,2;282,68
+2027;2;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;23432,64;322,85
+2027;3;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;24255,02;334,14
+2027;4;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;22575,34;314,15
+2027;5;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;26255,2;371,6
+2027;6;Schrauben;Normteile;RHB-Lager Werk Nord;Tsd. Stk;22520,07;320,63
+2025;7;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;158565,25;133,94
+2025;8;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;177365,02;149,23
+2025;9;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;215594,34;180,99
+2025;10;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;218584,8;184,33
+2025;11;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;141450,97;120,57
+2025;12;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;113231,02;95,44
+2026;1;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;266176,5;227,63
+2026;2;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;163326,83;140,09
+2026;3;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;124143,45;107,58
+2026;4;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;45239,52;39,02
+2026;5;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;317338,25;275,32
+2026;6;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;197290,1;169,53
+2026;7;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;106297,82;92,35
+2026;8;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;77257,28;67,17
+2026;9;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;155258,8;135,57
+2026;10;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;245028,05;215,01
+2026;11;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;170895,17;151,43
+2026;12;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;302172,8;266,58
+2027;1;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;141952,69;128,41
+2027;2;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;188667,9;171,93
+2027;3;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;138435,36;128,25
+2027;4;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;209630,86;195,1
+2027;5;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;189826,23;179,48
+2027;6;Kugellager;Normteile;RHB-Lager Werk Nord;Stk;245404,87;233,21
+2025;7;Federn;Normteile;RHB-Lager Werk Nord;Stk;510586,84;53,87
+2025;8;Federn;Normteile;RHB-Lager Werk Nord;Stk;1011034,93;107,57
+2025;9;Federn;Normteile;RHB-Lager Werk Nord;Stk;937076,01;100,45
+2025;10;Federn;Normteile;RHB-Lager Werk Nord;Stk;914585,99;96,95
+2025;11;Federn;Normteile;RHB-Lager Werk Nord;Stk;1496092,06;159,93
+2025;12;Federn;Normteile;RHB-Lager Werk Nord;Stk;842385,89;90,3
+2026;1;Federn;Normteile;RHB-Lager Werk Nord;Stk;1062934,47;115,75
+2026;2;Federn;Normteile;RHB-Lager Werk Nord;Stk;1058824,34;115,73
+2026;3;Federn;Normteile;RHB-Lager Werk Nord;Stk;812653,4;88,01
+2026;4;Federn;Normteile;RHB-Lager Werk Nord;Stk;940219,0;102,11
+2026;5;Federn;Normteile;RHB-Lager Werk Nord;Stk;773763,67;85,04
+2026;6;Federn;Normteile;RHB-Lager Werk Nord;Stk;1482374,54;162,17
+2026;7;Federn;Normteile;RHB-Lager Werk Nord;Stk;1020436,49;111,94
+2026;8;Federn;Normteile;RHB-Lager Werk Nord;Stk;1300941,92;142,71
+2026;9;Federn;Normteile;RHB-Lager Werk Nord;Stk;908747,76;100,51
+2026;10;Federn;Normteile;RHB-Lager Werk Nord;Stk;1033764,39;115,57
+2026;11;Federn;Normteile;RHB-Lager Werk Nord;Stk;526935,08;58,91
+2026;12;Federn;Normteile;RHB-Lager Werk Nord;Stk;996329,08;112,39
+2027;1;Federn;Normteile;RHB-Lager Werk Nord;Stk;1046790,82;120,69
+2027;2;Federn;Normteile;RHB-Lager Werk Nord;Stk;807679,74;94,18
+2027;3;Federn;Normteile;RHB-Lager Werk Nord;Stk;854334,31;99,27
+2027;4;Federn;Normteile;RHB-Lager Werk Nord;Stk;1135978,63;133,93
+2027;5;Federn;Normteile;RHB-Lager Werk Nord;Stk;896553,11;106,69
+2027;6;Federn;Normteile;RHB-Lager Werk Nord;Stk;1320963,31;157,33
+2025;7;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;124563,18;74,97
+2025;8;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;147795,75;89,73
+2025;9;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;157801,33;94,65
+2025;10;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;113822,29;68,99
+2025;11;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;174260,57;104,73
+2025;12;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;200458,46;121,46
+2026;1;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;143933,42;88,26
+2026;2;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;56241,5;34,88
+2026;3;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;196034,77;120,44
+2026;4;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;262734,9;161,79
+2026;5;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;150054,22;93,44
+2026;6;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;167217,53;104,03
+2026;7;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;104125,97;64,9
+2026;8;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;196435,15;123,34
+2026;9;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;167309,22;105,09
+2026;10;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;154876,04;96,39
+2026;11;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;164327,14;103,13
+2026;12;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;173787,34;109,23
+2027;1;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;105717,02;68,12
+2027;2;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;207290,72;133,54
+2027;3;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;172110,29;112,8
+2027;4;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;162900,13;106,59
+2027;5;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;256245,18;169,25
+2027;6;Zahnräder;Normteile;RHB-Lager Werk Süd;Stk;123121,01;82,48
+2025;7;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;691843,8;340,32
+2025;8;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;815854,81;404,09
+2025;9;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;844394,47;414,68
+2025;10;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;903835,08;445,68
+2025;11;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;825395,02;408,82
+2025;12;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;758164,54;378,4
+2026;1;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;844272,81;423,82
+2026;2;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;908387,6;462,19
+2026;3;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;836424,3;424,74
+2026;4;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;857141,21;432,68
+2026;5;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;905329,9;462,44
+2026;6;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;857053,41;440,78
+2026;7;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;773758,19;398,72
+2026;8;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;874144,18;449,4
+2026;9;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;878694,11;454,46
+2026;10;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;843848,11;435,85
+2026;11;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;818038,39;420,72
+2026;12;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;808770,19;415,87
+2027;1;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;866843,26;458,21
+2027;2;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;876277,11;463,38
+2027;3;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;806023,81;429,37
+2027;4;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;962084,34;521,06
+2027;5;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;933754,55;505,16
+2027;6;Faltkarton;Verpackung;RHB-Lager Werk Nord;Stk;891666,5;489,44
+2025;7;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1036,17;10,13
+2025;8;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;9;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1887,45;18,68
+2025;10;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;2137,33;21,26
+2025;11;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2025;12;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1391,82;13,87
+2026;1;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;2;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1830,1;18,49
+2026;3;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1631,19;16,45
+2026;4;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1276,3;12,94
+2026;5;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;610,62;6,19
+2026;6;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1750,45;17,83
+2026;7;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;8;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;3096,57;31,54
+2026;9;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;2521,29;25,9
+2026;10;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1477,59;15,31
+2026;11;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2026;12;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;1;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;2;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;3;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;2147,24;22,98
+2027;4;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;0,0;0,0
+2027;5;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;4253,16;46,15
+2027;6;Paletten;Verpackung;RHB-Lager Werk Nord;Stk;1577,16;17,32
+2025;7;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;80112,66;169,47
+2025;8;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;62196,7;131,35
+2025;9;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;83231,25;176,3
+2025;10;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;34459,26;73,5
+2025;11;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;85701,92;181,89
+2025;12;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;66126,71;141,64
+2026;1;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;51739,86;113,03
+2026;2;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;110273,79;240,26
+2026;3;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;102398,76;222,17
+2026;4;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;57010,37;123,49
+2026;5;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;64866,88;140,98
+2026;6;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;56271,47;122,98
+2026;7;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;51913,69;113,05
+2026;8;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;76962,34;169,07
+2026;9;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;57331,5;125,83
+2026;10;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;49202,28;109,54
+2026;11;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;99505,7;222,17
+2026;12;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;85483,04;190,34
+2027;1;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;53929,55;121,92
+2027;2;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;67161,71;153,05
+2027;3;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;102153,81;237,31
+2027;4;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;52283,8;120,61
+2027;5;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;66640,03;156,44
+2027;6;Stretchfolie;Verpackung;RHB-Lager Werk Nord;kg;103843,4;244,44
+2025;7;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;11952,14;1174,27
+2025;8;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;12278,44;1213,09
+2025;9;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;9365,86;918,73
+2025;10;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;8333,36;816,48
+2025;11;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;9148,8;907,89
+2025;12;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;7188,79;710,62
+2026;1;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;10547,64;1051,96
+2026;2;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;7990,16;798,82
+2026;3;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;10921,07;1094,62
+2026;4;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;10167,15;1018,95
+2026;5;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;15424,78;1547,54
+2026;6;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;7711,0;771,93
+2026;7;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;2879,93;289,91
+2026;8;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;13373,73;1356,77
+2026;9;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;12119,94;1242,89
+2026;10;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;13558,84;1400,45
+2026;11;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;9685,78;1015,5
+2026;12;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;8338,4;879,85
+2027;1;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;13608,72;1442,09
+2027;2;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;13628,58;1471,79
+2027;3;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;5834,67;626,04
+2027;4;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;12308,83;1345,41
+2027;5;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;11952,93;1305,0
+2027;6;Lohnbeschichtung;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;6306,89;696,95
+2025;7;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;8589,69;1062,43
+2025;8;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;4780,19;588,7
+2025;9;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2025;10;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;5340,58;662,23
+2025;11;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;9005,8;1127,73
+2025;12;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2026;1;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;5967,01;751,81
+2026;2;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;6049,35;757,66
+2026;3;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;5247,11;658,9
+2026;4;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2026;5;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2026;6;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;12548,66;1599,79
+2026;7;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2026;8;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;10566,0;1350,63
+2026;9;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;10901,23;1417,53
+2026;10;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2026;11;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;6871,94;901,77
+2026;12;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2027;1;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2027;2;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;7168,77;965,73
+2027;3;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;0,0;0,0
+2027;4;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;9837,58;1359,18
+2027;5;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;4520,41;626,22
+2027;6;Galvanik;Fremdleistungen;ohne Lager (Direktbezug);Tsd. Stk;8430,28;1172,53
+2025;7;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;12949,63;777,56
+2025;8;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;12486,53;748,37
+2025;9;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;26859,33;1626,12
+2025;10;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;12074,25;724,62
+2025;11;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;5878,91;357,44
+2025;12;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;13298,95;804,27
+2026;1;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;24597,71;1485,22
+2026;2;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;19271,24;1176,27
+2026;3;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;10378,93;630,98
+2026;4;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;9603,66;584,95
+2026;5;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;13654,09;839,03
+2026;6;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;12332,25;753,18
+2026;7;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;18067,11;1117,21
+2026;8;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;12170,71;762,37
+2026;9;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;11830,89;747,12
+2026;10;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;22093,03;1399,56
+2026;11;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;10956,73;695,76
+2026;12;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;12353,75;800,38
+2027;1;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;15921,74;1031,76
+2027;2;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;5924,65;384,82
+2027;3;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;15038,44;994,97
+2027;4;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;18246,67;1207,16
+2027;5;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;24810,44;1665,4
+2027;6;Lohnfertigung Mechanik;Fremdleistungen;ohne Lager (Direktbezug);h;14685,19;987,51
+2025;7;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;5253,18;282,82
+2025;8;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;23528,56;1265,38
+2025;9;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;10861,92;589,42
+2025;10;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;7094,79;383,79
+2025;11;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2025;12;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;3353,17;181,01
+2026;1;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;2;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;14486,85;794,26
+2026;3;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;4;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;12195,94;665,72
+2026;5;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;6;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;7;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;8;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;11409,77;637,6
+2026;9;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;28811,15;1623,59
+2026;10;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;11;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2026;12;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;14351,99;829,4
+2027;1;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;16306,52;947,95
+2027;2;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;34050,37;1998,46
+2027;3;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2027;4;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;14912,53;892,05
+2027;5;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2027;6;Montage-Subunternehmer;Fremdleistungen;ohne Lager (Direktbezug);h;0,0;0,0
+2025;7;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2025;8;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;1834,51;1897,65
+2025;9;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2025;10;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;1000,21;1039,55
+2025;11;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2025;12;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;363,91;379,64
+2026;1;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;420,0;439,38
+2026;2;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2026;3;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;348,81;366,23
+2026;4;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;291,1;306,11
+2026;5;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;246,72;257,88
+2026;6;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;393,29;414,75
+2026;7;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;463,52;487,82
+2026;8;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2026;9;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;1246,66;1331,88
+2026;10;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2026;11;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;986,45;1053,55
+2026;12;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;848,68;913,0
+2027;1;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2027;2;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;1156,02;1272,49
+2027;3;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;634,64;692,63
+2027;4;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;1228,54;1347,3
+2027;5;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;0,0;0,0
+2027;6;Objektausstattung Zukauf;Handelswaren;ohne Lager (Direktbezug);T€;1283,58;1444,56

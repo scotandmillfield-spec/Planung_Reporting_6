@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produktionsprogrammplanung – 3-Monats-Forecast</title>
+<style>
+/* dashkit.css – einheitliche Buch-Dashboards (6. Auflage)
+   Seite 1024 x 646 px = 155 x 97,8 mm im Druck; 14 px entsprechen dort 6,0 pt (Untergrenze). */
+:root {
+  --ac: #3A3F44;          /* Ist (Actual) – Anthrazit wie in den Abbildungen */
+  --fc: #8F8F8F;          /* Vorschau/Forecast – Mittelgrau (Schraffur ist in Standard-Visuals nicht möglich) */
+  --py: #C9C9C9;          /* Vorjahr – Hellgrau */
+  --pl: #FFFFFF;          /* Plan – weiß mit Anthrazit-Kontur */
+  --gut: #00806B;         /* günstige Abweichung – Blaugrün */
+  --schlecht: #C62828;    /* ungünstige Abweichung – Rot der Abbildungen */
+  --text: #1A1A1A;
+  --muted: #4D4D4D;
+  --linie: #D9D9D9;       /* Haarlinien */
+  --flaeche: #F6F6F6;     /* Bandfläche der Abbildungen */
+  --schrift: Arial, "Liberation Sans", Helvetica, sans-serif;
+}
+body[data-gut="gruen"] { --gut: #2E7D32; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #ECECEC; color: var(--text); font-family: var(--schrift); }
+body.print { background: #FFFFFF; }
+
+/* ---------- Lernplattform-Leiste (nicht im Druck) ---------- */
+.dk-leiste { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #FFFFFF;
+  border-bottom: 1px solid var(--linie); display: flex; align-items: center; gap: 8px; padding: 0 16px;
+  font-size: 14px; z-index: 30; }
+.dk-leiste .dk-leiste-titel { font-weight: bold; margin-right: auto; }
+.dk-leiste button { font: inherit; font-size: 14px; color: var(--text); background: #FFFFFF;
+  border: 1px solid #9A9A9A; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
+.dk-leiste button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF; }
+body.print .dk-leiste, body.print .dk-panel { display: none !important; }
+
+.dk-buehne { position: absolute; top: 44px; left: 0; right: 0; bottom: 0; overflow: auto; }
+body.print .dk-buehne { position: static; overflow: visible; }
+.dk-rahmen { margin: 16px auto; box-shadow: 0 1px 3px rgba(0,0,0,.18); background: #FFFFFF; }
+body.print .dk-rahmen { margin: 0; box-shadow: none; }
+
+/* ---------- Berichtsseite ---------- */
+.dk-seite { position: relative; width: 1024px; height: 646px; background: #FFFFFF; transform-origin: 0 0;
+  font-size: 14px; line-height: 1.2; overflow: hidden; }
+.dk-abs { position: absolute; }
+.dk-haar { position: absolute; left: 16px; right: 16px; height: 0; border-top: 1px solid var(--linie); }
+
+/* Kopf */
+.dk-titel { font-size: 22px; font-weight: bold; }
+.dk-untertitel, .dk-quelle { font-size: 14px; color: var(--muted); }
+.dk-legende { display: flex; gap: 14px; justify-content: flex-end; font-size: 14px; color: var(--muted); }
+.dk-legende span { display: inline-flex; align-items: center; gap: 5px; }
+.dk-legende i { display: inline-block; width: 12px; height: 12px; }
+
+/* Datenschnitte */
+.dk-filter { display: flex; align-items: flex-end; gap: 24px; }
+.dk-filter .dk-schnitt { display: flex; flex-direction: column; gap: 3px; }
+.dk-filter .dk-schnitt > label { font-size: 14px; color: var(--muted); }
+.dk-filter .dk-rechts { margin-left: auto; }
+.dk-knoepfe { display: flex; }
+.dk-knoepfe button { font: inherit; font-size: 14px; height: 30px; min-width: 54px; padding: 0 12px;
+  background: #FFFFFF; color: var(--text); border: 1px solid #9A9A9A; margin-left: -1px; cursor: pointer; }
+.dk-knoepfe button:first-child { margin-left: 0; border-radius: 3px 0 0 3px; }
+.dk-knoepfe button:last-child { border-radius: 0 3px 3px 0; }
+.dk-knoepfe button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF;
+  position: relative; z-index: 1; }
+.dk-filter select { font: inherit; font-size: 14px; height: 30px; padding: 0 8px; color: var(--text);
+  background: #FFFFFF; border: 1px solid #9A9A9A; border-radius: 3px; }
+
+/* KPI-Leiste (Karte mit Referenzbeschriftung) */
+.dk-kpis { display: flex; }
+.dk-kpi { flex: 1 1 0; padding: 0 12px; border-left: 1px solid var(--linie); }
+.dk-kpi:first-child { border-left: none; padding-left: 0; }
+.dk-kpi-label { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.dk-kpi-wert { font-size: 26px; font-weight: bold; margin: 3px 0 2px; white-space: nowrap; }
+.dk-kpi-delta { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.gut { color: var(--gut); } .schlecht { color: var(--schlecht); } .neutral { color: var(--text); }
+.dk-kpi-delta b { font-weight: bold; }
+.dk-kpi-einheit { font-size: 14px; font-weight: normal; color: var(--muted); margin-left: 4px; }
+
+/* Visual */
+.dk-visual-titel { font-size: 16px; font-weight: bold; white-space: nowrap; }
+.dk-visual-titel .dk-einheit { font-weight: normal; color: var(--muted); }
+.dk-botschaft { font-size: 14px; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden;
+  text-overflow: ellipsis; }
+.dk-visual svg { display: block; overflow: visible; }
+.dk-visual svg text { font-family: var(--schrift); font-size: 14px; fill: var(--text); }
+.dk-visual svg text.muted { fill: var(--muted); }
+.dk-klick { cursor: pointer; }
+.dk-blass { opacity: .32; }
+.dk-titelzeile { display: flex; align-items: baseline; gap: 10px; }
+.dk-titelzeile .dk-knoepfe { margin-left: auto; }
+.dk-titelzeile .dk-knoepfe button { height: 24px; min-width: 0; padding: 0 8px; }
+
+/* Matrix */
+table.dk-matrix { border-collapse: collapse; width: 100%; font-size: 14px; }
+.dk-matrix th { font-weight: normal; color: var(--muted); text-align: right; padding: 0 8px 4px;
+  border-bottom: 1px solid var(--ac); white-space: nowrap; }
+.dk-matrix th:first-child, .dk-matrix td:first-child { text-align: left; padding-left: 0; }
+.dk-matrix td { text-align: right; padding: 0 8px; height: 21px; white-space: nowrap;
+  font-variant-numeric: tabular-nums; border-bottom: 1px solid #EFEFEF; }
+.dk-matrix tr.dk-summe td { font-weight: bold; border-top: 1px solid var(--ac); border-bottom: none; }
+.dk-matrix tbody tr.dk-zeile { cursor: pointer; }
+.dk-matrix tbody tr.dk-zeile:hover td { background: var(--flaeche); }
+.dk-matrix tr.dk-blass td { opacity: .32; }
+.dk-matrix tr.dk-trenner td { border-bottom-color: #9A9A9A; }
+.dk-matrix td.dk-dbalken { padding: 0 4px; }
+.dk-matrix th.dk-sortierbar { cursor: pointer; }
+.dk-matrix th.dk-sortierbar:hover { color: var(--text); text-decoration: underline; }
+
+/* Tooltip */
+.dk-tooltip { position: fixed; pointer-events: none; background: #FFFFFF; border: 1px solid #9A9A9A;
+  border-radius: 3px; padding: 6px 8px; font-size: 13px; line-height: 1.35; color: var(--text); z-index: 50;
+  box-shadow: 0 1px 4px rgba(0,0,0,.15); display: none; max-width: 280px; }
+.dk-tooltip b { font-size: 14px; display: block; margin-bottom: 2px; }
+
+/* Ebenen der Lernplattform */
+.dk-marke { position: absolute; z-index: 20; min-width: 22px; height: 22px; border-radius: 11px; padding: 0 6px;
+  background: var(--ac); color: #FFFFFF; font-size: 13px; font-weight: bold; display: flex; align-items: center;
+  justify-content: center; box-shadow: 0 0 0 2px #FFFFFF; cursor: pointer; }
+.dk-marke.nachbau { background: #FFFFFF; color: var(--ac); border: 2px solid var(--ac); }
+.dk-marke.aktiv { background: var(--schlecht); color: #FFFFFF; border-color: var(--schlecht); }
+.dk-panel { position: fixed; top: 44px; right: 0; bottom: 0; width: 380px; background: #FFFFFF;
+  border-left: 1px solid var(--linie); overflow: auto; padding: 16px 18px; font-size: 14px; line-height: 1.4;
+  z-index: 25; display: none; }
+.dk-panel h2 { font-size: 17px; margin: 0 0 4px; }
+.dk-panel .dk-panel-intro { color: var(--muted); margin-bottom: 12px; }
+.dk-panel .dk-eintrag { padding: 10px 0; border-top: 1px solid var(--linie); }
+.dk-panel .dk-eintrag.aktiv { background: var(--flaeche); margin: 0 -18px; padding: 10px 18px; }
+.dk-panel .dk-eintrag-kopf { display: flex; gap: 8px; align-items: baseline; font-weight: bold; }
+.dk-panel .dk-regel { font-size: 12px; letter-spacing: .04em; color: var(--muted); font-weight: bold; }
+.dk-panel dl { margin: 6px 0 0; display: grid; grid-template-columns: 92px 1fr; gap: 3px 8px; }
+.dk-panel dt { color: var(--muted); }
+.dk-panel dd { margin: 0; }
+.dk-panel code { font-size: 12.5px; background: var(--flaeche); padding: 0 3px; }
+.dk-tabelle-ansicht { position: absolute; inset: 44px 0 0 0; overflow: auto; background: #FFFFFF; }
+.dk-tabelle-ansicht table { border-collapse: collapse; font-size: 14px; }
+.dk-tabelle-ansicht td, .dk-tabelle-ansicht th { padding: 2px 8px; text-align: right; border-bottom: 1px solid #EFEFEF; }
+.dk-tabelle-ansicht th { font-weight: normal; color: var(--muted); border-bottom: 1px solid var(--ac); }
+.dk-tabelle-ansicht td:first-child, .dk-tabelle-ansicht th:first-child { text-align: left; }
+
+</style>
+</head>
+<body>
+<script>const DATA = {"rahmen":{"stem":"Produktionsprogrammplanung_-_3-Monats-Forecast","nr":"3.125","titel":"Produktionsprogramm 3-Monats-Forecast","caption":"Produktionsprogrammplanung – 3-Monats-Forecast","bereich":"produktion","ist_start":false,"stand":"30.06.2027","startmenue":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits","bereiche":[{"id":"cockpit","name":"Controlling-Cockpit","start":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits"},{"id":"leitung","name":"Leitung operativ","start":"Start-Cockpit_fuer_die_Leitung_operatives_Controlling"},{"id":"strategie","name":"Leitung strategisch","start":"Strategische_Planung_-_Start-Cockpit"},{"id":"vertrieb","name":"Vertrieb","start":"Vertrieb_Start-Cockpit"},{"id":"produktion","name":"Produktion","start":"Start-Cockpit_des_operativen_Produktions-Controllings"},{"id":"einkauf","name":"Einkauf","start":"Einkauf_Start-Cockpit"},{"id":"projekte","name":"Projekte","start":"Projekte_Start-Cockpit"},{"id":"personal","name":"Personal","start":"Personal_Start_Cockpit"}],"seiten":[{"nr":"3.123","stem":"Start-Cockpit_des_operativen_Produktions-Controllings","titel":"Start-Cockpit","caption":"Start-Cockpit des operativen Produktions-Controllings","art":"V"},{"nr":"3.124","stem":"Produktionsprogrammanalyse","titel":"Produktionsprogrammanalyse","caption":"Produktionsprogrammanalyse","art":"V"},{"nr":"3.125","stem":"Produktionsprogrammplanung_-_3-Monats-Forecast","titel":"Produktionsprogramm 3-Monats-Forecast","caption":"Produktionsprogrammplanung – 3-Monats-Forecast","art":"V"},{"nr":"3.126","stem":"Abweichungen_in_der_flexiblen_Plankostenrechnung_auf_Vollkostenbasis","titel":"Abweichungen Plankostenrechnung","caption":"Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis","art":"D"},{"nr":"3.127","stem":"Werksergebnis-Fertigungskostenstellenanalyse","titel":"Werksergebnis/Fertigungskostenstellen","caption":"Werksergebnis/Fertigungskostenstellenanalyse","art":"V"},{"nr":"3.128","stem":"Produktivitaet","titel":"Produktivität","caption":"Produktivität","art":"V"},{"nr":"3.129","stem":"Gesamtanlageneffektivitaet","titel":"Gesamtanlageneffektivität","caption":"Gesamtanlageneffektivität","art":"V"},{"nr":"3.130","stem":"Anlagenauslastung_-_Nutzzeiten","titel":"Anlagen: Nutzzeiten","caption":"Anlagenauslastung – Nutzzeiten","art":"V"},{"nr":"3.131","stem":"Anlagenauslastung_-_Leerzeiten_und_Instandhaltung","titel":"Anlagen: Leerzeiten und Instandhaltung","caption":"Anlagenauslastung – Leerzeiten und Instandhaltung","art":"V"},{"nr":"3.132","stem":"Anlagenauslastung_-_Anlagekosten_zur_Auslastung","titel":"Anlagen: Kosten zur Auslastung","caption":"Anlagenauslastung – Anlagekosten zur Auslastung","art":"V"},{"nr":"3.133","stem":"Fertigungsmitarbeiter","titel":"Fertigungsmitarbeiter","caption":"Fertigungsmitarbeiter","art":"V"},{"nr":"3.134","stem":"Bestandsmanagement","titel":"Bestandsmanagement","caption":"Bestandsmanagement","art":"V"},{"nr":"3.135","stem":"Termineinhaltung","titel":"Termineinhaltung","caption":"Termineinhaltung","art":"V"},{"nr":"3.136","stem":"Qualitaets-Cockpit_-_PFQ_Ausschuss_2_Wahl_und_Reklamation","titel":"Qualität: Ausschuss, 2. Wahl, Reklamation","caption":"Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation","art":"V"},{"nr":"3.137","stem":"Qualitaets-Cockpit_-_Fehlerart-Fehlergrund","titel":"Qualität: Fehlerart/Fehlergrund","caption":"Qualitäts-Cockpit – Fehlerart/Fehlergrund","art":"V"}]},"werke":["Werk Nord","Werk Süd"],"pg":["Tischantriebe","Bett- und Sesselantriebe","Klappenantriebe","Öffnungsantriebe","Schubkastenführungen","Zinkdruckgussbeschläge","Linearmodule","Steuerungsmodule","Ersatzteile","Nachrüstsätze"],"ag":[{"name":"Hubsäulen","pg":0},{"name":"Tischsteuerungen","pg":0},{"name":"Doppelantriebe","pg":1},{"name":"Einzelantriebe","pg":1},{"name":"Hochfrontklappen","pg":2},{"name":"Liftsysteme","pg":2},{"name":"Schubkastenöffner","pg":3},{"name":"Türantriebe","pg":3},{"name":"Vollauszüge","pg":4},{"name":"Teilauszüge","pg":4},{"name":"Scharniere","pg":5},{"name":"Griffe und Verbinder","pg":5},{"name":"Linearachsen","pg":6},{"name":"Hubmodule","pg":6},{"name":"Bussysteme","pg":7},{"name":"Sensorik","pg":7},{"name":"Antriebsersatzteile","pg":8},{"name":"Beschlagersatzteile","pg":8},{"name":"Nachrüstsätze Küche","pg":9},{"name":"Nachrüstsätze Pflege","pg":9}],"artikel":[{"id":"AT10","name":"Hubsäule zweistufig","ag":0,"pg":0,"werk":1,"absatz":[4011,5313,5280,4946,5060,5815,4847,4396,5306,5061,5141,4539],"prod":[5358,5316,5204,5364,5880,5113,4276,5233,4925,5019,4636,4450],"bestand":[4427,4430,4354,4772,5592,4890,4319,5156,4775,4733,4228,4139],"bestand_vj":3080,"ab":4890,"disp":4203,"mind":2836,"los":280,"lose":[15,19,18],"gl":4081.8,"db1":814.0},{"id":"AT11","name":"Hubsäule dreistufig","ag":0,"pg":0,"werk":1,"absatz":[2114,2156,2429,2297,2443,2463,2205,1867,2361,2482,2354,2231],"prod":[2289,2413,2498,2375,2719,2126,1882,2393,2399,2353,2235,2220],"bestand":[1809,2066,2135,2213,2489,2152,1829,2355,2393,2264,2145,2134],"bestand_vj":1634,"ab":2152,"disp":1448,"mind":1067,"los":210,"lose":[9,11,11],"gl":2402.1,"db1":489.0},{"id":"AT12","name":"Hubsäule kompakt","ag":0,"pg":0,"werk":1,"absatz":[3315,3552,3974,3336,3775,3496,3346,2887,3671,3754,3704,3253],"prod":[3641,3998,3526,3942,3705,3557,2768,3428,3937,3640,3199,3156],"bestand":[2904,3350,2902,3508,3438,3499,2921,3462,3728,3614,3109,3012],"bestand_vj":2578,"ab":3499,"disp":2195,"mind":1646,"los":340,"lose":[8,10,12],"gl":2276.9,"db1":358.5},{"id":"AT13","name":"Steuerbox Basis","ag":1,"pg":0,"werk":1,"absatz":[5330,5254,5885,5915,5735,5862,5496,4651,5785,5817,5597,5289],"prod":[5504,6059,5831,6180,5831,5672,4824,5766,5450,5805,4934,5199],"bestand":[4450,5255,5201,5466,5562,5372,4700,5815,5480,5468,4805,4715],"bestand_vj":4276,"ab":5372,"disp":3915,"mind":2422,"los":690,"lose":[7,8,8],"gl":1817.1,"db1":340.4},{"id":"AT14","name":"Steuerbox Memory","ag":1,"pg":0,"werk":1,"absatz":[5163,5474,5962,6035,5931,6278,5478,4836,6032,6097,6016,5383],"prod":[5568,5900,6551,6029,6431,5775,4853,5722,6254,5623,5464,5407],"bestand":[4580,5006,5595,5589,6089,5586,4961,5847,6069,5595,5043,5067],"bestand_vj":4175,"ab":5586,"disp":3469,"mind":2674,"los":470,"lose":[10,12,13],"gl":2767.5,"db1":610.1},{"id":"AT15","name":"Handschalter mit Display","ag":1,"pg":0,"werk":1,"absatz":[5030,5405,6354,5621,5827,6297,5159,4684,5633,6067,5997,5250],"prod":[5382,6725,5836,5885,6422,5297,4828,5576,6090,5585,5236,5276],"bestand":[4361,5681,5163,5427,6022,5022,4691,5583,6040,5558,4797,4823],"bestand_vj":4009,"ab":5022,"disp":3436,"mind":3408,"los":1030,"lose":[5,5,6],"gl":1233.3,"db1":266.8},{"id":"AT20","name":"Doppelantrieb Standard","ag":2,"pg":1,"werk":1,"absatz":[5132,5322,6368,5879,5742,6352,5338,4647,5707,5789,5746,5203],"prod":[5433,6330,6377,5928,6484,5324,4772,5402,5700,5829,5116,5135],"bestand":[4435,5443,5452,5501,6243,5215,4649,5404,5397,5437,4807,4739],"bestand_vj":4134,"ab":5215,"disp":3744,"mind":2480,"los":310,"lose":[15,17,18],"gl":4025.1,"db1":624.9},{"id":"AT21","name":"Doppelantrieb Pflege","ag":2,"pg":1,"werk":1,"absatz":[2959,2964,3281,3279,3216,3433,2993,2600,3194,3273,3224,2908],"prod":[3040,3338,3368,3353,3686,3028,2507,3340,3205,3009,3040,2896],"bestand":[2379,2753,2840,2914,3384,2979,2493,3233,3244,2980,2796,2784],"bestand_vj":2298,"ab":2979,"disp":1915,"mind":1364,"los":220,"lose":[11,15,15],"gl":3061.2,"db1":551.1},{"id":"AT22","name":"Doppelantrieb mit Akku","ag":2,"pg":1,"werk":1,"absatz":[2897,3177,3828,3435,3182,3830,3363,2875,3588,3754,3718,3310],"prod":[3224,4050,3568,3332,3782,3531,2749,3629,3775,3479,3287,3410],"bestand":[2552,3425,3165,3062,3662,3363,2749,3503,3690,3415,2984,3084],"bestand_vj":2225,"ab":3363,"disp":1456,"mind":1562,"los":190,"lose":[14,19,20],"gl":4056.8,"db1":615.3},{"id":"AT23","name":"Sesselantrieb","ag":3,"pg":1,"werk":1,"absatz":[3998,4257,5031,4579,4904,4970,4415,3958,5011,5021,4885,4491],"prod":[4485,4866,4782,5276,5031,4479,3957,4884,5109,4842,4481,4218],"bestand":[3629,4238,3989,4686,4813,4322,3864,4790,4888,4709,4305,4032],"bestand_vj":3142,"ab":4322,"disp":3410,"mind":1825,"los":540,"lose":[7,9,9],"gl":1874.6,"db1":411.2},{"id":"AT24","name":"Kopfteilantrieb","ag":3,"pg":1,"werk":1,"absatz":[7759,7812,8826,8465,8753,8543,7918,6860,8413,8872,8406,7739],"prod":[8165,8896,8359,9604,8512,8507,6751,7960,8779,8358,7660,7450],"bestand":[6708,7792,7325,8464,8223,8187,7020,8120,8486,7972,7226,6937],"bestand_vj":6302,"ab":8187,"disp":5005,"mind":4125,"los":580,"lose":[12,14,15],"gl":3137.9,"db1":476.7},{"id":"AT25","name":"Funk-Handsender","ag":3,"pg":1,"werk":1,"absatz":[7534,8244,9326,8057,8363,8758,8030,6827,8479,8667,8642,7719],"prod":[8351,9126,8784,8526,8893,8366,6800,8764,8568,8541,7495,7654],"bestand":[6877,7759,7217,7686,8216,7824,6594,8531,8620,8494,7347,7282],"bestand_vj":6060,"ab":7824,"disp":5047,"mind":4962,"los":1250,"lose":[5,7,7],"gl":1512.7,"db1":361.3},{"id":"AT30","name":"Klappenantrieb leicht","ag":4,"pg":2,"werk":1,"absatz":[4113,4933,4797,4338,4701,5277,4558,3940,4707,4985,5135,4641],"prod":[5046,4831,4585,4902,5308,4798,3904,4564,5175,5123,4564,4297],"bestand":[4115,4013,3801,4365,4972,4493,3839,4463,4931,5069,4498,4154],"bestand_vj":3182,"ab":4493,"disp":1889,"mind":2624,"los":820,"lose":[5,6,6],"gl":1224.0,"db1":210.7},{"id":"AT31","name":"Klappenantrieb schwer","ag":4,"pg":2,"werk":1,"absatz":[4045,4391,4754,4179,4572,5009,4509,3953,5012,5166,5021,4484],"prod":[4480,4743,4437,4911,5029,4633,3823,4869,5300,4817,4583,4224],"bestand":[3686,4038,3721,4453,4910,4534,3848,4764,5052,4703,4265,4005],"bestand_vj":3251,"ab":4534,"disp":3153,"mind":2660,"los":560,"lose":[7,9,9],"gl":1767.0,"db1":347.9},{"id":"AT32","name":"Faltklappenantrieb","ag":4,"pg":2,"werk":1,"absatz":[2390,2268,2827,2388,2759,2886,2515,2125,2643,2638,2599,2466],"prod":[2370,2810,2572,2855,2983,2442,2147,2680,2650,2381,2503,2355],"bestand":[1920,2462,2207,2674,2898,2454,2086,2641,2648,2391,2295,2184],"bestand_vj":1940,"ab":2454,"disp":1309,"mind":1446,"los":450,"lose":[5,6,6],"gl":1212.8,"db1":193.9},{"id":"AT33","name":"Oberschranklift","ag":5,"pg":2,"werk":1,"absatz":[2332,2519,3058,2848,2891,2746,2441,2200,2735,2788,2704,2527],"prod":[2630,3170,2807,3058,2795,2627,2092,2767,2750,2744,2404,2434],"bestand":[2082,2733,2482,2692,2596,2477,2128,2695,2710,2666,2366,2273],"bestand_vj":1784,"ab":2477,"disp":1617,"mind":1258,"los":240,"lose":[9,12,11],"gl":2392.4,"db1":397.3},{"id":"AT34","name":"Arbeitsplattenlift","ag":5,"pg":2,"werk":1,"absatz":[1187,1223,1560,1350,1519,1602,1258,1180,1329,1444,1415,1218],"prod":[1198,1631,1411,1488,1716,1305,1202,1288,1414,1396,1209,1201],"bestand":[976,1384,1235,1373,1570,1273,1217,1325,1410,1362,1156,1139],"bestand_vj":965,"ab":1273,"disp":912,"mind":555,"los":170,"lose":[7,8,8],"gl":1756.5,"db1":236.0},{"id":"AT35","name":"Hängeschranklift","ag":5,"pg":2,"werk":1,"absatz":[2148,1935,2093,2019,2236,2473,2128,1858,2244,2249,2114,2012],"prod":[2009,2119,2083,2322,2497,2347,1821,2142,2241,2073,2065,1953],"bestand":[1577,1761,1751,2054,2315,2189,1882,2166,2163,1987,1938,1879],"bestand_vj":1716,"ab":2189,"disp":1411,"mind":990,"los":200,"lose":[9,11,11],"gl":2272.4,"db1":320.7},{"id":"AT40","name":"Öffnungsantrieb Schubkasten","ag":6,"pg":3,"werk":1,"absatz":[4342,4803,5992,4909,5562,5598,4960,4451,5236,5230,5537,4860],"prod":[4656,6052,5290,5831,5575,5451,4087,5121,5129,5781,4579,4769],"bestand":[3871,5120,4418,5340,5353,5206,4333,5003,4896,5447,4489,4398],"bestand_vj":3557,"ab":5206,"disp":2932,"mind":2566,"los":1110,"lose":[4,5,5],"gl":1024.5,"db1":157.6},{"id":"AT41","name":"Öffnungsantrieb breit","ag":6,"pg":3,"werk":1,"absatz":[6250,7005,7417,7140,7246,7673,6119,5397,7099,6801,6763,6323],"prod":[6942,7424,7497,7442,7855,6887,5050,7110,6742,6381,6420,6178],"bestand":[5798,6217,6297,6599,7208,6422,5353,7066,6709,6289,5946,5801],"bestand_vj":5106,"ab":6422,"disp":4344,"mind":3514,"los":910,"lose":[6,8,7],"gl":1683.0,"db1":261.9},{"id":"AT42","name":"Sensortaster","ag":6,"pg":3,"werk":1,"absatz":[10625,10645,13628,13059,13476,13669,12007,9975,12624,13214,12535,11194],"prod":[11432,13648,13580,13428,13928,13459,9477,12547,12509,12685,10916,11105],"bestand":[9036,12039,11991,12360,12812,12602,10072,12644,12529,12000,10381,10292],"bestand_vj":8229,"ab":12602,"disp":7258,"mind":7000,"los":2220,"lose":[4,6,6],"gl":1237.1,"db1":220.2},{"id":"AT43","name":"Drehtürantrieb","ag":7,"pg":3,"werk":1,"absatz":[2656,3326,3460,3530,3733,4025,3511,3161,3733,3947,3683,3556],"prod":[3389,3401,3747,3942,3997,3671,3026,3871,3867,3616,3561,3341],"bestand":[2829,2904,3191,3603,3867,3513,3028,3738,3872,3541,3419,3204],"bestand_vj":2096,"ab":3513,"disp":2626,"mind":1477,"los":430,"lose":[7,9,9],"gl":1754.4,"db1":277.6},{"id":"AT44","name":"Schiebetürantrieb","ag":7,"pg":3,"werk":1,"absatz":[2036,1921,2445,2100,2226,2480,2192,1890,2327,2385,2335,2092],"prod":[2052,2406,2267,2248,2609,2152,1887,2352,2308,2390,2094,1926],"bestand":[1619,2104,1926,2074,2457,2129,1824,2286,2267,2272,2031,1865],"bestand_vj":1603,"ab":2129,"disp":994,"mind":1086,"los":310,"lose":[6,8,7],"gl":1468.7,"db1":206.8},{"id":"AT45","name":"Türdämpfer elektrisch","ag":7,"pg":3,"werk":1,"absatz":[6338,6891,8451,8294,8186,8168,7622,6826,8413,8185,8272,7284],"prod":[6814,8535,8509,8618,8758,7706,6776,8193,7977,8234,7533,6932],"bestand":[5557,7201,7259,7583,8155,7693,6847,8214,7778,7827,7088,6736],"bestand_vj":5081,"ab":7693,"disp":4415,"mind":3810,"los":1480,"lose":[5,6,5],"gl":1116.9,"db1":203.5},{"id":"LT10","name":"Vollauszug 30 kg","ag":8,"pg":4,"werk":0,"absatz":[44279,45932,48289,45291,46948,52189,43457,38702,46742,48526,45673,42660],"prod":[47763,48252,46307,48496,54069,46068,38895,44299,49381,44562,41167,42113],"bestand":[39145,41465,39483,42688,49809,43688,39126,44723,47362,43398,38892,38345],"bestand_vj":35661,"ab":43688,"disp":12563,"mind":18614,"los":2760,"lose":[14,16,18],"gl":3624.5,"db1":347.7},{"id":"LT11","name":"Vollauszug 50 kg","ag":8,"pg":4,"werk":0,"absatz":[39460,42765,50271,47374,42652,46206,43872,36243,45447,46444,45311,40686],"prod":[42578,51047,48329,46178,46786,45955,34682,45198,47767,42247,42673,38360],"bestand":[35126,43408,41466,40270,44404,44153,34963,43918,46238,42041,39403,37077],"bestand_vj":32008,"ab":44153,"disp":25723,"mind":26519,"los":2120,"lose":[16,21,23],"gl":4574.6,"db1":593.4},{"id":"LT12","name":"Vollauszug 70 kg","ag":8,"pg":4,"werk":0,"absatz":[37511,34834,39522,38818,35902,41256,36519,30737,39126,37998,38502,34091],"prod":[36161,39286,41545,37613,41562,37964,30794,36615,40241,37924,32486,34292],"bestand":[29227,33679,35702,34497,40157,36865,31140,37018,38133,38059,32043,32244],"bestand_vj":30577,"ab":36865,"disp":15281,"mind":22485,"los":1610,"lose":[19,23,25],"gl":4974.4,"db1":525.7},{"id":"LT13","name":"Teilauszug 25 kg","ag":9,"pg":4,"werk":0,"absatz":[48401,52879,62761,59675,56868,61030,53009,45500,56362,58849,55522,50138],"prod":[54317,63932,63068,58796,64611,54291,43042,56396,59712,52609,50915,46827],"bestand":[43134,54187,54494,53615,61358,54619,44652,55548,58898,52658,48051,44740],"bestand_vj":37218,"ab":54619,"disp":27343,"mind":26220,"los":4760,"lose":[9,12,13],"gl":2592.0,"db1":363.6},{"id":"LT14","name":"Teilauszug mit Dämpfung","ag":9,"pg":4,"werk":0,"absatz":[41739,42249,47383,44184,43747,48778,42230,36482,44288,45284,43234,40503],"prod":[42470,47828,47569,46094,48947,43342,37187,42904,45829,41798,40426,41238],"bestand":[33984,39563,39749,41659,46859,41423,36380,42802,44343,40857,38049,38784],"bestand_vj":33253,"ab":41423,"disp":16674,"mind":17637,"los":3570,"lose":[10,12,13],"gl":2657.5,"db1":296.9},{"id":"LT15","name":"Rollschubführung","ag":9,"pg":4,"werk":0,"absatz":[108419,114643,133149,117910,121131,130061,107324,97512,117251,119525,118278,106480],"prod":[115244,138805,118327,132595,129523,115800,89531,118914,119044,112988,106409,104088],"bestand":[93178,117340,102518,117203,125595,111334,93541,114943,116736,110199,98330,95938],"bestand_vj":86353,"ab":111334,"disp":27555,"mind":47718,"los":5800,"lose":[15,21,21],"gl":4421.3,"db1":687.2},{"id":"LT30","name":"Topfscharnier 110°","ag":10,"pg":5,"werk":0,"absatz":[128497,146800,152857,144399,164896,148596,144940,122425,154687,156040,153607,140152],"prod":[143002,155821,150608,174454,153213,152329,120477,145385,153556,153059,141050,136882],"bestand":[118391,127412,125163,155218,143535,147268,122805,145765,144634,141653,129096,125826],"bestand_vj":103886,"ab":147268,"disp":59645,"mind":72866,"los":13790,"lose":[9,11,11],"gl":2337.8,"db1":-34.5},{"id":"LT31","name":"Topfscharnier 165°","ag":10,"pg":5,"werk":0,"absatz":[96626,108299,119165,114468,110405,122428,104488,93599,112452,112247,114945,101939],"prod":[108697,124119,120134,112678,129777,103754,98818,105962,116556,107540,106097,95139],"bestand":[86013,101833,102802,101012,120384,101710,96040,108403,112507,107800,98952,92152],"bestand_vj":73942,"ab":101710,"disp":44104,"mind":47851,"los":8700,"lose":[11,12,13],"gl":2747.9,"db1":-197.5},{"id":"LT32","name":"Glastürscharnier","ag":10,"pg":5,"werk":0,"absatz":[46242,48123,55707,52761,52239,60364,50985,45291,54695,57695,54617,50068],"prod":[49449,57425,56070,52145,62666,54197,45878,52064,59396,51411,50968,49991],"bestand":[38253,47555,47918,47302,57729,51562,46455,53228,57929,51645,47996,47919],"bestand_vj":35046,"ab":51562,"disp":21771,"mind":25940,"los":5130,"lose":[9,10,12],"gl":2289.9,"db1":-17.2},{"id":"LT33","name":"Bügelgriff","ag":11,"pg":5,"werk":0,"absatz":[70864,78391,88421,81768,86340,81977,77648,68888,82412,84290,81910,74038],"prod":[80474,93440,81701,87528,91114,78551,65453,83379,84292,76618,75331,72435],"bestand":[64116,79165,72445,78205,82979,79553,67358,81849,83729,76057,69478,67875],"bestand_vj":54506,"ab":79553,"disp":29223,"mind":48134,"los":6150,"lose":[11,14,14],"gl":2871.6,"db1":-44.4},{"id":"LT34","name":"Muschelgriff","ag":11,"pg":5,"werk":0,"absatz":[170868,187705,199498,184145,193170,211226,178014,152381,190718,191154,187931,171640],"prod":[188727,209538,192518,203324,206889,184253,152920,191510,184577,194417,160924,168589],"bestand":[152727,174560,167580,186759,200478,173505,148411,187540,181399,184662,157655,154604],"bestand_vj":134868,"ab":173505,"disp":91869,"mind":113152,"los":9520,"lose":[16,20,19],"gl":4283.0,"db1":-414.4},{"id":"LT35","name":"Möbelverbinder","ag":11,"pg":5,"werk":0,"absatz":[369940,381605,429680,419909,398088,445455,398505,331041,420726,420169,404686,370965],"prod":[379284,436506,441680,430921,451035,426963,302173,421249,420770,403859,348569,382756],"bestand":[303849,358750,370750,381762,434709,416217,319885,410093,410137,393827,337710,349501],"bestand_vj":294505,"ab":416217,"disp":144122,"mind":227848,"los":25000,"lose":[12,17,17],"gl":3523.4,"db1":-96.7},{"id":"LT40","name":"Linearachse 300 mm","ag":12,"pg":6,"werk":0,"absatz":[1265,1325,1549,1595,1745,1615,1458,1307,1592,1554,1500,1472],"prod":[1350,1627,1574,1830,1692,1527,1260,1625,1501,1477,1445,1435],"bestand":[1055,1357,1382,1617,1564,1476,1278,1596,1505,1428,1373,1336],"bestand_vj":970,"ab":1476,"disp":690,"mind":698,"los":190,"lose":[7,9,8],"gl":1795.8,"db1":405.4},{"id":"LT41","name":"Linearachse 600 mm","ag":12,"pg":6,"werk":0,"absatz":[844,902,1140,927,977,1025,932,818,1035,1015,1036,942],"prod":[930,1127,1001,973,1062,1009,758,1055,990,1023,900,970],"bestand":[765,990,851,897,982,966,792,1029,984,992,856,884],"bestand_vj":679,"ab":966,"disp":322,"mind":414,"los":140,"lose":[5,8,7],"gl":1527.8,"db1":269.7},{"id":"LT42","name":"Teleskopachse","ag":12,"pg":6,"werk":0,"absatz":[558,601,713,660,671,731,623,569,720,739,697,658],"prod":[618,691,684,721,771,604,576,737,697,718,611,677],"bestand":[514,604,575,636,736,609,562,730,707,686,600,619],"bestand_vj":454,"ab":609,"disp":301,"mind":388,"los":120,"lose":[5,6,6],"gl":1224.7,"db1":296.3},{"id":"LT43","name":"Hubmodul Waschtisch","ag":13,"pg":6,"werk":0,"absatz":[445,425,490,488,495,505,487,418,538,532,532,490],"prod":[461,500,514,494,544,486,399,541,536,533,456,506],"bestand":[356,431,455,461,510,491,403,526,524,525,449,465],"bestand_vj":340,"ab":491,"disp":264,"mind":250,"los":100,"lose":[4,5,5],"gl":1140.2,"db1":287.5},{"id":"LT44","name":"Hubmodul WC","ag":13,"pg":6,"werk":0,"absatz":[260,273,331,327,343,367,305,277,341,344,340,311],"prod":[281,328,346,351,378,317,289,315,347,327,323,311],"bestand":[221,276,291,315,350,300,284,322,328,311,294,294],"bestand_vj":200,"ab":300,"disp":160,"mind":167,"los":110,"lose":[3,3,3],"gl":695.8,"db1":188.0},{"id":"LT45","name":"Hubmodul Spiegelschrank","ag":13,"pg":6,"werk":0,"absatz":[511,514,584,531,520,658,507,435,541,575,542,521],"prod":[519,612,526,547,678,544,414,530,582,528,522,487],"bestand":[425,523,465,481,639,525,432,527,568,521,501,467],"bestand_vj":417,"ab":525,"disp":113,"mind":255,"los":150,"lose":[3,4,4],"gl":795.3,"db1":163.3},{"id":"LT20","name":"Steuerungsmodul Bussystem","ag":14,"pg":7,"werk":0,"absatz":[3045,3299,3775,3373,3430,3690,3432,2892,3606,3602,3506,3339],"prod":[3346,3900,3425,3605,3677,3599,2930,3596,3539,3382,3317,3318],"bestand":[2761,3362,3012,3244,3491,3400,2898,3602,3535,3315,3126,3105],"bestand_vj":2460,"ab":3400,"disp":668,"mind":1921,"los":420,"lose":[7,9,8],"gl":1845.3,"db1":458.3},{"id":"LT21","name":"Funkgateway","ag":14,"pg":7,"werk":0,"absatz":[3724,3986,4922,4639,4982,5030,4401,3810,4752,4921,4922,4430],"prod":[4235,4882,4924,4953,5188,4538,3788,4845,4930,4594,4511,4207],"bestand":[3408,4304,4306,4620,4826,4334,3721,4756,4934,4607,4196,3973],"bestand_vj":2897,"ab":4334,"disp":2523,"mind":1795,"los":620,"lose":[6,8,8],"gl":1690.3,"db1":419.8},{"id":"LT22","name":"App-Modul","ag":14,"pg":7,"werk":0,"absatz":[10361,11374,12653,12245,13623,14126,11363,9911,13326,12995,12056,11877],"prod":[11634,12758,12839,13699,14556,12293,9119,13371,13198,11615,11818,11398],"bestand":[9607,10991,11177,12631,13564,11731,9487,12947,12819,11439,11201,10722],"bestand_vj":8334,"ab":11731,"disp":4875,"mind":6525,"los":830,"lose":[11,16,16],"gl":3300.4,"db1":715.4},{"id":"LT23","name":"Kollisionssensor","ag":15,"pg":7,"werk":0,"absatz":[8568,9340,10627,9873,10839,10833,9517,8352,10461,10876,10246,9819],"prod":[9505,11263,9783,11782,11161,9328,8290,10797,10590,10105,9429,9544],"bestand":[7525,9448,8604,10513,10835,9330,8103,10548,10677,9906,9089,8814],"bestand_vj":6588,"ab":9330,"disp":4721,"mind":4282,"los":1820,"lose":[5,6,6],"gl":1258.0,"db1":332.2},{"id":"LT24","name":"Positionssensor","ag":15,"pg":7,"werk":0,"absatz":[6448,7607,8367,8169,8705,9396,8002,6774,8302,8577,8715,7871],"prod":[7563,8500,8551,9055,9479,8139,6995,7723,8822,8523,7906,7448],"bestand":[6398,7291,7475,8361,9135,7878,6871,7820,8340,8286,7477,7054],"bestand_vj":5283,"ab":7878,"disp":1698,"mind":4004,"los":1430,"lose":[5,5,6],"gl":1280.3,"db1":253.2},{"id":"LT25","name":"Lastsensor","ag":15,"pg":7,"werk":0,"absatz":[6538,7230,8159,7616,7343,8284,7139,6306,7422,7842,7823,7038],"prod":[7081,8602,7664,8016,7986,7639,6248,7225,7665,7948,6823,6889],"bestand":[5873,7245,6750,7150,7793,7148,6257,7176,7419,7525,6525,6376],"bestand_vj":5330,"ab":7148,"disp":2055,"mind":3962,"los":1140,"lose":[5,6,7],"gl":1453.8,"db1":357.9},{"id":"SE10","name":"Motoreinheit","ag":16,"pg":8,"werk":0,"absatz":[5067,5802,5998,5539,5812,6130,5462,5072,5716,6131,6030,5502],"prod":[5994,6076,5572,6111,6387,5590,5201,5303,6422,5950,5235,5326],"bestand":[4970,5244,4818,5390,5965,5425,5164,5395,6101,5920,5125,4949],"bestand_vj":4043,"ab":5425,"disp":686,"mind":2260,"los":830,"lose":[6,6,8],"gl":1593.2,"db1":741.5},{"id":"SE11","name":"Getriebeeinheit","ag":16,"pg":8,"werk":0,"absatz":[3115,3761,4040,3409,3625,3765,3343,2998,3606,3745,3697,3281],"prod":[3692,4135,3743,3668,3707,3530,3018,3452,3715,3825,3243,3099],"bestand":[3111,3485,3188,3447,3529,3294,2969,3423,3532,3612,3158,2976],"bestand_vj":2534,"ab":3294,"disp":816,"mind":2024,"los":1030,"lose":[3,3,4],"gl":806.0,"db1":378.2},{"id":"SE12","name":"Netzteil","ag":16,"pg":8,"werk":0,"absatz":[1052,1090,1312,1301,1216,1256,1036,946,1119,1244,1155,1100],"prod":[1068,1348,1387,1268,1224,1107,979,1060,1200,1133,1159,1058],"bestand":[868,1126,1201,1168,1176,1027,970,1084,1165,1054,1058,1016],"bestand_vj":852,"ab":1027,"disp":0,"mind":634,"los":1380,"lose":[1,1,1],"gl":198.0,"db1":91.0},{"id":"SE13","name":"Führungsschiene","ag":17,"pg":8,"werk":0,"absatz":[6617,8366,9589,8677,8470,9160,7880,7064,8269,8781,8424,7443],"prod":[8290,9277,9509,8509,9551,8596,6641,8343,8282,8340,7366,7734],"bestand":[7083,7994,7914,7746,8827,8263,7024,8303,8316,7875,6817,7108],"bestand_vj":5410,"ab":8263,"disp":2267,"mind":3905,"los":4210,"lose":[2,2,2],"gl":471.0,"db1":208.4},{"id":"SE14","name":"Dämpfereinheit","ag":17,"pg":8,"werk":0,"absatz":[12596,12204,14670,14549,15175,14982,13171,10741,14950,14646,14568,12355],"prod":[12399,14957,14717,15480,15669,14365,9825,15042,14745,14130,12608,11965],"bestand":[10112,12865,12912,13843,14337,13720,10374,14675,14470,13954,11994,11604],"bestand_vj":10309,"ab":13720,"disp":1897,"mind":6922,"los":3330,"lose":[3,5,4],"gl":974.2,"db1":451.6},{"id":"SE15","name":"Scharnierarm","ag":17,"pg":8,"werk":0,"absatz":[37943,40519,55453,42349,45065,48678,41221,34621,43754,44390,44814,38081],"prod":[42062,55048,46470,44539,51262,43544,32388,44013,43136,42859,38973,39179],"bestand":[33925,48454,39471,41661,47858,42724,33891,43283,42665,41134,35293,36391],"bestand_vj":29806,"ab":42724,"disp":12119,"mind":22205,"los":10530,"lose":[3,4,4],"gl":1002.0,"db1":465.5},{"id":"SE20","name":"Nachrüstsatz Klappe","ag":18,"pg":9,"werk":0,"absatz":[1106,1182,1381,1324,1368,1353,1326,1091,1343,1352,1292,1225],"prod":[1170,1472,1318,1479,1359,1421,988,1387,1305,1288,1231,1127],"bestand":[948,1238,1175,1330,1321,1389,1051,1347,1309,1245,1184,1086],"bestand_vj":884,"ab":1389,"disp":148,"mind":677,"los":650,"lose":[2,2,2],"gl":463.3,"db1":222.0},{"id":"SE21","name":"Nachrüstsatz Auszug","ag":18,"pg":9,"werk":0,"absatz":[5395,6551,7227,6224,6838,7007,6228,5455,6641,7043,6802,6185],"prod":[6546,7347,6622,6844,7362,6629,5050,6468,7287,6338,6441,6115],"bestand":[5514,6310,5705,6325,6849,6471,5293,6306,6952,6247,5886,5816],"bestand_vj":4363,"ab":6471,"disp":2765,"mind":2582,"los":1050,"lose":[5,6,7],"gl":1441.6,"db1":667.7},{"id":"SE22","name":"Nachrüstsatz Öffner","ag":18,"pg":9,"werk":0,"absatz":[1762,1955,1984,2058,2079,2078,1811,1695,2130,1965,1976,1786],"prod":[2008,1952,2153,2135,2186,1944,1579,2195,1827,2067,1738,1722],"bestand":[1663,1660,1829,1906,2013,1879,1647,2147,1844,1946,1708,1644],"bestand_vj":1417,"ab":1879,"disp":129,"mind":849,"los":730,"lose":[2,3,3],"gl":634.0,"db1":306.8},{"id":"SE23","name":"Nachrüstsatz Bett","ag":19,"pg":9,"werk":0,"absatz":[483,542,488,413,500,492,431,368,443,466,468,430],"prod":[546,505,438,515,504,478,341,427,488,443,415,422],"bestand":[447,410,360,462,466,452,362,421,466,443,390,382],"bestand_vj":384,"ab":452,"disp":0,"mind":208,"los":280,"lose":[1,2,2],"gl":402.5,"db1":185.0},{"id":"SE24","name":"Nachrüstsatz Sessel","ag":19,"pg":9,"werk":0,"absatz":[875,1111,1100,1014,1016,1054,895,800,899,991,914,881],"prod":[1127,1110,1100,1042,1052,999,765,849,990,882,920,870],"bestand":[933,932,932,960,996,941,811,860,951,842,848,837],"bestand_vj":681,"ab":941,"disp":368,"mind":575,"los":450,"lose":[2,2,2],"gl":537.1,"db1":259.9},{"id":"SE25","name":"Nachrüstsatz Waschtisch","ag":19,"pg":9,"werk":0,"absatz":[1938,2106,2458,2494,2352,2657,2197,1850,2390,2401,2313,2128],"prod":[2083,2507,2532,2509,2621,2414,1765,2447,2224,2372,2145,1987],"bestand":[1727,2128,2202,2217,2486,2243,1811,2408,2242,2213,2045,1904],"bestand_vj":1582,"ab":2243,"disp":300,"mind":1152,"los":330,"lose":[5,7,7],"gl":1636.9,"db1":762.9}],"gruppen":[{"name":"Druckguss","anlagen":4,"bel_h1":11223.0,"pk_h1":11650.6,"bel":[1461.4,1798.1,1852.3],"pk":[2067.0,2067.0,2067.0]},{"name":"Mechanische Bearbeitung","anlagen":6,"bel_h1":14779.8,"pk_h1":16536.4,"bel":[1904.8,2365.6,2447.1],"pk":[3100.6,3100.6,3100.6]},{"name":"Oberflächentechnik","anlagen":2,"bel_h1":5495.8,"pk_h1":5825.3,"bel":[706.7,873.7,911.1],"pk":[1033.5,1033.5,1033.5]},{"name":"Montage Lineartechnik","anlagen":2,"bel_h1":4435.2,"pk_h1":4854.4,"bel":[568.1,717.4,740.0],"pk":[861.3,861.3,861.3]},{"name":"Montage Antriebstechnik","anlagen":1,"bel_h1":2690.0,"pk_h1":2912.7,"bel":[350.4,433.6,445.3],"pk":[516.8,516.8,516.8]},{"name":"Prüfstände","anlagen":1,"bel_h1":2314.0,"pk_h1":2912.7,"bel":[301.3,375.8,384.9],"pk":[516.8,516.8,516.8]}]};</script>
+<script>
+/* dashkit.js – Bausteine für die Buch-Dashboards (6. Auflage)
+   Jeder Baustein entspricht einem Standard-Visual von Power BI.
+   Seite: 1024 x 646 px. Parameter: ?print (Druckansicht ohne Leiste), ?gut=gruen (Farbvariante). */
+const DK = (() => {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const Q = new URLSearchParams(location.search);
+  const PRINT = Q.has("print");
+  let SEITE_B = 1024, SEITE_H = 646;          // Dashboard; Einzelvisual: init({breite: 727, hoehe: …})
+  if (Q.get("gut") === "gruen") document.body.dataset.gut = "gruen";
+  if (PRINT) document.body.classList.add("print");
+
+  /* ---------------- Format ---------------- */
+  const NF = {};
+  const nf = nk => NF[nk] || (NF[nk] = new Intl.NumberFormat("de-DE", { minimumFractionDigits: nk, maximumFractionDigits: nk }));
+  const MINUS = "−", NBSP = String.fromCharCode(0xA0);
+  function zahl(v, nk = 0) { return (v < 0 ? MINUS : "") + nf(nk).format(Math.abs(v)); }
+  function delta(v, nk = 0, einheit = "") {
+    const r = Number(v.toFixed(nk));
+    const vz = r > 0 ? "+" : r < 0 ? MINUS : "±";
+    return vz + nf(nk).format(Math.abs(r)) + einheit;
+  }
+  function prozent(v, nk = 1) { return zahl(v * 100, nk) + NBSP + "%"; }
+  /* Wirkung: richtung +1 = Anstieg günstig, -1 = Anstieg ungünstig, 0 = neutral */
+  function wirkung(d, richtung, nk = 1) {
+    if (!richtung || Number(d.toFixed(nk)) === 0) return "neutral";
+    return d * richtung > 0 ? "gut" : "schlecht";
+  }
+  const FARBE = { gut: "var(--gut)", schlecht: "var(--schlecht)", neutral: "var(--ac)",
+                  ist: "var(--ac)", fc: "var(--fc)", vj: "var(--py)" };
+
+  /* ---------------- Textmessung ---------------- */
+  const ctx = document.createElement("canvas").getContext("2d");
+  function tw(t, px = 14, bold = false) {
+    ctx.font = (bold ? "bold " : "") + px + "px Arial, 'Liberation Sans', Helvetica, sans-serif";
+    return ctx.measureText(String(t)).width;
+  }
+
+  /* ---------------- DOM/SVG ---------------- */
+  function el(tag, attrs = {}, parent, text) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") e.className = v; else if (k === "style") e.style.cssText = v; else e.setAttribute(k, v);
+    }
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function sv(tag, attrs = {}, parent, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  /* ---------------- Tooltip ---------------- */
+  let tip;
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const zeilen = zeilenFn();
+      tip.textContent = "";
+      zeilen.forEach((z, i) => el(i === 0 ? "b" : "div", {}, tip, z));
+      tip.style.display = "block";
+      const r = tip.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      tip.style.left = x + "px"; tip.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+  }
+
+  /* ---------------- Seite, Skalierung, Leiste ---------------- */
+  let seite, rahmen, buehne, panel;
+  function init(o) {
+    document.title = o.titel;
+    if (o.breite) SEITE_B = o.breite;
+    if (o.hoehe) SEITE_H = o.hoehe;
+    if (!PRINT) {
+      const leiste = el("div", { class: "dk-leiste" }, document.body);
+      el("div", { class: "dk-leiste-titel" }, leiste, o.titel);
+      o.knoepfe = leiste;
+    }
+    buehne = el("div", { class: "dk-buehne" }, document.body);
+    rahmen = el("div", { class: "dk-rahmen" }, buehne);
+    seite = el("div", { class: "dk-seite", id: "seite", style: `width:${SEITE_B}px;height:${SEITE_H}px` }, rahmen);
+    panel = el("div", { class: "dk-panel" }, document.body);
+    tip = el("div", { class: "dk-tooltip" }, document.body);
+    const skalieren = () => {
+      if (PRINT) { rahmen.style.width = SEITE_B + "px"; rahmen.style.height = SEITE_H + "px"; return; }
+      const frei = panel.style.display === "block" ? 380 : 0;
+      const s = Math.max(0.4, Math.min((innerWidth - frei - 32) / SEITE_B, (innerHeight - 44 - 32) / SEITE_H));
+      seite.style.transform = `scale(${s})`;
+      rahmen.style.width = SEITE_B * s + "px"; rahmen.style.height = SEITE_H * s + "px";
+      rahmen.style.marginLeft = frei ? "16px" : "auto";
+    };
+    addEventListener("resize", skalieren);
+    DK._skalieren = skalieren;
+    skalieren();
+    return seite;
+  }
+  function box(id, x, y, w, h, cls = "") {
+    return el("div", { id, class: "dk-abs " + cls, style: `left:${x}px;top:${y}px;width:${w}px;height:${h}px` }, seite);
+  }
+  function haarlinie(y, links = 16, rechts = 16) {
+    el("div", { class: "dk-haar", style: `top:${y}px;left:${links}px;right:${rechts}px` }, seite);
+  }
+
+  /* ---------------- Kopf ---------------- */
+  function kopf(ziel, o) {
+    ziel.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, ziel);
+    el("div", { class: "dk-titel" }, l, o.titel);
+    el("div", { class: "dk-untertitel", style: "margin-top:3px" }, l, o.untertitel);
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, ziel);
+    el("div", { class: "dk-quelle" }, r, o.quelle);
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    o.legende.forEach(([farbe, text, rahmenFarbe]) => {
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rahmenFarbe ? "outline:1px solid " + rahmenFarbe + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+  }
+
+  /* ---------------- Datenschnitte (Slicer) ---------------- */
+  function knoepfe(ziel, o) {
+    const g = el("div", { class: "dk-knoepfe", role: "group" }, ziel);
+    const bs = o.optionen.map(([wert, text]) => {
+      const b = el("button", { type: "button", "aria-pressed": String(wert === o.wert) }, g, text);
+      b.addEventListener("click", () => { bs.forEach(x => x.setAttribute("aria-pressed", String(x === b))); o.onChange(wert); });
+      return b;
+    });
+    return g;
+  }
+  function schnitt(ziel, label, typ, o) {
+    const s = el("div", { class: "dk-schnitt" }, ziel);
+    el("label", {}, s, label);
+    if (typ === "knoepfe") return knoepfe(s, o);
+    const sel = el("select", { "aria-label": label, style: o.breite ? `width:${o.breite}px` : "" }, s);
+    o.optionen.forEach(([wert, text]) => { const op = el("option", { value: wert }, sel, text); if (wert === o.wert) op.selected = true; });
+    sel.addEventListener("change", () => o.onChange(sel.value));
+    return sel;
+  }
+
+  /* ---------------- KPI-Leiste (Karte mit Referenzbeschriftung) ---------------- */
+  function kpis(ziel, items) {
+    ziel.textContent = "";
+    const w = el("div", { class: "dk-kpis" }, ziel);
+    items.forEach(k => {
+      const c = el("div", { class: "dk-kpi" }, w);
+      el("div", { class: "dk-kpi-label" }, c, k.label);
+      const wz = el("div", { class: "dk-kpi-wert" + (k.wertKlasse ? " " + k.wertKlasse : "") }, c, k.wert);
+      if (k.einheit) el("span", { class: "dk-kpi-einheit" }, wz, k.einheit);
+      const d = el("div", { class: "dk-kpi-delta" }, c, (k.bezug ?? "ΔVJ") + " ");
+      el("b", { class: k.klasse }, d, k.delta);
+    });
+  }
+
+  /* ---------------- Visual-Rahmen: Titel + Botschaft ---------------- */
+  function visual(ziel, o) {
+    ziel.textContent = "";
+    ziel.classList.add("dk-visual");
+    const tz = el("div", { class: "dk-titelzeile" }, ziel);
+    const t = el("div", { class: "dk-visual-titel" }, tz, o.titel);
+    if (o.einheit) { t.appendChild(document.createTextNode(", ")); el("span", { class: "dk-einheit" }, t, o.einheit); }
+    if (o.schalter) knoepfe(tz, o.schalter);
+    if (o.botschaft !== undefined) el("div", { class: "dk-botschaft", title: o.botschaft }, ziel, o.botschaft);
+    const top = (o.botschaft !== undefined ? 42 : 24) + (o.abstand || 6);
+    return { flaeche: el("div", { style: `position:absolute;left:0;top:${top}px;right:0;bottom:0` }, ziel),
+             breite: ziel.clientWidth, hoehe: ziel.clientHeight - top };
+  }
+
+  /* ---------------- Balkendiagramm (gruppiertes Balkendiagramm) ---------------- */
+  function balken(ziel, o) {
+    const W = o.breite, n = o.zeilen.length;
+    const rh = o.zeilenhoehe || Math.floor(o.hoehe / n), bh = Math.round(rh * 0.7);
+    const H = rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vw = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.wert))))) + 8;
+    const max = Math.max(...o.zeilen.map(z => z.wert), 1e-9);
+    const pw = W - lw - vw;
+    o.zeilen.forEach((z, i) => {
+      const y = i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: lw - 10, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, z.label);
+      const bw = Math.max(z.wert > 0 ? 1 : 0, z.wert / max * pw);
+      if (z.kontur) sv("rect", { x: lw + 0.5, y: y + (rh - bh) / 2 + 0.5, width: Math.max(0, bw - 1), height: bh - 1,
+                                 fill: "#FFFFFF", stroke: z.kontur, "stroke-width": 1 }, g);
+      else sv("rect", { x: lw, y: y + (rh - bh) / 2, width: bw, height: bh, fill: z.farbe || FARBE.ist }, g);
+      sv("text", { x: lw + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.wert));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    return svg;
+  }
+
+  /* ---------------- Bevölkerungspyramide (gestapeltes Balkendiagramm, Männer negativ) ---------------- */
+  function pyramide(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 18;
+    const rh = o.zeilenhoehe || Math.floor((o.hoehe - kopfH) / n), bh = Math.round(rh * 0.72);
+    const H = kopfH + rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vl = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.m))))) + 7;
+    const vr = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.w))))) + 7;
+    const maxM = Math.max(...o.zeilen.map(z => z.m), 1e-9), maxW = Math.max(...o.zeilen.map(z => z.w), 1e-9);
+    const k = (W - lw - vl - vr - 2) / (maxM + maxW);      // ein Maßstab für beide Seiten
+    const x0 = lw + vl + maxM * k + 1;
+    sv("text", { x: x0 - 6, y: 12, "text-anchor": "end", class: "muted" }, svg, o.kopf[0]);
+    sv("text", { x: x0 + 6, y: 12, class: "muted" }, svg, o.kopf[1]);
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: 0, y: y + rh / 2, dy: "0.35em" }, g, z.label);
+      const bm = z.m * k, bw = z.w * k;
+      sv("rect", { x: x0 - 1 - bm, y: y + (rh - bh) / 2, width: bm, height: bh, fill: FARBE.ist }, g);
+      sv("rect", { x: x0 + 1, y: y + (rh - bh) / 2, width: bw, height: bh, fill: FARBE.ist }, g);
+      sv("text", { x: x0 - 1 - bm - 5, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, o.fmt(z.m));
+      sv("text", { x: x0 + 1 + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.w));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    sv("line", { x1: x0, x2: x0, y1: kopfH - 2, y2: H, stroke: "#FFFFFF", "stroke-width": 2 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Gestapeltes Säulendiagramm ---------------- */
+  function saeulen(ziel, o) {
+    const W = o.breite, H = o.hoehe, n = o.spalten.length;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.segNamen.map(t => tw(t)))) + 10;
+    const oben = 20, unten = 20, PH = H - oben - unten;
+    const slot = (W - lw) / n, bw = Math.min(26, slot * 0.72);
+    const max = Math.max(...o.spalten.map(s => s.segs.reduce((a, b) => a + b, 0)), 1e-9);
+    const k = PH / max, basis = oben + PH;
+    o.spalten.forEach((s, i) => {
+      const cx = lw + slot * i + slot / 2, x = cx - bw / 2;
+      const g = sv("g", {}, svg);
+      let y = basis, summe = 0;
+      s.segs.forEach((v, j) => {
+        const h = v * k;
+        sv("rect", { x, y: y - h, width: bw, height: Math.max(0, h - (j < s.segs.length - 1 ? 0 : 0)),
+                     fill: FARBE[s.szenario] }, g);
+        if (j > 0) sv("line", { x1: x - 1, x2: x + bw + 1, y1: y, y2: y, stroke: "#FFFFFF", "stroke-width": 2 }, g);
+        if (i === 0 && h >= 15) sv("text", { x: lw - 10, y: y - h / 2, dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, o.segNamen[j]);
+        y -= h; summe += v;
+      });
+      sv("text", { x: cx, y: y - 5, "text-anchor": "middle" }, g, o.fmt(summe));
+      sv("text", { x: cx, y: H - 3, "text-anchor": "middle" }, g, s.label);
+      const hit = sv("rect", { x: lw + slot * i, y: 0, width: slot, height: H, fill: "transparent" }, g);
+      if (o.tooltip) tooltip(hit, () => o.tooltip(s, summe));
+    });
+    sv("line", { x1: lw - 2, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Matrix / Tabelle mit Datenbalken ----------------
+     Spaltentypen: (leer) Zahl rechtsbündig über s.fmt · "text" linksbündig · "delta" Abweichung mit Balken
+     an einer Mittellinie, gefärbt nach Wirkung (s.richtung) · "anteil" Fortschritt 0..1 als Balken ab Null.
+     null-Werte erscheinen als „–“ ohne Balken. o.zeilenhoehe (Standard 21), o.onSort(key) macht Köpfe klickbar. */
+  function matrix(ziel, o) {
+    ziel.textContent = "";
+    const zh = o.zeilenhoehe || 21, H = zh - 3;
+    const t = el("table", { class: "dk-matrix" }, ziel);
+    const kopf = el("tr", {}, el("thead", {}, t));
+    o.spalten.forEach(s => {
+      const st = (s.breite ? `width:${s.breite}px;` : "") + (s.typ === "delta" || s.typ === "anteil" ? "text-align:center;" : "") +
+                 (s.typ === "text" ? "text-align:left;" : "");
+      const th = el("th", s.id ? { style: st, id: s.id } : { style: st }, kopf, s.titel);
+      if (o.onSort && !PRINT) {
+        th.classList.add("dk-sortierbar");
+        th.title = "Klick sortiert";
+        th.addEventListener("click", () => o.onSort(s.key));
+        if (o.sortierung && o.sortierung.key === s.key) th.appendChild(document.createTextNode(o.sortierung.ab ? " ▾" : " ▴"));
+      }
+    });
+    const tb = el("tbody", {}, t);
+    // Achse der Abweichungsbalken proportional (wie „Achse: automatisch“ bei Datenbalken in Power BI)
+    const spanne = {};
+    o.spalten.filter(s => s.typ === "delta").forEach(s => {
+      const w = o.zeilen.filter(z => !z.summe && z.werte[s.key] != null).map(z => z.werte[s.key]);
+      spanne[s.key] = { neg: Math.max(0, ...w.map(v => -v)), pos: Math.max(0, ...w) };
+    });
+    const hoehe = o.zeilenhoehe ? `height:${zh}px` : "";
+    o.zeilen.forEach(z => {
+      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key;
+      // Trennlinie über einer neuen Gruppe: an der Vorzeile setzen (im border-collapse gewinnt die obere Zelle)
+      if (z.trenner && tb.lastChild) tb.lastChild.classList.add("dk-trenner");
+      const tr = el("tr", { class: (z.summe ? "dk-summe" : "dk-zeile") + (blass ? " dk-blass" : "") }, tb);
+      o.spalten.forEach((s, j) => {
+        if (j === 0) { el("td", { style: hoehe }, tr, z.label); return; }
+        const v = z.werte[s.key];
+        if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v); return; }
+        if (s.typ !== "delta" && s.typ !== "anteil") { el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v)); return; }
+        const td = el("td", { class: "dk-dbalken", style: hoehe }, tr);
+        const W = s.breite - 8, svg = sv("svg", { width: W, height: H, style: "display:block" }, td);
+        if (s.typ === "anteil") {
+          const txtW = s.textBreite || 48, pw = W - txtW - 2;
+          sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end", style: "font-size:14px" }, svg,
+             v == null ? "–" : zahl(v * 100, 0) + NBSP + "%");
+          if (v != null) sv("rect", { x: txtW, y: (H - 10) / 2, width: Math.max(v > 0 ? 1 : 0, Math.min(1, v) * pw), height: 10, fill: FARBE.ist }, svg);
+          sv("line", { x1: txtW, x2: txtW, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+          return;
+        }
+        const txtW = s.textBreite || 50, sp = spanne[s.key];
+        const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
+        const kl = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 1);
+        sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
+                     style: `font-size:14px;fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]};font-weight:${z.summe ? "bold" : "normal"}` },
+           svg, v == null ? "–" : delta(v, s.nk ?? 1));
+        if (!z.summe && v != null) {
+          const bwid = Math.abs(v) * k;
+          sv("rect", { x: v >= 0 ? mitte : mitte - bwid, y: (H - 10) / 2, width: bwid, height: 10, fill: FARBE[kl] }, svg);
+        }
+        sv("line", { x1: mitte, x2: mitte, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+      });
+      if (!z.summe && o.onClick) tr.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip && !z.summe) tooltip(tr, () => o.tooltip(z));
+    });
+    return t;
+  }
+
+  /* ---------------- Streudiagramm (Punktdiagramm mit Größe) ----------------
+     o.punkte: [{key, x, y, g}] – g bestimmt die Kreisfläche. o.x / o.y: {min, max, ticks, titel, fmt}.
+     o.linien: {x, y} Konstantenlinien; o.felder: [{ecke: "ol"|"or"|"ul"|"ur", text}] Beschriftung der Quadranten. */
+  function streuung(ziel, o) {
+    const W = o.breite, H = o.hoehe;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const fx = o.x.fmt || String, fy = o.y.fmt || String;
+    const links = Math.ceil(Math.max(...o.y.ticks.map(t => tw(fy(t))))) + 8;
+    const rechts = Math.ceil(tw(fx(o.x.ticks[o.x.ticks.length - 1])) / 2) + 2;
+    const oben = 22, unten = 38, PW = W - links - rechts, PH = H - oben - unten;
+    const sx = v => links + (v - o.x.min) / (o.x.max - o.x.min) * PW;
+    const sy = v => oben + PH - (v - o.y.min) / (o.y.max - o.y.min) * PH;
+    sv("text", { x: 0, y: 12, class: "muted" }, svg, o.y.titel);
+    sv("text", { x: links + PW, y: H - 3, "text-anchor": "end", class: "muted" }, svg, o.x.titel);
+    o.y.ticks.forEach(t => sv("text", { x: links - 6, y: sy(t), dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, fy(t)));
+    o.x.ticks.forEach(t => sv("text", { x: sx(t), y: oben + PH + 16, "text-anchor": "middle", class: "muted" }, svg, fx(t)));
+    if (o.linien) {
+      const st = { stroke: "#9A9A9A", "stroke-width": 1, "stroke-dasharray": "3 3" };
+      if (o.linien.x != null) sv("line", { x1: sx(o.linien.x), x2: sx(o.linien.x), y1: oben, y2: oben + PH, ...st }, svg);
+      if (o.linien.y != null) sv("line", { x1: links, x2: links + PW, y1: sy(o.linien.y), y2: sy(o.linien.y), ...st }, svg);
+    }
+    (o.felder || []).forEach(f => {
+      const l = f.ecke[1] === "l", ob = f.ecke[0] === "o";
+      sv("text", { x: l ? links + 6 : links + PW - 6, y: ob ? oben + 13 : oben + PH - 6, "text-anchor": l ? "start" : "end",
+                   class: "muted" }, svg, f.text);
+    });
+    sv("line", { x1: links, x2: links, y1: oben, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    sv("line", { x1: links, x2: links + PW, y1: oben + PH, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    const gMax = Math.max(...o.punkte.map(p => p.g || 0), 1e-9), rMax = o.rMax || 13, rMin = o.rMin || 3;
+    const kreise = o.punkte.slice().sort((a, b) => (b.g || 0) - (a.g || 0))
+      .map(p => ({ p, cx: sx(p.x), cy: sy(p.y), r: Math.max(rMin, Math.sqrt((p.g || 0) / gMax) * rMax) }));
+    const gruppen = new Map();
+    kreise.forEach(({ p, cx, cy, r }) => {
+      const blass = o.auswahl && !o.auswahl(p);
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("circle", { cx, cy, r, fill: p.farbe || FARBE.ist, "fill-opacity": 0.8, stroke: "#FFFFFF", "stroke-width": 1 }, g);
+      const hit = sv("circle", { cx, cy, r: Math.max(r, 6), fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(p.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(p));
+      gruppen.set(p, g);
+    });
+    // Beschriftungen nach allen Kreisen: rechts, links, oben, unten – erste Lage ohne Überdeckung
+    const belegt = [];
+    const schneidetKreis = (b, k) => {
+      const nx = Math.max(b.x, Math.min(k.cx, b.x + b.w)), ny = Math.max(b.y, Math.min(k.cy, b.y + b.h));
+      return (nx - k.cx) ** 2 + (ny - k.cy) ** 2 < (k.r + 1) ** 2;
+    };
+    const schneidet = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    kreise.filter(k => k.p.label).forEach(k => {
+      const w = tw(k.p.label), h = 16, { cx, cy, r } = k;
+      const lagen = [[cx + r + 4, cy - h / 2], [cx - r - 4 - w, cy - h / 2], [cx - w / 2, cy - r - 2 - h], [cx - w / 2, cy + r + 2]];
+      const frei = b => b.x >= links && b.x + b.w <= links + PW && b.y >= oben && b.y + b.h <= oben + PH &&
+        !kreise.some(a => a !== k && schneidetKreis(b, a)) && !belegt.some(c => schneidet(b, c));
+      const b = lagen.map(([x, y]) => ({ x, y, w, h })).find(frei) || { x: lagen[0][0], y: lagen[0][1], w, h };
+      belegt.push(b);
+      sv("text", { x: b.x, y: b.y + h / 2, dy: "0.35em" }, gruppen.get(k.p), k.p.label);
+    });
+    return svg;
+  }
+
+  /* ---------------- Berichtsdesign für Power BI (Theme-JSON) ---------------- */
+  function thema() {
+    const GUT = getComputedStyle(document.body).getPropertyValue("--gut").trim() || "#00806B";
+    return { name: "6. Auflage – Buchstil", dataColors: ["#3A3F44", "#8F8F8F", "#C9C9C9", GUT, "#C62828"],
+      background: "#FFFFFF", foreground: "#1A1A1A", tableAccent: "#3A3F44", good: GUT, neutral: "#8F8F8F", bad: "#C62828",
+      maximum: "#3A3F44", center: "#C9C9C9", minimum: "#F6F6F6",
+      textClasses: { callout: { fontSize: 19.5, fontFace: "Arial", color: "#1A1A1A" },
+                     title: { fontSize: 12, fontFace: "Arial", color: "#1A1A1A" },
+                     header: { fontSize: 10.5, fontFace: "Arial", color: "#4D4D4D" },
+                     label: { fontSize: 10.5, fontFace: "Arial", color: "#1A1A1A" } },
+      visualStyles: { "*": { "*": { border: [{ show: false }], dropShadow: [{ show: false }], background: [{ show: false }] } } } };
+  }
+
+  /* ---------------- Ebenen der Lernplattform ---------------- */
+  function download(name, inhalt, typ = "text/csv;charset=utf-8") {
+    const blob = new Blob([String.fromCharCode(0xFEFF) + inhalt], { type: typ });
+    const a = el("a", { href: URL.createObjectURL(blob), download: name }, document.body);
+    a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function ebenen(o) {
+    if (PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    let modus = null;
+    const marken = [];
+    const knopf = (text, fn) => { const b = el("button", { type: "button", "aria-pressed": "false" }, leiste, text); b.addEventListener("click", fn); return b; };
+    const kRegeln = knopf("Designregeln", () => umschalten("regeln"));
+    const kNachbau = knopf("Nachbau in Power BI", () => umschalten("nachbau"));
+    const kTab = knopf("Werte als Tabelle", () => umschalten("tabelle"));
+    knopf("Daten (CSV)", () => download(o.csv.name, o.csv.text()));
+    function markenWeg() { marken.forEach(m => m.remove()); marken.length = 0; }
+    function markeSetzen(eintrag, text, cls) {
+      const z = document.getElementById(eintrag.ziel);
+      if (!z) return;
+      const [dx, dy] = eintrag.versatz || [0, 0];
+      const sr = seite.getBoundingClientRect(), r = z.getBoundingClientRect(), sk = sr.width / SEITE_B;
+      // anker "rechts" (Standard): Marke auf der rechten oberen Ecke des Ziels; "links": links neben dem Ziel
+      const x = eintrag.anker === "links" ? (r.left - sr.left) / sk - 28 : (r.right - sr.left) / sk - 22;
+      const m = el("div", { class: "dk-marke " + cls, style: `left:${x + dx}px;top:${(r.top - sr.top) / sk - 4 + dy}px` }, seite, text);
+      m.addEventListener("click", () => aktiv(text));
+      marken.push(m);
+    }
+    function aktiv(text) {
+      panel.querySelectorAll(".dk-eintrag").forEach(e => e.classList.toggle("aktiv", e.dataset.marke === text));
+      marken.forEach(m => m.classList.toggle("aktiv", m.textContent === text));
+      const e = panel.querySelector(`.dk-eintrag[data-marke="${text}"]`);
+      if (e) e.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+    function umschalten(m) {
+      modus = modus === m ? null : m;
+      [kRegeln, kNachbau, kTab].forEach((b, i) => b.setAttribute("aria-pressed", String(modus === ["regeln", "nachbau", "tabelle"][i])));
+      markenWeg(); panel.textContent = "";
+      panel.style.display = modus ? "block" : "none";
+      DK._skalieren();
+      if (modus === "regeln") {
+        el("h2", {}, panel, "Designregeln (SUCCESS)");
+        el("div", { class: "dk-panel-intro" }, panel, "SUCCESS-Formel nach Hichert/Faisst (IBCS): Say, Unify, Condense, Check, Express, Simplify, Structure. Die Nummern im Dashboard zeigen, wo eine Regel angewendet ist.");
+        o.regeln.forEach(r => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": String(r.nr) }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, r.nr + "."); el("span", {}, k, r.titel);
+          el("div", { class: "dk-regel" }, e, r.regel);
+          el("div", {}, e, r.text);
+          markeSetzen(r, String(r.nr), "");
+        });
+      } else if (modus === "nachbau") {
+        el("h2", {}, panel, "Nachbau in Power BI");
+        el("div", { class: "dk-panel-intro" }, panel, o.nachbauIntro);
+        if (o.theme) { const b = el("button", { type: "button", style: "margin-bottom:10px;font:inherit;padding:5px 10px;border:1px solid #9A9A9A;background:#fff;border-radius:3px;cursor:pointer" }, panel, "Berichtsdesign (JSON) herunterladen");
+          b.addEventListener("click", () => download("berichtsdesign.json", JSON.stringify(o.theme, null, 2), "application/json")); }
+        o.nachbau.forEach(n => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": n.id }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, n.id); el("span", {}, k, n.titel);
+          const dl = el("dl", {}, e);
+          [["Visual", n.visual], ["Felder", n.felder], ["Format", n.format], ["Hinweis", n.hinweis]].forEach(([a, b]) => {
+            if (!b) return; el("dt", {}, dl, a); el("dd", {}, dl, b);
+          });
+          markeSetzen(n, n.id, "nachbau");
+        });
+      } else if (modus === "tabelle") {
+        el("h2", {}, panel, "Werte als Tabelle");
+        el("div", { class: "dk-panel-intro" }, panel, "Alle Werte der Visuals in der aktuellen Filterung (entspricht „Als Tabelle anzeigen“ in Power BI).");
+        o.tabellen().forEach(tab => {
+          el("div", { style: "font-weight:bold;margin:12px 0 4px" }, panel, tab.titel);
+          const t = el("table", { class: "dk-matrix" }, panel);
+          const hr = el("tr", {}, el("thead", {}, t));
+          tab.kopf.forEach(h => el("th", {}, hr, h));
+          const tb = el("tbody", {}, t);
+          tab.zeilen.forEach(z => { const tr = el("tr", {}, tb); z.forEach(c => el("td", {}, tr, c)); });
+        });
+      }
+    }
+    DK._ebenenNeu = () => { if (modus) { const m = modus; modus = null; umschalten(m); } };
+  }
+
+  return { PRINT, NBSP, zahl, delta, prozent, wirkung, FARBE, tw, el, sv, init, box, haarlinie, kopf, schnitt, knoepfe,
+           kpis, visual, balken, pyramide, saeulen, matrix, streuung, thema, ebenen, download };
+})();
+
+</script>
+<script>
+/* RAHMEN-ANFANG */
+/* Seitenrahmen des Controlling-Cockpits (Kap. 3.9, 6. Auflage) – Version 1.0. Gemeinsamer Teil aller Cockpitseiten.
+   Quelle: quellen/kap3/_cockpit/rahmen.js; in die Seiten kopiert mit rahmen_einsetzen.py – in der Seite nicht ändern.
+   Erwartet dashkit (DK) und DATA.rahmen (im daten_*.py: G["rahmen_daten"](STEM)). Beschreibung: _cockpit/README.md.
+   RAHMEN.seite({untertitel, legende, navigation, filterLinie}) → {kopf, filter, inhalt: {x, y, b, h}, nav}
+   RAHMEN.bullet(flaeche, {...}) · RAHMEN.tooltip(ziel, fn) · RAHMEN.link(parent, text, stem) · RAHMEN.mio(v, nk) ·
+   RAHMEN.zeitraum(m0, m1) · RAHMEN.monat(m) */
+const RAHMEN = (() => {
+  "use strict";
+  const { el, sv, tw, zahl, delta, wirkung, FARBE, NBSP } = DK;
+  const R = (typeof DATA !== "undefined" && DATA.rahmen) || {};
+  const NAV_B = 200;
+  const LEGENDE = {
+    ist: ["var(--ac)", "Ist"], plan: ["#FFFFFF", "Plan", "var(--ac)"], vj: ["var(--py)", "Vorjahr"],
+    fc: ["var(--fc)", "Forecast"], gut: ["var(--gut)", "günstig"], schlecht: ["var(--schlecht)", "ungünstig"],
+  };
+  const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
+                  "November", "Dezember"];
+  el("style", {}, document.head, `
+    .rh-titel { font-size: 22px; font-weight: bold; white-space: nowrap; }
+    .rh-titel .rh-bereich { font-weight: normal; color: var(--muted); }
+    .rh-titel a.rh-link, .rh-titel a.rh-link:visited { color: inherit; text-decoration: none; }
+    body:not(.print) .rh-titel a.rh-link:hover { text-decoration: underline; }
+    a.rh-link, a.rh-link:visited { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+    a.rh-link:hover { color: var(--ac); text-decoration-thickness: 2px; }
+    .rh-nav { font-size: 14px; line-height: 18px; }
+    .rh-nav .rh-kopf { font-weight: bold; margin: 0 0 4px; white-space: nowrap; }
+    .rh-nav ul { list-style: none; margin: 0 0 12px; padding: 0; }
+    .rh-nav li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rh-nav li.rh-aktiv { font-weight: bold; }
+    .rh-leiste { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 14px; }
+    .rh-leiste select { font: inherit; font-size: 14px; height: 28px; border: 1px solid #9A9A9A; border-radius: 3px;
+      background: #FFFFFF; color: var(--text); max-width: 260px; }
+    .dk-leiste .dk-leiste-titel { margin-right: 18px; }
+    .rh-vlinie { position: absolute; width: 0; border-left: 1px solid var(--linie); }`);
+
+  /* ---------- Hilfen ---------- */
+  const mio = (v, nk = 1) => zahl(v / 1000, nk);
+  const monat = m => MONATE[((m % 12) + 12) % 12];
+  const jahr = m => 2024 + Math.floor(m / 12);
+  function zeitraum(m0, m1) {
+    if (m0 === m1) return `${monat(m0)} ${jahr(m0)}`;
+    return jahr(m0) === jahr(m1) ? `${monat(m0)}–${monat(m1)} ${jahr(m1)}` : `${monat(m0)} ${jahr(m0)} – ${monat(m1)} ${jahr(m1)}`;
+  }
+  function link(parent, text, stem, attrs = {}) {
+    if (!stem) return el("span", attrs, parent, text);
+    return el("a", { class: "rh-link", href: stem + ".html", ...attrs }, parent, text);
+  }
+  const tip = () => document.querySelector(".dk-tooltip");
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const t = tip();
+      t.textContent = "";
+      zeilenFn().filter(Boolean).forEach((z, i) => el(i === 0 ? "b" : "div", {}, t, z));
+      t.style.display = "block";
+      const r = t.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      t.style.left = x + "px"; t.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip().style.display = "none"; });
+  }
+  const bereich = id => (R.bereiche || []).find(b => b.id === id) || {};
+  const aktuellerBereich = () => bereich(R.bereich);
+
+  /* ---------- Kopf: Brotkrume „Bereich › Seite“, Untertitel, Stand, Legende ---------- */
+  function kopf(box, o) {
+    box.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, box);
+    const t = el("div", { class: "rh-titel" }, l);
+    const b = aktuellerBereich();
+    const ziel = R.ist_start ? (R.bereich === "cockpit" ? null : R.startmenue) : b.start;
+    const bs = el("span", { class: "rh-bereich" }, t);
+    link(bs, b.name || "Controlling-Cockpit", ziel, { id: "rh-krume" });
+    t.appendChild(document.createTextNode(" › "));
+    el("span", {}, t, o.titel || R.titel || "");
+    el("div", { class: "dk-untertitel", style: "margin-top:3px;white-space:nowrap" }, l, o.untertitel || "");
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, box);
+    el("div", { class: "dk-quelle", id: "rh-stand" }, r, "Stand " + (R.stand || ""));
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    (o.legende || ["ist", "plan", "vj", "fc"]).forEach(k => {
+      const [farbe, text, rand] = LEGENDE[k];
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rand ? "outline:1px solid " + rand + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+    // Platzprüfung: Titel und Untertitel dürfen Stand und Legende nicht berühren
+    const frei = box.clientWidth - Math.max(r.querySelector("#rh-stand").offsetWidth, lg.offsetWidth) - 16;
+    if (t.offsetWidth > frei || l.querySelector(".dk-untertitel").offsetWidth > box.clientWidth - lg.offsetWidth - 16)
+      console.error("Rahmen: Titel oder Untertitel zu lang für den Kopf");
+  }
+
+  /* ---------- Navigation ---------- */
+  function navLeiste() {
+    if (DK.PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    if (!leiste) return;
+    const nav = el("nav", { class: "rh-leiste", "aria-label": "Cockpit-Navigation" });
+    leiste.insertBefore(nav, leiste.children[1] || null);
+    if (R.bereich !== "cockpit") link(nav, "Startmenü", R.startmenue);
+    const b = aktuellerBereich();
+    if (!R.ist_start && b.start) link(nav, "Start-Cockpit " + b.name, b.start);
+    const sel = el("select", { "aria-label": "Seite wählen" }, nav);
+    const gruppe = (label, liste) => {
+      const g = el("optgroup", { label }, sel);
+      liste.forEach(s => { const op = el("option", { value: s.stem }, g, s.titel); if (s.stem === R.stem) op.selected = true; });
+    };
+    gruppe(b.name || "Cockpit", (R.seiten || []).filter(s => s.art === "V"));
+    gruppe("Start-Cockpits", (R.bereiche || []).filter(x => x.start && x.id !== R.bereich)
+      .map(x => ({ stem: x.start, titel: x.name })));
+    sel.addEventListener("change", () => { if (sel.value !== R.stem) location.href = sel.value + ".html"; });
+  }
+  function navSpalte(box, o = {}) {
+    box.textContent = "";
+    box.classList.add("rh-nav");
+    const b = aktuellerBereich();
+    el("div", { class: "rh-kopf", id: "rh-nav-kopf" }, box, o.titel || "Analysen " + (b.name || ""));
+    const ul = el("ul", { id: "rh-nav-liste" }, box);
+    (R.seiten || []).filter(s => s.art === "V" && s.stem !== R.stem).forEach(s => {
+      const li = el("li", { title: s.caption }, ul);
+      link(li, s.titel, s.stem);
+    });
+    el("div", { class: "rh-kopf" }, box, "Weitere Bereiche");
+    const ul2 = el("ul", { id: "rh-nav-bereiche" }, box);
+    (R.bereiche || []).filter(x => x.id !== R.bereich && x.id !== "cockpit")
+      .forEach(x => link(el("li", {}, ul2), x.name, x.start));
+    link(el("li", {}, ul2), "Startmenü", R.startmenue);
+    if (box.scrollHeight > box.clientHeight + 1) console.error("Rahmen: Navigation passt nicht in die Spalte");
+    box.querySelectorAll("li").forEach(li => { if (li.scrollWidth > li.clientWidth + 1) console.error("Rahmen: Navigationseintrag gekürzt: " + li.textContent); });
+  }
+
+  /* ---------- Seite ---------- */
+  function seite(o = {}) {
+    DK.init({ titel: R.caption || R.titel || document.title });
+    navLeiste();
+    const spalte = o.navigation === "spalte";
+    const W = spalte ? 992 - NAV_B - 20 : 992;
+    const k = DK.box("kopf", 16, 10, 992, 46);
+    kopf(k, o);
+    DK.haarlinie(62);
+    const filter = DK.box("filter", 16, 68, W, 46, "dk-filter");
+    filter.style.justifyContent = "flex-start";
+    if (o.filterLinie !== false) DK.haarlinie(122, 16, spalte ? 1024 - 16 - W : 16);
+    let nav = null;
+    if (spalte) {
+      el("div", { class: "rh-vlinie", style: `left:${16 + W + 10}px;top:68px;height:574px` }, document.getElementById("seite"));
+      nav = DK.box("navigation", 16 + W + 20, 68, NAV_B, 574);
+      navSpalte(nav, o.nav || {});
+    }
+    return { kopf: k, filter, nav, inhalt: { x: 16, y: 130, b: W, h: 512 }, kopfNeu: oo => kopf(k, { ...o, ...oo }) };
+  }
+
+  /* ---------- Bullet-Chart (Start-Cockpits): Ist anthrazit, Vorjahr grau, Plan als Strich ----------
+     o.zeilen: [{key, label, einheit, ist, plan, vj, fmt(v), richtung, prozent?, hinweis?}] – prozent: true für
+     Quoten (Δ in %-Pkt.), sonst Δ in % des Vergleichswerts. o.auswahl, o.onClick(key), o.tooltip(z) optional. */
+  function bullet(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 20;
+    const rh = Math.floor((o.hoehe - kopfH) / n);
+    const svg = sv("svg", { width: W, height: kopfH + rh * n, role: "img", "aria-label": o.aria || "Bullet-Charts" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => Math.max(tw(z.label, 14, true), tw(z.einheit || ""))))) + 14;
+    const sp = o.spalten || [["Ist", 74], ["ΔPL", 96], ["ΔVJ", 96]];
+    const rw = sp.reduce((s, x) => s + x[1], 0) + 8;
+    const bw = W - lw - rw;
+    const dTxt = (z, ref) => {
+      if (ref == null || z.ist == null) return ["–", "neutral"];
+      const d = z.prozent ? (z.ist - ref) * 100 : (z.ist - ref) / Math.abs(ref) * 100;
+      return [delta(d, 1, z.prozent ? NBSP + "%-Pkt." : NBSP + "%"), wirkung(d, z.richtung ?? 1, 1)];
+    };
+    const kopf = sv("g", { id: "bu-kopf" }, svg);
+    let x0 = W - rw + 8;
+    sp.forEach(([t, w]) => { sv("text", { x: x0 + w, y: 13, "text-anchor": "end", class: "muted" }, kopf, t); x0 += w; });
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, yc = y + rh / 2, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (blass ? " dk-blass" : ""), id: "bu-" + z.key }, svg);
+      sv("text", { x: 0, y: yc - 8, dy: "0.35em", style: "font-weight:bold" }, g, z.label);
+      if (z.einheit) sv("text", { x: 0, y: yc + 9, dy: "0.35em", class: "muted" }, g, z.einheit);
+      const werte = [z.ist, z.plan, z.vj].filter(v => v != null);
+      const lo = Math.min(0, ...werte), hi = Math.max(...werte) * 1.08 || 1;
+      const sx = v => lw + (v - lo) / (hi - lo) * bw;
+      const bh = Math.min(24, rh * 0.62);
+      if (z.vj != null) sv("rect", { x: Math.min(sx(0), sx(z.vj)), y: yc - bh / 2, width: Math.abs(sx(z.vj) - sx(0)), height: bh, fill: FARBE.vj }, g);
+      if (z.ist != null) sv("rect", { x: Math.min(sx(0), sx(z.ist)), y: yc - bh / 6, width: Math.abs(sx(z.ist) - sx(0)), height: bh / 3, fill: FARBE.ist }, g);
+      if (z.plan != null) sv("line", { x1: sx(z.plan), x2: sx(z.plan), y1: yc - bh * 0.5 - 3, y2: yc + bh * 0.5 + 3, stroke: "#1A1A1A", "stroke-width": 2.5 }, g);
+      sv("line", { x1: sx(0), x2: sx(0), y1: yc - bh / 2 - 4, y2: yc + bh / 2 + 4, stroke: "#8C8C8C", "stroke-width": 1 }, g);
+      let x = W - rw + 8;
+      const zellen = [[z.ist == null ? "–" : z.fmt(z.ist), "font-weight:bold"]];
+      [z.plan, z.vj].forEach(ref => { const [t, kl] = dTxt(z, ref); zellen.push([t, `fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]}`]); });
+      zellen.forEach(([t, st], c) => { x += sp[c][1]; sv("text", { x, y: yc, dy: "0.35em", "text-anchor": "end", style: st }, g, t); });
+      if (tw(z.fmt(z.ist ?? 0), 14, true) > sp[0][1] - 6) console.error("Bullet: Wert zu breit: " + z.label);
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      tooltip(hit, () => (o.tooltip ? o.tooltip(z) : [z.label + (z.einheit ? ", " + z.einheit : ""),
+        `Ist ${z.ist == null ? "–" : z.fmt(z.ist)} · Plan ${z.plan == null ? "–" : z.fmt(z.plan)} · Vorjahr ${z.vj == null ? "–" : z.fmt(z.vj)}`,
+        `ΔPL ${dTxt(z, z.plan)[0]} · ΔVJ ${dTxt(z, z.vj)[0]}`, z.hinweis, o.onClick ? "Klick hebt hervor" : ""]));
+    });
+    return svg;
+  }
+
+  return { seite, kopf, navSpalte, bullet, tooltip, link, mio, monat, jahr, zeitraum, daten: R, NAV_B, LEGENDE };
+})();
+/* RAHMEN-ENDE */
+/* Abb. 3.125 „Produktionsprogrammplanung – 3-Monats-Forecast“ (6. Auflage, Kap. 3.9) – Dashboard 1024 × 646 px.
+   Rollierender Produktionsplan Juli–September 2027: oben links Absatz und Produktion (Linien) über dem
+   Fertigwarenbestand (Säulen) der Monate 2027, oben rechts die Auslastung der Anlagengruppen im Planquartal, unten
+   die Planungsmatrix (Anfangsbestand, disponierte Kundenaufträge, Absatz-Forecast, Bedarf, DB-I-Quote, geplante
+   Produktion je Monat, Endbestand) nach Produktgruppen bzw. Artikeln.
+   Daten: forecast.json aus daten_forecast.py (Cockpit-Modell + Bereichsmodul Produktion). Datenschnitte Werk und
+   Produktgruppe; Klick auf eine Zeile filtert das Mengendiagramm, Klick auf Monat oder Anlagengruppe hebt hervor. */
+(() => {
+  "use strict";
+  const { zahl, delta, NBSP, sv, el, tw, FARBE } = DK;
+  const ART = DATA.artikel.map((a, i) => ({ ...a, i })), PG = DATA.pg, AG = DATA.ag, WERKE = DATA.werke, GR = DATA.gruppen;
+  const MON = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+  const Q3 = [6, 7, 8];
+  const S = { werk: "alle", pg: "alle", auswahl: null, sort: { key: "quote", ab: true } };
+  addEventListener("keydown", e => { if (e.key === "Escape" && S.auswahl) { S.auswahl = null; zeichnen(); } });
+  const waehlen = (typ, key) => {
+    S.auswahl = S.auswahl && S.auswahl.typ === typ && S.auswahl.key === key ? null : { typ, key };
+    zeichnen();
+  };
+  const pc = (v, nk = 1) => zahl(v * 100, nk) + NBSP + "%";
+  const passt = (texte, b) => texte.find(t => tw(t) <= b) || texte[texte.length - 1];
+  const sum = (arr, f) => arr.reduce((s, x) => s + f(x), 0);
+
+  /* ---------- Daten ---------- */
+  const imFilter = a => (S.werk === "alle" || a.werk === +S.werk) && (S.pg === "alle" || a.pg === +S.pg);
+  const artikel = () => ART.filter(imFilter);
+  const bereichName = () => (S.pg !== "alle" ? PG[+S.pg] : S.werk === "alle" ? "Alle Produktgruppen" : WERKE[+S.werk]);
+  function werte(arts) {
+    const o = { ab: sum(arts, a => a.ab), disp: sum(arts, a => a.disp), absatz: sum(arts, a => a.absatz[6] + a.absatz[7] + a.absatz[8]),
+                mind: sum(arts, a => a.mind), jul: sum(arts, a => a.prod[6]), aug: sum(arts, a => a.prod[7]), sep: sum(arts, a => a.prod[8]),
+                eb: sum(arts, a => a.bestand[8]), gl: sum(arts, a => a.gl), db1: sum(arts, a => a.db1),
+                lose: sum(arts, a => a.lose[0] + a.lose[1] + a.lose[2]), avg6: sum(arts, a => a.absatz.slice(0, 6).reduce((x, y) => x + y, 0)) / 6 };
+    o.bedarf = sum(arts, a => Math.max(0, a.absatz[6] + a.absatz[7] + a.absatz[8] + a.mind - a.ab));
+    o.prod = o.jul + o.aug + o.sep;
+    o.deckung = o.absatz ? o.disp / o.absatz : 0;
+    o.quote = o.gl ? o.db1 / o.gl : 0;
+    return o;
+  }
+  function zeilen() {
+    const arts = artikel();
+    if (S.pg === "alle")
+      return PG.map((p, i) => ({ key: "pg" + i, label: p, arts: arts.filter(a => a.pg === i), info: "Produktgruppe" })).filter(z => z.arts.length);
+    const out = [];
+    AG.forEach((g, gi) => {
+      if (g.pg !== +S.pg) return;
+      const ga = arts.filter(a => a.ag === gi);
+      if (!ga.length) return;
+      out.push({ key: "ag" + gi, label: g.name, arts: ga, info: "Artikelgruppe", trenner: out.length > 0, gruppe: true });
+      ga.forEach(a => out.push({ key: "a" + a.i, label: NBSP + NBSP + NBSP + a.name, arts: [a], info: `Artikel ${a.id}, Standardlosgröße ${zahl(a.los, 0)} Stück` }));
+    });
+    return out;
+  }
+  function fokus() {
+    const s = S.auswahl && S.auswahl.typ === "zeile" ? zeilen().find(x => x.key === S.auswahl.key) : null;
+    return s ? { arts: s.arts, name: s.label.trim() } : { arts: artikel(), name: bereichName() };
+  }
+  /* Mengeneinheit je Ansicht: Tsd. Stück, bei kleinen Mengen Stück */
+  const einheit = max => (max >= 100000 ? { t: "Tsd. Stück", f: v => zahl(v / 1000, 1), k: 1000 } : { t: "Stück", f: v => zahl(v, 0), k: 1 });
+  /* Diagramm: höchstens fünf Zeichen je Säulenbeschriftung */
+  const einheitDiagramm = max => (max >= 1e6 ? { t: "Mio. Stück", f: v => zahl(v / 1e6, 2) } : max >= 10000 ? { t: "Tsd. Stück", f: v => zahl(v / 1000, 1) }
+                                                                                                  : { t: "Stück", f: v => zahl(v, 0) });
+
+  /* ---------- Layout ---------- */
+  const L = RAHMEN.seite({ legende: ["ist", "fc"], untertitel: "Alle Produktgruppen · Forecast Juli–September 2027" });
+  function filterZeichnen() {
+    L.filter.textContent = "";
+    DK.schnitt(L.filter, "Werk", "knoepfe", { optionen: [["alle", "Alle"], ["0", WERKE[0]], ["1", WERKE[1]]], wert: S.werk,
+      onChange: w => { S.werk = w; if (S.pg !== "alle" && !ART.some(a => a.pg === +S.pg && (w === "alle" || a.werk === +w))) S.pg = "alle";
+                       S.auswahl = null; filterZeichnen(); zeichnen(); } });
+    const pgs = PG.map((p, i) => [String(i), p]).filter(([i]) => ART.some(a => a.pg === +i && (S.werk === "alle" || a.werk === +S.werk)));
+    DK.schnitt(L.filter, "Produktgruppe", "dropdown", { optionen: [["alle", "Alle Produktgruppen"], ...pgs], wert: S.pg, breite: 250,
+      onChange: w => { S.pg = w; S.auswahl = null; zeichnen(); } });
+    const info = el("div", { class: "dk-schnitt", style: "color:var(--muted)" }, L.filter);
+    el("label", {}, info, "Planungszeitraum");
+    el("div", { style: "height:30px;line-height:30px;color:var(--text)" }, info, "Juli–September 2027 (3-Monats-Forecast)");
+  }
+  filterZeichnen();
+  const WL = 590, WR = 992 - WL - 24;
+  const bMe = DK.box("v-mengen", 16, 130, WL, 234);
+  const bAu = DK.box("v-auslastung", 16 + WL + 24, 130, WR, 234);
+  DK.haarlinie(370);
+  const bMx = DK.box("v-matrix", 16, 378, 992, 264);
+
+  /* ---------- Absatz, Produktion (Linien) und Bestand (Säulen) ---------- */
+  function mengen(f) {
+    const r = k => MON.map((_, i) => sum(f.arts, a => a[k][i]));
+    return { absatz: r("absatz"), prod: r("prod"), bestand: r("bestand") };
+  }
+  function mengenDiagramm(ziel, breite, hoehe, d, eh) {
+    const svg = sv("svg", { width: breite, height: hoehe, role: "img", "aria-label": "Absatz, Produktion und Fertigwarenbestand 2027" }, ziel);
+    const links = 98, rechts = 8, PW = breite - links - rechts, slot = PW / 12, bw = Math.min(26, slot * 0.6);
+    const oH = Math.round((hoehe - 22) * 0.52), uTop = oH + 8, uH = hoehe - 22 - uTop;       // oben Linien, unten Säulen
+    const fl = [...d.absatz, ...d.prod], lo = Math.min(...fl) * 0.9, hi = Math.max(...fl) * 1.02;
+    const sy = v => 24 + (oH - 30) * (1 - (v - lo) / (hi - lo || 1));
+    const bmax = Math.max(...d.bestand, 1), by = v => uTop + 16 + (uH - 16) * (1 - v / bmax);
+    const cx = i => links + slot * i + slot / 2;
+    // Planquartal hinterlegen
+    sv("rect", { x: links + slot * 6, y: 0, width: slot * 3, height: hoehe - 20, fill: "var(--flaeche)", id: "me-q3" }, svg);
+    sv("text", { x: links + slot * 7.5, y: 11, "text-anchor": "middle", class: "muted" }, svg, "3-Monats-Forecast");
+    // Legende der Linien links (direkt am Diagramm statt im Kopf)
+    const gL = sv("g", { id: "me-l1" }, svg), ym = 24 + (oH - 30) / 2;
+    sv("line", { x1: 0, x2: 16, y1: ym - 9, y2: ym - 9, stroke: "var(--ac)", "stroke-width": 2.5 }, gL);
+    sv("text", { x: 20, y: ym - 9, dy: "0.35em" }, gL, "Absatz");
+    sv("line", { x1: 0, x2: 16, y1: ym + 9, y2: ym + 9, stroke: "var(--ac)", "stroke-width": 2, "stroke-dasharray": "5 3" }, gL);
+    sv("text", { x: 20, y: ym + 9, dy: "0.35em" }, gL, "Produktion");
+    sv("text", { x: 0, y: uTop + 16 + (uH - 16) / 2, dy: "0.35em", class: "muted", id: "me-l2" }, svg, "Bestand");
+    const linie = (w, attrs) => { // Ist durchgezogen bis Juni, Forecast ab Juni grau
+      sv("polyline", { points: w.slice(0, 6).map((v, i) => `${cx(i)},${sy(v)}`).join(" "), fill: "none", ...attrs, stroke: "var(--ac)" }, svg);
+      sv("polyline", { points: w.slice(5).map((v, i) => `${cx(i + 5)},${sy(v)}`).join(" "), fill: "none", ...attrs, stroke: "var(--fc)" }, svg);
+    };
+    linie(d.prod, { "stroke-width": 2, "stroke-dasharray": "5 3" });
+    linie(d.absatz, { "stroke-width": 2.5 });
+    const gM = sv("g", { id: "me-monate" }, svg);
+    for (let i = 0; i < 12; i++) {
+      const blass = S.auswahl && S.auswahl.typ === "monat" && S.auswahl.key !== i;
+      const g = sv("g", { class: "dk-klick" + (blass ? " dk-blass" : "") }, gM);
+      sv("circle", { cx: cx(i), cy: sy(d.absatz[i]), r: 3, fill: i < 6 ? "var(--ac)" : "var(--fc)" }, g);
+      sv("circle", { cx: cx(i), cy: sy(d.prod[i]), r: 3, fill: "#FFFFFF", stroke: i < 6 ? "var(--ac)" : "var(--fc)", "stroke-width": 1.5 }, g);
+      sv("rect", { x: cx(i) - bw / 2, y: by(d.bestand[i]), width: bw, height: uTop + uH - by(d.bestand[i]), fill: i < 6 ? FARBE.ist : FARBE.fc }, g);
+      sv("text", { x: cx(i), y: by(d.bestand[i]) - 4, "text-anchor": "middle" }, g, eh.f(d.bestand[i]));
+      sv("text", { x: cx(i), y: hoehe - 4, "text-anchor": "middle", style: Q3.includes(i) ? "font-weight:bold" : "" }, g, MON[i]);
+      const hit = sv("rect", { x: links + slot * i, y: 0, width: slot, height: hoehe, fill: "transparent" }, g);
+      hit.addEventListener("click", () => waehlen("monat", i));
+      RAHMEN.tooltip(hit, () => [`${RAHMEN.monat(i)} 2027 (${i < 6 ? "Ist" : "Forecast"})`,
+        `Absatz ${zahl(d.absatz[i], 0)} Stück · Produktion ${zahl(d.prod[i], 0)} Stück`,
+        `Bestandsveränderung ${delta(d.prod[i] - d.absatz[i], 0)} Stück · Bestand Monatsende ${zahl(d.bestand[i], 0)} Stück`,
+        `Reichweite ${zahl(d.bestand[i] / (d.absatz[Math.min(11, i + 1)] || 1) * 30.4, 0)} Tage (Absatz des Folgemonats)`, "Klick hebt den Monat hervor"]);
+    }
+    sv("line", { x1: links, x2: links + PW, y1: uTop + uH + 0.5, y2: uTop + uH + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+  }
+  function botschaftMe(d, f, eh) {
+    const ab = d.bestand[5], eb = d.bestand[8], pr = d.prod[6] + d.prod[7] + d.prod[8], as = d.absatz[6] + d.absatz[7] + d.absatz[8];
+    const wer = f.name === "Alle Produktgruppen" ? "" : f.name + ": ";
+    if (S.auswahl && S.auswahl.typ === "monat") {
+      const i = S.auswahl.key;
+      return passt([`${wer}${RAHMEN.monat(i)} (${i < 6 ? "Ist" : "Forecast"}): Produktion ${eh.f(d.prod[i])}, Absatz ${eh.f(d.absatz[i])}, Bestand ${eh.f(d.bestand[i])} ${eh.t}`,
+                    `${RAHMEN.monat(i)}: Produktion ${eh.f(d.prod[i])}, Absatz ${eh.f(d.absatz[i])}, Bestand ${eh.f(d.bestand[i])}`], WL);
+    }
+    const r = as ? (pr - as) / as * 100 : 0;
+    return passt([`${wer}Produktion Juli–September ${delta(r, 1, NBSP + "%")} zum Absatz – Bestand ${eb >= ab ? "steigt" : "sinkt"} von ${eh.f(ab)} auf ${eh.f(eb)} ${eh.t}`,
+                  `${wer}Produktion ${delta(r, 1, NBSP + "%")} zum Absatz, Bestand ${eh.f(ab)} → ${eh.f(eb)} ${eh.t}`,
+                  `Produktion ${delta(r, 1, NBSP + "%")} zum Absatz, Bestand ${eh.f(ab)} → ${eh.f(eb)}`], WL);
+  }
+
+  /* ---------- Auslastung der Anlagengruppen im Planquartal ---------- */
+  const ausl = g => ({ q3: sum(g.bel, x => x) / sum(g.pk, x => x), h1: g.bel_h1 / g.pk_h1 });
+  function auslastungDiagramm(ziel, breite, hoehe) {
+    const n = GR.length, kopf = 18, rh = Math.floor((hoehe - kopf) / n), bh = Math.round(rh * 0.5);
+    const svg = sv("svg", { width: breite, height: kopf + rh * n, role: "img", "aria-label": "Auslastungsgrad der Anlagengruppen" }, ziel);
+    const lw = 172, rw = 46, PW = breite - lw - rw, sx = v => lw + Math.min(v, 1.1) / 1.1 * PW;
+    sv("text", { x: sx(1), y: 12, "text-anchor": "middle", class: "muted", id: "au-100" }, svg, "100" + NBSP + "%");
+    sv("line", { x1: 1, x2: 1, y1: 2, y2: 15, stroke: "var(--ac)", "stroke-width": 2.5 }, svg);
+    sv("text", { x: 8, y: 12, class: "muted" }, svg, "Ist Januar–Juni");
+    GR.forEach((g, j) => {
+      const a = ausl(g), y = kopf + j * rh, yc = y + rh / 2, blass = S.auswahl && S.auswahl.typ === "gruppe" && S.auswahl.key !== j;
+      const gg = sv("g", { class: "dk-klick" + (blass ? " dk-blass" : ""), id: "au-" + j }, svg);
+      sv("text", { x: 0, y: yc, dy: "0.35em" }, gg, g.name);
+      sv("rect", { x: lw, y: yc - bh / 2, width: sx(a.q3) - lw, height: bh, fill: FARBE.fc }, gg);
+      // Ist Januar–Juni als Strich (Vergleich)
+      sv("line", { x1: sx(a.h1), x2: sx(a.h1), y1: yc - bh / 2 - 3, y2: yc + bh / 2 + 3, stroke: "var(--ac)", "stroke-width": 2.5 }, gg);
+      sv("text", { x: breite, y: yc, dy: "0.35em", "text-anchor": "end" }, gg, zahl(a.q3 * 100, 0));
+      const hit = sv("rect", { x: 0, y, width: breite, height: rh, fill: "transparent" }, gg);
+      hit.addEventListener("click", () => waehlen("gruppe", j));
+      RAHMEN.tooltip(hit, () => [`${g.name} (${g.anlagen} Anlagen)`, `Auslastungsgrad Juli–September (Forecast) ${pc(a.q3)}`,
+        `Juli ${pc(g.bel[0] / g.pk[0], 0)} · August ${pc(g.bel[1] / g.pk[1], 0)} · September ${pc(g.bel[2] / g.pk[2], 0)}`,
+        `Januar–Juni (Ist) ${pc(a.h1)} · freie Plankapazität im Quartal ${zahl(sum(g.pk, x => x) - sum(g.bel, x => x), 0)} h`,
+        "Gilt für das Unternehmen (nicht je Werk oder Produktgruppe)", "Klick hebt hervor"]);
+    });
+    sv("line", { x1: sx(1) + 0.5, x2: sx(1) + 0.5, y1: kopf - 2, y2: kopf + rh * n, stroke: "#1A1A1A", "stroke-width": 1, "stroke-dasharray": "3 3" }, svg);
+    sv("line", { x1: lw + 0.5, x2: lw + 0.5, y1: kopf, y2: kopf + rh * n, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+  }
+  function botschaftAu() {
+    if (S.auswahl && S.auswahl.typ === "gruppe") {
+      const g = GR[S.auswahl.key], a = ausl(g);
+      return passt([`${g.name}: ${pc(a.q3)} im Planquartal, ${pc(a.h1)} im 1. Halbjahr`, `${g.name}: ${pc(a.q3)} (1. Halbjahr ${pc(a.h1)})`], WR);
+    }
+    const s = GR.map(g => ({ g, a: ausl(g) })).sort((x, y) => y.a.q3 - x.a.q3)[0];
+    const eng = GR.filter(g => ausl(g).q3 > 1).length;
+    return passt([eng ? `${eng} Anlagengruppe${eng > 1 ? "n" : ""} über 100 % – Engpass ${s.g.name} (${pc(s.a.q3, 0)})`
+                      : `Kein Engpass: höchstens ${pc(s.a.q3, 0)} (${s.g.name})`, eng ? `Engpass ${s.g.name} (${pc(s.a.q3, 0)})` : `Kein Engpass, höchstens ${pc(s.a.q3, 0)}`], WR);
+  }
+
+  /* ---------- Matrix ---------- */
+  function spalten(eh) {
+    const m = v => eh.f(v);
+    return [
+      { key: "label", titel: S.pg === "alle" ? "Produktgruppe" : "Artikel" },
+      { key: "ab", titel: "AB Lager", breite: 72, fmt: m, id: "sp-ab" },
+      { key: "disp", titel: "Aufträge", breite: 70, fmt: m },
+      { key: "absatz", titel: "Absatz FC", breite: 78, fmt: m },
+      { key: "deckung", titel: "Deckung", breite: 92, typ: "anteil", id: "sp-deckung" },
+      { key: "bedarf", titel: "Bedarf", breite: 68, fmt: m, id: "sp-bedarf" },
+      { key: "quote", titel: "DB I %", breite: 62, fmt: v => zahl(v * 100, 1), id: "sp-quote" },
+      { key: "jul", titel: "Jul", breite: 62, fmt: m, id: "sp-jul" },
+      { key: "aug", titel: "Aug", breite: 62, fmt: m },
+      { key: "sep", titel: "Sep", breite: 62, fmt: m },
+      { key: "prod", titel: "Produktion", breite: 82, fmt: m },
+      { key: "eb", titel: "EB Lager", breite: 72, fmt: m } ];
+  }
+  function matrixZeilen() {
+    const z = zeilen().map(x => ({ ...x, werte: werte(x.arts) }));
+    if (S.sort && S.pg === "alle") {
+      const k = S.sort.key;
+      z.sort((a, b) => (k === "label" ? a.label.localeCompare(b.label, "de") : a.werte[k] - b.werte[k]) * (S.sort.ab ? -1 : 1));
+    }
+    return z;
+  }
+  function botschaftMx(z, alle, eh) {
+    if (S.auswahl && S.auswahl.typ === "zeile") {
+      const x = z.find(y => y.key === S.auswahl.key);
+      if (x) { const w = x.werte; return passt([
+        `${x.label.trim()}: Bedarf ${eh.f(w.bedarf)}, geplante Produktion ${eh.f(w.prod)} ${eh.t} in ${zahl(w.lose, 0)} Fertigungsaufträgen; ${pc(w.deckung, 0)} des Absatzes disponiert`,
+        `${x.label.trim()}: Bedarf ${eh.f(w.bedarf)}, Produktion ${eh.f(w.prod)} ${eh.t}, ${pc(w.deckung, 0)} disponiert`], 992); }
+    }
+    const d = alle.bedarf ? alle.prod / alle.bedarf : 0;
+    return passt([`Geplante Produktion ${eh.f(alle.prod)} ${eh.t} deckt den Bedarf von ${eh.f(alle.bedarf)} zu ${pc(d, 0)}; erst ${pc(alle.deckung, 0)} des Absatz-Forecasts sind als Kundenaufträge disponiert`,
+                  `Produktion ${eh.f(alle.prod)} ${eh.t} deckt den Bedarf zu ${pc(d, 0)}; ${pc(alle.deckung, 0)} des Absatzes disponiert`], 992);
+  }
+
+  /* ---------- Zeichnen ---------- */
+  function zeichnen() {
+    L.kopfNeu({ untertitel: `${bereichName()} · Forecast Juli–September 2027` });
+    const f = fokus(), d = mengen(f), ehD = einheitDiagramm(Math.max(...d.absatz, ...d.prod, ...d.bestand));
+    let v = DK.visual(bMe, { titel: "Absatz, Produktion und Fertigwarenbestand 2027", einheit: ehD.t, botschaft: botschaftMe(d, f, ehD) });
+    mengenDiagramm(v.flaeche, v.breite, v.hoehe, d, ehD);
+    v = DK.visual(bAu, { titel: "Auslastungsgrad Juli–September", einheit: "%", botschaft: botschaftAu() });
+    auslastungDiagramm(v.flaeche, v.breite, v.hoehe);
+    const z = matrixZeilen(), alle = werte(artikel());
+    const eh = einheit(Math.max(...z.map(x => x.werte.absatz)));
+    v = DK.visual(bMx, { titel: "Produktionsplanung Juli–September 2027" + (S.pg === "alle" ? "" : " – " + PG[+S.pg]), einheit: eh.t, botschaft: botschaftMx(z, alle, eh) });
+    DK.matrix(v.flaeche, { spalten: spalten(eh), zeilenhoehe: 18,
+      zeilen: [...z.map(x => ({ key: x.key, label: x.label, werte: x.werte, trenner: x.trenner })), { key: "summe", label: "Summe", werte: alle, summe: true }],
+      auswahl: S.auswahl && S.auswahl.typ === "zeile" ? S.auswahl.key : null, onClick: key => waehlen("zeile", key),
+      sortierung: S.pg === "alle" ? S.sort : null,
+      onSort: S.pg === "alle" ? key => { S.sort = S.sort && S.sort.key === key ? (S.sort.ab ? null : { key, ab: true }) : { key, ab: false }; zeichnen(); } : null,
+      tooltip: x => { const y = z.find(q => q.key === x.key), w = x.werte; return [`${x.label.trim()} – ${y.info}`,
+        `Anfangsbestand 30.06. ${zahl(w.ab, 0)} Stück · Mindestbestand ${zahl(w.mind, 0)} Stück · Ø Absatz Januar–Juni ${zahl(w.avg6, 0)} Stück/Monat`,
+        `Absatz-Forecast ${zahl(w.absatz, 0)} Stück, davon disponierte Kundenaufträge ${zahl(w.disp, 0)} (${pc(w.deckung, 0)}), offen ${zahl(w.absatz - w.disp, 0)}`,
+        `Bedarf = Absatz + Mindestbestand − Anfangsbestand = ${zahl(w.bedarf, 0)} Stück`,
+        `Geplante Produktion ${zahl(w.prod, 0)} Stück in ${zahl(w.lose, 0)} Fertigungsaufträgen → Endbestand 30.09. ${zahl(w.eb, 0)} Stück`,
+        `DB-I-Quote Januar–Juni ${pc(w.quote)}`, "Klick filtert das Mengendiagramm"]; } });
+    if (DK._ebenenNeu) DK._ebenenNeu();
+  }
+
+  /* ---------- Lernplattform ---------- */
+  DK.ebenen({
+    regeln: [
+      { nr: 1, ziel: "v-mengen", versatz: [0, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage je Visual",
+        text: "Jedes Visual sagt, was der Plan bedeutet: Produktion über oder unter dem Absatz und die Folge für den Bestand, Engpass oder freie Kapazität, Deckung des Bedarfs und Anteil der bereits disponierten Aufträge. Das Original hatte nur den Titel „Absatz, Produkion und Lagerbestand“." },
+      { nr: 2, ziel: "kopf-legende", anker: "links", versatz: [-6, -2], regel: "UNIFY – Semantische Notation", titel: "Ist anthrazit, Forecast grau",
+        text: "Ist-Monate sind anthrazit, Forecast-Monate grau – in Säulen, Linien, Punkten und den Auslastungsbalken. Das Original markierte die drei Planmonate gelb, zeichnete Oktober bis Dezember aber wieder schwarz wie Ist und nannte die Forecast-Linien „Absatz Ist“ und „Produktion Ist“." },
+      { nr: 3, ziel: "me-l2", anker: "links", versatz: [78, -22], regel: "EXPRESS – Passende Darstellung", titel: "Flussgrößen und Bestand getrennt",
+        text: "Absatz und Produktion (Mengen je Monat) stehen als Linien oben, der Bestand (Stichtagsgröße) als Säulen darunter – auf derselben Zeitachse, aber mit eigenem Maßstab. Im Original lagen die Linien auf den Bestandssäulen und teilten sich eine Achse." },
+      { nr: 4, ziel: "au-100", versatz: [28, -2], regel: "EXPRESS – Passende Darstellung", titel: "Kapazitätsabgleich im Blatt",
+        text: "Die Auslastung der sechs Anlagengruppen im Planquartal steht als Balken an der 100-%-Linie, der Strich zeigt das 1. Halbjahr. Im Original führte nur eine Schaltfläche „Anlagenauslastung“ auf eine andere Seite – ob das Programm fertigbar ist, war nicht zu sehen." },
+      { nr: 5, ziel: "v-matrix", versatz: [-410, 0], regel: "CHECK – Visuelle Integrität", titel: "Nachrechenbarer Plan",
+        text: "Bedarf = Absatz-Forecast + Mindestbestand − Anfangsbestand; Endbestand = Anfangsbestand + Produktion − Absatz. Alle Mengen stammen aus dem Cockpit-Modell und stimmen mit Bestandsmanagement und Absatzplanung überein. Im Original ließen sich Spalten wie „Opt. Programm“ und „progn. EB Lager“ nicht aus den übrigen herleiten." },
+      { nr: 6, ziel: "sp-deckung", versatz: [0, 180], regel: "CONDENSE – Informationsdichte", titel: "17 Spalten auf 12",
+        text: "Die Auftragsdeckung ist ein Balken ab null; Ø Absatz, offener Planabsatz, Mindestmenge, Standardlosgröße und Zahl der Fertigungsaufträge stehen im Tooltip. Im Original waren die Spaltenköpfe abgeschnitten, die Zeilen unten ebenfalls." },
+      { nr: 7, ziel: "v-matrix", versatz: [-340, 0], regel: "STRUCTURE – Inhalte ordnen", titel: "Rangfolge nach Deckungsbeitrag",
+        text: "Die Produktgruppen sind wie im Original nach der DB-I-Quote absteigend sortiert – bei einem Engpass hat das ertragsstärkste Programm Vorrang; ein Klick auf den Spaltenkopf sortiert neu. Artikel erscheinen über den Datenschnitt Produktgruppe, gegliedert nach Artikelgruppen." },
+      { nr: 8, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Gelb, Gitter und Schaltflächen",
+        text: "Gelb gefüllte Zellen, Gitternetz, Filterpfeile in den Spaltenköpfen, Stempel und die drei schattierten Schaltflächen entfallen. Das Planquartal ist durch eine helle Fläche und fette Monatsnamen gekennzeichnet." },
+    ],
+    nachbauIntro: "Seitengröße benutzerdefiniert 1024 × 646 px. Schrift Arial: Beschriftungen 10,5 pt, Visualtitel 12 pt, Berichtstitel 16,5 pt. Datenmodell: Faktentabelle Mengen (Artikel, Monat, Art Ist/Forecast, Absatz, Produktion, Bestand) wie in der CSV-Datei, Dimension Artikel (Werk, Produktgruppe, Artikelgruppe, Mindestbestand, Losgröße), Faktentabelle Anlagenzeiten (Anlagengruppe, Monat, Belegungszeit, Plankapazität).",
+    nachbau: [
+      { id: "A", ziel: "filter", versatz: [-470, 0], titel: "Datenschnitte Werk und Produktgruppe", visual: "Datenschnitt (Kacheln) und Datenschnitt (Dropdown, Einfachauswahl)",
+        felder: "Werk; Produktgruppe", hinweis: "Planungszeitraum als fester Seitenfilter (Monat 7–9 2027); bei rollierender Planung relativer Datumsfilter „nächste 3 Monate“." },
+      { id: "B", ziel: "v-mengen", versatz: [0, 0], titel: "Absatz, Produktion, Bestand", visual: "Liniendiagramm über Säulendiagramm (zwei Visuals mit gleicher X-Achse)",
+        felder: "Oben: X Monat, Werte Absatz und Produktion; unten: X Monat, Wert Bestand Monatsende",
+        format: "Absatz durchgezogen 2,5 px, Produktion gestrichelt 2 px; Farbe nach Art: Ist #3A3F44, Forecast #8F8F8F (bedingte Formatierung bzw. zwei Reihen); Planquartal über Analysebereich „Schattierung“", hinweis: "Achsen und Gitternetz aus, Datenbeschriftung der Säulen an." },
+      { id: "C", ziel: "v-auslastung", versatz: [0, 20], titel: "Auslastungsgrad der Anlagengruppen", visual: "Gruppiertes Balkendiagramm",
+        felder: "Y: Anlagengruppe; X: Auslastungsgrad Juli–September = DIVIDE(Belegungszeit, Plankapazität); Fehlerbalken bzw. zweite Reihe als Strich: Januar–Juni",
+        format: "Balken #8F8F8F; konstante Linie 100 % gestrichelt", hinweis: "Vom Datenschnitt Produktgruppe ausnehmen (Interaktionen bearbeiten)." },
+      { id: "D", ziel: "v-matrix", versatz: [0, 0], titel: "Planungsmatrix", visual: "Matrix",
+        felder: "Zeilen: Produktgruppe, Artikelgruppe, Artikel; Werte: Anfangsbestand, disponierte Aufträge, Absatz Forecast, Deckung, Bedarf, DB-I-Quote, Produktion Juli/August/September, Summe, Endbestand",
+        format: "Deckung: Datenbalken #3A3F44, Minimum 0, Maximum 1; Sortierung nach DB-I-Quote absteigend", hinweis: "Bedarf = SUMX(Artikel, MAX(0, Absatz FC + Mindestbestand − Anfangsbestand))." },
+    ],
+    theme: DK.thema(),
+    csv: { name: "produktionsprogramm_forecast_daten.csv", text: () => {
+      const z = ["Werk;Produktgruppe;Artikelgruppe;Artikel;Bezeichnung;Jahr;Monat;Art;Absatz_Stk;Produktion_Stk;Bestand_Monatsende_Stk;Disponierte_Auftraege_Q3_Stk;Mindestbestand_Stk;Losgroesse_Stk;DB_I_Quote_H1"];
+      ART.forEach(a => { for (let i = 0; i < 12; i++) z.push([WERKE[a.werk], PG[a.pg], AG[a.ag].name, a.id, a.name, 2027, i + 1, i < 6 ? "Ist" : "Forecast",
+        a.absatz[i], a.prod[i], a.bestand[i], a.disp, a.mind, a.los, String(Math.round(a.db1 / a.gl * 10000) / 10000).replace(".", ",")].join(";")); });
+      return z.join("\r\n"); } },
+    tabellen: () => {
+      const f = fokus(), d = mengen(f), z = matrixZeilen(), n = v => zahl(v, 0);
+      return [
+        { titel: `Absatz, Produktion, Bestand 2027 (Stück) – ${f.name}`, kopf: ["Monat", "Absatz", "Produktion", "Bestand"],
+          zeilen: MON.map((m, i) => [m + (i < 6 ? "" : " (FC)"), n(d.absatz[i]), n(d.prod[i]), n(d.bestand[i])]) },
+        { titel: "Auslastungsgrad der Anlagengruppen (%)", kopf: ["Anlagengruppe", "Jan–Jun", "Jul", "Aug", "Sep", "Jul–Sep"],
+          zeilen: GR.map(g => [g.name, zahl(ausl(g).h1 * 100, 1), ...g.bel.map((b, i) => zahl(b / g.pk[i] * 100, 1)), zahl(ausl(g).q3 * 100, 1)]) },
+        { titel: "Produktionsplanung Juli–September 2027 (Stück)", kopf: ["Zeile", "AB Lager", "Aufträge", "Absatz FC", "Deckung %", "Bedarf", "DB I %", "Jul", "Aug", "Sep", "Produktion", "EB Lager"],
+          zeilen: z.map(x => { const w = x.werte; return [x.label.trim(), n(w.ab), n(w.disp), n(w.absatz), zahl(w.deckung * 100, 0), n(w.bedarf), zahl(w.quote * 100, 1), n(w.jul), n(w.aug), n(w.sep), n(w.prod), n(w.eb)]; }) },
+      ];
+    },
+  });
+  zeichnen();
+})();
+
+</script>
+</body>
+</html>

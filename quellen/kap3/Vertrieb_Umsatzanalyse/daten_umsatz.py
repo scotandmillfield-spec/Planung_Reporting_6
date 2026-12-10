@@ -27,7 +27,7 @@ for sz, m0, ziel in (("ist", 24, 0), ("plan", 36, 1), ("ist", 36, 2), ("fc", 36,
         for m, v in werte.items():
             if m0 <= m < m0 + 12 and v[2]:
                 paare.setdefault((k, a), [[0.0] * 12 for _ in range(3)])[ziel][m - m0] += v[2]
-zeilen = [[k, a, *[[round(x, 1) for x in r] for r in w]] for (k, a), w in sorted(paare.items())]
+zeilen = [[k, a, *[[round(x, 2) for x in r] for r in w]] for (k, a), w in sorted(paare.items())]
 
 daten = {
     "rahmen": G["rahmen_daten"](STEM), "ist_bis": 5,

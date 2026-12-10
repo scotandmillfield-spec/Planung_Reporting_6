@@ -1,0 +1,126 @@
+﻿Projekt_Nr;Projekt;Niederlassung;Status;Jahr;Monat;Art;Leistung_TEUR;Einzelkosten_TEUR;Plan_Leistung_TEUR;Plan_Einzelkosten_TEUR
+P2502;Klinik Süd, Station 3;München;abgeschlossen;2026;1;Ist;201,4;188,1;;
+P2502;Klinik Süd, Station 3;München;abgeschlossen;2026;2;Ist;102,4;95,7;;
+P2504;Pflegeheim Sonnenhang;Berlin;abgeschlossen;2026;1;Ist;333,7;305,8;;
+P2504;Pflegeheim Sonnenhang;Berlin;abgeschlossen;2026;2;Ist;221,6;203,0;;
+P2504;Pflegeheim Sonnenhang;Berlin;abgeschlossen;2026;3;Ist;106,3;97,4;;
+P2505;Wohnquartier Feldmark;Zürich;abgeschlossen;2026;1;Ist;383,9;348,3;;
+P2505;Wohnquartier Feldmark;Zürich;abgeschlossen;2026;2;Ist;383,9;348,3;;
+P2505;Wohnquartier Feldmark;Zürich;abgeschlossen;2026;3;Ist;345,2;313,2;;
+P2505;Wohnquartier Feldmark;Zürich;abgeschlossen;2026;4;Ist;273,8;248,5;;
+P2505;Wohnquartier Feldmark;Zürich;abgeschlossen;2026;5;Ist;181,8;165,0;;
+P2505;Wohnquartier Feldmark;Zürich;abgeschlossen;2026;6;Ist;87,2;79,2;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;1;Ist;98,3;94,4;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;2;Ist;167,8;161,3;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;3;Ist;244,2;234,7;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;4;Ist;320,2;307,8;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;5;Ist;391,0;375,8;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;6;Ist;452,5;434,9;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;7;Ist;501,5;482,1;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;8;Ist;535,6;514,8;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;9;Ist;553,0;531,6;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;10;Ist;553,0;531,6;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;11;Ist;535,6;514,8;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2026;12;Ist;501,5;482,1;;
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2027;1;Ist;452,5;434,9;388,3;341,7
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2027;2;Ist;391,0;375,8;295,8;260,3
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2027;3;Ist;320,2;307,8;200,6;176,5
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2027;4;Ist;244,2;234,7;112,7;99,1
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2027;5;Ist;167,8;161,3;0,0;0,0
+P2601;Klinikum Ost, Neubau;Berlin;abgeschlossen;2027;6;Ist;98,3;94,4;0,0;0,0
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;3;Ist;103,4;94,8;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;4;Ist;215,6;197,5;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;5;Ist;324,7;297,5;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;6;Ist;409,2;375,0;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;7;Ist;455,1;417,1;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;8;Ist;455,1;417,1;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;9;Ist;409,2;375,0;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;10;Ist;324,7;297,5;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;11;Ist;215,6;197,5;;
+P2602;Seniorenzentrum Talblick;Köln;abgeschlossen;2026;12;Ist;103,4;94,8;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;5;Ist;78,9;75,1;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;6;Ist;164,4;156,5;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;7;Ist;247,6;235,8;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;8;Ist;312,1;297,2;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;9;Ist;347,1;330,5;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;10;Ist;347,1;330,5;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;11;Ist;312,1;297,2;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2026;12;Ist;247,6;235,8;;
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2027;1;Ist;164,4;156,5;92,5;81,4
+P2603;Hotel Seeblick;Zürich;abgeschlossen;2027;2;Ist;78,9;75,1;0,0;0,0
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2026;7;Ist;84,4;78,1;;
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2026;8;Ist;161,5;149,4;;
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2026;9;Ist;242,2;224,1;;
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2026;10;Ist;315,5;292,0;;
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2026;11;Ist;373,7;345,8;;
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2026;12;Ist;410,9;380,2;;
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;1;Ist;423,7;392,1;454,8;400,3
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;2;Ist;410,9;380,2;422,8;372,0
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;3;Ist;373,7;345,8;362,1;318,7
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;4;Ist;315,5;292,0;279,8;246,3
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;5;Ist;242,2;224,1;185,9;163,6
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;6;Ist;161,5;149,4;94,5;83,2
+P2604;Verwaltungsgebäude Kreishaus;Frankfurt;in Arbeit;2027;7;Forecast;84,4;78,1;0,0;0,0
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2026;9;Ist;87,9;86,0;;
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2026;10;Ist;156,4;153,2;;
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2026;11;Ist;230,7;225,9;;
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2026;12;Ist;302,8;296,5;;
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;1;Ist;367,2;359,6;442,1;389,1
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;2;Ist;419,5;410,8;494,2;434,9
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;3;Ist;456,2;446,8;521,3;458,7
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;4;Ist;475,2;465,3;521,3;458,7
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;5;Ist;475,2;465,3;494,2;434,9
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;6;Ist;456,2;446,8;442,1;389,1
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;7;Forecast;419,5;410,8;369,5;325,1
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;8;Forecast;367,2;359,6;282,4;248,5
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;9;Forecast;302,8;296,5;189,2;166,5
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;10;Forecast;230,7;225,9;101,4;89,2
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;11;Forecast;156,4;153,2;0,0;0,0
+P2605;Schulcampus Nord;Hamburg;in Arbeit;2027;12;Forecast;87,9;86,1;0,0;0,0
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;1;Ist;91,1;85,1;101,3;89,1
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;2;Ist;179,1;167,3;204,9;180,3
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;3;Ist;269,6;251,9;309,0;271,9
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;4;Ist;348,9;325,9;395,7;348,2
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;5;Ist;407,3;380,5;452,8;398,5
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;6;Ist;438,2;409,4;472,7;416,0
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;7;Forecast;438,2;409,4;452,8;398,5
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;8;Forecast;407,3;380,5;395,7;348,2
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;9;Forecast;348,9;325,9;309,0;271,9
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;10;Forecast;269,6;251,9;204,9;180,3
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;11;Forecast;179,1;167,3;101,3;89,1
+P2701;Pflegezentrum Rosengarten;München;in Arbeit;2027;12;Forecast;91,1;85,1;0,0;0,0
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;2;Ist;93,8;92,7;106,1;93,4
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;3;Ist;201,5;199,1;235,1;206,9
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;4;Ist;301,7;298,1;347,3;305,6
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;5;Ist;371,1;366,8;411,4;362,1
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;6;Ist;395,9;391,2;411,4;362,1
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;7;Forecast;371,1;366,8;347,3;305,6
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;8;Forecast;301,7;298,1;235,1;206,9
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;9;Forecast;201,5;199,1;106,1;93,4
+P2702;Ärztehaus am Ring;Köln;in Arbeit;2027;10;Forecast;93,8;92,7;0,0;0,0
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;3;Ist;94,5;86,6;89,2;78,5
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;4;Ist;197,0;180,5;185,8;163,5
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;5;Ist;296,7;271,8;279,9;246,3
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;6;Ist;373,9;342,7;352,8;310,4
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;7;Forecast;415,9;381,1;392,4;345,3
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;8;Forecast;415,9;381,1;392,4;345,3
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;9;Forecast;373,9;342,7;352,8;310,4
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;10;Forecast;296,7;271,8;279,9;246,3
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;11;Forecast;197,0;180,5;185,8;163,5
+P2703;Wohnanlage Parkterrassen;Wien;in Arbeit;2027;12;Forecast;94,5;86,6;89,2;78,5
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;4;Ist;93,4;88,1;99,9;87,9
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;5;Ist;166,2;156,8;181,9;160,1
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;6;Ist;245,2;231,2;270,0;237,6
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;7;Forecast;321,8;303,5;354,1;311,6
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;8;Forecast;390,2;368,0;427,0;375,8
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;9;Forecast;445,7;420,4;483,2;425,2
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;10;Forecast;484,7;457,3;518,5;456,3
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;11;Forecast;504,9;476,3;530,6;466,9
+P2704;Klinik West, OP-Trakt;Köln;in Arbeit;2027;12;Forecast;504,9;476,3;518,5;456,3
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;6;Ist;93,5;84,0;91,7;80,7
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;7;Forecast;207,1;186,1;203,0;178,7
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;8;Forecast;306,0;274,9;300,0;264,0
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;9;Forecast;362,4;325,6;355,3;312,7
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;10;Forecast;362,4;325,6;355,3;312,7
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;11;Forecast;306,0;274,9;300,0;264,0
+P2705;Hotel Altstadt;Berlin;in Arbeit;2027;12;Forecast;207,1;186,1;203,0;178,7

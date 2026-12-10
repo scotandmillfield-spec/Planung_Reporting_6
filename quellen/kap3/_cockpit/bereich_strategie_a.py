@@ -61,7 +61,7 @@ PEST_BEREICHE = [("P", "Politisch"), ("W", "Wirtschaftlich"), ("S", "Sozio-kultu
 PEST = [
     ("stabilitaet", "P", "Politische Stabilität", "hoch", "O", 0.07, 9, 9, (7, 8, 9)),
     ("handel", "P", "Gesetzgebung Handel", "keine Änderungen", None, 0.03, 6, 6, (5, 6, 8)),
-    ("steuern", "P", "Steuergesetzgebung", "Privilegien entfallen", "T", 0.07, 4, 5, (3, 4, 5)),
+    ("steuern", "P", "Steuergesetzgebung", "Vorteile entfallen", "T", 0.07, 4, 5, (3, 4, 5)),
     ("umweltgesetze", "P", "Umweltgesetzgebung", "höhere Grenzwerte", "T", 0.03, 3, 4, (2, 3, 4)),
     ("kapital", "P", "Kapitalregulierung", "Kredite strenger", "T", 0.03, 3, 3, (2, 3, 4)),
     ("arbeitsmarkt", "P", "Arbeitsmarkt", "Fachkräfte knapp", "T", 0.05, 4, 5, (3, 4, 5)),
@@ -69,17 +69,17 @@ PEST = [
     ("arbeitslosigkeit", "W", "Arbeitslosigkeit", "sehr gering", "O", 0.04, 9, 9, (8, 8, 9)),
     ("zinsen", "W", "Zinsentwicklung", "steigend", "T", 0.04, 2, 3, (2, 3, 4)),
     ("geldpolitik", "W", "Geldpolitik", "wenig Einfluss", None, 0.03, 5, 5, (4, 5, 6)),
-    ("wechselkurse", "W", "Wechselkurse", "Euro zum Dollar fester", "T", 0.05, 3, 4, (2, 3, 4)),
+    ("wechselkurse", "W", "Wechselkurse", "Euro wertet auf", "T", 0.05, 3, 4, (2, 3, 4)),
     ("kaufkraft", "W", "Verfügbare Kaufkraft", "hoch", "O", 0.04, 7, 7, (6, 7, 8)),
     ("demografie", "S", "Demografie", "stabil", None, 0.04, 6, 6, (5, 6, 6)),
     ("bevoelkerung", "S", "Bevölkerungswachstum", "gering", "T", 0.03, 4, 4, (3, 4, 4)),
     ("bildung", "S", "Bildungsstand", "sehr hoch", "O", 0.04, 9, 9, (8, 9, 9)),
-    ("lebensstil", "S", "Kultur, Lebensstil", "Wohnkomfort gefragt", "O", 0.03, 8, 8, (7, 8, 9)),
+    ("lebensstil", "S", "Kultur, Lebensstil", "Wohnen wichtiger", "O", 0.03, 8, 8, (7, 8, 9)),
     ("karriere", "S", "Karriereerwartungen", "hoch", "O", 0.03, 7, 7, (6, 7, 7)),
     ("innovation", "T", "Innovationspotenzial", "sehr hoch", "O", 0.06, 9, 9, (8, 9, 10)),
     ("automatisierung", "T", "Automatisierung", "sehr hoch", "O", 0.03, 9, 9, (5, 9, 10)),
     ("digitalisierung", "T", "Digitalisierung", "mittelmäßig", None, 0.06, 5, 4, (4, 5, 8)),
-    ("patente", "T", "Neuentwicklungen, Patente", "gering", "T", 0.04, 3, 3, (3, 3, 3)),
+    ("patente", "T", "Neuentwicklungen", "wenige Patente", "T", 0.04, 3, 3, (3, 3, 3)),
     ("patentschutz", "T", "Patentschutz", "hoch", "O", 0.03, 6, 6, (6, 6, 7)),
     ("forschung_staat", "T", "Staatliche Forschung", "mittelmäßig", None, 0.05, 5, 5, (5, 5, 6)),
     ("forschung_privat", "T", "Private F&E-Ausgaben", "hoch", "O", 0.05, 8, 8, (7, 8, 9)),
@@ -164,12 +164,12 @@ WETTBEWERBER = ["Wettbewerber A", "Wettbewerber B", "Wettbewerber C"]
 # Nachhaltige Ziele (Start-Cockpit, Abb. 3.97) – Texte und Bewertungen des Originals
 # ---------------------------------------------------------------------------------------------------------------
 NACHHALTIGE_ZIELE = [
-    ("wirtschaftlich", "Wirtschaftlich", "Qualitätsführer, aber Rendite unter Plan",
-     "Qualitätsführer mit digitalen Produkten", 7, 8, ["roi", "wachstum"]),
-    ("oekologisch", "Ökologisch", "Energieverbrauch und CO₂ zu hoch",
-     "klimaneutral, 20 % weniger Energie", 5, 7, ["energie", "co2"]),
-    ("sozial", "Sozial", "wenig Netzwerke und Entwicklung",
-     "Engagement und Entwicklung ausbauen", 2, 5, ["sozial", "zufriedenheit"]),
+    ("wirtschaftlich", "Wirtschaftlich", "International Qualitätsführer durch Produktqualität und Technologie",
+     "Qualitätsführer bleiben, mehr digitale Produkte für die Kunden", 7, 8, ["roi", "wachstum"]),
+    ("oekologisch", "Ökologisch", "Energieverbrauch und CO₂-Emissionen zu hoch",
+     "Klimaneutral werden; zunächst 20 % weniger Energie in drei Jahren", 5, 7, ["energie", "co2"]),
+    ("sozial", "Sozial", "Einzelne Aktivitäten und Netzwerke, wenig Personalentwicklung",
+     "Lokales Engagement erweitern, Personalentwicklung forcieren", 2, 5, ["sozial", "zufriedenheit"]),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------

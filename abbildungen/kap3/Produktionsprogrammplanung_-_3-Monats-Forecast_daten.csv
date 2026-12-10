@@ -1,0 +1,721 @@
+﻿Werk;Produktgruppe;Artikelgruppe;Artikel;Bezeichnung;Jahr;Monat;Art;Absatz_Stk;Produktion_Stk;Bestand_Monatsende_Stk;Disponierte_Auftraege_Q3_Stk;Mindestbestand_Stk;Losgroesse_Stk;DB_I_Quote_H1
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;1;Ist;4011;5358;4427;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;2;Ist;5313;5316;4430;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;3;Ist;5280;5204;4354;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;4;Ist;4946;5364;4772;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;5;Ist;5060;5880;5592;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;6;Ist;5815;5113;4890;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;7;Forecast;4847;4276;4319;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;8;Forecast;4396;5233;5156;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;9;Forecast;5306;4925;4775;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;10;Forecast;5061;5019;4733;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;11;Forecast;5141;4636;4228;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT10;Hubsäule zweistufig;2027;12;Forecast;4539;4450;4139;4203;2836;280;0,1994
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;1;Ist;2114;2289;1809;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;2;Ist;2156;2413;2066;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;3;Ist;2429;2498;2135;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;4;Ist;2297;2375;2213;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;5;Ist;2443;2719;2489;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;6;Ist;2463;2126;2152;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;7;Forecast;2205;1882;1829;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;8;Forecast;1867;2393;2355;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;9;Forecast;2361;2399;2393;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;10;Forecast;2482;2353;2264;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;11;Forecast;2354;2235;2145;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT11;Hubsäule dreistufig;2027;12;Forecast;2231;2220;2134;1448;1067;210;0,2036
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;1;Ist;3315;3641;2904;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;2;Ist;3552;3998;3350;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;3;Ist;3974;3526;2902;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;4;Ist;3336;3942;3508;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;5;Ist;3775;3705;3438;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;6;Ist;3496;3557;3499;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;7;Forecast;3346;2768;2921;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;8;Forecast;2887;3428;3462;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;9;Forecast;3671;3937;3728;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;10;Forecast;3754;3640;3614;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;11;Forecast;3704;3199;3109;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Hubsäulen;AT12;Hubsäule kompakt;2027;12;Forecast;3253;3156;3012;2195;1646;340;0,1575
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;1;Ist;5330;5504;4450;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;2;Ist;5254;6059;5255;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;3;Ist;5885;5831;5201;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;4;Ist;5915;6180;5466;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;5;Ist;5735;5831;5562;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;6;Ist;5862;5672;5372;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;7;Forecast;5496;4824;4700;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;8;Forecast;4651;5766;5815;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;9;Forecast;5785;5450;5480;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;10;Forecast;5817;5805;5468;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;11;Forecast;5597;4934;4805;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT13;Steuerbox Basis;2027;12;Forecast;5289;5199;4715;3915;2422;690;0,1873
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;1;Ist;5163;5568;4580;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;2;Ist;5474;5900;5006;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;3;Ist;5962;6551;5595;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;4;Ist;6035;6029;5589;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;5;Ist;5931;6431;6089;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;6;Ist;6278;5775;5586;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;7;Forecast;5478;4853;4961;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;8;Forecast;4836;5722;5847;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;9;Forecast;6032;6254;6069;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;10;Forecast;6097;5623;5595;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;11;Forecast;6016;5464;5043;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT14;Steuerbox Memory;2027;12;Forecast;5383;5407;5067;3469;2674;470;0,2205
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;1;Ist;5030;5382;4361;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;2;Ist;5405;6725;5681;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;3;Ist;6354;5836;5163;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;4;Ist;5621;5885;5427;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;5;Ist;5827;6422;6022;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;6;Ist;6297;5297;5022;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;7;Forecast;5159;4828;4691;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;8;Forecast;4684;5576;5583;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;9;Forecast;5633;6090;6040;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;10;Forecast;6067;5585;5558;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;11;Forecast;5997;5236;4797;3436;3408;1030;0,2163
+Werk Süd;Tischantriebe;Tischsteuerungen;AT15;Handschalter mit Display;2027;12;Forecast;5250;5276;4823;3436;3408;1030;0,2163
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;1;Ist;5132;5433;4435;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;2;Ist;5322;6330;5443;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;3;Ist;6368;6377;5452;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;4;Ist;5879;5928;5501;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;5;Ist;5742;6484;6243;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;6;Ist;6352;5324;5215;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;7;Forecast;5338;4772;4649;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;8;Forecast;4647;5402;5404;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;9;Forecast;5707;5700;5397;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;10;Forecast;5789;5829;5437;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;11;Forecast;5746;5116;4807;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT20;Doppelantrieb Standard;2027;12;Forecast;5203;5135;4739;3744;2480;310;0,1553
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;1;Ist;2959;3040;2379;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;2;Ist;2964;3338;2753;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;3;Ist;3281;3368;2840;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;4;Ist;3279;3353;2914;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;5;Ist;3216;3686;3384;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;6;Ist;3433;3028;2979;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;7;Forecast;2993;2507;2493;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;8;Forecast;2600;3340;3233;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;9;Forecast;3194;3205;3244;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;10;Forecast;3273;3009;2980;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;11;Forecast;3224;3040;2796;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT21;Doppelantrieb Pflege;2027;12;Forecast;2908;2896;2784;1915;1364;220;0,18
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;1;Ist;2897;3224;2552;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;2;Ist;3177;4050;3425;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;3;Ist;3828;3568;3165;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;4;Ist;3435;3332;3062;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;5;Ist;3182;3782;3662;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;6;Ist;3830;3531;3363;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;7;Forecast;3363;2749;2749;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;8;Forecast;2875;3629;3503;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;9;Forecast;3588;3775;3690;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;10;Forecast;3754;3479;3415;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;11;Forecast;3718;3287;2984;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Doppelantriebe;AT22;Doppelantrieb mit Akku;2027;12;Forecast;3310;3410;3084;1456;1562;190;0,1517
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;1;Ist;3998;4485;3629;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;2;Ist;4257;4866;4238;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;3;Ist;5031;4782;3989;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;4;Ist;4579;5276;4686;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;5;Ist;4904;5031;4813;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;6;Ist;4970;4479;4322;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;7;Forecast;4415;3957;3864;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;8;Forecast;3958;4884;4790;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;9;Forecast;5011;5109;4888;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;10;Forecast;5021;4842;4709;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;11;Forecast;4885;4481;4305;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT23;Sesselantrieb;2027;12;Forecast;4491;4218;4032;3410;1825;540;0,2194
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;1;Ist;7759;8165;6708;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;2;Ist;7812;8896;7792;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;3;Ist;8826;8359;7325;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;4;Ist;8465;9604;8464;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;5;Ist;8753;8512;8223;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;6;Ist;8543;8507;8187;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;7;Forecast;7918;6751;7020;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;8;Forecast;6860;7960;8120;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;9;Forecast;8413;8779;8486;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;10;Forecast;8872;8358;7972;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;11;Forecast;8406;7660;7226;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT24;Kopfteilantrieb;2027;12;Forecast;7739;7450;6937;5005;4125;580;0,1519
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;1;Ist;7534;8351;6877;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;2;Ist;8244;9126;7759;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;3;Ist;9326;8784;7217;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;4;Ist;8057;8526;7686;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;5;Ist;8363;8893;8216;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;6;Ist;8758;8366;7824;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;7;Forecast;8030;6800;6594;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;8;Forecast;6827;8764;8531;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;9;Forecast;8479;8568;8620;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;10;Forecast;8667;8541;8494;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;11;Forecast;8642;7495;7347;5047;4962;1250;0,2388
+Werk Süd;Bett- und Sesselantriebe;Einzelantriebe;AT25;Funk-Handsender;2027;12;Forecast;7719;7654;7282;5047;4962;1250;0,2388
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;1;Ist;4113;5046;4115;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;2;Ist;4933;4831;4013;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;3;Ist;4797;4585;3801;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;4;Ist;4338;4902;4365;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;5;Ist;4701;5308;4972;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;6;Ist;5277;4798;4493;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;7;Forecast;4558;3904;3839;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;8;Forecast;3940;4564;4463;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;9;Forecast;4707;5175;4931;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;10;Forecast;4985;5123;5069;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;11;Forecast;5135;4564;4498;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT30;Klappenantrieb leicht;2027;12;Forecast;4641;4297;4154;1889;2624;820;0,1721
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;1;Ist;4045;4480;3686;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;2;Ist;4391;4743;4038;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;3;Ist;4754;4437;3721;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;4;Ist;4179;4911;4453;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;5;Ist;4572;5029;4910;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;6;Ist;5009;4633;4534;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;7;Forecast;4509;3823;3848;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;8;Forecast;3953;4869;4764;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;9;Forecast;5012;5300;5052;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;10;Forecast;5166;4817;4703;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;11;Forecast;5021;4583;4265;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT31;Klappenantrieb schwer;2027;12;Forecast;4484;4224;4005;3153;2660;560;0,1969
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;1;Ist;2390;2370;1920;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;2;Ist;2268;2810;2462;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;3;Ist;2827;2572;2207;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;4;Ist;2388;2855;2674;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;5;Ist;2759;2983;2898;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;6;Ist;2886;2442;2454;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;7;Forecast;2515;2147;2086;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;8;Forecast;2125;2680;2641;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;9;Forecast;2643;2650;2648;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;10;Forecast;2638;2381;2391;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;11;Forecast;2599;2503;2295;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Hochfrontklappen;AT32;Faltklappenantrieb;2027;12;Forecast;2466;2355;2184;1309;1446;450;0,1599
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;1;Ist;2332;2630;2082;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;2;Ist;2519;3170;2733;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;3;Ist;3058;2807;2482;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;4;Ist;2848;3058;2692;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;5;Ist;2891;2795;2596;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;6;Ist;2746;2627;2477;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;7;Forecast;2441;2092;2128;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;8;Forecast;2200;2767;2695;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;9;Forecast;2735;2750;2710;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;10;Forecast;2788;2744;2666;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;11;Forecast;2704;2404;2366;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT33;Oberschranklift;2027;12;Forecast;2527;2434;2273;1617;1258;240;0,1661
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;1;Ist;1187;1198;976;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;2;Ist;1223;1631;1384;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;3;Ist;1560;1411;1235;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;4;Ist;1350;1488;1373;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;5;Ist;1519;1716;1570;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;6;Ist;1602;1305;1273;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;7;Forecast;1258;1202;1217;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;8;Forecast;1180;1288;1325;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;9;Forecast;1329;1414;1410;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;10;Forecast;1444;1396;1362;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;11;Forecast;1415;1209;1156;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT34;Arbeitsplattenlift;2027;12;Forecast;1218;1201;1139;912;555;170;0,1344
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;1;Ist;2148;2009;1577;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;2;Ist;1935;2119;1761;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;3;Ist;2093;2083;1751;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;4;Ist;2019;2322;2054;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;5;Ist;2236;2497;2315;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;6;Ist;2473;2347;2189;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;7;Forecast;2128;1821;1882;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;8;Forecast;1858;2142;2166;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;9;Forecast;2244;2241;2163;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;10;Forecast;2249;2073;1987;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;11;Forecast;2114;2065;1938;1411;990;200;0,1411
+Werk Süd;Klappenantriebe;Liftsysteme;AT35;Hängeschranklift;2027;12;Forecast;2012;1953;1879;1411;990;200;0,1411
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;1;Ist;4342;4656;3871;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;2;Ist;4803;6052;5120;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;3;Ist;5992;5290;4418;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;4;Ist;4909;5831;5340;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;5;Ist;5562;5575;5353;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;6;Ist;5598;5451;5206;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;7;Forecast;4960;4087;4333;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;8;Forecast;4451;5121;5003;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;9;Forecast;5236;5129;4896;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;10;Forecast;5230;5781;5447;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;11;Forecast;5537;4579;4489;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT40;Öffnungsantrieb Schubkasten;2027;12;Forecast;4860;4769;4398;2932;2566;1110;0,1538
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;1;Ist;6250;6942;5798;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;2;Ist;7005;7424;6217;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;3;Ist;7417;7497;6297;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;4;Ist;7140;7442;6599;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;5;Ist;7246;7855;7208;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;6;Ist;7673;6887;6422;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;7;Forecast;6119;5050;5353;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;8;Forecast;5397;7110;7066;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;9;Forecast;7099;6742;6709;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;10;Forecast;6801;6381;6289;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;11;Forecast;6763;6420;5946;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT41;Öffnungsantrieb breit;2027;12;Forecast;6323;6178;5801;4344;3514;910;0,1556
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;1;Ist;10625;11432;9036;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;2;Ist;10645;13648;12039;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;3;Ist;13628;13580;11991;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;4;Ist;13059;13428;12360;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;5;Ist;13476;13928;12812;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;6;Ist;13669;13459;12602;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;7;Forecast;12007;9477;10072;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;8;Forecast;9975;12547;12644;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;9;Forecast;12624;12509;12529;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;10;Forecast;13214;12685;12000;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;11;Forecast;12535;10916;10381;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Schubkastenöffner;AT42;Sensortaster;2027;12;Forecast;11194;11105;10292;7258;7000;2220;0,178
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;1;Ist;2656;3389;2829;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;2;Ist;3326;3401;2904;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;3;Ist;3460;3747;3191;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;4;Ist;3530;3942;3603;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;5;Ist;3733;3997;3867;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;6;Ist;4025;3671;3513;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;7;Forecast;3511;3026;3028;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;8;Forecast;3161;3871;3738;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;9;Forecast;3733;3867;3872;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;10;Forecast;3947;3616;3541;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;11;Forecast;3683;3561;3419;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT43;Drehtürantrieb;2027;12;Forecast;3556;3341;3204;2626;1477;430;0,1582
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;1;Ist;2036;2052;1619;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;2;Ist;1921;2406;2104;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;3;Ist;2445;2267;1926;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;4;Ist;2100;2248;2074;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;5;Ist;2226;2609;2457;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;6;Ist;2480;2152;2129;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;7;Forecast;2192;1887;1824;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;8;Forecast;1890;2352;2286;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;9;Forecast;2327;2308;2267;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;10;Forecast;2385;2390;2272;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;11;Forecast;2335;2094;2031;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT44;Schiebetürantrieb;2027;12;Forecast;2092;1926;1865;994;1086;310;0,1408
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;1;Ist;6338;6814;5557;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;2;Ist;6891;8535;7201;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;3;Ist;8451;8509;7259;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;4;Ist;8294;8618;7583;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;5;Ist;8186;8758;8155;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;6;Ist;8168;7706;7693;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;7;Forecast;7622;6776;6847;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;8;Forecast;6826;8193;8214;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;9;Forecast;8413;7977;7778;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;10;Forecast;8185;8234;7827;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;11;Forecast;8272;7533;7088;4415;3810;1480;0,1822
+Werk Süd;Öffnungsantriebe;Türantriebe;AT45;Türdämpfer elektrisch;2027;12;Forecast;7284;6932;6736;4415;3810;1480;0,1822
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;1;Ist;44279;47763;39145;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;2;Ist;45932;48252;41465;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;3;Ist;48289;46307;39483;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;4;Ist;45291;48496;42688;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;5;Ist;46948;54069;49809;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;6;Ist;52189;46068;43688;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;7;Forecast;43457;38895;39126;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;8;Forecast;38702;44299;44723;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;9;Forecast;46742;49381;47362;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;10;Forecast;48526;44562;43398;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;11;Forecast;45673;41167;38892;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT10;Vollauszug 30 kg;2027;12;Forecast;42660;42113;38345;12563;18614;2760;0,0959
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;1;Ist;39460;42578;35126;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;2;Ist;42765;51047;43408;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;3;Ist;50271;48329;41466;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;4;Ist;47374;46178;40270;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;5;Ist;42652;46786;44404;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;6;Ist;46206;45955;44153;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;7;Forecast;43872;34682;34963;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;8;Forecast;36243;45198;43918;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;9;Forecast;45447;47767;46238;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;10;Forecast;46444;42247;42041;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;11;Forecast;45311;42673;39403;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT11;Vollauszug 50 kg;2027;12;Forecast;40686;38360;37077;25723;26519;2120;0,1297
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;1;Ist;37511;36161;29227;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;2;Ist;34834;39286;33679;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;3;Ist;39522;41545;35702;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;4;Ist;38818;37613;34497;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;5;Ist;35902;41562;40157;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;6;Ist;41256;37964;36865;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;7;Forecast;36519;30794;31140;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;8;Forecast;30737;36615;37018;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;9;Forecast;39126;40241;38133;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;10;Forecast;37998;37924;38059;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;11;Forecast;38502;32486;32043;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Vollauszüge;LT12;Vollauszug 70 kg;2027;12;Forecast;34091;34292;32244;15281;22485;1610;0,1057
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;1;Ist;48401;54317;43134;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;2;Ist;52879;63932;54187;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;3;Ist;62761;63068;54494;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;4;Ist;59675;58796;53615;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;5;Ist;56868;64611;61358;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;6;Ist;61030;54291;54619;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;7;Forecast;53009;43042;44652;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;8;Forecast;45500;56396;55548;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;9;Forecast;56362;59712;58898;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;10;Forecast;58849;52609;52658;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;11;Forecast;55522;50915;48051;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT13;Teilauszug 25 kg;2027;12;Forecast;50138;46827;44740;27343;26220;4760;0,1403
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;1;Ist;41739;42470;33984;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;2;Ist;42249;47828;39563;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;3;Ist;47383;47569;39749;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;4;Ist;44184;46094;41659;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;5;Ist;43747;48947;46859;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;6;Ist;48778;43342;41423;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;7;Forecast;42230;37187;36380;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;8;Forecast;36482;42904;42802;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;9;Forecast;44288;45829;44343;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;10;Forecast;45284;41798;40857;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;11;Forecast;43234;40426;38049;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT14;Teilauszug mit Dämpfung;2027;12;Forecast;40503;41238;38784;16674;17637;3570;0,1117
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;1;Ist;108419;115244;93178;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;2;Ist;114643;138805;117340;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;3;Ist;133149;118327;102518;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;4;Ist;117910;132595;117203;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;5;Ist;121131;129523;125595;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;6;Ist;130061;115800;111334;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;7;Forecast;107324;89531;93541;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;8;Forecast;97512;118914;114943;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;9;Forecast;117251;119044;116736;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;10;Forecast;119525;112988;110199;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;11;Forecast;118278;106409;98330;27555;47718;5800;0,1554
+Werk Nord;Schubkastenführungen;Teilauszüge;LT15;Rollschubführung;2027;12;Forecast;106480;104088;95938;27555;47718;5800;0,1554
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;1;Ist;128497;143002;118391;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;2;Ist;146800;155821;127412;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;3;Ist;152857;150608;125163;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;4;Ist;144399;174454;155218;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;5;Ist;164896;153213;143535;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;6;Ist;148596;152329;147268;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;7;Forecast;144940;120477;122805;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;8;Forecast;122425;145385;145765;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;9;Forecast;154687;153556;144634;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;10;Forecast;156040;153059;141653;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;11;Forecast;153607;141050;129096;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT30;Topfscharnier 110°;2027;12;Forecast;140152;136882;125826;59645;72866;13790;-0,0148
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;1;Ist;96626;108697;86013;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;2;Ist;108299;124119;101833;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;3;Ist;119165;120134;102802;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;4;Ist;114468;112678;101012;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;5;Ist;110405;129777;120384;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;6;Ist;122428;103754;101710;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;7;Forecast;104488;98818;96040;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;8;Forecast;93599;105962;108403;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;9;Forecast;112452;116556;112507;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;10;Forecast;112247;107540;107800;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;11;Forecast;114945;106097;98952;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT31;Topfscharnier 165°;2027;12;Forecast;101939;95139;92152;44104;47851;8700;-0,0719
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;1;Ist;46242;49449;38253;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;2;Ist;48123;57425;47555;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;3;Ist;55707;56070;47918;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;4;Ist;52761;52145;47302;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;5;Ist;52239;62666;57729;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;6;Ist;60364;54197;51562;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;7;Forecast;50985;45878;46455;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;8;Forecast;45291;52064;53228;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;9;Forecast;54695;59396;57929;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;10;Forecast;57695;51411;51645;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;11;Forecast;54617;50968;47996;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Scharniere;LT32;Glastürscharnier;2027;12;Forecast;50068;49991;47919;21771;25940;5130;-0,0075
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;1;Ist;70864;80474;64116;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;2;Ist;78391;93440;79165;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;3;Ist;88421;81701;72445;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;4;Ist;81768;87528;78205;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;5;Ist;86340;91114;82979;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;6;Ist;81977;78551;79553;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;7;Forecast;77648;65453;67358;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;8;Forecast;68888;83379;81849;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;9;Forecast;82412;84292;83729;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;10;Forecast;84290;76618;76057;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;11;Forecast;81910;75331;69478;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT33;Bügelgriff;2027;12;Forecast;74038;72435;67875;29223;48134;6150;-0,0155
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;1;Ist;170868;188727;152727;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;2;Ist;187705;209538;174560;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;3;Ist;199498;192518;167580;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;4;Ist;184145;203324;186759;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;5;Ist;193170;206889;200478;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;6;Ist;211226;184253;173505;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;7;Forecast;178014;152920;148411;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;8;Forecast;152381;191510;187540;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;9;Forecast;190718;184577;181399;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;10;Forecast;191154;194417;184662;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;11;Forecast;187931;160924;157655;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT34;Muschelgriff;2027;12;Forecast;171640;168589;154604;91869;113152;9520;-0,0968
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;1;Ist;369940;379284;303849;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;2;Ist;381605;436506;358750;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;3;Ist;429680;441680;370750;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;4;Ist;419909;430921;381762;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;5;Ist;398088;451035;434709;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;6;Ist;445455;426963;416217;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;7;Forecast;398505;302173;319885;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;8;Forecast;331041;421249;410093;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;9;Forecast;420726;420770;410137;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;10;Forecast;420169;403859;393827;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;11;Forecast;404686;348569;337710;144122;227848;25000;-0,0274
+Werk Nord;Zinkdruckgussbeschläge;Griffe und Verbinder;LT35;Möbelverbinder;2027;12;Forecast;370965;382756;349501;144122;227848;25000;-0,0274
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;1;Ist;1265;1350;1055;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;2;Ist;1325;1627;1357;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;3;Ist;1549;1574;1382;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;4;Ist;1595;1830;1617;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;5;Ist;1745;1692;1564;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;6;Ist;1615;1527;1476;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;7;Forecast;1458;1260;1278;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;8;Forecast;1307;1625;1596;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;9;Forecast;1592;1501;1505;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;10;Forecast;1554;1477;1428;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;11;Forecast;1500;1445;1373;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT40;Linearachse 300 mm;2027;12;Forecast;1472;1435;1336;690;698;190;0,2257
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;1;Ist;844;930;765;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;2;Ist;902;1127;990;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;3;Ist;1140;1001;851;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;4;Ist;927;973;897;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;5;Ist;977;1062;982;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;6;Ist;1025;1009;966;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;7;Forecast;932;758;792;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;8;Forecast;818;1055;1029;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;9;Forecast;1035;990;984;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;10;Forecast;1015;1023;992;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;11;Forecast;1036;900;856;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT41;Linearachse 600 mm;2027;12;Forecast;942;970;884;322;414;140;0,1765
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;1;Ist;558;618;514;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;2;Ist;601;691;604;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;3;Ist;713;684;575;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;4;Ist;660;721;636;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;5;Ist;671;771;736;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;6;Ist;731;604;609;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;7;Forecast;623;576;562;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;8;Forecast;569;737;730;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;9;Forecast;720;697;707;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;10;Forecast;739;718;686;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;11;Forecast;697;611;600;301;388;120;0,2419
+Werk Nord;Linearmodule;Linearachsen;LT42;Teleskopachse;2027;12;Forecast;658;677;619;301;388;120;0,2419
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;1;Ist;445;461;356;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;2;Ist;425;500;431;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;3;Ist;490;514;455;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;4;Ist;488;494;461;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;5;Ist;495;544;510;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;6;Ist;505;486;491;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;7;Forecast;487;399;403;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;8;Forecast;418;541;526;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;9;Forecast;538;536;524;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;10;Forecast;532;533;525;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;11;Forecast;532;456;449;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT43;Hubmodul Waschtisch;2027;12;Forecast;490;506;465;264;250;100;0,2521
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;1;Ist;260;281;221;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;2;Ist;273;328;276;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;3;Ist;331;346;291;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;4;Ist;327;351;315;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;5;Ist;343;378;350;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;6;Ist;367;317;300;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;7;Forecast;305;289;284;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;8;Forecast;277;315;322;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;9;Forecast;341;347;328;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;10;Forecast;344;327;311;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;11;Forecast;340;323;294;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT44;Hubmodul WC;2027;12;Forecast;311;311;294;160;167;110;0,2702
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;1;Ist;511;519;425;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;2;Ist;514;612;523;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;3;Ist;584;526;465;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;4;Ist;531;547;481;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;5;Ist;520;678;639;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;6;Ist;658;544;525;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;7;Forecast;507;414;432;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;8;Forecast;435;530;527;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;9;Forecast;541;582;568;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;10;Forecast;575;528;521;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;11;Forecast;542;522;501;113;255;150;0,2053
+Werk Nord;Linearmodule;Hubmodule;LT45;Hubmodul Spiegelschrank;2027;12;Forecast;521;487;467;113;255;150;0,2053
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;1;Ist;3045;3346;2761;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;2;Ist;3299;3900;3362;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;3;Ist;3775;3425;3012;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;4;Ist;3373;3605;3244;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;5;Ist;3430;3677;3491;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;6;Ist;3690;3599;3400;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;7;Forecast;3432;2930;2898;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;8;Forecast;2892;3596;3602;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;9;Forecast;3606;3539;3535;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;10;Forecast;3602;3382;3315;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;11;Forecast;3506;3317;3126;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT20;Steuerungsmodul Bussystem;2027;12;Forecast;3339;3318;3105;668;1921;420;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;1;Ist;3724;4235;3408;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;2;Ist;3986;4882;4304;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;3;Ist;4922;4924;4306;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;4;Ist;4639;4953;4620;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;5;Ist;4982;5188;4826;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;6;Ist;5030;4538;4334;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;7;Forecast;4401;3788;3721;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;8;Forecast;3810;4845;4756;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;9;Forecast;4752;4930;4934;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;10;Forecast;4921;4594;4607;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;11;Forecast;4922;4511;4196;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT21;Funkgateway;2027;12;Forecast;4430;4207;3973;2523;1795;620;0,2484
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;1;Ist;10361;11634;9607;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;2;Ist;11374;12758;10991;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;3;Ist;12653;12839;11177;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;4;Ist;12245;13699;12631;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;5;Ist;13623;14556;13564;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;6;Ist;14126;12293;11731;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;7;Forecast;11363;9119;9487;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;8;Forecast;9911;13371;12947;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;9;Forecast;13326;13198;12819;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;10;Forecast;12995;11615;11439;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;11;Forecast;12056;11818;11201;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Bussysteme;LT22;App-Modul;2027;12;Forecast;11877;11398;10722;4875;6525;830;0,2168
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;1;Ist;8568;9505;7525;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;2;Ist;9340;11263;9448;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;3;Ist;10627;9783;8604;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;4;Ist;9873;11782;10513;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;5;Ist;10839;11161;10835;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;6;Ist;10833;9328;9330;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;7;Forecast;9517;8290;8103;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;8;Forecast;8352;10797;10548;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;9;Forecast;10461;10590;10677;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;10;Forecast;10876;10105;9906;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;11;Forecast;10246;9429;9089;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT23;Kollisionssensor;2027;12;Forecast;9819;9544;8814;4721;4282;1820;0,2641
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;1;Ist;6448;7563;6398;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;2;Ist;7607;8500;7291;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;3;Ist;8367;8551;7475;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;4;Ist;8169;9055;8361;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;5;Ist;8705;9479;9135;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;6;Ist;9396;8139;7878;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;7;Forecast;8002;6995;6871;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;8;Forecast;6774;7723;7820;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;9;Forecast;8302;8822;8340;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;10;Forecast;8577;8523;8286;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;11;Forecast;8715;7906;7477;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT24;Positionssensor;2027;12;Forecast;7871;7448;7054;1698;4004;1430;0,1978
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;1;Ist;6538;7081;5873;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;2;Ist;7230;8602;7245;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;3;Ist;8159;7664;6750;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;4;Ist;7616;8016;7150;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;5;Ist;7343;7986;7793;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;6;Ist;8284;7639;7148;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;7;Forecast;7139;6248;6257;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;8;Forecast;6306;7225;7176;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;9;Forecast;7422;7665;7419;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;10;Forecast;7842;7948;7525;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;11;Forecast;7823;6823;6525;2055;3962;1140;0,2462
+Werk Nord;Steuerungsmodule;Sensorik;LT25;Lastsensor;2027;12;Forecast;7038;6889;6376;2055;3962;1140;0,2462
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;1;Ist;5067;5994;4970;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;2;Ist;5802;6076;5244;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;3;Ist;5998;5572;4818;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;4;Ist;5539;6111;5390;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;5;Ist;5812;6387;5965;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;6;Ist;6130;5590;5425;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;7;Forecast;5462;5201;5164;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;8;Forecast;5072;5303;5395;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;9;Forecast;5716;6422;6101;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;10;Forecast;6131;5950;5920;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;11;Forecast;6030;5235;5125;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE10;Motoreinheit;2027;12;Forecast;5502;5326;4949;686;2260;830;0,4654
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;1;Ist;3115;3692;3111;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;2;Ist;3761;4135;3485;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;3;Ist;4040;3743;3188;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;4;Ist;3409;3668;3447;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;5;Ist;3625;3707;3529;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;6;Ist;3765;3530;3294;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;7;Forecast;3343;3018;2969;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;8;Forecast;2998;3452;3423;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;9;Forecast;3606;3715;3532;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;10;Forecast;3745;3825;3612;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;11;Forecast;3697;3243;3158;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE11;Getriebeeinheit;2027;12;Forecast;3281;3099;2976;816;2024;1030;0,4692
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;1;Ist;1052;1068;868;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;2;Ist;1090;1348;1126;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;3;Ist;1312;1387;1201;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;4;Ist;1301;1268;1168;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;5;Ist;1216;1224;1176;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;6;Ist;1256;1107;1027;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;7;Forecast;1036;979;970;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;8;Forecast;946;1060;1084;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;9;Forecast;1119;1200;1165;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;10;Forecast;1244;1133;1054;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;11;Forecast;1155;1159;1058;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Antriebsersatzteile;SE12;Netzteil;2027;12;Forecast;1100;1058;1016;0;634;1380;0,4596
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;1;Ist;6617;8290;7083;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;2;Ist;8366;9277;7994;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;3;Ist;9589;9509;7914;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;4;Ist;8677;8509;7746;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;5;Ist;8470;9551;8827;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;6;Ist;9160;8596;8263;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;7;Forecast;7880;6641;7024;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;8;Forecast;7064;8343;8303;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;9;Forecast;8269;8282;8316;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;10;Forecast;8781;8340;7875;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;11;Forecast;8424;7366;6817;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE13;Führungsschiene;2027;12;Forecast;7443;7734;7108;2267;3905;4210;0,4425
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;1;Ist;12596;12399;10112;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;2;Ist;12204;14957;12865;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;3;Ist;14670;14717;12912;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;4;Ist;14549;15480;13843;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;5;Ist;15175;15669;14337;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;6;Ist;14982;14365;13720;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;7;Forecast;13171;9825;10374;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;8;Forecast;10741;15042;14675;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;9;Forecast;14950;14745;14470;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;10;Forecast;14646;14130;13954;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;11;Forecast;14568;12608;11994;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE14;Dämpfereinheit;2027;12;Forecast;12355;11965;11604;1897;6922;3330;0,4636
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;1;Ist;37943;42062;33925;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;2;Ist;40519;55048;48454;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;3;Ist;55453;46470;39471;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;4;Ist;42349;44539;41661;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;5;Ist;45065;51262;47858;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;6;Ist;48678;43544;42724;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;7;Forecast;41221;32388;33891;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;8;Forecast;34621;44013;43283;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;9;Forecast;43754;43136;42665;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;10;Forecast;44390;42859;41134;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;11;Forecast;44814;38973;35293;12119;22205;10530;0,4646
+Werk Nord;Ersatzteile;Beschlagersatzteile;SE15;Scharnierarm;2027;12;Forecast;38081;39179;36391;12119;22205;10530;0,4646
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;1;Ist;1106;1170;948;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;2;Ist;1182;1472;1238;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;3;Ist;1381;1318;1175;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;4;Ist;1324;1479;1330;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;5;Ist;1368;1359;1321;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;6;Ist;1353;1421;1389;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;7;Forecast;1326;988;1051;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;8;Forecast;1091;1387;1347;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;9;Forecast;1343;1305;1309;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;10;Forecast;1352;1288;1245;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;11;Forecast;1292;1231;1184;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE20;Nachrüstsatz Klappe;2027;12;Forecast;1225;1127;1086;148;677;650;0,4792
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;1;Ist;5395;6546;5514;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;2;Ist;6551;7347;6310;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;3;Ist;7227;6622;5705;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;4;Ist;6224;6844;6325;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;5;Ist;6838;7362;6849;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;6;Ist;7007;6629;6471;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;7;Forecast;6228;5050;5293;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;8;Forecast;5455;6468;6306;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;9;Forecast;6641;7287;6952;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;10;Forecast;7043;6338;6247;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;11;Forecast;6802;6441;5886;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE21;Nachrüstsatz Auszug;2027;12;Forecast;6185;6115;5816;2765;2582;1050;0,4632
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;1;Ist;1762;2008;1663;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;2;Ist;1955;1952;1660;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;3;Ist;1984;2153;1829;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;4;Ist;2058;2135;1906;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;5;Ist;2079;2186;2013;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;6;Ist;2078;1944;1879;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;7;Forecast;1811;1579;1647;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;8;Forecast;1695;2195;2147;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;9;Forecast;2130;1827;1844;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;10;Forecast;1965;2067;1946;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;11;Forecast;1976;1738;1708;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Küche;SE22;Nachrüstsatz Öffner;2027;12;Forecast;1786;1722;1644;129;849;730;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;1;Ist;483;546;447;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;2;Ist;542;505;410;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;3;Ist;488;438;360;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;4;Ist;413;515;462;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;5;Ist;500;504;466;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;6;Ist;492;478;452;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;7;Forecast;431;341;362;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;8;Forecast;368;427;421;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;9;Forecast;443;488;466;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;10;Forecast;466;443;443;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;11;Forecast;468;415;390;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE23;Nachrüstsatz Bett;2027;12;Forecast;430;422;382;0;208;280;0,4596
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;1;Ist;875;1127;933;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;2;Ist;1111;1110;932;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;3;Ist;1100;1100;932;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;4;Ist;1014;1042;960;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;5;Ist;1016;1052;996;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;6;Ist;1054;999;941;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;7;Forecast;895;765;811;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;8;Forecast;800;849;860;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;9;Forecast;899;990;951;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;10;Forecast;991;882;842;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;11;Forecast;914;920;848;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE24;Nachrüstsatz Sessel;2027;12;Forecast;881;870;837;368;575;450;0,4839
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;1;Ist;1938;2083;1727;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;2;Ist;2106;2507;2128;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;3;Ist;2458;2532;2202;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;4;Ist;2494;2509;2217;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;5;Ist;2352;2621;2486;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;6;Ist;2657;2414;2243;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;7;Forecast;2197;1765;1811;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;8;Forecast;1850;2447;2408;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;9;Forecast;2390;2224;2242;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;10;Forecast;2401;2372;2213;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;11;Forecast;2313;2145;2045;300;1152;330;0,4661
+Werk Nord;Nachrüstsätze;Nachrüstsätze Pflege;SE25;Nachrüstsatz Waschtisch;2027;12;Forecast;2128;1987;1904;300;1152;330;0,4661

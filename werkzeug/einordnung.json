@@ -644,6 +644,713 @@
   "hinweis": "Hinweis: Abb. 3.79–3.177 (Kap. 3.9) liegen in einer eigenen Datei"
  },
  {
+  "folie": 1001,
+  "nr": "3.79",
+  "titel": "Startmenü des BI-gestützten Controlling-Cockpits",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1002,
+  "nr": "3.80",
+  "titel": "Start-Cockpit für die Leitung (operatives Controlling)",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1003,
+  "nr": "3.81",
+  "titel": "Kacheloptik für das Start-Cockpit",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1004,
+  "nr": "3.82",
+  "titel": "Rentabilitäts-Kennzahlen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1005,
+  "nr": "3.83",
+  "titel": "ROI-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1006,
+  "nr": "3.84",
+  "titel": "Ergebnisobjekthierarchien (In Anlehnung an Schön (1999, S. 63))",
+  "art": "D",
+  "hinweis": "Schema im Cockpit-Kapitel (Bereich Leitung operativ) – im Buchstil neu zeichnen"
+ },
+ {
+  "folie": 1007,
+  "nr": "3.85",
+  "titel": "Erfolgsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1008,
+  "nr": "3.86",
+  "titel": "Business-Unit-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1009,
+  "nr": "3.87",
+  "titel": "Umsatz-, DB- und Auftrags-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1010,
+  "nr": "3.88",
+  "titel": "Betriebswirtschaftliche Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1011,
+  "nr": "3.89",
+  "titel": "Kostenstellenanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1012,
+  "nr": "3.90",
+  "titel": "Finanz-Kennzahlen-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1013,
+  "nr": "3.91",
+  "titel": "Cash-Flow-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1014,
+  "nr": "3.92",
+  "titel": "Working-Capital-Management-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1015,
+  "nr": "3.93",
+  "titel": "Cash-to-Cash-Cycle-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1016,
+  "nr": "3.94",
+  "titel": "Bilanz",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1017,
+  "nr": "3.95",
+  "titel": "Gewinn- und Verlustrechnung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1018,
+  "nr": "3.96",
+  "titel": "Einzel-Kennzahlen-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung operativ; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1019,
+  "nr": "3.97",
+  "titel": "Strategische Planung – Start-Cockpit",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1020,
+  "nr": "3.9X",
+  "titel": "Die Sustainable Development Goals - UN SDGs (Quelle: United Nations 2024)",
+  "art": "D",
+  "hinweis": "Neue Abbildung ohne Nummer (UN-SDGs): keine SDG-Icons nachzeichnen – neutrales Raster der 17 Ziele (Nummer + Name) im Buchstil, Quelle United Nations 2024"
+ },
+ {
+  "folie": 1021,
+  "nr": "3.98",
+  "titel": "Strategische Planung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1022,
+  "nr": "3.99",
+  "titel": "Umweltanalyse in Form der Pest-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1023,
+  "nr": "3.100",
+  "titel": "Marktanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1024,
+  "nr": "3.101",
+  "titel": "Ansatz des strategischen Managements nach Wertketten (In Anlehnung an Porter 1985 sowie Bea und Haas 2013, S. 129)",
+  "art": "D",
+  "hinweis": "Wertkette (native Formen) – im Buchstil neu zeichnen; Quelle in der Caption"
+ },
+ {
+  "folie": 1025,
+  "nr": "3.101",
+  "titel": "Ansatz des Strategischen Managements nach Wertketten (Quelle: leicht verändert aus Bea und Haas (2017), S. 129.)",
+  "art": "DUP",
+  "hinweis": "Doppelte Abb. 3.101 (Bildfassung aus Bea und Haas) – entfällt, Abb. 3.101 wird einmal neu gezeichnet"
+ },
+ {
+  "folie": 1026,
+  "nr": "3.102",
+  "titel": "Unternehmensanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1027,
+  "nr": "3.103",
+  "titel": "SWOT-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1028,
+  "nr": "3.104",
+  "titel": "Marktwachstum-Marktanteil-Matrix (BCG-Matrix)",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1029,
+  "nr": "3.105",
+  "titel": "Marktattraktivität-Wettbewerbsstärke-Matrix (McKinsey-Matrix)",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1030,
+  "nr": "3.106",
+  "titel": "Produktlebenzyklus und Erfahrungskurve",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1031,
+  "nr": "3.107",
+  "titel": "Kommentare und Maßnahmen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Leitung strategisch; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1032,
+  "nr": "3.108",
+  "titel": "Vertrieb: Start-Cockpit",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1033,
+  "nr": "3.109",
+  "titel": "Vertrieb: Umsatzanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1034,
+  "nr": "3.110",
+  "titel": "Vertrieb: Erfolgsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1035,
+  "nr": "3.111",
+  "titel": "Vertrieb: Dynamische ABC-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1036,
+  "nr": "3.112",
+  "titel": "Vertrieb: Geo- und Strukturanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1037,
+  "nr": "3.113",
+  "titel": "Vertrieb: Neu- und Bestandskundenanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1038,
+  "nr": "3.114",
+  "titel": "Vertrieb: Auftragsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1039,
+  "nr": "3.115",
+  "titel": "Vertrieb: Angebotsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1040,
+  "nr": "3.116",
+  "titel": "Vertrieb: Verkaufschancen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1041,
+  "nr": "3.117",
+  "titel": "Vertrieb: Verkaufspreisanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1042,
+  "nr": "3.118",
+  "titel": "Vertrieb: Konditionen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1043,
+  "nr": "3.119",
+  "titel": "Vertrieb: Verkäuferanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1044,
+  "nr": "3.120",
+  "titel": "Vertrieb: Liefertreue Versand",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1045,
+  "nr": "3.121",
+  "titel": "Vertrieb: Lieferqualität",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1046,
+  "nr": "3.122",
+  "titel": "Forderungsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Vertrieb; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1047,
+  "nr": "3.123",
+  "titel": "Start-Cockpit des operativen Produktions-Controllings",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1048,
+  "nr": "3.124",
+  "titel": "Produktionsprogrammanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1049,
+  "nr": "3.125",
+  "titel": "Produktionsprogrammplanung – 3-Monats-Forecast",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1050,
+  "nr": "3.126",
+  "titel": "Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis",
+  "art": "D",
+  "hinweis": "Schema im Cockpit-Kapitel (Bereich Produktion) – im Buchstil neu zeichnen"
+ },
+ {
+  "folie": 1051,
+  "nr": "3.127",
+  "titel": "Werksergebnis/Fertigungskostenstellenanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1052,
+  "nr": "3.128",
+  "titel": "Produktivität",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1053,
+  "nr": "3.129",
+  "titel": "Gesamtanlageneffektivität",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1054,
+  "nr": "3.130",
+  "titel": "Anlagenauslastung – Nutzzeiten",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1055,
+  "nr": "3.131",
+  "titel": "Anlagenauslastung – Leerzeiten und Instandhaltung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1056,
+  "nr": "3.132",
+  "titel": "Anlagenauslastung – Anlagekosten zur Auslastung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1057,
+  "nr": "3.133",
+  "titel": "Fertigungsmitarbeiter",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1058,
+  "nr": "3.134",
+  "titel": "Bestandsmanagement",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1059,
+  "nr": "3.135",
+  "titel": "Termineinhaltung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1060,
+  "nr": "3.136",
+  "titel": "Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1061,
+  "nr": "3.137",
+  "titel": "Qualitäts-Cockpit – Fehlerart/Fehlergrund",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Produktion; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1062,
+  "nr": "3.138",
+  "titel": "Einkauf: Start-Cockpit",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1063,
+  "nr": "3.139",
+  "titel": "Einkauf: Einkaufsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1064,
+  "nr": "3.140",
+  "titel": "Einkauf: ABC-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1065,
+  "nr": "3.141",
+  "titel": "Einkauf: XYZ-Analyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1066,
+  "nr": "3.142",
+  "titel": "Einkauf: Geo- und Strukturanalysen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1067,
+  "nr": "3.143",
+  "titel": "Einkauf: Einkäuferanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1068,
+  "nr": "3.144",
+  "titel": "Einkauf: Einkaufspreisanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1069,
+  "nr": "3.145",
+  "titel": "Einkauf: Konditionenanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1070,
+  "nr": "3.146",
+  "titel": "Einkauf: Lieferantenanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1071,
+  "nr": "3.147",
+  "titel": "Einkauf: Lageranalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1072,
+  "nr": "3.148",
+  "titel": "Einkauf: Liefertreue",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1073,
+  "nr": "3.149",
+  "titel": "Einkauf: Lieferqualität",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Einkauf; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1074,
+  "nr": "3.150",
+  "titel": "Projekte Start-Cockpit",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1075,
+  "nr": "3.151",
+  "titel": "Projektübersicht",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1076,
+  "nr": "3.152",
+  "titel": "Projektübersicht mit Kontextmenü",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1077,
+  "nr": "3.153",
+  "titel": "Projektinformationen/Kommentare/Maßnahmen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1078,
+  "nr": "3.154",
+  "titel": "Projekterfolg",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1079,
+  "nr": "3.155",
+  "titel": "Projekttermine",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1080,
+  "nr": "3.156",
+  "titel": "Projekt-Finanzen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1081,
+  "nr": "3.157",
+  "titel": "Projekt-Risiken",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1082,
+  "nr": "3.158",
+  "titel": "Projekt Ressourcen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Projekte; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1083,
+  "nr": "3.159",
+  "titel": "Personal: Start Cockpit",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1084,
+  "nr": "3.160",
+  "titel": "Vollzeitkräfteanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1085,
+  "nr": "3.161",
+  "titel": "Austrittsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1086,
+  "nr": "3.162",
+  "titel": "Personal: Bestandsplanung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1087,
+  "nr": "3.163",
+  "titel": "Personal: Bedarfsplanung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1088,
+  "nr": "3.164",
+  "titel": "Personalgewinnung - Kanal",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1089,
+  "nr": "3.165",
+  "titel": "Personalgewinnung - Phasen",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1090,
+  "nr": "3.166",
+  "titel": "Personal: Ausleihanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1091,
+  "nr": "3.167",
+  "titel": "Personal: Schichtanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1092,
+  "nr": "3.168",
+  "titel": "Personal: Fremdeinsatzanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1093,
+  "nr": "3.169",
+  "titel": "Personal: Mehrarbeitsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1094,
+  "nr": "3.170",
+  "titel": "Personal: Urlaubsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1095,
+  "nr": "3.171",
+  "titel": "Personal: Abwesenheitsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1096,
+  "nr": "3.172",
+  "titel": "Personal: Produktivitätsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1097,
+  "nr": "3.173",
+  "titel": "Personal: Qualifikationsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1098,
+  "nr": "3.174",
+  "titel": "Personal: Altersstrukturanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1099,
+  "nr": "3.175",
+  "titel": "Personal: Betriebszugehörigkeitsstrukturanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1100,
+  "nr": "3.176",
+  "titel": "Personal: Berufs- und Tätigkeitsanalyse",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
+  "folie": 1101,
+  "nr": "3.177",
+  "titel": "Personalkostenanalyse: Soll-Ist-Vergleich, Struktur und Entwicklung",
+  "art": "V",
+  "hinweis": "Cockpit Kap. 3.9 – Personal; gemeinsamer Datensatz und Seitenrahmen (quellen/kap3/_cockpit)"
+ },
+ {
   "folie": 901,
   "nr": "3.9.8.a",
   "titel": "Balanced Chance and Cyber-Risk Card mit Kennzahlen je Perspektive und Führungsebene",

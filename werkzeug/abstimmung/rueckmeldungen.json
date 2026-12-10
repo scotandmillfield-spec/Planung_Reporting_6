@@ -1229,6 +1229,1016 @@
  ],
  "neue_zeilen": [
   {
+   "schluessel": "abb-3-79",
+   "nach": "folie-092",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.79",
+   "titel": "Startmenü des BI-gestützten Controlling-Cockpits",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-80",
+   "nach": "abb-3-79",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.80",
+   "titel": "Start-Cockpit für die Leitung (operatives Controlling)",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-81",
+   "nach": "abb-3-80",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.81",
+   "titel": "Kacheloptik für das Start-Cockpit",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-82",
+   "nach": "abb-3-81",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.82",
+   "titel": "Rentabilitäts-Kennzahlen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-83",
+   "nach": "abb-3-82",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.83",
+   "titel": "ROI-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-84",
+   "nach": "abb-3-83",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.84",
+   "titel": "Ergebnisobjekthierarchien (In Anlehnung an Schön (1999, S. 63))",
+   "art": "Diagramm",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-85",
+   "nach": "abb-3-84",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.85",
+   "titel": "Erfolgsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-86",
+   "nach": "abb-3-85",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.86",
+   "titel": "Business-Unit-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-87",
+   "nach": "abb-3-86",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.87",
+   "titel": "Umsatz-, DB- und Auftrags-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-88",
+   "nach": "abb-3-87",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.88",
+   "titel": "Betriebswirtschaftliche Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-89",
+   "nach": "abb-3-88",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.89",
+   "titel": "Kostenstellenanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-90",
+   "nach": "abb-3-89",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.90",
+   "titel": "Finanz-Kennzahlen-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-91",
+   "nach": "abb-3-90",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.91",
+   "titel": "Cash-Flow-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-92",
+   "nach": "abb-3-91",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.92",
+   "titel": "Working-Capital-Management-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-93",
+   "nach": "abb-3-92",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.93",
+   "titel": "Cash-to-Cash-Cycle-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-94",
+   "nach": "abb-3-93",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.94",
+   "titel": "Bilanz",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-95",
+   "nach": "abb-3-94",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.95",
+   "titel": "Gewinn- und Verlustrechnung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-96",
+   "nach": "abb-3-95",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.96",
+   "titel": "Einzel-Kennzahlen-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-97",
+   "nach": "abb-3-96",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.97",
+   "titel": "Strategische Planung – Start-Cockpit",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-9X",
+   "nach": "abb-3-97",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.9X",
+   "titel": "Die Sustainable Development Goals – UN SDGs (In Anlehnung an United Nations 2024)",
+   "art": "Diagramm",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-98",
+   "nach": "abb-3-9X",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.98",
+   "titel": "Strategische Planung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-99",
+   "nach": "abb-3-98",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.99",
+   "titel": "Umweltanalyse in Form der Pest-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-100",
+   "nach": "abb-3-99",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.100",
+   "titel": "Marktanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-101",
+   "nach": "abb-3-100",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.101",
+   "titel": "Ansatz des strategischen Managements nach Wertketten (In Anlehnung an Porter 1985 sowie Bea und Haas 2013, S. 129)",
+   "art": "Diagramm",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "folie-1025",
+   "nach": "abb-3-101",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.101 (Duplikat)",
+   "titel": "Ansatz des Strategischen Managements nach Wertketten (Quelle: leicht verändert aus Bea und Haas (2017), S. 129.)",
+   "art": "Duplikat",
+   "status": "entfällt",
+   "kommentar": "Doppelte Fassung – entfällt"
+  },
+  {
+   "schluessel": "abb-3-102",
+   "nach": "folie-1025",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.102",
+   "titel": "Unternehmensanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-103",
+   "nach": "abb-3-102",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.103",
+   "titel": "SWOT-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-104",
+   "nach": "abb-3-103",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.104",
+   "titel": "Marktwachstum-Marktanteil-Matrix (BCG-Matrix)",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-105",
+   "nach": "abb-3-104",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.105",
+   "titel": "Marktattraktivität-Wettbewerbsstärke-Matrix (McKinsey-Matrix)",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-106",
+   "nach": "abb-3-105",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.106",
+   "titel": "Produktlebenzyklus und Erfahrungskurve",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-107",
+   "nach": "abb-3-106",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.107",
+   "titel": "Kommentare und Maßnahmen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-108",
+   "nach": "abb-3-107",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.108",
+   "titel": "Vertrieb: Start-Cockpit",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-109",
+   "nach": "abb-3-108",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.109",
+   "titel": "Vertrieb: Umsatzanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-110",
+   "nach": "abb-3-109",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.110",
+   "titel": "Vertrieb: Erfolgsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-111",
+   "nach": "abb-3-110",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.111",
+   "titel": "Vertrieb: Dynamische ABC-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-112",
+   "nach": "abb-3-111",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.112",
+   "titel": "Vertrieb: Geo- und Strukturanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-113",
+   "nach": "abb-3-112",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.113",
+   "titel": "Vertrieb: Neu- und Bestandskundenanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-114",
+   "nach": "abb-3-113",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.114",
+   "titel": "Vertrieb: Auftragsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-115",
+   "nach": "abb-3-114",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.115",
+   "titel": "Vertrieb: Angebotsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-116",
+   "nach": "abb-3-115",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.116",
+   "titel": "Vertrieb: Verkaufschancen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-117",
+   "nach": "abb-3-116",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.117",
+   "titel": "Vertrieb: Verkaufspreisanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-118",
+   "nach": "abb-3-117",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.118",
+   "titel": "Vertrieb: Konditionen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-119",
+   "nach": "abb-3-118",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.119",
+   "titel": "Vertrieb: Verkäuferanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-120",
+   "nach": "abb-3-119",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.120",
+   "titel": "Vertrieb: Liefertreue Versand",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-121",
+   "nach": "abb-3-120",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.121",
+   "titel": "Vertrieb: Lieferqualität",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-122",
+   "nach": "abb-3-121",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.122",
+   "titel": "Forderungsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-123",
+   "nach": "abb-3-122",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.123",
+   "titel": "Start-Cockpit des operativen Produktions-Controllings",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-124",
+   "nach": "abb-3-123",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.124",
+   "titel": "Produktionsprogrammanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-125",
+   "nach": "abb-3-124",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.125",
+   "titel": "Produktionsprogrammplanung – 3-Monats-Forecast",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-126",
+   "nach": "abb-3-125",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.126",
+   "titel": "Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis",
+   "art": "Diagramm",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-127",
+   "nach": "abb-3-126",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.127",
+   "titel": "Werksergebnis/Fertigungskostenstellenanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-128",
+   "nach": "abb-3-127",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.128",
+   "titel": "Produktivität",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-129",
+   "nach": "abb-3-128",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.129",
+   "titel": "Gesamtanlageneffektivität",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-130",
+   "nach": "abb-3-129",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.130",
+   "titel": "Anlagenauslastung – Nutzzeiten",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-131",
+   "nach": "abb-3-130",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.131",
+   "titel": "Anlagenauslastung – Leerzeiten und Instandhaltung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-132",
+   "nach": "abb-3-131",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.132",
+   "titel": "Anlagenauslastung – Anlagekosten zur Auslastung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-133",
+   "nach": "abb-3-132",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.133",
+   "titel": "Fertigungsmitarbeiter",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-134",
+   "nach": "abb-3-133",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.134",
+   "titel": "Bestandsmanagement",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-135",
+   "nach": "abb-3-134",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.135",
+   "titel": "Termineinhaltung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-136",
+   "nach": "abb-3-135",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.136",
+   "titel": "Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-137",
+   "nach": "abb-3-136",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.137",
+   "titel": "Qualitäts-Cockpit – Fehlerart/Fehlergrund",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-138",
+   "nach": "abb-3-137",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.138",
+   "titel": "Einkauf: Start-Cockpit",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-139",
+   "nach": "abb-3-138",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.139",
+   "titel": "Einkauf: Einkaufsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-140",
+   "nach": "abb-3-139",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.140",
+   "titel": "Einkauf: ABC-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-141",
+   "nach": "abb-3-140",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.141",
+   "titel": "Einkauf: XYZ-Analyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-142",
+   "nach": "abb-3-141",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.142",
+   "titel": "Einkauf: Geo- und Strukturanalysen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-143",
+   "nach": "abb-3-142",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.143",
+   "titel": "Einkauf: Einkäuferanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-144",
+   "nach": "abb-3-143",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.144",
+   "titel": "Einkauf: Einkaufspreisanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-145",
+   "nach": "abb-3-144",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.145",
+   "titel": "Einkauf: Konditionenanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-146",
+   "nach": "abb-3-145",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.146",
+   "titel": "Einkauf: Lieferantenanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-147",
+   "nach": "abb-3-146",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.147",
+   "titel": "Einkauf: Lageranalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-148",
+   "nach": "abb-3-147",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.148",
+   "titel": "Einkauf: Liefertreue",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-149",
+   "nach": "abb-3-148",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.149",
+   "titel": "Einkauf: Lieferqualität",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-150",
+   "nach": "abb-3-149",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.150",
+   "titel": "Projekte Start-Cockpit",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-151",
+   "nach": "abb-3-150",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.151",
+   "titel": "Projektübersicht",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-152",
+   "nach": "abb-3-151",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.152",
+   "titel": "Projektübersicht mit Kontextmenü",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-153",
+   "nach": "abb-3-152",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.153",
+   "titel": "Projektinformationen/Kommentare/Maßnahmen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-154",
+   "nach": "abb-3-153",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.154",
+   "titel": "Projekterfolg",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-155",
+   "nach": "abb-3-154",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.155",
+   "titel": "Projekttermine",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-156",
+   "nach": "abb-3-155",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.156",
+   "titel": "Projekt-Finanzen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-157",
+   "nach": "abb-3-156",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.157",
+   "titel": "Projekt-Risiken",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-158",
+   "nach": "abb-3-157",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.158",
+   "titel": "Projekt Ressourcen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-159",
+   "nach": "abb-3-158",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.159",
+   "titel": "Personal: Start Cockpit",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-160",
+   "nach": "abb-3-159",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.160",
+   "titel": "Vollzeitkräfteanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-161",
+   "nach": "abb-3-160",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.161",
+   "titel": "Austrittsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-162",
+   "nach": "abb-3-161",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.162",
+   "titel": "Personal: Bestandsplanung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-163",
+   "nach": "abb-3-162",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.163",
+   "titel": "Personal: Bedarfsplanung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-164",
+   "nach": "abb-3-163",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.164",
+   "titel": "Personalgewinnung – Kanal",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-165",
+   "nach": "abb-3-164",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.165",
+   "titel": "Personalgewinnung – Phasen",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-166",
+   "nach": "abb-3-165",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.166",
+   "titel": "Personal: Ausleihanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-167",
+   "nach": "abb-3-166",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.167",
+   "titel": "Personal: Schichtanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-168",
+   "nach": "abb-3-167",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.168",
+   "titel": "Personal: Fremdeinsatzanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-169",
+   "nach": "abb-3-168",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.169",
+   "titel": "Personal: Mehrarbeitsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-170",
+   "nach": "abb-3-169",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.170",
+   "titel": "Personal: Urlaubsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-171",
+   "nach": "abb-3-170",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.171",
+   "titel": "Personal: Abwesenheitsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-172",
+   "nach": "abb-3-171",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.172",
+   "titel": "Personal: Produktivitätsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-173",
+   "nach": "abb-3-172",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.173",
+   "titel": "Personal: Qualifikationsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-174",
+   "nach": "abb-3-173",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.174",
+   "titel": "Personal: Altersstrukturanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-175",
+   "nach": "abb-3-174",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.175",
+   "titel": "Personal: Betriebszugehörigkeitsstrukturanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-176",
+   "nach": "abb-3-175",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.176",
+   "titel": "Personal: Berufs- und Tätigkeitsanalyse",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
+   "schluessel": "abb-3-177",
+   "nach": "abb-3-176",
+   "kapitel": "3",
+   "abbildung": "Abb. 3.177",
+   "titel": "Personalkostenanalyse: Soll-Ist-Vergleich, Struktur und Entwicklung",
+   "art": "Dashboard/Visual",
+   "status": "offen",
+   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+  },
+  {
    "schluessel": "abb-3-9-8-a",
    "nach": "folie-092",
    "kapitel": "3",

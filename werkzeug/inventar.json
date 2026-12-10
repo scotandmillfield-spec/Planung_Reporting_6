@@ -1724,5 +1724,712 @@
   "titel": "Integriertes Steuerungskonzept mit Cybersecurity",
   "notiz": "Integriertes Steuerungskonzept mit Cybersecurity",
   "bild": 1
+ },
+ {
+  "folie": 1001,
+  "nr": "3.79",
+  "titel": "Startmenü des BI-gestützten Controlling-Cockpits",
+  "notiz": "Abb. 3.79 Startmenü des BI-gestützten Controlling-Cockpits",
+  "bild": 1
+ },
+ {
+  "folie": 1002,
+  "nr": "3.80",
+  "titel": "Start-Cockpit für die Leitung (operatives Controlling)",
+  "notiz": "Abb. 3.80 Start-Cockpit für die Leitung (operatives Controlling)",
+  "bild": 1
+ },
+ {
+  "folie": 1003,
+  "nr": "3.81",
+  "titel": "Kacheloptik für das Start-Cockpit",
+  "notiz": "Abb. 3.81 Kacheloptik für das Start-Cockpit",
+  "bild": 1
+ },
+ {
+  "folie": 1004,
+  "nr": "3.82",
+  "titel": "Rentabilitäts-Kennzahlen",
+  "notiz": "Abb. 3.82 Rentabilitäts-Kennzahlen",
+  "bild": 1
+ },
+ {
+  "folie": 1005,
+  "nr": "3.83",
+  "titel": "ROI-Analyse",
+  "notiz": "Abb. 3.83 ROI-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1006,
+  "nr": "3.84",
+  "titel": "Ergebnisobjekthierarchien (In Anlehnung an Schön (1999, S. 63))",
+  "notiz": "Abb. 3.84 Ergebnisobjekthierarchien (In Anlehnung an Schön (1999, S. 63))",
+  "bild": 1
+ },
+ {
+  "folie": 1007,
+  "nr": "3.85",
+  "titel": "Erfolgsanalyse",
+  "notiz": "Abb. 3.85 Erfolgsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1008,
+  "nr": "3.86",
+  "titel": "Business-Unit-Analyse",
+  "notiz": "Abb. 3.86 Business-Unit-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1009,
+  "nr": "3.87",
+  "titel": "Umsatz-, DB- und Auftrags-Analyse",
+  "notiz": "Abb. 3.87 Umsatz-, DB- und Auftrags-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1010,
+  "nr": "3.88",
+  "titel": "Betriebswirtschaftliche Analyse",
+  "notiz": "Abb. 3.88 Betriebswirtschaftliche Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1011,
+  "nr": "3.89",
+  "titel": "Kostenstellenanalyse",
+  "notiz": "Abb. 3.89 Kostenstellenanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1012,
+  "nr": "3.90",
+  "titel": "Finanz-Kennzahlen-Analyse",
+  "notiz": "Abb. 3.90 Finanz-Kennzahlen-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1013,
+  "nr": "3.91",
+  "titel": "Cash-Flow-Analyse",
+  "notiz": "Abb. 3.91 Cash-Flow-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1014,
+  "nr": "3.92",
+  "titel": "Working-Capital-Management-Analyse",
+  "notiz": "Abb. 3.92 Working-Capital-Management-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1015,
+  "nr": "3.93",
+  "titel": "Cash-to-Cash-Cycle-Analyse",
+  "notiz": "Abb. 3.93 Cash-to-Cash-Cycle-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1016,
+  "nr": "3.94",
+  "titel": "Bilanz",
+  "notiz": "Abb. 3.94 Bilanz",
+  "bild": 1
+ },
+ {
+  "folie": 1017,
+  "nr": "3.95",
+  "titel": "Gewinn- und Verlustrechnung",
+  "notiz": "Abb. 3.95 Gewinn- und Verlustrechnung",
+  "bild": 1
+ },
+ {
+  "folie": 1018,
+  "nr": "3.96",
+  "titel": "Einzel-Kennzahlen-Analyse",
+  "notiz": "Abb. 3.96 Einzel-Kennzahlen-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1019,
+  "nr": "3.97",
+  "titel": "Strategische Planung – Start-Cockpit",
+  "notiz": "Abb. 3.97 Strategische Planung – Start-Cockpit",
+  "bild": 1
+ },
+ {
+  "folie": 1020,
+  "nr": "3.9X",
+  "titel": "Die Sustainable Development Goals - UN SDGs (Quelle: United Nations 2024)",
+  "notiz": "Die Sustainable Development Goals - UN SDGs (Quelle: United Nations 2024)",
+  "bild": 1
+ },
+ {
+  "folie": 1021,
+  "nr": "3.98",
+  "titel": "Strategische Planung",
+  "notiz": "Abb. 3.98 Strategische Planung",
+  "bild": 1
+ },
+ {
+  "folie": 1022,
+  "nr": "3.99",
+  "titel": "Umweltanalyse in Form der Pest-Analyse",
+  "notiz": "Abb. 3.99 Umweltanalyse in Form der Pest-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1023,
+  "nr": "3.100",
+  "titel": "Marktanalyse",
+  "notiz": "Abb. 3.100 Marktanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1024,
+  "nr": "3.101",
+  "titel": "Ansatz des strategischen Managements nach Wertketten (In Anlehnung an Porter 1985 sowie Bea und Haas 2013, S. 129)",
+  "notiz": "Abb. 3.101 Ansatz des strategischen Managements nach Wertketten (In Anlehnung an Porter 1985 sowie Bea und Haas 2013, S. 129)",
+  "bild": 1
+ },
+ {
+  "folie": 1025,
+  "nr": "3.101",
+  "titel": "Ansatz des Strategischen Managements nach Wertketten (Quelle: leicht verändert aus Bea und Haas (2017), S. 129.)",
+  "notiz": "Abb. 3.101 Ansatz des Strategischen Managements nach Wertketten (Quelle: leicht verändert aus Bea und Haas (2017), S. 129.)",
+  "bild": 1
+ },
+ {
+  "folie": 1026,
+  "nr": "3.102",
+  "titel": "Unternehmensanalyse",
+  "notiz": "Abb. 3.102 Unternehmensanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1027,
+  "nr": "3.103",
+  "titel": "SWOT-Analyse",
+  "notiz": "Abb. 3.103 SWOT-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1028,
+  "nr": "3.104",
+  "titel": "Marktwachstum-Marktanteil-Matrix (BCG-Matrix)",
+  "notiz": "Abb. 3.104 Marktwachstum-Marktanteil-Matrix (BCG-Matrix)",
+  "bild": 1
+ },
+ {
+  "folie": 1029,
+  "nr": "3.105",
+  "titel": "Marktattraktivität-Wettbewerbsstärke-Matrix (McKinsey-Matrix)",
+  "notiz": "Abb. 3.105 Marktattraktivität-Wettbewerbsstärke-Matrix (McKinsey-Matrix)",
+  "bild": 1
+ },
+ {
+  "folie": 1030,
+  "nr": "3.106",
+  "titel": "Produktlebenzyklus und Erfahrungskurve",
+  "notiz": "Abb. 3.106 Produktlebenzyklus und Erfahrungskurve",
+  "bild": 1
+ },
+ {
+  "folie": 1031,
+  "nr": "3.107",
+  "titel": "Kommentare und Maßnahmen",
+  "notiz": "Abb. 3.107 Kommentare und Maßnahmen",
+  "bild": 1
+ },
+ {
+  "folie": 1032,
+  "nr": "3.108",
+  "titel": "Vertrieb: Start-Cockpit",
+  "notiz": "Abb. 3.108 Vertrieb: Start-Cockpit",
+  "bild": 1
+ },
+ {
+  "folie": 1033,
+  "nr": "3.109",
+  "titel": "Vertrieb: Umsatzanalyse",
+  "notiz": "Abb. 3.109 Vertrieb: Umsatzanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1034,
+  "nr": "3.110",
+  "titel": "Vertrieb: Erfolgsanalyse",
+  "notiz": "Abb. 3.110 Vertrieb: Erfolgsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1035,
+  "nr": "3.111",
+  "titel": "Vertrieb: Dynamische ABC-Analyse",
+  "notiz": "Abb. 3.111 Vertrieb: Dynamische ABC-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1036,
+  "nr": "3.112",
+  "titel": "Vertrieb: Geo- und Strukturanalyse",
+  "notiz": "Abb. 3.112 Vertrieb: Geo- und Strukturanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1037,
+  "nr": "3.113",
+  "titel": "Vertrieb: Neu- und Bestandskundenanalyse",
+  "notiz": "Abb. 3.113 Vertrieb: Neu- und Bestandskundenanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1038,
+  "nr": "3.114",
+  "titel": "Vertrieb: Auftragsanalyse",
+  "notiz": "Abb. 3.114 Vertrieb: Auftragsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1039,
+  "nr": "3.115",
+  "titel": "Vertrieb: Angebotsanalyse",
+  "notiz": "Abb. 3.115 Vertrieb: Angebotsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1040,
+  "nr": "3.116",
+  "titel": "Vertrieb: Verkaufschancen",
+  "notiz": "Abb. 3.116 Vertrieb: Verkaufschancen",
+  "bild": 1
+ },
+ {
+  "folie": 1041,
+  "nr": "3.117",
+  "titel": "Vertrieb: Verkaufspreisanalyse",
+  "notiz": "Abb. 3.117 Vertrieb: Verkaufspreisanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1042,
+  "nr": "3.118",
+  "titel": "Vertrieb: Konditionen",
+  "notiz": "Abb. 3.118 Vertrieb: Konditionen",
+  "bild": 1
+ },
+ {
+  "folie": 1043,
+  "nr": "3.119",
+  "titel": "Vertrieb: Verkäuferanalyse",
+  "notiz": "Abb. 3.119 Vertrieb: Verkäuferanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1044,
+  "nr": "3.120",
+  "titel": "Vertrieb: Liefertreue Versand",
+  "notiz": "Abb. 3.120 Vertrieb: Liefertreue Versand",
+  "bild": 1
+ },
+ {
+  "folie": 1045,
+  "nr": "3.121",
+  "titel": "Vertrieb: Lieferqualität",
+  "notiz": "Abb. 3.121 Vertrieb: Lieferqualität",
+  "bild": 1
+ },
+ {
+  "folie": 1046,
+  "nr": "3.122",
+  "titel": "Forderungsanalyse",
+  "notiz": "Abb. 3.122 Forderungsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1047,
+  "nr": "3.123",
+  "titel": "Start-Cockpit des operativen Produktions-Controllings",
+  "notiz": "Abb. 3.123 Start-Cockpit des operativen Produktions-Controllings",
+  "bild": 1
+ },
+ {
+  "folie": 1048,
+  "nr": "3.124",
+  "titel": "Produktionsprogrammanalyse",
+  "notiz": "Abb. 3.124 Produktionsprogrammanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1049,
+  "nr": "3.125",
+  "titel": "Produktionsprogrammplanung – 3-Monats-Forecast",
+  "notiz": "Abb. 3.125 Produktionsprogrammplanung – 3-Monats-Forecast",
+  "bild": 1
+ },
+ {
+  "folie": 1050,
+  "nr": "3.126",
+  "titel": "Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis",
+  "notiz": "Abb. 3.126 Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis",
+  "bild": 1
+ },
+ {
+  "folie": 1051,
+  "nr": "3.127",
+  "titel": "Werksergebnis/Fertigungskostenstellenanalyse",
+  "notiz": "Abb. 3.127 Werksergebnis/Fertigungskostenstellenanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1052,
+  "nr": "3.128",
+  "titel": "Produktivität",
+  "notiz": "Abb. 3.128 Produktivität",
+  "bild": 1
+ },
+ {
+  "folie": 1053,
+  "nr": "3.129",
+  "titel": "Gesamtanlageneffektivität",
+  "notiz": "Abb. 3.129 Gesamtanlageneffektivität",
+  "bild": 1
+ },
+ {
+  "folie": 1054,
+  "nr": "3.130",
+  "titel": "Anlagenauslastung – Nutzzeiten",
+  "notiz": "Abb. 3.130 Anlagenauslastung – Nutzzeiten",
+  "bild": 1
+ },
+ {
+  "folie": 1055,
+  "nr": "3.131",
+  "titel": "Anlagenauslastung – Leerzeiten und Instandhaltung",
+  "notiz": "Abb. 3.131 Anlagenauslastung – Leerzeiten und Instandhaltung",
+  "bild": 1
+ },
+ {
+  "folie": 1056,
+  "nr": "3.132",
+  "titel": "Anlagenauslastung – Anlagekosten zur Auslastung",
+  "notiz": "Abb. 3.132 Anlagenauslastung – Anlagekosten zur Auslastung",
+  "bild": 1
+ },
+ {
+  "folie": 1057,
+  "nr": "3.133",
+  "titel": "Fertigungsmitarbeiter",
+  "notiz": "Abb. 3.133 Fertigungsmitarbeiter",
+  "bild": 1
+ },
+ {
+  "folie": 1058,
+  "nr": "3.134",
+  "titel": "Bestandsmanagement",
+  "notiz": "Abb. 3.134 Bestandsmanagement",
+  "bild": 1
+ },
+ {
+  "folie": 1059,
+  "nr": "3.135",
+  "titel": "Termineinhaltung",
+  "notiz": "Abb. 3.135 Termineinhaltung",
+  "bild": 1
+ },
+ {
+  "folie": 1060,
+  "nr": "3.136",
+  "titel": "Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation",
+  "notiz": "Abb. 3.136 Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation",
+  "bild": 1
+ },
+ {
+  "folie": 1061,
+  "nr": "3.137",
+  "titel": "Qualitäts-Cockpit – Fehlerart/Fehlergrund",
+  "notiz": "Abb. 3.137 Qualitäts-Cockpit – Fehlerart/Fehlergrund",
+  "bild": 1
+ },
+ {
+  "folie": 1062,
+  "nr": "3.138",
+  "titel": "Einkauf: Start-Cockpit",
+  "notiz": "Abb. 3.138 Einkauf: Start-Cockpit",
+  "bild": 1
+ },
+ {
+  "folie": 1063,
+  "nr": "3.139",
+  "titel": "Einkauf: Einkaufsanalyse",
+  "notiz": "Abb. 3.139 Einkauf: Einkaufsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1064,
+  "nr": "3.140",
+  "titel": "Einkauf: ABC-Analyse",
+  "notiz": "Abb. 3.140 Einkauf: ABC-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1065,
+  "nr": "3.141",
+  "titel": "Einkauf: XYZ-Analyse",
+  "notiz": "Abb. 3.141 Einkauf: XYZ-Analyse",
+  "bild": 1
+ },
+ {
+  "folie": 1066,
+  "nr": "3.142",
+  "titel": "Einkauf: Geo- und Strukturanalysen",
+  "notiz": "Abb. 3.142 Einkauf: Geo- und Strukturanalysen",
+  "bild": 1
+ },
+ {
+  "folie": 1067,
+  "nr": "3.143",
+  "titel": "Einkauf: Einkäuferanalyse",
+  "notiz": "Abb. 3.143 Einkauf: Einkäuferanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1068,
+  "nr": "3.144",
+  "titel": "Einkauf: Einkaufspreisanalyse",
+  "notiz": "Abb. 3.144 Einkauf: Einkaufspreisanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1069,
+  "nr": "3.145",
+  "titel": "Einkauf: Konditionenanalyse",
+  "notiz": "Abb. 3.145 Einkauf: Konditionenanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1070,
+  "nr": "3.146",
+  "titel": "Einkauf: Lieferantenanalyse",
+  "notiz": "Abb. 3.146 Einkauf: Lieferantenanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1071,
+  "nr": "3.147",
+  "titel": "Einkauf: Lageranalyse",
+  "notiz": "Abb. 3.147 Einkauf: Lageranalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1072,
+  "nr": "3.148",
+  "titel": "Einkauf: Liefertreue",
+  "notiz": "Abb. 3.148 Einkauf: Liefertreue",
+  "bild": 1
+ },
+ {
+  "folie": 1073,
+  "nr": "3.149",
+  "titel": "Einkauf: Lieferqualität",
+  "notiz": "Abb. 3.149 Einkauf: Lieferqualität",
+  "bild": 1
+ },
+ {
+  "folie": 1074,
+  "nr": "3.150",
+  "titel": "Projekte Start-Cockpit",
+  "notiz": "Abb. 3.150 Projekte Start-Cockpit",
+  "bild": 1
+ },
+ {
+  "folie": 1075,
+  "nr": "3.151",
+  "titel": "Projektübersicht",
+  "notiz": "Abb. 3.151 Projektübersicht",
+  "bild": 1
+ },
+ {
+  "folie": 1076,
+  "nr": "3.152",
+  "titel": "Projektübersicht mit Kontextmenü",
+  "notiz": "Abb. 3.152 Projektübersicht mit Kontextmenü",
+  "bild": 1
+ },
+ {
+  "folie": 1077,
+  "nr": "3.153",
+  "titel": "Projektinformationen/Kommentare/Maßnahmen",
+  "notiz": "Abb. 3.153 Projektinformationen/Kommentare/Maßnahmen",
+  "bild": 1
+ },
+ {
+  "folie": 1078,
+  "nr": "3.154",
+  "titel": "Projekterfolg",
+  "notiz": "Abb. 3.154 Projekterfolg",
+  "bild": 1
+ },
+ {
+  "folie": 1079,
+  "nr": "3.155",
+  "titel": "Projekttermine",
+  "notiz": "Abb. 3.155 Projekttermine",
+  "bild": 1
+ },
+ {
+  "folie": 1080,
+  "nr": "3.156",
+  "titel": "Projekt-Finanzen",
+  "notiz": "Abb. 3.156 Projekt-Finanzen",
+  "bild": 1
+ },
+ {
+  "folie": 1081,
+  "nr": "3.157",
+  "titel": "Projekt-Risiken",
+  "notiz": "Abb. 3.157 Projekt-Risiken",
+  "bild": 1
+ },
+ {
+  "folie": 1082,
+  "nr": "3.158",
+  "titel": "Projekt Ressourcen",
+  "notiz": "Abb. 3.158 Projekt Ressourcen",
+  "bild": 1
+ },
+ {
+  "folie": 1083,
+  "nr": "3.159",
+  "titel": "Personal: Start Cockpit",
+  "notiz": "Abb. 3.159 Personal: Start Cockpit",
+  "bild": 1
+ },
+ {
+  "folie": 1084,
+  "nr": "3.160",
+  "titel": "Vollzeitkräfteanalyse",
+  "notiz": "Abb. 3.160 Vollzeitkräfteanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1085,
+  "nr": "3.161",
+  "titel": "Austrittsanalyse",
+  "notiz": "Abb. 3.161 Austrittsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1086,
+  "nr": "3.162",
+  "titel": "Personal: Bestandsplanung",
+  "notiz": "Abb. 3.162 Personal: Bestandsplanung",
+  "bild": 1
+ },
+ {
+  "folie": 1087,
+  "nr": "3.163",
+  "titel": "Personal: Bedarfsplanung",
+  "notiz": "Abb. 3.163 Personal: Bedarfsplanung",
+  "bild": 1
+ },
+ {
+  "folie": 1088,
+  "nr": "3.164",
+  "titel": "Personalgewinnung - Kanal",
+  "notiz": "Abb. 3.164 Personalgewinnung - Kanal",
+  "bild": 1
+ },
+ {
+  "folie": 1089,
+  "nr": "3.165",
+  "titel": "Personalgewinnung - Phasen",
+  "notiz": "Abb. 3.165 Personalgewinnung - Phasen",
+  "bild": 1
+ },
+ {
+  "folie": 1090,
+  "nr": "3.166",
+  "titel": "Personal: Ausleihanalyse",
+  "notiz": "Abb. 3.166 Personal: Ausleihanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1091,
+  "nr": "3.167",
+  "titel": "Personal: Schichtanalyse",
+  "notiz": "Abb. 3.167 Personal: Schichtanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1092,
+  "nr": "3.168",
+  "titel": "Personal: Fremdeinsatzanalyse",
+  "notiz": "Abb. 3.168 Personal: Fremdeinsatzanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1093,
+  "nr": "3.169",
+  "titel": "Personal: Mehrarbeitsanalyse",
+  "notiz": "Abb. 3.169 Personal: Mehrarbeitsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1094,
+  "nr": "3.170",
+  "titel": "Personal: Urlaubsanalyse",
+  "notiz": "Abb. 3.170 Personal: Urlaubsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1095,
+  "nr": "3.171",
+  "titel": "Personal: Abwesenheitsanalyse",
+  "notiz": "Abb. 3.171 Personal: Abwesenheitsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1096,
+  "nr": "3.172",
+  "titel": "Personal: Produktivitätsanalyse",
+  "notiz": "Abb. 3.172 Personal: Produktivitätsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1097,
+  "nr": "3.173",
+  "titel": "Personal: Qualifikationsanalyse",
+  "notiz": "Abb. 3.173 Personal: Qualifikationsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1098,
+  "nr": "3.174",
+  "titel": "Personal: Altersstrukturanalyse",
+  "notiz": "Abb. 3.174 Personal: Altersstrukturanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1099,
+  "nr": "3.175",
+  "titel": "Personal: Betriebszugehörigkeitsstrukturanalyse",
+  "notiz": "Abb. 3.175 Personal: Betriebszugehörigkeitsstrukturanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1100,
+  "nr": "3.176",
+  "titel": "Personal: Berufs- und Tätigkeitsanalyse",
+  "notiz": "Abb. 3.176 Personal: Berufs- und Tätigkeitsanalyse",
+  "bild": 1
+ },
+ {
+  "folie": 1101,
+  "nr": "3.177",
+  "titel": "Personalkostenanalyse: Soll-Ist-Vergleich, Struktur und Entwicklung",
+  "notiz": "Abb. 3.177 Personalkostenanalyse: Soll-Ist-Vergleich, Struktur und Entwicklung",
+  "bild": 1
  }
 ]

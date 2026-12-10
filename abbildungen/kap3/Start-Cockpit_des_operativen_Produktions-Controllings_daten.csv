@@ -1,0 +1,226 @@
+﻿Satzart;Szenario;Jahr;Monat;Art;Werk;Business_Unit;Kennzahl;Wert
+DB I;Ist/Forecast 2027;2027;1;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;927,5
+DB I;Ist/Forecast 2027;2027;1;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;482,2
+DB I;Ist/Forecast 2027;2027;1;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;449,6
+DB I;Ist/Forecast 2027;2027;1;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;605,3
+DB I;Ist/Forecast 2027;2027;1;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;692,6
+DB I;Ist/Forecast 2027;2027;2;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1109,0
+DB I;Ist/Forecast 2027;2027;2;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;560,8
+DB I;Ist/Forecast 2027;2027;2;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;566,5
+DB I;Ist/Forecast 2027;2027;2;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;716,7
+DB I;Ist/Forecast 2027;2027;2;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;801,5
+DB I;Ist/Forecast 2027;2027;3;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1100,6
+DB I;Ist/Forecast 2027;2027;3;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;569,1
+DB I;Ist/Forecast 2027;2027;3;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;449,9
+DB I;Ist/Forecast 2027;2027;3;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;765,1
+DB I;Ist/Forecast 2027;2027;3;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;865,7
+DB I;Ist/Forecast 2027;2027;4;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1016,3
+DB I;Ist/Forecast 2027;2027;4;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;511,9
+DB I;Ist/Forecast 2027;2027;4;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;339,4
+DB I;Ist/Forecast 2027;2027;4;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;718,5
+DB I;Ist/Forecast 2027;2027;4;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;787,8
+DB I;Ist/Forecast 2027;2027;5;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1110,7
+DB I;Ist/Forecast 2027;2027;5;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;596,2
+DB I;Ist/Forecast 2027;2027;5;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;446,6
+DB I;Ist/Forecast 2027;2027;5;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;800,6
+DB I;Ist/Forecast 2027;2027;5;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;830,2
+DB I;Ist/Forecast 2027;2027;6;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;655,1
+DB I;Ist/Forecast 2027;2027;6;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;313,9
+DB I;Ist/Forecast 2027;2027;6;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;-242,2
+DB I;Ist/Forecast 2027;2027;6;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;540,7
+DB I;Ist/Forecast 2027;2027;6;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;762,6
+DB I;Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Möbelantriebe;DB_I_TEUR;822,1
+DB I;Ist/Forecast 2027;2027;7;Forecast;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;417,1
+DB I;Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Auszugssysteme;DB_I_TEUR;70,1
+DB I;Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;596,3
+DB I;Ist/Forecast 2027;2027;7;Forecast;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;708,0
+DB I;Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Möbelantriebe;DB_I_TEUR;952,9
+DB I;Ist/Forecast 2027;2027;8;Forecast;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;505,9
+DB I;Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Auszugssysteme;DB_I_TEUR;396,2
+DB I;Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;659,9
+DB I;Ist/Forecast 2027;2027;8;Forecast;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;669,4
+DB I;Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Möbelantriebe;DB_I_TEUR;1133,3
+DB I;Ist/Forecast 2027;2027;9;Forecast;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;589,2
+DB I;Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Auszugssysteme;DB_I_TEUR;429,6
+DB I;Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;798,4
+DB I;Ist/Forecast 2027;2027;9;Forecast;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;812,2
+DB I;Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Möbelantriebe;DB_I_TEUR;1118,8
+DB I;Ist/Forecast 2027;2027;10;Forecast;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;585,3
+DB I;Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Auszugssysteme;DB_I_TEUR;384,5
+DB I;Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;776,2
+DB I;Ist/Forecast 2027;2027;10;Forecast;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;828,0
+DB I;Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Möbelantriebe;DB_I_TEUR;682,0
+DB I;Ist/Forecast 2027;2027;11;Forecast;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;329,0
+DB I;Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Auszugssysteme;DB_I_TEUR;-177,2
+DB I;Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;524,4
+DB I;Ist/Forecast 2027;2027;11;Forecast;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;724,6
+DB I;Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Möbelantriebe;DB_I_TEUR;908,7
+DB I;Ist/Forecast 2027;2027;12;Forecast;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;468,7
+DB I;Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Auszugssysteme;DB_I_TEUR;253,9
+DB I;Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;656,5
+DB I;Ist/Forecast 2027;2027;12;Forecast;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;713,6
+DB I;Plan 2027;2027;1;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1032,2
+DB I;Plan 2027;2027;1;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;534,3
+DB I;Plan 2027;2027;1;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;633,8
+DB I;Plan 2027;2027;1;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;654,5
+DB I;Plan 2027;2027;1;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;732,3
+DB I;Plan 2027;2027;2;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1221,6
+DB I;Plan 2027;2027;2;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;637,7
+DB I;Plan 2027;2027;2;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;836,0
+DB I;Plan 2027;2027;2;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;772,3
+DB I;Plan 2027;2027;2;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;798,8
+DB I;Plan 2027;2027;3;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1321,7
+DB I;Plan 2027;2027;3;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;685,9
+DB I;Plan 2027;2027;3;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;864,7
+DB I;Plan 2027;2027;3;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;850,0
+DB I;Plan 2027;2027;3;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;889,4
+DB I;Plan 2027;2027;4;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1233,5
+DB I;Plan 2027;2027;4;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;638,5
+DB I;Plan 2027;2027;4;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;778,9
+DB I;Plan 2027;2027;4;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;790,6
+DB I;Plan 2027;2027;4;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;833,9
+DB I;Plan 2027;2027;5;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1340,2
+DB I;Plan 2027;2027;5;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;700,2
+DB I;Plan 2027;2027;5;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;894,4
+DB I;Plan 2027;2027;5;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;854,1
+DB I;Plan 2027;2027;5;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;869,0
+DB I;Plan 2027;2027;6;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1004,3
+DB I;Plan 2027;2027;6;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;513,4
+DB I;Plan 2027;2027;6;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;421,6
+DB I;Plan 2027;2027;6;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;682,4
+DB I;Plan 2027;2027;6;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;837,7
+DB I;Plan 2027;2027;7;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1119,3
+DB I;Plan 2027;2027;7;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;570,4
+DB I;Plan 2027;2027;7;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;639,4
+DB I;Plan 2027;2027;7;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;739,1
+DB I;Plan 2027;2027;7;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;813,4
+DB I;Plan 2027;2027;8;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1135,1
+DB I;Plan 2027;2027;8;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;584,5
+DB I;Plan 2027;2027;8;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;756,3
+DB I;Plan 2027;2027;8;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;734,9
+DB I;Plan 2027;2027;8;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;734,4
+DB I;Plan 2027;2027;9;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1384,5
+DB I;Plan 2027;2027;9;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;721,9
+DB I;Plan 2027;2027;9;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;906,8
+DB I;Plan 2027;2027;9;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;889,0
+DB I;Plan 2027;2027;9;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;906,7
+DB I;Plan 2027;2027;10;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1425,5
+DB I;Plan 2027;2027;10;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;737,6
+DB I;Plan 2027;2027;10;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;923,6
+DB I;Plan 2027;2027;10;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;916,7
+DB I;Plan 2027;2027;10;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;927,8
+DB I;Plan 2027;2027;11;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1003,5
+DB I;Plan 2027;2027;11;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;495,3
+DB I;Plan 2027;2027;11;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;374,9
+DB I;Plan 2027;2027;11;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;683,9
+DB I;Plan 2027;2027;11;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;824,0
+DB I;Plan 2027;2027;12;Plan;Werk Süd;Möbelantriebe;DB_I_TEUR;1217,9
+DB I;Plan 2027;2027;12;Plan;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;615,9
+DB I;Plan 2027;2027;12;Plan;Werk Nord;Auszugssysteme;DB_I_TEUR;724,1
+DB I;Plan 2027;2027;12;Plan;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;788,0
+DB I;Plan 2027;2027;12;Plan;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;815,3
+DB I;Ist 2026;2026;1;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;946,0
+DB I;Ist 2026;2026;1;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;497,2
+DB I;Ist 2026;2026;1;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;669,6
+DB I;Ist 2026;2026;1;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;585,1
+DB I;Ist 2026;2026;1;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;722,5
+DB I;Ist 2026;2026;2;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1133,5
+DB I;Ist 2026;2026;2;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;606,4
+DB I;Ist 2026;2026;2;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;880,8
+DB I;Ist 2026;2026;2;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;697,2
+DB I;Ist 2026;2026;2;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;781,3
+DB I;Ist 2026;2026;3;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1196,0
+DB I;Ist 2026;2026;3;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;646,4
+DB I;Ist 2026;2026;3;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;853,9
+DB I;Ist 2026;2026;3;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;707,1
+DB I;Ist 2026;2026;3;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;858,4
+DB I;Ist 2026;2026;4;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1131,2
+DB I;Ist 2026;2026;4;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;625,5
+DB I;Ist 2026;2026;4;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;827,6
+DB I;Ist 2026;2026;4;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;681,7
+DB I;Ist 2026;2026;4;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;818,0
+DB I;Ist 2026;2026;5;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1203,8
+DB I;Ist 2026;2026;5;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;647,3
+DB I;Ist 2026;2026;5;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;966,1
+DB I;Ist 2026;2026;5;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;748,8
+DB I;Ist 2026;2026;5;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;816,5
+DB I;Ist 2026;2026;6;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;846,7
+DB I;Ist 2026;2026;6;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;444,1
+DB I;Ist 2026;2026;6;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;360,8
+DB I;Ist 2026;2026;6;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;560,4
+DB I;Ist 2026;2026;6;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;805,3
+DB I;Ist 2026;2026;7;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;916,5
+DB I;Ist 2026;2026;7;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;490,5
+DB I;Ist 2026;2026;7;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;501,0
+DB I;Ist 2026;2026;7;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;572,3
+DB I;Ist 2026;2026;7;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;745,6
+DB I;Ist 2026;2026;8;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;990,2
+DB I;Ist 2026;2026;8;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;521,1
+DB I;Ist 2026;2026;8;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;687,4
+DB I;Ist 2026;2026;8;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;596,1
+DB I;Ist 2026;2026;8;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;668,6
+DB I;Ist 2026;2026;9;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1171,7
+DB I;Ist 2026;2026;9;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;614,2
+DB I;Ist 2026;2026;9;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;739,7
+DB I;Ist 2026;2026;9;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;703,2
+DB I;Ist 2026;2026;9;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;806,7
+DB I;Ist 2026;2026;10;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;1148,8
+DB I;Ist 2026;2026;10;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;599,9
+DB I;Ist 2026;2026;10;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;688,7
+DB I;Ist 2026;2026;10;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;730,8
+DB I;Ist 2026;2026;10;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;836,7
+DB I;Ist 2026;2026;11;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;845,3
+DB I;Ist 2026;2026;11;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;413,7
+DB I;Ist 2026;2026;11;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;213,9
+DB I;Ist 2026;2026;11;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;556,9
+DB I;Ist 2026;2026;11;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;754,6
+DB I;Ist 2026;2026;12;Ist;Werk Süd;Möbelantriebe;DB_I_TEUR;932,3
+DB I;Ist 2026;2026;12;Ist;Werk Süd;Klappen- und Öffnungsantriebe;DB_I_TEUR;489,4
+DB I;Ist 2026;2026;12;Ist;Werk Nord;Auszugssysteme;DB_I_TEUR;444,4
+DB I;Ist 2026;2026;12;Ist;Werk Nord;Hub- und Steuerungsmodule;DB_I_TEUR;614,9
+DB I;Ist 2026;2026;12;Ist;Werk Nord;Ersatzteile und Nachrüstung;DB_I_TEUR;719,1
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Unternehmen;;oee;0,46301
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Unternehmen;;oee;0,469
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Unternehmen;;oee;0,48077
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Unternehmen;;anlagenauslastung;0,589
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Unternehmen;;anlagenauslastung;0,54294
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Unternehmen;;anlagenauslastung;0,49313
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Unternehmen;;produktivquote;0,721
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Unternehmen;;produktivquote;0,6802
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Unternehmen;;produktivquote;0,67595
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Unternehmen;;fehlerquote;0,01593
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Unternehmen;;fehlerquote;0,01244
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Unternehmen;;fehlerquote;0,01482
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Unternehmen;;termintreue;0,34983
+Kennzahl Jan–Jun;Ziel 2027;2027;6;kumuliert;Unternehmen;;termintreue;0,9
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Unternehmen;;termintreue;0,76492
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Nord;;oee;0,46687
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Nord;;oee;0,47279
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Nord;;oee;0,49042
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Nord;;anlagenauslastung;0,59086
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Nord;;anlagenauslastung;0,54373
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Nord;;anlagenauslastung;0,49633
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Nord;;produktivquote;0,721
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Nord;;produktivquote;0,68019
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Nord;;produktivquote;0,67595
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Nord;;fehlerquote;0,01592
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Nord;;fehlerquote;0,01244
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Nord;;fehlerquote;0,01482
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Nord;;termintreue;0,3223
+Kennzahl Jan–Jun;Ziel 2027;2027;6;kumuliert;Werk Nord;;termintreue;0,9
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Nord;;termintreue;0,72788
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Süd;;oee;0,43727
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Süd;;oee;0,44374
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Süd;;oee;0,41967
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Süd;;anlagenauslastung;0,57597
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Süd;;anlagenauslastung;0,53736
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Süd;;anlagenauslastung;0,47078
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Süd;;produktivquote;0,72101
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Süd;;produktivquote;0,68021
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Süd;;produktivquote;0,67595
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Süd;;fehlerquote;0,01604
+Kennzahl Jan–Jun;Plan 2027;2027;6;kumuliert;Werk Süd;;fehlerquote;0,01243
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Süd;;fehlerquote;0,0149
+Kennzahl Jan–Jun;Ist 2027;2027;6;kumuliert;Werk Süd;;termintreue;0,38655
+Kennzahl Jan–Jun;Ziel 2027;2027;6;kumuliert;Werk Süd;;termintreue;0,9
+Kennzahl Jan–Jun;Ist 2026;2026;6;kumuliert;Werk Süd;;termintreue;0,81605

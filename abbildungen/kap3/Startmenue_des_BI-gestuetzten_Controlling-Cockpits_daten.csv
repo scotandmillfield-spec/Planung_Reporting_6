@@ -1,0 +1,22 @@
+﻿Bereich;Kennzahl;Ist_Jan_Jun_2027;Plan_oder_Ziel_2027;Vorjahr_Jan_Jun_2026;Wirkung
+Leitung operativ;ROI (annualisiert);10,5 %;25,53 %;21,5 %;Anstieg günstig
+Leitung strategisch;Umsatzwachstum;8,48 %;12,29 %;3,93 %;Anstieg günstig
+Vertrieb;Liefertreue;85,08 %;95,0 %;91,61 %;Anstieg günstig
+Produktion;Produktivität;68,3 %;63,86 %;63,97 %;Anstieg günstig
+Einkauf;Liefertreue Lieferanten;73,49 %;90,0 %;82,6 %;Anstieg günstig
+Projekte;DB-I-Quote Projekte;4,7 %;12,0 %;7,03 %;Anstieg günstig
+Personal;Krankenquote;6,5 %;5,03 %;5,67 %;Anstieg ungünstig
+
+Monat;Gesamtleistung_IstFC_2027_TEUR;Art;Gesamtleistung_Plan_2027_TEUR;Gesamtleistung_2026_TEUR
+1;19885,6;Ist;20205,9;18602,3
+2;22061,9;Ist;22164,7;20230,3
+3;22243,5;Ist;22740,4;20380,8
+4;22431,4;Ist;22609,3;20027,6
+5;23395,1;Ist;23338,3;20854,5
+6;21982,5;Ist;23015,5;20192,6
+7;18699,0;Forecast;20897,2;18230,7
+8;20953,3;Forecast;21938,9;19632,2
+9;22279,3;Forecast;23745,9;21420,3
+10;21417,6;Forecast;23412,9;21441,2
+11;19697,0;Forecast;21737,6;20544,6
+12;18850,6;Forecast;20722,4;18932,2

@@ -1225,6 +1225,38 @@
    "kommentar": "Die Spalte „Self-Service BI“ am linken Rand ist entfernt. Die Abbildung ist dadurch etwas schmaler; alle übrigen Kästen, Pfeile und Beschriftungen sind unverändert. Abb. 5.38 zeigt „Self-Service BI“ weiterhin, dort wurde ohne Auftrag nichts geändert.",
    "auftrag": "c3132c80d878",
    "zeit": "2026-12-03T10:57"
+  },
+  {
+   "id": "2026-12-10-abb-3-101-neu",
+   "schluessel": "abb-3-101",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-10T11:08"
+  },
+  {
+   "id": "2026-12-10-abb-3-126-neu",
+   "schluessel": "abb-3-126",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-10T11:08"
+  },
+  {
+   "id": "2026-12-10-abb-3-84-neu",
+   "schluessel": "abb-3-84",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-10T11:08"
+  },
+  {
+   "id": "2026-12-10-abb-3-9X-neu",
+   "schluessel": "abb-3-9X",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-10T11:08"
   }
  ],
  "neue_zeilen": [

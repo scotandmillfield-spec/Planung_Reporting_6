@@ -2240,6 +2240,56 @@
     "Abb. 3.79–3.177 (Kap. 3.9) liegen in einer eigenen PowerPoint-Datei – noch nicht geliefert"
    ]
   },
+  "3.84": {
+   "status": "pruefung",
+   "datei": "Ergebnisobjekthierarchien",
+   "kommentare": [
+    "Verbinder neu geführt: Im Original waren die Winkelverbinder verrutscht (Gesamt der einen Hierarchie → Gruppe der Nachbarhierarchie, Pfeile vom linken Rand); jetzt je Hierarchie Gesamt → Gruppe → Einzelobjekt, orthogonal, ohne Knotenpunkte.",
+    "Auslassungspunkte „…“ rechts durch die gestrichelte Spalte „weitere Hierarchien“ ersetzt.",
+    "Kennzahlenbericht (Bild, sichtbarer Ausschnitt bis DB 1) als Tabelle im Buchstil nachgesetzt; Werte unverändert, alle Differenzen und Quoten nachgerechnet. Spalte „ΩPL%“ als „Ist/Plan %“ gedeutet (132/142 = 93,0 %) – bitte bestätigen.",
+    "Entfallen: Plus/Minus-Spalte (Aufklappzeichen der Software), graue Zeilenhinterlegung, Ampelzellen; ΔVJ-%-Balken nach Wirkung (Erlöse/DB-Rückgang und Kostenanstieg rot, Rückgang von Erlösschmälerungen/Kosten blaugrün) statt Rot/Grün nach Vorzeichen; Szenariomarken unter VJ, Plan, Ist.",
+    "„var. Fertigungskosten“ → „Variable Fertigungskosten“; „NettoNetto-Umsatz“ wie im Original – Schreibweise prüfen (Netto-Netto-Umsatz?).",
+    "Satz „Planung und Reporting der Kennzahlen für alle relevanten Ergebnisobjekthierarchien“ als Aussage oben belassen, da er von der Caption abweicht – oder streichen?"
+   ],
+   "alt": "Drei Ergebnisobjekthierarchien – Produkt-, Kunden- und Profitcenter-Hierarchie – mit je drei Ebenen (Gesamt, Gruppe, Einzelobjekt) und ein Platzhalter für weitere Hierarchien. Darunter ein Kennzahlenbericht in Mio. € von der Gesamtleistung bis zum DB 1 mit Vorjahr, Plan, Ist, absoluten Abweichungen, Vorjahresabweichung in Prozent als Balken und Planerfüllung, der für jeden Knoten jeder Hierarchie geplant und berichtet werden kann."
+  },
+  "3.9X": {
+   "status": "pruefung",
+   "datei": "Die_Sustainable_Development_Goals_-_UN_SDGs",
+   "kommentare": [
+    "Caption-Quelle bleibt; Nummer der Abbildung offen (3.9X).",
+    "Keine SDG-Icons, -Farben, -Logos und kein UN-Emblem nachgezeichnet (geschützt); stattdessen neutrales Raster 6 × 3 wie im Original mit Nummer und deutschem Kurznamen je Ziel.",
+    "Kurznamen nach dem Regionalen Informationszentrum der Vereinten Nationen (unric.org/de/17ziele), z. B. Ziel 12 „Nachhaltiger Konsum und Produktion“ (andernorts auch „Nachhaltige/r Konsum und Produktion“).",
+    "18. Kachel (SDG-Rad) → Text „17 Ziele für nachhaltige Entwicklung – Agenda 2030 der Vereinten Nationen“; Kopfzeile „Sustainable Development Goals“ entfällt (steht in der Caption).",
+    "Caption-Formel jetzt „In Anlehnung an United Nations 2024“, da neu gestaltet (Inventur)."
+   ],
+   "alt": "Raster aus 18 gleich großen Kacheln in drei Reihen: 17 Kacheln nennen die Ziele für nachhaltige Entwicklung der Vereinten Nationen mit Nummer und Kurznamen, von 1 Keine Armut bis 17 Partnerschaften zur Erreichung der Ziele. Die 18. Kachel benennt das Zielsystem als Agenda 2030 der Vereinten Nationen."
+  },
+  "3.101": {
+   "status": "pruefung",
+   "datei": "Ansatz_des_strategischen_Managements_nach_Wertketten",
+   "kommentare": [
+    "Gebaut nach Folie 1024 (native Formen); Folie 1025 (durchgestrichene Bildfassung mit Führungs-/Leistungspotenzialen) nur gegengelesen, nicht gebaut.",
+    "Grauer Folientitel „Analyse der Wertschöpfungskette“ entfällt (Bildtitel) – bitte bestätigen.",
+    "Gedrehte Seitenbeschriftung „Unterstützungstätigkeiten“ mit Klammer → Band mit Titel; ein Gegenstück „Primäre Tätigkeiten“ gibt es im Original nicht – ergänzen?",
+    "Bunte Zeilen und Spalten → Grautöne (Zeilen, Karten mit Kopfleiste), Margenpfeil hellgrau mit „Marge“ zweimal wie im Original; Zeilen und letzte Karte enden schräg am Pfeil.",
+    "Trennstriche aus Zeilenumbrüchen entfernt (Auslieferungslogistik, Auftragsabwicklung, Transportressourcen, Distributionseinrichtungen, Produktionsabläufe, Echtzeit-Verkaufs- und Inventarsystem); Aufzählungspunkte aus Platzgründen durch Abstände ersetzt.",
+    "Quellenhinweis: Notiz zu Folie 1025 nennt Bea und Haas (2017), die Caption Bea und Haas 2013, S. 129 – Auflage prüfen."
+   ],
+   "alt": "Wertkette nach Porter: Oben vier Unterstützungstätigkeiten – Unternehmensinfrastruktur, Personalmanagement, Technologieentwicklung und Beschaffung – mit Beispielen, darunter die fünf primären Tätigkeiten Eingangslogistik, Produktion, Auslieferungslogistik, Marketing und Vertrieb sowie Dienstleistung und Service mit ihren Aktivitäten. Rechts schließt ein Pfeil mit der Marge die Kette ab."
+  },
+  "3.126": {
+   "status": "pruefung",
+   "datei": "Abweichungen_in_der_flexiblen_Plankostenrechnung_auf_Vollkostenbasis",
+   "kommentare": [
+    "Kostendiagramm neu gezeichnet: Achsen beschriftet (Kosten K, Beschäftigung B), vier Kostenfunktionen (verrechnete Plankosten, Sollkosten, Fixkosten, Nutzkosten) und alle Punkte wie im Original; Geometrie aus stimmigen Modellwerten (Beschäftigungsabweichung = Leerkosten).",
+    "Klammern „Preis-/Mengenabweichung“ an B_i → gestapelte Abweichungsflächen auf der Senkrechten B_i; der Block rechts (A_p, A_v, A_b, A_m, K_l) steht in exakt gleicher Höhe und trägt jetzt die Namen; gleiche Graustufe = gleiche Abweichung (K_l wie A_b). Kein Rot.",
+    "Korrekturen: „tg α“ → „tan α“ (am Bogen nur α), „x“ → „·“, „Preisabweichungen“ → „Preisabweichung“; Einleitung „Mit folgenden Symbolen:“ entfällt; Formeln mit „=“ in die Bedeutungsspalte, Symbolliste zweispaltig.",
+    "Frage: K_pv ist doppelt belegt – variable Plankosten (Zeilen K_p und K_s) und verrechnete Plankosten bei Istbeschäftigung. Variable Plankosten z. B. als K_pvar schreiben?",
+    "Frage: K_f (Fixkosten) wird in K_l und K_n verwendet, aber nicht erklärt – Eintrag „K_f Fixkosten (= K_pf)“ ergänzen?"
+   ],
+   "alt": "Kostendiagramm der flexiblen Plankostenrechnung mit der Beschäftigung auf der waagerechten und den Kosten auf der senkrechten Achse: Die verrechneten Plankosten steigen vom Ursprung, die Sollkosten von den Fixkosten aus bis zu den Plankosten bei Planbeschäftigung; dazu kommen Fixkosten- und Nutzkostenlinie. Bei Istbeschäftigung zerlegen gestapelte Flächen den Abstand zwischen Istkosten zu Istpreisen und verrechneten Plankosten in Preis-, Verbrauchs- und Beschäftigungsabweichung (Verbrauchs- und Beschäftigungsabweichung bilden die Mengenabweichung, die Beschäftigungsabweichung entspricht den Leerkosten); eine Symbolliste erklärt alle Größen und Formeln."
+  },
   "3.9.8.a": {
    "status": "pruefung",
    "datei": "Balanced_Chance_and_Cyber-Risk_Card_mit_Kennzahlen_je_Perspektive_und_Fuehrungsebene",

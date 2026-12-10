@@ -1,0 +1,114 @@
+﻿Region;Land;Kundengruppe;Segment;Umsatz_2027_TEUR;DB_I_2027_TEUR;Umsatz_VJ_TEUR;DB_I_VJ_TEUR
+Nord;Deutschland;Möbelindustrie;Küche;861,02;82,6;856,15;114,99
+Nord;Deutschland;Möbelindustrie;Bad;1046,63;-86,77;1109,98;16,95
+Nord;Deutschland;Möbelindustrie;Wohnen;1498,41;204,74;1407,98;234,11
+Nord;Deutschland;Möbelindustrie;Objekt;1150,77;117,49;1093,01;149,04
+Nord;Deutschland;Küchenindustrie;Küche;1608,23;256,06;1545,94;290,02
+Nord;Deutschland;Küchenindustrie;Bad;729,28;-43,48;706,5;22,46
+Nord;Deutschland;Fachhandel;Küche;940,91;212,22;919,76;229,4
+Nord;Deutschland;Fachhandel;Bad;52,57;1,6;58,22;6,61
+Nord;Deutschland;Fachhandel;Wohnen;129,37;27,65;127,4;29,95
+Nord;Deutschland;Fachhandel;Objekt;715,77;147,52;689,39;159,49
+Nord;Deutschland;Fachhandel;Sonstige;447,55;195,47;467,57;212,1
+Nord;Deutschland;Objektkunden;Wohnen;0,0;0,0;136,32;39,49
+Nord;Deutschland;Objektkunden;Objekt;0,0;0,0;141,74;40,3
+Nord;Deutschland;Objektkunden;Sonstige;0,0;0,0;16,77;8,85
+Nord;Deutschland;Öffentliche Auftraggeber;Wohnen;263,8;83,36;229,55;74,99
+Nord;Deutschland;Öffentliche Auftraggeber;Objekt;1009,43;138,35;188,88;63,29
+Nord;Deutschland;Öffentliche Auftraggeber;Sonstige;1216,15;594,72;1237,07;625,0
+West;Deutschland;Möbelindustrie;Küche;5875,08;773,72;6041,47;1012,94
+West;Deutschland;Möbelindustrie;Bad;2026,18;-138,66;1982,78;52,53
+West;Deutschland;Möbelindustrie;Wohnen;5990,88;1110,86;5511,25;1176,91
+West;Deutschland;Möbelindustrie;Objekt;4764,22;716,08;4770,17;858,01
+West;Deutschland;Küchenindustrie;Küche;7155,69;822,32;7065,52;1064,17
+West;Deutschland;Küchenindustrie;Bad;2476,06;-230,32;2466,2;16,88
+West;Deutschland;Fachhandel;Küche;861,27;173,62;1105,26;254,9
+West;Deutschland;Fachhandel;Bad;313,62;9,17;419,51;50,42
+West;Deutschland;Fachhandel;Wohnen;422,52;95,28;445,72;110,25
+West;Deutschland;Fachhandel;Objekt;673,02;134,47;679,14;154,81
+West;Deutschland;Fachhandel;Sonstige;126,5;52,92;541,21;261,71
+West;Deutschland;Objektkunden;Wohnen;1053,74;292,45;1029,77;305,49
+West;Deutschland;Objektkunden;Objekt;3245,82;228,04;631,06;239,19
+West;Deutschland;Objektkunden;Sonstige;393,23;191,27;373,33;188,49
+West;Deutschland;Öffentliche Auftraggeber;Wohnen;801,21;260,19;510,04;173,91
+West;Deutschland;Öffentliche Auftraggeber;Objekt;360,86;104,95;288,84;90,17
+West;Deutschland;Öffentliche Auftraggeber;Sonstige;1246,29;623,93;802,04;414,87
+Mitte;Deutschland;Möbelindustrie;Küche;1025,81;110,46;1020,6;150,74
+Mitte;Deutschland;Möbelindustrie;Bad;1456,13;-110,93;1508,32;34,82
+Mitte;Deutschland;Möbelindustrie;Wohnen;580,04;114,59;535,09;118,16
+Mitte;Deutschland;Möbelindustrie;Objekt;1123,58;172,08;1026,43;186,55
+Mitte;Deutschland;Küchenindustrie;Küche;2137,85;249,68;2080,7;318,18
+Mitte;Deutschland;Küchenindustrie;Bad;437,85;-47,52;450,54;-1,68
+Mitte;Deutschland;Fachhandel;Küche;1935,74;451,64;1961,89;504,9
+Mitte;Deutschland;Fachhandel;Bad;498,79;36,05;645,05;91,65
+Mitte;Deutschland;Fachhandel;Wohnen;756,13;187,57;801,58;215,37
+Mitte;Deutschland;Fachhandel;Objekt;575,25;134,15;552,18;142,22
+Mitte;Deutschland;Fachhandel;Sonstige;591,08;259,0;710,94;323,6
+Mitte;Deutschland;Objektkunden;Wohnen;254,98;79,4;131,55;42,82
+Mitte;Deutschland;Objektkunden;Objekt;2362,25;499,35;2559,06;395,06
+Mitte;Deutschland;Objektkunden;Sonstige;337,72;167,82;255,99;131,64
+Mitte;Deutschland;Öffentliche Auftraggeber;Wohnen;640,9;204,59;601,32;200,67
+Mitte;Deutschland;Öffentliche Auftraggeber;Objekt;964,38;99,95;254,97;85,74
+Mitte;Deutschland;Öffentliche Auftraggeber;Sonstige;703,75;351,28;733,49;379,82
+Ost;Deutschland;Möbelindustrie;Küche;1064,87;160,37;1105,53;207,15
+Ost;Deutschland;Möbelindustrie;Bad;1066,33;-24,52;1114,62;77,58
+Ost;Deutschland;Möbelindustrie;Wohnen;1065,67;212,85;1010,67;230,34
+Ost;Deutschland;Möbelindustrie;Objekt;1104,7;184,4;1046,86;208,94
+Ost;Deutschland;Küchenindustrie;Küche;2652,19;408,72;2612,59;473,38
+Ost;Deutschland;Küchenindustrie;Bad;980,35;-62,96;984,83;27,11
+Ost;Deutschland;Fachhandel;Küche;818,71;167,46;800,92;185,46
+Ost;Deutschland;Fachhandel;Bad;299,62;11,29;306,5;36,12
+Ost;Deutschland;Fachhandel;Wohnen;1007,16;221,76;961,25;230,3
+Ost;Deutschland;Fachhandel;Objekt;554,36;112,99;504,17;114,11
+Ost;Deutschland;Fachhandel;Sonstige;406,71;181,77;390,26;180,56
+Ost;Deutschland;Objektkunden;Wohnen;430,89;133,09;598,7;190,45
+Ost;Deutschland;Objektkunden;Objekt;239,68;72,3;384,98;123,53
+Ost;Deutschland;Objektkunden;Sonstige;310,72;154,23;525,79;268,19
+Süd;Deutschland;Möbelindustrie;Küche;716,42;103,92;744,29;131,55
+Süd;Deutschland;Möbelindustrie;Bad;548,24;-7,77;588,51;41,23
+Süd;Deutschland;Möbelindustrie;Wohnen;852,29;166,6;851,5;181,13
+Süd;Deutschland;Möbelindustrie;Objekt;1353,39;230,4;1281,73;248,44
+Süd;Deutschland;Küchenindustrie;Küche;1541,45;216,95;1248,21;208,54
+Süd;Deutschland;Küchenindustrie;Bad;874,69;-38,43;804,47;33,84
+Süd;Deutschland;Fachhandel;Küche;910,75;210,08;892,09;227,34
+Süd;Deutschland;Fachhandel;Bad;707,47;35,8;721,28;95,97
+Süd;Deutschland;Fachhandel;Wohnen;768,08;197,71;743,38;204,52
+Süd;Deutschland;Fachhandel;Objekt;1132,61;263,76;1072,35;274,85
+Süd;Deutschland;Fachhandel;Sonstige;589,71;267,19;585,92;276,05
+Süd;Deutschland;Objektkunden;Wohnen;970,34;285,21;821,39;255,96
+Süd;Deutschland;Objektkunden;Objekt;4168,06;477,64;830,51;266,99
+Süd;Deutschland;Objektkunden;Sonstige;721,61;357,75;670,65;345,12
+Süd;Deutschland;Öffentliche Auftraggeber;Wohnen;187,23;57,04;180,89;57,09
+Süd;Deutschland;Öffentliche Auftraggeber;Objekt;257,78;77,3;233,99;74,62
+Süd;Deutschland;Öffentliche Auftraggeber;Sonstige;268,26;128,17;281,29;139,85
+Österreich;Österreich;Möbelindustrie;Küche;2128,72;238,53;2129,15;319,55
+Österreich;Österreich;Möbelindustrie;Bad;777,36;-20,11;788,73;51,05
+Österreich;Österreich;Möbelindustrie;Wohnen;1572,89;297,81;1560,94;332,23
+Österreich;Österreich;Möbelindustrie;Objekt;2516,3;278,31;2321,45;335,19
+Österreich;Österreich;Küchenindustrie;Küche;820,63;151,01;825,7;174,32
+Österreich;Österreich;Küchenindustrie;Bad;182,43;1,54;192,89;18,7
+Österreich;Österreich;Fachhandel;Küche;850,77;197,83;853,07;219,13
+Österreich;Österreich;Fachhandel;Bad;645,29;27,15;627,95;77,51
+Österreich;Österreich;Fachhandel;Wohnen;662,24;149,59;628,78;155,57
+Österreich;Österreich;Fachhandel;Objekt;732,0;157,14;575,25;135,71
+Österreich;Österreich;Fachhandel;Sonstige;449,77;193,31;355,46;158,5
+Österreich;Österreich;Objektkunden;Wohnen;641,75;167,79;612,25;173,42
+Österreich;Österreich;Objektkunden;Objekt;617,99;176,81;583,28;152,91
+Österreich;Österreich;Objektkunden;Sonstige;101,62;48,26;87,91;43,53
+Schweiz;Schweiz;Möbelindustrie;Küche;1298,43;141,55;1389,96;201,11
+Schweiz;Schweiz;Möbelindustrie;Bad;589,45;-26,77;589,47;28,33
+Schweiz;Schweiz;Möbelindustrie;Wohnen;1885,18;254,53;1826,24;303,98
+Schweiz;Schweiz;Möbelindustrie;Objekt;1127,85;148,26;1106,68;182,93
+Schweiz;Schweiz;Küchenindustrie;Küche;3903,3;415,51;3912,86;555,52
+Schweiz;Schweiz;Küchenindustrie;Bad;1135,75;-96,86;1154,48;15,03
+Schweiz;Schweiz;Fachhandel;Küche;1501,32;304,42;1473,33;338,18
+Schweiz;Schweiz;Fachhandel;Bad;517,32;7,81;536,97;51,39
+Schweiz;Schweiz;Fachhandel;Wohnen;783,14;184,35;739,49;190,69
+Schweiz;Schweiz;Fachhandel;Objekt;370,33;75,59;352,95;79,71
+Schweiz;Schweiz;Fachhandel;Sonstige;605,36;262,25;592,46;268,46
+Schweiz;Schweiz;Objektkunden;Wohnen;515,07;144,33;494,55;149,99
+Schweiz;Schweiz;Objektkunden;Objekt;500,34;131,76;849,59;150,92
+Schweiz;Schweiz;Objektkunden;Sonstige;65,1;32,39;71,97;37,14
+Schweiz;Schweiz;Öffentliche Auftraggeber;Wohnen;936,95;282,32;774,49;243,22
+Schweiz;Schweiz;Öffentliche Auftraggeber;Objekt;3780,38;295,6;2614,68;296,93
+Schweiz;Schweiz;Öffentliche Auftraggeber;Sonstige;1378,34;678,71;1052,83;538,45

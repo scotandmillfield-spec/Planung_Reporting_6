@@ -276,13 +276,13 @@ const RAHMEN = (() => {
   /* ---------- Tabelle ---------- */
   const t0 = v => zahl(v, 0), p1 = v => (v == null ? "–" : zahl(v, 1));
   const passt = (texte, b) => texte.find(t => tw(t) <= b) || texte[texte.length - 1];
-  const SPB = { rang: 30, name: 176, wert: 62, anteil: 54, kum: 50, kl: 46, trend: 68 };
+  const SPB = { rang: 26, name: 192, wert: 56, anteil: 50, kum: 54, kl: 48, trend: 60 };
   function tabelle(ziel, li) {
-    const dim = li.dim, t = el("table", { class: "dk-matrix abc" }, ziel);
+    const dim = li.dim, t = el("table", { class: "dk-matrix abc", style: "width:486px" }, ziel);
     const cg = el("colgroup", {}, t);
     Object.values(SPB).forEach(b => el("col", { style: `width:${b}px` }, cg));
     const k = el("tr", {}, el("thead", {}, t));
-    [["Nr.", "", ""], [DIM[dim].titel.replace(/n$/, dim === "kunde" ? "" : "n"), "text-align:left", ""], ["Tsd. €", "", "sp-wert-" + dim], ["Anteil %", "", ""],
+    [["Nr.", "", ""], [{ artikel: "Artikel", kunde: "Kunde", region: "Region", verk: "Verkäufer" }[dim], "text-align:left", ""], ["Tsd. €", "", "sp-wert-" + dim], ["Ant. %", "", ""],
      ["kum. %", "", "sp-kum-" + dim], ["Klasse", "text-align:center", "sp-kl-" + dim], ["Jan–Jun", "text-align:center", "sp-trend-" + dim]]
       .forEach(([x, st, id]) => el("th", { style: st, ...(id ? { id } : {}) }, k, x));
     const tb = el("tbody", {}, t), gew = S.auswahl && S.auswahl.dim === dim ? S.auswahl.key : null;
@@ -313,6 +313,7 @@ const RAHMEN = (() => {
     if (S.sicht === "penner") { const e = li.alle[n - 1];
       return passt([`Schlusslicht ${e.name} mit ${t0(e.wert)} Tsd. €; ${li.nC} von ${n} ${D.plural} in Klasse C (${zahl(li.aC, 1)}${NBSP}%)`,
                     `Schlusslicht ${e.name}; ${li.nC} von ${n} in Klasse C (${zahl(li.aC, 1)}${NBSP}%)`, `${li.nC} von ${n} in Klasse C (${zahl(li.aC, 1)}${NBSP}%)`], 486); }
+    if (!li.nC) return passt([`${li.nA} von ${n} ${D.plural} in Klasse A bringen ${zahl(li.aA, 0)}${NBSP}%; keine Klasse C`, `${li.nA} von ${n} in Klasse A (${zahl(li.aA, 0)}${NBSP}%)`], 486);
     return passt([`${li.nA} von ${n} ${D.plural} in Klasse A bringen ${zahl(li.aA, 0)}${NBSP}%; ${li.nC} in Klasse C nur ${zahl(li.aC, 1)}${NBSP}%`,
                   `${li.nA} von ${n} in Klasse A (${zahl(li.aA, 0)}${NBSP}%), ${li.nC} in Klasse C (${zahl(li.aC, 1)}${NBSP}%)`], 486);
   }
@@ -335,15 +336,15 @@ const RAHMEN = (() => {
   /* ---------- Lernplattform ---------- */
   DK.ebenen({
     regeln: [
-      { nr: 1, ziel: "v-artikel", versatz: [0, 22], regel: "SAY – Botschaft vermitteln", titel: "Konzentration als Satz",
+      { nr: 1, ziel: "v-artikel", anker: "links", versatz: [392, 0], regel: "SAY – Botschaft vermitteln", titel: "Konzentration als Satz",
         text: "Jede Rangliste sagt, wie viele Elemente die Klasse A bilden und wie wenig die Klasse C beiträgt – neu berechnet für Kennzahl, Zeitraum, Sicht und Auswahl. Das Original überließ die Deutung dem Leser." },
-      { nr: 2, ziel: "sp-kl-artikel", versatz: [4, -4], regel: "UNIFY – Semantische Notation", titel: "Klassen ohne Ampel",
+      { nr: 2, ziel: "sp-kl-artikel", versatz: [-8, -44], regel: "UNIFY – Semantische Notation", titel: "Klassen ohne Ampel",
         text: "A, B und C stehen als Buchstaben auf einer Graustufe (dunkel = wichtig), Trennlinien grenzen die Klassen ab. Das Original füllte die Klasse grün, gelb und rot – Rot für die C-Artikel suggeriert einen Fehler, wo nur ein kleiner Anteil gemeint ist." },
-      { nr: 3, ziel: "sp-trend-artikel", versatz: [6, -4], regel: "EXPRESS – Passende Darstellung", titel: "Trend als Minisäulen",
+      { nr: 3, ziel: "sp-trend-artikel", versatz: [0, -44], regel: "EXPRESS – Passende Darstellung", titel: "Trend als Minisäulen",
         text: "Sechs Säulen zeigen Januar bis Juni je Zeile im eigenen Maßstab (Verlauf, nicht Höhe); bei „Juni 2027“ ist der Berichtsmonat dunkel. Im Original standen blaue Balken auf schwarzem Grund ohne Angabe des Zeitraums." },
       { nr: 4, ziel: "f-auswahl", anker: "links", versatz: [-2, 10], regel: "STRUCTURE – Inhalte ordnen", titel: "Dynamisch durch Kreuzfilter",
         text: "Ein Klick auf einen Artikel, Kunden, Verkäufer oder eine Region filtert die drei anderen Listen und rechnet deren ABC-Klassen neu. Das ersetzt die vier Einzelfilter (Produktgr., Kundengr., Region, Verkäufer) über den Tabellen des Originals." },
-      { nr: 5, ziel: "sp-kum-kunde", versatz: [4, -4], regel: "CHECK – Visuelle Integrität", titel: "Vollständige Basis",
+      { nr: 5, ziel: "sp-kum-kunde", versatz: [0, -44], regel: "CHECK – Visuelle Integrität", titel: "Vollständige Basis",
         text: "Anteile beziehen sich auf alle Elemente der Auswahl, nicht nur auf die acht gezeigten; der Titel nennt den Rangbereich. Summe Januar–Juni: Umsatz 128,0 Mio. €, DB I 20,4 Mio. € wie im Start-Cockpit. Im Original endeten die Listen bei 97,5 % ohne Hinweis auf den Rest, und die vier Tabellen hatten unterschiedliche Gesamtumsätze." },
       { nr: 6, ziel: "filter", anker: "links", versatz: [318, 12], regel: "CONDENSE – Informationsdichte", titel: "Renner und Penner auf einen Klick",
         text: "Der Schalter „Sicht“ zeigt die acht größten oder die acht kleinsten Werte – mit Rang, Wert, Anteil, kumuliertem Anteil, Klasse und Trend in einer Zeile. Die Spalte „Umsatz kum.“ des Originals entfällt, der kumulierte Anteil sagt dasselbe." },

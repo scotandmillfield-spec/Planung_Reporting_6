@@ -2408,6 +2408,59 @@
    ],
    "alt": "Erfolgsanalyse des Vertriebs für Januar bis Juni 2027: Ein Bullet-Chart zeigt den DB I von 20,4 Mio. € gegenüber dem Ziel von 26,2 Mio. € (78 % erreicht) und dem Vorjahr von 23,7 Mio. €. Ein Wasserfall führt vom Bruttoumsatz von 143,2 Mio. € über Rabatte, Erlösschmälerungen, Material, Fremdleistung und Fertigung zum DB I; vom Umsatz von 128,0 Mio. € bleiben 15,9 %. Die aufklappbare Matrix der Produkthierarchie zeigt dieselben Stufen je Produktgruppe mit der DB-I-Marge als Balken und ihrer Abweichung zum Plan; die Zinkdruckgussbeschläge haben einen negativen DB I."
   },
+  "3.111": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Dynamische_ABC-Analyse",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut: vier Ranglisten (Artikel, Kunden, Regionen, Verkäufer) mit Wert, Anteil, kumuliertem Anteil, Klasse und Trend Januar–Juni; Schalter Kennzahl (Umsatz/DB I), Sicht (Renner/Penner), Zeitraum.",
+    "„Dynamisch“ umgesetzt als Kreuzfilter: Klick auf eine Zeile filtert die drei anderen Listen, Anteile und ABC-Klassen werden neu gerechnet (A bis 80 %, B bis 95 %, C Rest); ersetzt die vier Einzelfilter über den Tabellen.",
+    "Grün-Gelb-Rot-Flächen der Klassen ersetzt durch Buchstaben auf Graustufe mit Trennlinie zwischen den Klassen; schwarze Trendfelder ersetzt durch Minisäulen je Zeile (eigener Maßstab).",
+    "Echte Bezeichnungen aus dem Modell (Kunde 101 …, Verkäufer aus den Stammdaten, 7 Regionen statt 14 „Region 10 …“); Objektprojekte zählen als Artikel, damit Umsatz 128,0 Mio. € und DB I 20,4 Mio. € dem Start-Cockpit entsprechen. Spalte „Umsatz kum.“ entfällt (kum. % genügt).",
+    "Widerspruch des Originals: die vier Tabellen hatten unterschiedliche Gesamtumsätze und endeten bei 97,5 % ohne Hinweis; jetzt eine Basis, Rangbereich im Titel („Rang 1–8 von 69“).",
+    "Auffällig im Modell: Die Verteilung ist flach (40 von 69 Artikeln und 48 von 96 Kunden in Klasse A) – für ein Lehrbeispiel der ABC-Analyse wenig Konzentration; ggf. Wunsch an das Basismodell."
+   ],
+   "alt": "Dynamische ABC-Analyse des Vertriebs für Januar bis Juni 2027: vier Ranglisten zeigen die acht umsatzstärksten Artikel, Kunden, Regionen und Verkäufer mit Umsatz, Anteil, kumuliertem Anteil, ABC-Klasse und einem Monatstrend als Minisäulen. 40 von 69 Artikeln und 48 von 96 Kunden bilden die Klasse A mit rund 80 % des Umsatzes; größter Kunde ist Kunde 101 mit 14,4 Mio. €, stärkste Region West mit 37,8 Mio. €. Schalter wechseln zwischen Umsatz und DB I, Rennern und Pennern sowie Monat und Halbjahr."
+  },
+  "3.112": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Geo-_und_Strukturanalyse",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut: Kachelkarte der sieben Vertriebsregionen (Deutschland Nord, West, Mitte, Ost, Süd; Österreich; Schweiz) ohne Kartenhintergrund und ohne externe Kacheln; Helligkeit = Anteil, in der Kachel Wert, Anteil und ΔVJ.",
+    "Zwei Kreisdiagramme (Produktsegmente, Kundengruppen) ersetzt durch Tabellen mit Anteilsbalken und ΔVJ-Abweichungsbalken; Segmente und Kundengruppen nach dem Modell (Küche, Bad, Wohnen, Objekt, Sonstige; Möbel-, Küchenindustrie, Fachhandel, Objektkunden, öffentliche Auftraggeber statt Privat/Gewerblich).",
+    "Kennzahl 2 „DB 2“ ersetzt durch DB I (Schalter Umsatz/DB I): DB II ist im Modell nur je Business Unit definiert, der DB I lässt sich Kunden und Regionen zuordnen.",
+    "Zehn Filterfelder ersetzt durch Kreuzfilter: Klick auf Region, Segment oder Kundengruppe filtert die anderen Visuals; zusätzlich Veränderung zum Vorjahr.",
+    "Widerspruch des Originals: Segmente 204, Kundengruppen 184, Karte 175 Mio. €; jetzt summiert jede Sicht auf 128,0 Mio. € Umsatz bzw. 20,4 Mio. € DB I (Januar–Juni 2027).",
+    "Frage an den Autor: Genügt die Kachelkarte, oder soll Deutschland mit echten Regionsgrenzen (aus den Bundesländern von Abb. 3.66) gezeichnet werden? Für Österreich und die Schweiz liegen keine Grenzdaten im Repository."
+   ],
+   "alt": "Geo- und Strukturanalyse des Vertriebs für Januar bis Juni 2027: Eine Kachelkarte ordnet die sieben Vertriebsregionen geografisch an; die Region West führt mit 37,8 Mio. € Umsatz (29,5 %), Österreich und die Schweiz bringen zusammen 26,2 %, nur die Region Ost liegt unter dem Vorjahr. Rechts zeigen zwei Tabellen den Umsatz nach Produktsegment und nach Kundengruppe mit Anteilsbalken und Veränderung zum Vorjahr: Küche ist mit 31,7 % das größte Segment, Objekt wächst am stärksten; die Möbelindustrie ist mit 36,8 % die größte Kundengruppe."
+  },
+  "3.113": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Neu-_und_Bestandskundenanalyse",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut: Kundenstatus Juni 2027 (Anzahl, Umsatz, Anteile) als Tabelle mit Anteilsbalken statt vier Balkendiagrammen; Kundenentwicklung Juli 2026 – Juni 2027 als gestapelte Säulen; Kundenliste mit Status, Kunde seit, letztem Umsatz, Umsatz 12 Monate und ΔVJ.",
+    "Status neu definiert und im Kopf erklärt (Bereichsmodul vertrieb_a): neu = Erstumsatz in den letzten 12 Monaten, aktiv = Umsatz in den letzten 3 Monaten, passiv = letzter Umsatz vor 3–12 Monaten, verloren = über 12 Monate ohne Umsatz. Ergebnis Juni 2027: 6 Neukunden, 88 aktive, 3 passive Bestandskunden, 3 verlorene Kunden.",
+    "Grün/Hellgrün/Gelb/Rot der Segmente ersetzt: aktiv anthrazit, passiv hellgrau, Neukunden blaugrün (Kontrastfarbe); verlorene Kunden als rote Zahl im Monat des Verlusts statt als Stapelsegment; Summenlinie entfällt, Achse ab null (Original abgeschnitten).",
+    "Symbole (Stern, Kreis, Dreieck, Raute) und drei Statusspalten ersetzt durch eine Statusspalte und einen Abweichungsbalken ΔVJ; „Umsatz letzte 4 Jahre / letztes Jahr“ → „seit 2024“ und „12 Monate“ (Modell beginnt 2024).",
+    "Firmennamen des Originals (TEBA AG, Gtest GmbH …) ersetzt durch neutrale Kundennummern; „Kunde seit“ vor 2024 im Bereichsmodul erfunden (2006–2023).",
+    "Hinweis: Im Basismodell kaufen alle aktiven Kunden jeden Monat, daher gibt es nur wenige passive Kunden (die Säulen werden von den aktiven Bestandskunden dominiert). Wunsch an das Basismodell, falls mehr Dynamik gewünscht ist: unregelmäßig kaufende Kunden."
+   ],
+   "alt": "Neu- und Bestandskundenanalyse des Vertriebs: Im Juni 2027 gibt es 6 Neukunden, 88 aktive und 3 passive Bestandskunden sowie 3 verlorene Kunden; die Neukunden bringen 2,3 % des Monatsumsatzes. Gestapelte Säulen zeigen den Kundenbestand von Juli 2026 bis Juni 2027, der von 93 auf 97 Kunden steigt; drei Kunden gingen in diesem Zeitraum verloren. Darunter eine Kundenliste mit Status, Kundengruppe, Region, Kunde seit, letztem Umsatz, Umsatz der letzten zwölf Monate und Abweichung zum Vorjahreszeitraum, beginnend mit Neukunden, passiven und verlorenen Kunden."
+  },
+  "3.114": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Auftragsanalyse",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut (Kundenaufträge des Basismodells): Auftragseingang und Abgang je Monat an einer Nulllinie, Auftragsbestand am Monatsende mit Reichweite als Zahl je Monat, darunter aufklappbare Matrix Produktgruppe › Artikelgruppe › Artikel.",
+    "Doppelachsen-Diagramm (Eingang, negativer Abgang, Endbestand, Reichweitenlinie) in zwei Diagramme zerlegt; Blau/Orange ersetzt durch Anthrazit (Eingang, Bestand) und Grau (Abgang); Punkt „Vormonat“ entfällt.",
+    "Reichweite in Arbeitstagen statt Monaten: Auftragsbestand / Ø Umsatz je Arbeitstag der letzten sechs Monate = 10,2 Arbeitstage (Original 3,7 Monate). Im Modell wird mit 7–21 Tagen Lieferzeit gefertigt; in Monaten stünde überall 0,5.",
+    "Spalte Book-to-Bill (Auftragseingang / Umsatz) ergänzt; im Original waren Umsatz und Auftragseingang je Zeile identisch. Reichweite als Balken mit festem Maßstab 0–20 Tage.",
+    "Nur Produktgeschäft: Auftragseingang 116,6 Mio. € und Bestand 9,6 Mio. € entsprechen kennzahlen() des Basismodells; die Objektprojekte (Umsatz 11,3 Mio. €) haben ihren Auftragsbestand im Bereich Projekte – deshalb Umsatz hier 116,7 statt 128,0 Mio. € (im Untertitel genannt).",
+    "Filter: Region; Firma, Segment, Kundengruppe, Kundentyp, Produktgruppe, Monat, Jahr entfallen (Produktgruppe über die Matrix).",
+    "Frage an den Autor: Ist die Reichweite in Arbeitstagen recht, oder soll das Modell längere Auftragsreichweiten (Monate wie im Original) abbilden?"
+   ],
+   "alt": "Auftragsanalyse des Vertriebs für das Produktgeschäft: Ein Säulendiagramm stellt Auftragseingang und Abgang je Monat von Juli 2026 bis Juni 2027 gegenüber; im Juni liegt der Eingang mit 19,2 Mio. € unter dem Abgang von 21,1 Mio. €. Ein zweites Diagramm zeigt den Auftragsbestand am Monatsende, der Ende Juni 9,6 Mio. € beträgt und rund zehn Arbeitstage reicht. Die aufklappbare Matrix der Produkthierarchie nennt Umsatz, Auftragseingang, Book-to-Bill, Auftragsbestand, durchschnittlichen Monatsumsatz und die Reichweite als Balken; Ersatzteile haben die kürzeste, Tischantriebe die längste Reichweite."
+  },
   "3.123": {
    "status": "pruefung",
    "datei": "Start-Cockpit_des_operativen_Produktions-Controllings",

@@ -1,0 +1,1193 @@
+﻿Personalnummer;Bereich;Kostenstelle;Beruf;Resturlaub_2026;Anspruch_2027;genommen_Jan_Jun;beantragt_Jul_Dez
+M10001;Verwaltung;1100 Geschäftsleitung;Einkäufer/-in;4;30;10;4
+M11307;Verwaltung;1100 Geschäftsleitung;Betriebswirt/-in;5;30;10;12
+M11539;Verwaltung;1100 Geschäftsleitung;Vertriebsingenieur/-in;0;28;8;5
+M10004;Verwaltung;1200 Finanzen und Controlling;Einkäufer/-in;3;30;7;4
+M10007;Verwaltung;1200 Finanzen und Controlling;Betriebswirt/-in;1;30;7;5
+M10010;Verwaltung;1200 Finanzen und Controlling;Informatiker/-in;1;18;7;6
+M10011;Verwaltung;1200 Finanzen und Controlling;Vertriebsingenieur/-in;4;30;14;7
+M11259;Verwaltung;1200 Finanzen und Controlling;Einkäufer/-in;2;30;12;10
+M11381;Verwaltung;1200 Finanzen und Controlling;Auszubildende/-r Einkäufer/-in;1;30;8;14
+M11452;Verwaltung;1200 Finanzen und Controlling;Informatiker/-in;2;18;7;4
+M11528;Verwaltung;1200 Finanzen und Controlling;Vertriebsingenieur/-in;0;15;6;2
+M10015;Verwaltung;1300 Personal;Betriebswirt/-in;0;15;3;5
+M10016;Verwaltung;1300 Personal;Vertriebsingenieur/-in;5;22;11;4
+M10017;Verwaltung;1300 Personal;Industriekaufmann/-frau;3;22;9;6
+M11323;Verwaltung;1300 Personal;Industriekaufmann/-frau;1;30;9;8
+M11336;Verwaltung;1300 Personal;Betriebswirt/-in;3;15;6;4
+M11572;Verwaltung;1300 Personal;Vertriebsingenieur/-in;0;18;4;5
+M10018;Verwaltung;1400 IT;Informatiker/-in;1;30;8;7
+M10019;Verwaltung;1400 IT;Betriebswirt/-in;9;30;15;8
+M10022;Verwaltung;1400 IT;Informatiker/-in;2;30;8;2
+M10023;Verwaltung;1400 IT;Vertriebsingenieur/-in;2;30;7;8
+M11453;Verwaltung;1400 IT;Vertriebsingenieur/-in;5;30;12;12
+M11549;Verwaltung;1400 IT;Vertriebsingenieur/-in;0;25;7;5
+M10024;Einkauf;2100 Einkauf;Informatiker/-in;2;15;4;5
+M10025;Einkauf;2100 Einkauf;Betriebswirt/-in;2;30;9;8
+M10026;Einkauf;2100 Einkauf;Industriekaufmann/-frau;5;30;7;4
+M10030;Einkauf;2100 Einkauf;Industriekaufmann/-frau;1;30;11;7
+M10032;Einkauf;2100 Einkauf;Vertriebsingenieur/-in;5;30;12;7
+M10033;Einkauf;2100 Einkauf;Einkäufer/-in;2;22;5;4
+M10034;Einkauf;2100 Einkauf;Informatiker/-in;1;30;11;2
+M11172;Einkauf;2100 Einkauf;Vertriebsingenieur/-in;5;30;6;8
+M11324;Einkauf;2100 Einkauf;Industriekaufmann/-frau;5;30;10;6
+M11337;Einkauf;2100 Einkauf;Vertriebsingenieur/-in;2;30;9;9
+M11439;Einkauf;2100 Einkauf;Vertriebsingenieur/-in;0;30;5;6
+M10035;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;1;15;5;2
+M10036;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;7;5
+M10037;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;8;9
+M10038;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;1;30;6;8
+M10040;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;3;30;11;4
+M10041;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;4;30;9;6
+M10042;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;0;30;11;7
+M10043;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;0;30;8;2
+M10044;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;1;30;8;9
+M10045;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;4;30;8;3
+M10046;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;0;30;8;3
+M10047;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;1;30;9;5
+M10048;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;6;30;11;10
+M10049;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;3;30;9;3
+M10051;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;0;15;2;4
+M10052;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;7;30;7;12
+M10053;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;1;30;8;8
+M10056;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;1;15;4;2
+M10059;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;3;30;7;3
+M10060;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;1;30;6;10
+M10061;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;9;7
+M10062;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;2;30;11;8
+M10064;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;2;30;11;6
+M10065;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;1;30;8;7
+M10066;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;0;30;9;7
+M10068;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;5;30;7;10
+M10070;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;0;18;3;1
+M10072;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;1;30;8;2
+M10073;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;2;30;11;4
+M10075;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;22;8;6
+M10076;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;0;30;8;4
+M10077;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;9;30;12;10
+M10078;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;6;30;13;4
+M10079;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;3;30;9;9
+M10080;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;1;24;8;6
+M10081;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;1;30;8;4
+M10082;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;12;9
+M10083;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;2;30;6;3
+M10084;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;0;18;5;4
+M10085;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;0;30;6;7
+M10086;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;2;30;9;7
+M11191;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;2;30;7;5
+M11205;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;6;30;9;10
+M11260;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;5;30;7;7
+M11288;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;7;30;7;4
+M11375;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;0;30;10;6
+M11431;Lager;2200 Lager und Versand Werk Nord;Lagerhelfer;3;30;7;6
+M11440;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;6;9
+M11454;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;11;5
+M11455;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;3;30;8;2
+M11478;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;1;30;10;6
+M11496;Lager;2200 Lager und Versand Werk Nord;Berufskraftfahrer;4;30;7;10
+M11564;Lager;2200 Lager und Versand Werk Nord;Fachkraft für Lagerlogistik;0;12;2;3
+M10087;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;2;30;12;5
+M10088;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;2;30;10;11
+M10089;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;8;30;12;3
+M10090;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;0;30;7;10
+M10091;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;1;18;7;5
+M10092;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;7;30;8;14
+M10093;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;5;30;7;9
+M10095;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;1;30;8;6
+M10096;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;3;30;10;8
+M10097;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;6;30;7;13
+M10098;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;2;30;13;6
+M10099;Lager;2300 Lager und Versand Werk Süd;Berufskraftfahrer;3;30;8;5
+M10100;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;2;30;10;7
+M10103;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;4;30;9;5
+M10104;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;2;30;10;9
+M10106;Lager;2300 Lager und Versand Werk Süd;Berufskraftfahrer;3;30;13;4
+M10107;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;1;24;4;6
+M10108;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;6;30;10;9
+M10109;Lager;2300 Lager und Versand Werk Süd;Berufskraftfahrer;3;30;6;3
+M10111;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;1;30;12;3
+M10112;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;6;30;9;4
+M10113;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;0;30;11;2
+M10114;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;0;30;7;4
+M10115;Lager;2300 Lager und Versand Werk Süd;Berufskraftfahrer;5;30;9;7
+M10116;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;3;30;9;11
+M10117;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;9;30;8;11
+M10119;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;0;30;8;3
+M10120;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;4;30;9;5
+M10121;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;2;30;10;3
+M11206;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;0;15;5;4
+M11289;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;3;30;9;3
+M11424;Lager;2300 Lager und Versand Werk Süd;Berufskraftfahrer;1;30;11;5
+M11441;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;4;30;6;10
+M11479;Lager;2300 Lager und Versand Werk Süd;Berufskraftfahrer;4;30;13;6
+M11530;Lager;2300 Lager und Versand Werk Süd;Lagerhelfer;0;30;7;8
+M11558;Lager;2300 Lager und Versand Werk Süd;Fachkraft für Lagerlogistik;0;22;4;8
+M10122;Produktion;3100 Druckguss;Montagehelfer;2;30;12;3
+M10123;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;5;30;10;6
+M10125;Produktion;3100 Druckguss;Mechatroniker;1;30;10;6
+M10126;Produktion;3100 Druckguss;Gießereimechaniker;0;22;8;2
+M10127;Produktion;3100 Druckguss;Gießereimechaniker;0;30;7;2
+M10128;Produktion;3100 Druckguss;Gießereimechaniker;1;30;10;11
+M10129;Produktion;3100 Druckguss;Industriemeister;3;30;12;6
+M10131;Produktion;3100 Druckguss;Mechatroniker;0;30;8;3
+M10133;Produktion;3100 Druckguss;Industriemeister;0;30;8;5
+M10134;Produktion;3100 Druckguss;Schichtführer;2;22;7;6
+M10135;Produktion;3100 Druckguss;Gießereimechaniker;2;30;7;6
+M10136;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;1;30;10;6
+M10137;Produktion;3100 Druckguss;Industriemeister;0;30;11;3
+M10138;Produktion;3100 Druckguss;Verfahrensmechaniker;0;30;12;6
+M10143;Produktion;3100 Druckguss;Mechatroniker;4;30;9;9
+M10146;Produktion;3100 Druckguss;Gießereimechaniker;3;30;9;11
+M10148;Produktion;3100 Druckguss;Mechatroniker;1;30;7;11
+M10149;Produktion;3100 Druckguss;Schichtführer;1;30;10;6
+M10151;Produktion;3100 Druckguss;Montagehelfer;0;30;7;5
+M10152;Produktion;3100 Druckguss;Gießereimechaniker;5;30;13;7
+M10154;Produktion;3100 Druckguss;Mechatroniker;3;30;11;10
+M10155;Produktion;3100 Druckguss;Verfahrensmechaniker;4;30;7;6
+M10160;Produktion;3100 Druckguss;Verfahrensmechaniker;3;30;11;3
+M10161;Produktion;3100 Druckguss;Verfahrensmechaniker;4;30;12;7
+M10164;Produktion;3100 Druckguss;Schichtführer;0;30;8;7
+M10165;Produktion;3100 Druckguss;Industriemeister;0;30;6;4
+M10166;Produktion;3100 Druckguss;Schichtführer;2;30;13;5
+M10167;Produktion;3100 Druckguss;Mechatroniker;6;30;11;6
+M10168;Produktion;3100 Druckguss;Montagehelfer;4;30;11;10
+M10169;Produktion;3100 Druckguss;Verfahrensmechaniker;0;30;8;12
+M10171;Produktion;3100 Druckguss;Schichtführer;6;30;9;3
+M10175;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;1;30;13;9
+M10177;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;2;30;12;8
+M10178;Produktion;3100 Druckguss;Montagehelfer;3;30;7;11
+M10179;Produktion;3100 Druckguss;Montagehelfer;1;22;9;2
+M10180;Produktion;3100 Druckguss;Mechatroniker;3;30;12;4
+M10181;Produktion;3100 Druckguss;Verfahrensmechaniker;2;30;7;6
+M10183;Produktion;3100 Druckguss;Gießereimechaniker;4;30;13;10
+M10184;Produktion;3100 Druckguss;Industriemeister;5;30;13;7
+M10187;Produktion;3100 Druckguss;Montagehelfer;8;30;11;14
+M10188;Produktion;3100 Druckguss;Industriemeister;4;30;14;11
+M10189;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;1;30;6;4
+M10190;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;3;30;13;5
+M10193;Produktion;3100 Druckguss;Verfahrensmechaniker;4;30;11;11
+M10196;Produktion;3100 Druckguss;Verfahrensmechaniker;5;30;15;11
+M10197;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;0;30;12;9
+M10198;Produktion;3100 Druckguss;Montagehelfer;3;30;13;3
+M10199;Produktion;3100 Druckguss;Schichtführer;6;30;13;11
+M10200;Produktion;3100 Druckguss;Schichtführer;2;22;6;8
+M10201;Produktion;3100 Druckguss;Verfahrensmechaniker;3;30;9;5
+M10202;Produktion;3100 Druckguss;Montagehelfer;0;22;4;2
+M10203;Produktion;3100 Druckguss;Schichtführer;5;30;14;6
+M10204;Produktion;3100 Druckguss;Zerspanungsmechaniker;4;30;12;11
+M10205;Produktion;3100 Druckguss;Zerspanungsmechaniker;0;30;12;3
+M10207;Produktion;3100 Druckguss;Industriemeister;3;30;7;7
+M10208;Produktion;3100 Druckguss;Mechatroniker;1;30;7;4
+M10209;Produktion;3100 Druckguss;Verfahrensmechaniker;4;30;8;4
+M10210;Produktion;3100 Druckguss;Verfahrensmechaniker;3;30;10;12
+M10211;Produktion;3100 Druckguss;Montagehelfer;5;24;10;3
+M10212;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;6;30;7;15
+M10214;Produktion;3100 Druckguss;Zerspanungsmechaniker;4;30;14;3
+M10215;Produktion;3100 Druckguss;Zerspanungsmechaniker;4;30;14;6
+M10216;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;4;30;8;11
+M10217;Produktion;3100 Druckguss;Montagehelfer;0;30;8;7
+M10221;Produktion;3100 Druckguss;Schichtführer;5;30;8;11
+M10222;Produktion;3100 Druckguss;Schichtführer;0;30;10;7
+M10225;Produktion;3100 Druckguss;Industriemeister;0;30;8;9
+M10226;Produktion;3100 Druckguss;Montagehelfer;0;30;12;4
+M10227;Produktion;3100 Druckguss;Zerspanungsmechaniker;7;30;15;4
+M10228;Produktion;3100 Druckguss;Schichtführer;4;30;10;10
+M10229;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;3;30;12;7
+M10233;Produktion;3100 Druckguss;Verfahrensmechaniker;2;30;13;9
+M10234;Produktion;3100 Druckguss;Mechatroniker;6;30;8;7
+M10235;Produktion;3100 Druckguss;Schichtführer;8;30;16;7
+M10236;Produktion;3100 Druckguss;Montagehelfer;3;22;8;9
+M10237;Produktion;3100 Druckguss;Industriemeister;2;30;9;12
+M10238;Produktion;3100 Druckguss;Gießereimechaniker;2;30;7;6
+M10240;Produktion;3100 Druckguss;Mechatroniker;0;30;9;9
+M10241;Produktion;3100 Druckguss;Gießereimechaniker;4;30;13;11
+M11173;Produktion;3100 Druckguss;Mechatroniker;1;30;9;10
+M11174;Produktion;3100 Druckguss;Verfahrensmechaniker;3;30;11;6
+M11176;Produktion;3100 Druckguss;Verfahrensmechaniker;0;30;7;6
+M11177;Produktion;3100 Druckguss;Gießereimechaniker;1;30;10;4
+M11199;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;0;30;6;11
+M11208;Produktion;3100 Druckguss;Verfahrensmechaniker;4;30;13;5
+M11209;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;3;30;9;11
+M11238;Produktion;3100 Druckguss;Zerspanungsmechaniker;5;30;13;10
+M11239;Produktion;3100 Druckguss;Auszubildende/-r Montagehelfer;4;30;12;8
+M11290;Produktion;3100 Druckguss;Mechatroniker;4;30;7;14
+M11291;Produktion;3100 Druckguss;Gießereimechaniker;5;30;14;7
+M11292;Produktion;3100 Druckguss;Gießereimechaniker;3;30;8;11
+M11308;Produktion;3100 Druckguss;Zerspanungsmechaniker;6;30;11;3
+M11339;Produktion;3100 Druckguss;Industriemeister;0;30;11;7
+M11341;Produktion;3100 Druckguss;Montagehelfer;3;30;8;8
+M11349;Produktion;3100 Druckguss;Montagehelfer;5;30;12;6
+M11357;Produktion;3100 Druckguss;Schichtführer;3;18;5;4
+M11360;Produktion;3100 Druckguss;Montagehelfer;10;30;7;15
+M11368;Produktion;3100 Druckguss;Auszubildende/-r Maschinen- und Anlagenführer;0;30;11;8
+M11376;Produktion;3100 Druckguss;Schichtführer;2;30;6;9
+M11382;Produktion;3100 Druckguss;Zerspanungsmechaniker;1;30;6;12
+M11383;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;4;30;14;4
+M11394;Produktion;3100 Druckguss;Montagehelfer;3;30;10;4
+M11401;Produktion;3100 Druckguss;Schichtführer;2;30;8;8
+M11412;Produktion;3100 Druckguss;Verfahrensmechaniker;4;30;11;8
+M11432;Produktion;3100 Druckguss;Montagehelfer;1;30;10;11
+M11433;Produktion;3100 Druckguss;Zerspanungsmechaniker;5;24;7;11
+M11434;Produktion;3100 Druckguss;Gießereimechaniker;2;30;9;6
+M11442;Produktion;3100 Druckguss;Industriemeister;2;30;12;9
+M11443;Produktion;3100 Druckguss;Auszubildende/-r Verfahrensmechaniker;2;30;13;6
+M11456;Produktion;3100 Druckguss;Auszubildende/-r Zerspanungsmechaniker;4;30;6;9
+M11480;Produktion;3100 Druckguss;Montagehelfer;6;30;12;3
+M11487;Produktion;3100 Druckguss;Industriemeister;0;30;11;10
+M11497;Produktion;3100 Druckguss;Verfahrensmechaniker;1;30;9;6
+M11513;Produktion;3100 Druckguss;Mechatroniker;0;30;8;8
+M11514;Produktion;3100 Druckguss;Verfahrensmechaniker;3;30;13;9
+M11531;Produktion;3100 Druckguss;Montagehelfer;0;30;6;10
+M11540;Produktion;3100 Druckguss;Zerspanungsmechaniker;0;28;8;5
+M11542;Produktion;3100 Druckguss;Gießereimechaniker;0;28;11;2
+M11550;Produktion;3100 Druckguss;Schichtführer;0;25;6;8
+M11559;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;0;22;7;6
+M11560;Produktion;3100 Druckguss;Maschinen- und Anlagenführer;0;22;6;4
+M11565;Produktion;3100 Druckguss;Verfahrensmechaniker;0;20;8;5
+M10242;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;3;30;10;6
+M10245;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;0;30;12;5
+M10246;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;3;30;9;8
+M10250;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;0;30;8;5
+M10251;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;5;30;7;5
+M10252;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;2;30;14;4
+M10253;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;0;22;8;7
+M10254;Produktion;3200 Mechanische Bearbeitung;Schichtführer;2;30;10;13
+M10255;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;3;30;12;12
+M10258;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;2;30;11;11
+M10259;Produktion;3200 Mechanische Bearbeitung;Schichtführer;1;30;7;9
+M10261;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;1;30;6;14
+M10264;Produktion;3200 Mechanische Bearbeitung;Schichtführer;3;30;14;7
+M10266;Produktion;3200 Mechanische Bearbeitung;Schichtführer;0;30;11;3
+M10267;Produktion;3200 Mechanische Bearbeitung;Schichtführer;4;30;13;5
+M10268;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;3;30;13;4
+M10269;Produktion;3200 Mechanische Bearbeitung;Schichtführer;0;30;8;13
+M10270;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;0;30;11;6
+M10271;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;2;30;6;12
+M10272;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;13;5
+M10273;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;5;30;8;14
+M10274;Produktion;3200 Mechanische Bearbeitung;Schichtführer;5;30;8;5
+M10275;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;12;3
+M10276;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;4;30;9;13
+M10277;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;0;30;10;4
+M10278;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;30;13;3
+M10279;Produktion;3200 Mechanische Bearbeitung;Schichtführer;4;30;14;9
+M10280;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;3;30;14;8
+M10281;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;30;11;3
+M10283;Produktion;3200 Mechanische Bearbeitung;Industriemeister;4;30;12;6
+M10284;Produktion;3200 Mechanische Bearbeitung;Industriemeister;2;30;11;12
+M10285;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;7;30;10;7
+M10286;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;10;30;14;5
+M10289;Produktion;3200 Mechanische Bearbeitung;Industriemeister;2;30;9;13
+M10290;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;1;30;10;12
+M10291;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;5;30;12;9
+M10294;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;1;30;6;4
+M10295;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;4;30;11;5
+M10300;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;2;30;9;3
+M10301;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;6;30;11;3
+M10305;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;6;30;11;14
+M10306;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;1;30;9;7
+M10307;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;2;30;10;3
+M10308;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;0;30;7;4
+M10309;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;2;30;7;9
+M10310;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;11;6
+M10311;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;30;12;3
+M10312;Produktion;3200 Mechanische Bearbeitung;Industriemeister;4;30;9;11
+M10313;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;30;13;9
+M10315;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;30;12;9
+M10316;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;1;22;5;5
+M10317;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;2;30;8;7
+M10320;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;6;30;8;3
+M10322;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;3;30;10;11
+M10324;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;4;30;7;12
+M10325;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;3;30;13;8
+M10326;Produktion;3200 Mechanische Bearbeitung;Schichtführer;2;30;12;8
+M10327;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;30;10;7
+M10328;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;5;30;10;13
+M10329;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;30;12;8
+M10330;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;2;30;9;12
+M10331;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;7;30;12;10
+M10332;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;2;30;11;7
+M10335;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;0;30;6;7
+M10336;Produktion;3200 Mechanische Bearbeitung;Schichtführer;0;30;12;6
+M10337;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;4;30;14;12
+M10338;Produktion;3200 Mechanische Bearbeitung;Industriemeister;3;30;12;13
+M10339;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;1;22;5;10
+M10340;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;30;8;12
+M10341;Produktion;3200 Mechanische Bearbeitung;Schichtführer;3;30;8;6
+M10343;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;0;30;9;11
+M10344;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;2;30;14;8
+M10345;Produktion;3200 Mechanische Bearbeitung;Industriemeister;2;30;13;2
+M10346;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;3;30;8;5
+M10347;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;5;30;11;8
+M10348;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;4;30;8;6
+M10349;Produktion;3200 Mechanische Bearbeitung;Schichtführer;1;30;8;11
+M10350;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;2;30;14;8
+M10351;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;15;5;2
+M10352;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;30;9;3
+M10353;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;7;4
+M10354;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;4;30;10;4
+M10355;Produktion;3200 Mechanische Bearbeitung;Industriemeister;4;30;10;6
+M10358;Produktion;3200 Mechanische Bearbeitung;Industriemeister;6;30;15;10
+M10360;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;5;30;12;4
+M10361;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;3;15;5;3
+M10362;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;2;30;9;9
+M10364;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;0;24;5;8
+M10365;Produktion;3200 Mechanische Bearbeitung;Schichtführer;5;30;12;6
+M10366;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;3;22;8;8
+M10367;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;0;30;13;9
+M10368;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;3;30;12;7
+M10369;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;6;30;11;12
+M10374;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;0;30;12;6
+M10375;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;6;30;10;14
+M10376;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;4;30;12;5
+M10377;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;3;30;9;15
+M10378;Produktion;3200 Mechanische Bearbeitung;Schichtführer;4;30;9;8
+M10380;Produktion;3200 Mechanische Bearbeitung;Schichtführer;6;30;7;5
+M10381;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;5;30;10;3
+M10382;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;8;30;16;10
+M10384;Produktion;3200 Mechanische Bearbeitung;Industriemeister;4;30;14;3
+M10385;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;30;12;9
+M10386;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;2;30;10;8
+M10387;Produktion;3200 Mechanische Bearbeitung;Industriemeister;0;30;6;12
+M10388;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;1;30;11;10
+M10389;Produktion;3200 Mechanische Bearbeitung;Schichtführer;1;30;9;5
+M10392;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;7;30;10;16
+M10393;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;24;6;6
+M10394;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;2;22;11;6
+M10395;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;2;30;13;7
+M10397;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;4;30;10;12
+M10398;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;5;30;13;4
+M10401;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;3;30;8;9
+M10403;Produktion;3200 Mechanische Bearbeitung;Industriemeister;0;30;7;12
+M10404;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;4;30;13;11
+M10405;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;2;30;6;4
+M10407;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;3;30;7;5
+M10408;Produktion;3200 Mechanische Bearbeitung;Industriemeister;3;30;14;8
+M10409;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;1;30;8;7
+M10410;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;9;2
+M10411;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;2;30;7;3
+M11178;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;1;30;6;4
+M11179;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;1;15;4;2
+M11180;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;6;30;8;8
+M11192;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;0;30;6;5
+M11210;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;1;30;11;9
+M11216;Produktion;3200 Mechanische Bearbeitung;Schichtführer;4;30;7;6
+M11217;Produktion;3200 Mechanische Bearbeitung;Industriemeister;5;30;13;3
+M11227;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;4;30;10;8
+M11240;Produktion;3200 Mechanische Bearbeitung;Schichtführer;0;30;12;5
+M11242;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;2;30;13;4
+M11249;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;0;30;10;7
+M11262;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;5;30;13;8
+M11272;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;1;30;8;3
+M11273;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;6;30;12;6
+M11309;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;30;6;5
+M11310;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;30;8;12
+M11316;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;6;30;14;10
+M11325;Produktion;3200 Mechanische Bearbeitung;Industriemeister;0;30;10;10
+M11326;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;4;30;15;10
+M11327;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;2;30;6;8
+M11328;Produktion;3200 Mechanische Bearbeitung;Schichtführer;3;30;13;7
+M11342;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;4;30;15;2
+M11361;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;8;30;16;4
+M11362;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;6;30;13;11
+M11370;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;5;30;8;7
+M11384;Produktion;3200 Mechanische Bearbeitung;Auszubildende/-r Zerspanungsmechaniker;2;30;9;7
+M11403;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;3;30;9;6
+M11405;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;30;7;8
+M11413;Produktion;3200 Mechanische Bearbeitung;Schichtführer;1;30;13;7
+M11414;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;18;4;7
+M11415;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;13;11
+M11444;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;4;30;7;12
+M11445;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;3;30;10;11
+M11446;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;1;30;12;4
+M11457;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;3;30;13;7
+M11458;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;30;13;9
+M11467;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;1;30;9;6
+M11468;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;30;9;12
+M11469;Produktion;3200 Mechanische Bearbeitung;Schichtführer;2;30;9;6
+M11481;Produktion;3200 Mechanische Bearbeitung;Gießereimechaniker;1;30;9;4
+M11482;Produktion;3200 Mechanische Bearbeitung;Industriemeister;1;30;11;10
+M11488;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;1;30;11;4
+M11489;Produktion;3200 Mechanische Bearbeitung;Industriemeister;0;30;13;5
+M11499;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;3;30;13;12
+M11500;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;3;30;11;4
+M11507;Produktion;3200 Mechanische Bearbeitung;Maschinen- und Anlagenführer;3;30;14;8
+M11508;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;1;22;10;2
+M11509;Produktion;3200 Mechanische Bearbeitung;Industriemeister;1;30;7;11
+M11551;Produktion;3200 Mechanische Bearbeitung;Mechatroniker;0;25;10;9
+M11552;Produktion;3200 Mechanische Bearbeitung;Montagehelfer;0;25;7;6
+M11553;Produktion;3200 Mechanische Bearbeitung;Verfahrensmechaniker;0;19;7;7
+M11573;Produktion;3200 Mechanische Bearbeitung;Zerspanungsmechaniker;0;18;5;7
+M10414;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;3;30;8;7
+M10415;Produktion;3300 Oberflächentechnik;Mechatroniker;2;30;8;12
+M10418;Produktion;3300 Oberflächentechnik;Gießereimechaniker;5;30;13;3
+M10419;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;7;30;11;8
+M10420;Produktion;3300 Oberflächentechnik;Maschinen- und Anlagenführer;3;30;12;3
+M10422;Produktion;3300 Oberflächentechnik;Gießereimechaniker;2;30;8;13
+M10423;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;4;30;6;7
+M10424;Produktion;3300 Oberflächentechnik;Montagehelfer;4;30;8;10
+M10425;Produktion;3300 Oberflächentechnik;Schichtführer;0;30;12;10
+M10426;Produktion;3300 Oberflächentechnik;Maschinen- und Anlagenführer;1;30;7;8
+M10427;Produktion;3300 Oberflächentechnik;Schichtführer;3;30;7;4
+M10428;Produktion;3300 Oberflächentechnik;Industriemeister;0;30;10;2
+M10429;Produktion;3300 Oberflächentechnik;Gießereimechaniker;0;30;11;8
+M10430;Produktion;3300 Oberflächentechnik;Schichtführer;1;30;11;3
+M10431;Produktion;3300 Oberflächentechnik;Industriemeister;3;30;9;11
+M10432;Produktion;3300 Oberflächentechnik;Industriemeister;2;30;12;10
+M10433;Produktion;3300 Oberflächentechnik;Gießereimechaniker;5;30;12;4
+M10435;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;3;30;7;11
+M10436;Produktion;3300 Oberflächentechnik;Industriemeister;4;30;10;6
+M10437;Produktion;3300 Oberflächentechnik;Industriemeister;2;30;10;5
+M10439;Produktion;3300 Oberflächentechnik;Mechatroniker;4;30;7;13
+M10440;Produktion;3300 Oberflächentechnik;Industriemeister;0;30;9;11
+M10443;Produktion;3300 Oberflächentechnik;Montagehelfer;2;30;10;10
+M10446;Produktion;3300 Oberflächentechnik;Gießereimechaniker;0;30;9;2
+M10447;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;0;30;10;6
+M10448;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;0;30;8;5
+M10449;Produktion;3300 Oberflächentechnik;Montagehelfer;4;30;6;7
+M10450;Produktion;3300 Oberflächentechnik;Industriemeister;0;30;8;10
+M10451;Produktion;3300 Oberflächentechnik;Maschinen- und Anlagenführer;2;30;8;10
+M10452;Produktion;3300 Oberflächentechnik;Mechatroniker;0;30;11;3
+M10453;Produktion;3300 Oberflächentechnik;Montagehelfer;0;30;10;6
+M10454;Produktion;3300 Oberflächentechnik;Verfahrensmechaniker;1;30;10;9
+M10455;Produktion;3300 Oberflächentechnik;Verfahrensmechaniker;1;22;9;5
+M10456;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;6;30;9;14
+M10457;Produktion;3300 Oberflächentechnik;Gießereimechaniker;3;18;8;7
+M10458;Produktion;3300 Oberflächentechnik;Mechatroniker;3;30;6;8
+M10459;Produktion;3300 Oberflächentechnik;Mechatroniker;0;30;11;11
+M10461;Produktion;3300 Oberflächentechnik;Industriemeister;4;30;14;5
+M10463;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;3;30;7;5
+M10464;Produktion;3300 Oberflächentechnik;Gießereimechaniker;1;30;12;10
+M10465;Produktion;3300 Oberflächentechnik;Schichtführer;0;30;6;7
+M10467;Produktion;3300 Oberflächentechnik;Verfahrensmechaniker;3;30;13;4
+M10469;Produktion;3300 Oberflächentechnik;Montagehelfer;2;30;11;12
+M10470;Produktion;3300 Oberflächentechnik;Industriemeister;6;30;14;7
+M10471;Produktion;3300 Oberflächentechnik;Schichtführer;2;30;12;3
+M10472;Produktion;3300 Oberflächentechnik;Schichtführer;0;30;11;4
+M10473;Produktion;3300 Oberflächentechnik;Gießereimechaniker;4;30;7;4
+M10474;Produktion;3300 Oberflächentechnik;Industriemeister;1;30;13;8
+M10475;Produktion;3300 Oberflächentechnik;Maschinen- und Anlagenführer;2;30;7;4
+M10476;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;0;30;9;5
+M10477;Produktion;3300 Oberflächentechnik;Maschinen- und Anlagenführer;4;30;10;7
+M10478;Produktion;3300 Oberflächentechnik;Montagehelfer;2;30;12;4
+M10479;Produktion;3300 Oberflächentechnik;Verfahrensmechaniker;1;30;11;11
+M10480;Produktion;3300 Oberflächentechnik;Montagehelfer;0;30;12;6
+M11193;Produktion;3300 Oberflächentechnik;Gießereimechaniker;0;30;11;8
+M11201;Produktion;3300 Oberflächentechnik;Gießereimechaniker;8;30;12;11
+M11218;Produktion;3300 Oberflächentechnik;Industriemeister;0;22;6;2
+M11263;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;3;30;14;6
+M11295;Produktion;3300 Oberflächentechnik;Gießereimechaniker;0;30;8;8
+M11296;Produktion;3300 Oberflächentechnik;Maschinen- und Anlagenführer;1;30;7;8
+M11311;Produktion;3300 Oberflächentechnik;Industriemeister;6;30;10;4
+M11317;Produktion;3300 Oberflächentechnik;Mechatroniker;1;30;9;10
+M11385;Produktion;3300 Oberflächentechnik;Auszubildende/-r Gießereimechaniker;4;30;13;8
+M11396;Produktion;3300 Oberflächentechnik;Gießereimechaniker;1;30;11;4
+M11416;Produktion;3300 Oberflächentechnik;Industriemeister;0;30;11;5
+M11425;Produktion;3300 Oberflächentechnik;Zerspanungsmechaniker;0;30;6;12
+M11426;Produktion;3300 Oberflächentechnik;Verfahrensmechaniker;2;30;10;3
+M11501;Produktion;3300 Oberflächentechnik;Montagehelfer;1;30;10;5
+M11515;Produktion;3300 Oberflächentechnik;Montagehelfer;0;30;6;12
+M11532;Produktion;3300 Oberflächentechnik;Montagehelfer;0;30;11;8
+M11561;Produktion;3300 Oberflächentechnik;Auszubildende/-r Industriemeister;0;22;7;2
+M10481;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;10;9
+M10482;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;12;6
+M10484;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;8;4
+M10485;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;22;7;7
+M10487;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;6;30;13;6
+M10491;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;0;30;6;8
+M10492;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;3;30;8;10
+M10495;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;0;30;11;8
+M10496;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;11;6
+M10497;Produktion;3400 Montage Lineartechnik;Schichtführer;2;30;8;11
+M10498;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;4;30;13;6
+M10499;Produktion;3400 Montage Lineartechnik;Mechatroniker;4;30;10;9
+M10501;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;8;30;10;6
+M10502;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;0;30;9;8
+M10503;Produktion;3400 Montage Lineartechnik;Industriemeister;5;30;6;5
+M10505;Produktion;3400 Montage Lineartechnik;Montagehelfer;5;30;6;9
+M10506;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;4;30;6;12
+M10507;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;9;6
+M10508;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;5;30;10;10
+M10510;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;8;10
+M10512;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;5;30;12;8
+M10513;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;3;30;6;9
+M10514;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;12;8
+M10515;Produktion;3400 Montage Lineartechnik;Industriemeister;1;30;7;3
+M10516;Produktion;3400 Montage Lineartechnik;Industriemeister;6;30;7;4
+M10517;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;11;4
+M10518;Produktion;3400 Montage Lineartechnik;Montagehelfer;7;30;12;7
+M10520;Produktion;3400 Montage Lineartechnik;Mechatroniker;2;30;8;8
+M10522;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;5;30;11;8
+M10523;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;30;5;7
+M10524;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;1;30;6;4
+M10525;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;4;30;6;7
+M10526;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;7;6
+M10527;Produktion;3400 Montage Lineartechnik;Mechatroniker;5;30;9;9
+M10528;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;8;2
+M10529;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;10;3
+M10530;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;3;30;13;8
+M10531;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;3;30;8;4
+M10533;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;6;10
+M10535;Produktion;3400 Montage Lineartechnik;Industriemeister;2;30;6;4
+M10536;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;11;9
+M10537;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;5;30;12;3
+M10538;Produktion;3400 Montage Lineartechnik;Schichtführer;4;22;6;4
+M10539;Produktion;3400 Montage Lineartechnik;Mechatroniker;1;30;6;12
+M10540;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;11;8
+M10541;Produktion;3400 Montage Lineartechnik;Schichtführer;4;30;6;10
+M10542;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;0;30;10;7
+M10543;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;1;30;7;8
+M10544;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;11;6
+M10545;Produktion;3400 Montage Lineartechnik;Montagehelfer;4;30;8;3
+M10546;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;11;5
+M10548;Produktion;3400 Montage Lineartechnik;Schichtführer;2;30;10;5
+M10549;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;9;6
+M10550;Produktion;3400 Montage Lineartechnik;Industriemeister;2;30;5;8
+M10552;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;3;18;7;6
+M10555;Produktion;3400 Montage Lineartechnik;Schichtführer;3;30;9;5
+M10557;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;6;8
+M10558;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;1;30;12;5
+M10559;Produktion;3400 Montage Lineartechnik;Schichtführer;2;24;6;3
+M10560;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;11;9
+M10564;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;30;7;8
+M10565;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;1;18;7;6
+M10566;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;9;9
+M10567;Produktion;3400 Montage Lineartechnik;Montagehelfer;3;30;12;6
+M10568;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;4;30;12;5
+M10569;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;0;30;9;8
+M10572;Produktion;3400 Montage Lineartechnik;Mechatroniker;5;30;8;4
+M10573;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;4;30;10;3
+M10576;Produktion;3400 Montage Lineartechnik;Mechatroniker;1;30;11;8
+M10577;Produktion;3400 Montage Lineartechnik;Industriemeister;4;30;6;7
+M10580;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;12;3
+M10581;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;30;8;8
+M10582;Produktion;3400 Montage Lineartechnik;Mechatroniker;1;30;11;9
+M10583;Produktion;3400 Montage Lineartechnik;Mechatroniker;2;15;4;5
+M10585;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;2;30;10;3
+M10587;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;3;30;12;8
+M10590;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;7;3
+M10591;Produktion;3400 Montage Lineartechnik;Schichtführer;1;24;7;6
+M10592;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;11;8
+M10594;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;0;30;8;5
+M10596;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;4;30;6;5
+M10597;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;1;30;11;9
+M10598;Produktion;3400 Montage Lineartechnik;Industriemeister;3;30;9;5
+M10600;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;12;7
+M10601;Produktion;3400 Montage Lineartechnik;Montagehelfer;7;30;12;10
+M10602;Produktion;3400 Montage Lineartechnik;Montagehelfer;6;30;10;6
+M10603;Produktion;3400 Montage Lineartechnik;Industriemeister;5;30;12;8
+M10605;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;8;7
+M10606;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;2;30;9;3
+M10608;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;6;8
+M10609;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;10;4
+M10610;Produktion;3400 Montage Lineartechnik;Industriemeister;1;30;6;4
+M10611;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;11;9
+M10614;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;12;9
+M10615;Produktion;3400 Montage Lineartechnik;Schichtführer;1;30;8;10
+M10616;Produktion;3400 Montage Lineartechnik;Mechatroniker;1;30;6;10
+M10617;Produktion;3400 Montage Lineartechnik;Montagehelfer;5;30;11;6
+M10618;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;3;30;9;2
+M10619;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;6;30;7;4
+M10620;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;7;3
+M10621;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;1;30;9;5
+M10622;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;8;6
+M10623;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;3;30;7;10
+M10625;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;10;2
+M10627;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;0;30;7;4
+M10628;Produktion;3400 Montage Lineartechnik;Mechatroniker;2;30;10;7
+M10629;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;9;9
+M10631;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;1;30;9;8
+M10632;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;2;22;7;6
+M10633;Produktion;3400 Montage Lineartechnik;Industriemeister;6;22;9;8
+M10634;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;5;30;9;5
+M10635;Produktion;3400 Montage Lineartechnik;Schichtführer;3;30;11;8
+M10636;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;30;9;6
+M10637;Produktion;3400 Montage Lineartechnik;Montagehelfer;6;30;7;13
+M10638;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;3;30;7;2
+M10640;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;11;9
+M10641;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;6;30;12;6
+M10642;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;8;6
+M10645;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;7;5
+M10646;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;2;30;7;10
+M10647;Produktion;3400 Montage Lineartechnik;Industriemeister;1;30;10;4
+M10648;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;11;6
+M10649;Produktion;3400 Montage Lineartechnik;Industriemeister;2;30;9;6
+M10651;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;30;5;10
+M10652;Produktion;3400 Montage Lineartechnik;Mechatroniker;4;30;8;5
+M10653;Produktion;3400 Montage Lineartechnik;Mechatroniker;3;30;11;10
+M10654;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;8;3
+M10655;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;7;2
+M10657;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;22;4;6
+M10660;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;3;30;10;2
+M10661;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;9;30;7;11
+M10662;Produktion;3400 Montage Lineartechnik;Montagehelfer;3;30;9;5
+M10663;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;12;3
+M10665;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;11;9
+M10666;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;5;30;7;13
+M10667;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;2;30;7;11
+M10668;Produktion;3400 Montage Lineartechnik;Schichtführer;2;30;11;8
+M10669;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;5;30;6;5
+M10670;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;6;7
+M10671;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;6;30;12;6
+M10673;Produktion;3400 Montage Lineartechnik;Industriemeister;1;30;7;6
+M10675;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;2;30;12;7
+M10676;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;4;30;13;6
+M10677;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;3;30;7;5
+M10678;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;6;30;8;12
+M10679;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;3;30;6;10
+M10680;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;7;5
+M10681;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;1;30;7;11
+M10683;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;10;6
+M10685;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;30;8;9
+M10687;Produktion;3400 Montage Lineartechnik;Montagehelfer;4;30;7;12
+M10688;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;0;18;5;3
+M10689;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;6;4
+M11169;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;6;30;10;7
+M11181;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;4;30;6;5
+M11182;Produktion;3400 Montage Lineartechnik;Mechatroniker;1;30;6;9
+M11183;Produktion;3400 Montage Lineartechnik;Schichtführer;2;30;9;8
+M11195;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;8;6
+M11220;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;9;3
+M11229;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;30;6;3
+M11244;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;11;4
+M11252;Produktion;3400 Montage Lineartechnik;Auszubildende/-r Mechatroniker;0;30;10;8
+M11266;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;11;7
+M11267;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;30;9;7
+M11268;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;0;30;7;7
+M11282;Produktion;3400 Montage Lineartechnik;Industriemeister;1;30;10;8
+M11283;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;5;30;7;5
+M11284;Produktion;3400 Montage Lineartechnik;Montagehelfer;4;30;10;4
+M11297;Produktion;3400 Montage Lineartechnik;Schichtführer;5;30;11;6
+M11298;Produktion;3400 Montage Lineartechnik;Industriemeister;9;30;7;8
+M11299;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;30;11;7
+M11329;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;30;7;6
+M11343;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;30;5;6
+M11344;Produktion;3400 Montage Lineartechnik;Schichtführer;5;30;11;6
+M11351;Produktion;3400 Montage Lineartechnik;Mechatroniker;2;30;10;5
+M11358;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;1;18;7;4
+M11359;Produktion;3400 Montage Lineartechnik;Montagehelfer;2;30;11;9
+M11363;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;4;30;7;3
+M11364;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;30;10;9
+M11379;Produktion;3400 Montage Lineartechnik;Industriemeister;2;30;7;5
+M11386;Produktion;3400 Montage Lineartechnik;Industriemeister;4;30;13;7
+M11387;Produktion;3400 Montage Lineartechnik;Schichtführer;4;30;7;4
+M11397;Produktion;3400 Montage Lineartechnik;Industriemeister;2;30;8;3
+M11398;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;30;9;2
+M11406;Produktion;3400 Montage Lineartechnik;Industriemeister;1;30;11;4
+M11427;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;8;9
+M11428;Produktion;3400 Montage Lineartechnik;Schichtführer;1;30;10;5
+M11448;Produktion;3400 Montage Lineartechnik;Montagehelfer;1;30;7;5
+M11459;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;3;30;12;4
+M11460;Produktion;3400 Montage Lineartechnik;Mechatroniker;3;30;6;7
+M11461;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;1;18;5;3
+M11470;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;3;30;11;3
+M11471;Produktion;3400 Montage Lineartechnik;Auszubildende/-r Maschinen- und Anlagenführer;3;30;13;8
+M11472;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;2;30;7;10
+M11484;Produktion;3400 Montage Lineartechnik;Montagehelfer;4;30;6;4
+M11490;Produktion;3400 Montage Lineartechnik;Schichtführer;1;30;11;6
+M11502;Produktion;3400 Montage Lineartechnik;Montagehelfer;4;30;8;10
+M11503;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;1;30;8;6
+M11516;Produktion;3400 Montage Lineartechnik;Industriemeister;3;30;9;3
+M11517;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;1;30;11;9
+M11533;Produktion;3400 Montage Lineartechnik;Industriemeister;0;30;10;6
+M11534;Produktion;3400 Montage Lineartechnik;Schichtführer;0;30;10;5
+M11535;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;0;30;8;9
+M11536;Produktion;3400 Montage Lineartechnik;Industriemeister;0;18;4;4
+M11537;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;0;30;11;4
+M11543;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;28;10;6
+M11544;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;0;28;8;6
+M11554;Produktion;3400 Montage Lineartechnik;Verfahrensmechaniker;0;25;9;3
+M11555;Produktion;3400 Montage Lineartechnik;Mechatroniker;0;25;5;4
+M11566;Produktion;3400 Montage Lineartechnik;Industriemeister;0;20;6;4
+M11567;Produktion;3400 Montage Lineartechnik;Maschinen- und Anlagenführer;0;20;5;2
+M11568;Produktion;3400 Montage Lineartechnik;Auszubildende/-r Gießereimechaniker;0;20;7;6
+M11574;Produktion;3400 Montage Lineartechnik;Montagehelfer;0;18;6;5
+M11575;Produktion;3400 Montage Lineartechnik;Gießereimechaniker;0;18;7;5
+M11576;Produktion;3400 Montage Lineartechnik;Zerspanungsmechaniker;0;18;5;5
+M10691;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;7;10
+M10692;Produktion;3500 Montage Antriebstechnik;Montagehelfer;1;30;8;8
+M10694;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;24;6;3
+M10695;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;3;30;6;10
+M10696;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;9;8
+M10698;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;1;15;5;2
+M10699;Produktion;3500 Montage Antriebstechnik;Montagehelfer;4;30;6;7
+M10700;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;30;7;4
+M10701;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;9;3
+M10703;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;18;5;6
+M10704;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;30;12;7
+M10705;Produktion;3500 Montage Antriebstechnik;Schichtführer;7;30;8;4
+M10706;Produktion;3500 Montage Antriebstechnik;Montagehelfer;1;30;11;4
+M10707;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;1;30;5;4
+M10709;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;5;30;8;5
+M10710;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;15;5;2
+M10711;Produktion;3500 Montage Antriebstechnik;Mechatroniker;4;30;10;6
+M10713;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;10;7
+M10714;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;7;30;13;10
+M10715;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;10;8
+M10716;Produktion;3500 Montage Antriebstechnik;Montagehelfer;3;22;9;7
+M10718;Produktion;3500 Montage Antriebstechnik;Montagehelfer;3;30;8;8
+M10720;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;7;30;13;10
+M10721;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;30;10;8
+M10723;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;30;5;10
+M10724;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;6;7
+M10725;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;6;30;7;9
+M10726;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;1;30;10;2
+M10727;Produktion;3500 Montage Antriebstechnik;Schichtführer;6;30;8;3
+M10729;Produktion;3500 Montage Antriebstechnik;Mechatroniker;2;30;5;5
+M10730;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;2;30;7;2
+M10731;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;3;30;9;10
+M10732;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;2;30;5;2
+M10733;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;15;3;6
+M10734;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;30;10;8
+M10735;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;8;3
+M10736;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;4;30;10;8
+M10737;Produktion;3500 Montage Antriebstechnik;Montagehelfer;3;30;10;5
+M10738;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;30;8;8
+M10739;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;7;5
+M10740;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;30;8;5
+M10741;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;18;4;3
+M10742;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;3;30;6;7
+M10743;Produktion;3500 Montage Antriebstechnik;Industriemeister;1;15;3;1
+M10744;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;22;6;7
+M10745;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;1;30;7;2
+M10747;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;10;5
+M10748;Produktion;3500 Montage Antriebstechnik;Industriemeister;5;30;9;2
+M10750;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;7;2
+M10753;Produktion;3500 Montage Antriebstechnik;Industriemeister;5;30;8;3
+M10754;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;30;10;7
+M10755;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;30;10;3
+M10756;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;30;9;8
+M10758;Produktion;3500 Montage Antriebstechnik;Schichtführer;1;30;10;9
+M10759;Produktion;3500 Montage Antriebstechnik;Montagehelfer;4;30;6;5
+M10761;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;1;30;9;6
+M10763;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;30;6;5
+M10766;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;4;30;8;8
+M10767;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;11;6
+M10768;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;4;30;11;7
+M10769;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;30;10;2
+M10771;Produktion;3500 Montage Antriebstechnik;Schichtführer;9;30;11;12
+M10772;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;5;4
+M10773;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;30;7;3
+M10774;Produktion;3500 Montage Antriebstechnik;Schichtführer;0;30;6;8
+M10775;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;30;9;4
+M10776;Produktion;3500 Montage Antriebstechnik;Montagehelfer;3;30;10;4
+M10778;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;11;7
+M10782;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;10;9
+M10783;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;5;6
+M10784;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;30;7;7
+M10787;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;10;5
+M10788;Produktion;3500 Montage Antriebstechnik;Schichtführer;0;30;6;2
+M10789;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;6;30;6;13
+M10791;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;4;30;9;8
+M10794;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;6;30;8;8
+M10795;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;4;30;7;11
+M10796;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;3;22;6;3
+M10799;Produktion;3500 Montage Antriebstechnik;Mechatroniker;2;30;11;5
+M10800;Produktion;3500 Montage Antriebstechnik;Montagehelfer;3;30;7;10
+M10802;Produktion;3500 Montage Antriebstechnik;Industriemeister;1;15;4;2
+M10804;Produktion;3500 Montage Antriebstechnik;Industriemeister;7;30;12;5
+M10805;Produktion;3500 Montage Antriebstechnik;Montagehelfer;7;30;11;9
+M10806;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;5;30;10;8
+M10807;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;2;30;6;8
+M10808;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;10;2
+M10809;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;5;6
+M10811;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;5;30;10;10
+M10812;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;30;11;4
+M10813;Produktion;3500 Montage Antriebstechnik;Mechatroniker;5;30;5;7
+M10814;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;7;8
+M10815;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;30;11;9
+M10816;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;4;30;7;12
+M10817;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;11;5
+M10818;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;5;12
+M10819;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;1;30;9;8
+M10820;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;10;6
+M10821;Produktion;3500 Montage Antriebstechnik;Montagehelfer;4;30;8;12
+M10822;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;30;9;4
+M10824;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;15;4;4
+M10825;Produktion;3500 Montage Antriebstechnik;Mechatroniker;6;30;9;12
+M10826;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;9;7
+M10827;Produktion;3500 Montage Antriebstechnik;Industriemeister;4;30;6;5
+M10828;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;10;3
+M10829;Produktion;3500 Montage Antriebstechnik;Mechatroniker;4;30;7;11
+M10830;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;5;30;12;4
+M10832;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;10;2
+M10833;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;3;22;5;4
+M10834;Produktion;3500 Montage Antriebstechnik;Mechatroniker;5;30;10;7
+M10835;Produktion;3500 Montage Antriebstechnik;Schichtführer;1;24;4;4
+M10836;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;8;6
+M10837;Produktion;3500 Montage Antriebstechnik;Montagehelfer;4;30;9;7
+M10840;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;5;30;7;6
+M10841;Produktion;3500 Montage Antriebstechnik;Montagehelfer;7;30;6;7
+M10842;Produktion;3500 Montage Antriebstechnik;Schichtführer;4;30;11;3
+M10843;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;1;30;11;2
+M10844;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;22;7;4
+M10845;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;5;30;10;8
+M10846;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;30;9;7
+M10847;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;30;9;9
+M10848;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;4;30;7;6
+M10849;Produktion;3500 Montage Antriebstechnik;Industriemeister;6;30;13;7
+M10851;Produktion;3500 Montage Antriebstechnik;Schichtführer;7;30;12;6
+M10853;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;7;6
+M10855;Produktion;3500 Montage Antriebstechnik;Schichtführer;6;30;11;8
+M10856;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;0;22;5;2
+M10857;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;22;5;8
+M10858;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;10;6
+M10859;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;3;30;9;3
+M10860;Produktion;3500 Montage Antriebstechnik;Schichtführer;1;22;4;9
+M10861;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;6;6
+M10862;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;10;9
+M10863;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;30;5;12
+M10864;Produktion;3500 Montage Antriebstechnik;Industriemeister;4;30;6;9
+M10865;Produktion;3500 Montage Antriebstechnik;Montagehelfer;1;30;10;7
+M10866;Produktion;3500 Montage Antriebstechnik;Mechatroniker;5;30;6;11
+M10867;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;6;11
+M10868;Produktion;3500 Montage Antriebstechnik;Mechatroniker;4;18;8;5
+M10870;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;1;30;10;6
+M10871;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;4;30;9;5
+M10872;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;7;2
+M10875;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;10;5
+M10876;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;15;4;2
+M10877;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;7;5
+M10879;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;5;30;9;7
+M10881;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;30;11;10
+M10882;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;6;2
+M10883;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;15;3;1
+M10885;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;30;7;3
+M10887;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;4;30;11;2
+M10890;Produktion;3500 Montage Antriebstechnik;Montagehelfer;4;30;12;4
+M10891;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;30;6;8
+M10892;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;7;30;7;12
+M10893;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;7;6
+M10896;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;7;6
+M10897;Produktion;3500 Montage Antriebstechnik;Industriemeister;1;30;6;5
+M10898;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;7;7
+M10899;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;15;4;3
+M10900;Produktion;3500 Montage Antriebstechnik;Industriemeister;7;30;7;8
+M10901;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;10;2
+M10902;Produktion;3500 Montage Antriebstechnik;Schichtführer;2;30;7;4
+M10903;Produktion;3500 Montage Antriebstechnik;Montagehelfer;7;30;12;8
+M10904;Produktion;3500 Montage Antriebstechnik;Industriemeister;1;30;10;2
+M10905;Produktion;3500 Montage Antriebstechnik;Mechatroniker;3;30;10;6
+M10906;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;5;5
+M10908;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;30;10;5
+M10909;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;10;8
+M10910;Produktion;3500 Montage Antriebstechnik;Mechatroniker;4;15;4;2
+M10911;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;7;3
+M10912;Produktion;3500 Montage Antriebstechnik;Montagehelfer;4;30;5;4
+M10913;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;30;8;6
+M10914;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;6;30;8;9
+M10915;Produktion;3500 Montage Antriebstechnik;Mechatroniker;6;30;12;9
+M10916;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;3;30;6;11
+M10917;Produktion;3500 Montage Antriebstechnik;Montagehelfer;2;30;8;7
+M10918;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;5;3
+M10919;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;10;7
+M10920;Produktion;3500 Montage Antriebstechnik;Mechatroniker;6;30;11;3
+M10921;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;5;30;7;7
+M10922;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;1;30;11;4
+M10923;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;3;30;11;6
+M10924;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;7;9
+M10926;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;30;7;11
+M10927;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;10;6
+M10930;Produktion;3500 Montage Antriebstechnik;Schichtführer;1;30;7;2
+M10933;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;10;3
+M10935;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;30;10;7
+M10936;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;10;4
+M10937;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;10;9
+M10938;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;1;30;7;3
+M10939;Produktion;3500 Montage Antriebstechnik;Schichtführer;1;15;5;2
+M10940;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;10;2
+M10942;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;2;30;7;10
+M10943;Produktion;3500 Montage Antriebstechnik;Industriemeister;4;30;10;5
+M10945;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;22;6;3
+M10946;Produktion;3500 Montage Antriebstechnik;Schichtführer;10;30;13;8
+M10947;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;4;30;9;7
+M10949;Produktion;3500 Montage Antriebstechnik;Industriemeister;4;22;9;5
+M10950;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;30;8;5
+M10951;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;5;24;10;4
+M10953;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;11;2
+M10955;Produktion;3500 Montage Antriebstechnik;Industriemeister;2;30;8;8
+M11170;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;15;6;5
+M11184;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;30;10;4
+M11185;Produktion;3500 Montage Antriebstechnik;Schichtführer;2;30;10;6
+M11186;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;6;8
+M11188;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;0;30;9;4
+M11196;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;30;6;8
+M11212;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;6;30;10;4
+M11222;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;30;6;5
+M11230;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;4;30;6;3
+M11232;Produktion;3500 Montage Antriebstechnik;Schichtführer;5;30;7;5
+M11233;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;8;10
+M11246;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;6;30;12;5
+M11247;Produktion;3500 Montage Antriebstechnik;Schichtführer;3;30;8;6
+M11253;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;10;3
+M11269;Produktion;3500 Montage Antriebstechnik;Schichtführer;2;30;10;3
+M11275;Produktion;3500 Montage Antriebstechnik;Montagehelfer;2;30;11;5
+M11276;Produktion;3500 Montage Antriebstechnik;Schichtführer;2;30;7;3
+M11286;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;8;8
+M11300;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;4;30;6;5
+M11302;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;6;4
+M11312;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;6;30;9;3
+M11313;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;15;3;4
+M11314;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;0;30;8;5
+M11319;Produktion;3500 Montage Antriebstechnik;Montagehelfer;3;30;5;11
+M11320;Produktion;3500 Montage Antriebstechnik;Mechatroniker;9;30;10;12
+M11331;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;7;6
+M11332;Produktion;3500 Montage Antriebstechnik;Schichtführer;4;30;6;4
+M11345;Produktion;3500 Montage Antriebstechnik;Schichtführer;0;30;5;5
+M11346;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;30;9;9
+M11365;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;3;30;10;6
+M11371;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;30;8;11
+M11372;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;3;22;5;8
+M11388;Produktion;3500 Montage Antriebstechnik;Industriemeister;3;30;10;4
+M11389;Produktion;3500 Montage Antriebstechnik;Mechatroniker;5;30;11;8
+M11390;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;30;9;4
+M11407;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;4;30;8;9
+M11408;Produktion;3500 Montage Antriebstechnik;Mechatroniker;2;30;7;5
+M11409;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;5;30;10;4
+M11417;Produktion;3500 Montage Antriebstechnik;Industriemeister;7;30;6;7
+M11418;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;15;4;3
+M11419;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;10;4
+M11429;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;1;30;5;10
+M11435;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;4;30;7;11
+M11449;Produktion;3500 Montage Antriebstechnik;Auszubildende/-r Montagehelfer;3;30;11;2
+M11462;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;11;2
+M11464;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;7;7
+M11473;Produktion;3500 Montage Antriebstechnik;Auszubildende/-r Mechatroniker;2;30;7;10
+M11474;Produktion;3500 Montage Antriebstechnik;Mechatroniker;1;15;6;2
+M11475;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;6;30;9;11
+M11477;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;3;24;8;3
+M11485;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;1;30;6;4
+M11491;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;3;18;6;3
+M11492;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;11;4
+M11493;Produktion;3500 Montage Antriebstechnik;Industriemeister;5;30;8;6
+M11504;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;5;30;10;11
+M11510;Produktion;3500 Montage Antriebstechnik;Auszubildende/-r Maschinen- und Anlagenführer;3;30;11;10
+M11511;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;4;30;12;4
+M11518;Produktion;3500 Montage Antriebstechnik;Gießereimechaniker;2;30;11;6
+M11519;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;1;30;7;4
+M11520;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;1;15;4;4
+M11521;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;2;30;9;7
+M11522;Produktion;3500 Montage Antriebstechnik;Schichtführer;5;30;9;10
+M11523;Produktion;3500 Montage Antriebstechnik;Mechatroniker;5;30;10;6
+M11538;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;30;6;5
+M11545;Produktion;3500 Montage Antriebstechnik;Zerspanungsmechaniker;0;28;4;8
+M11546;Produktion;3500 Montage Antriebstechnik;Industriemeister;0;28;10;2
+M11556;Produktion;3500 Montage Antriebstechnik;Mechatroniker;0;25;7;8
+M11562;Produktion;3500 Montage Antriebstechnik;Auszubildende/-r Schichtführer;0;22;4;4
+M11563;Produktion;3500 Montage Antriebstechnik;Auszubildende/-r Mechatroniker;0;22;6;6
+M11577;Produktion;3500 Montage Antriebstechnik;Verfahrensmechaniker;0;18;6;3
+M11578;Produktion;3500 Montage Antriebstechnik;Montagehelfer;0;18;6;5
+M11579;Produktion;3500 Montage Antriebstechnik;Maschinen- und Anlagenführer;0;18;6;1
+M11580;Produktion;3500 Montage Antriebstechnik;Schichtführer;0;18;5;5
+M10956;Produktion;3600 Arbeitsvorbereitung;Techniker;0;30;11;6
+M10957;Produktion;3600 Arbeitsvorbereitung;Techniker;4;30;10;8
+M10959;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;5;30;12;4
+M10961;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;4;30;11;9
+M10962;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;0;30;10;7
+M10963;Produktion;3600 Arbeitsvorbereitung;Ingenieur;3;30;9;5
+M10965;Produktion;3600 Arbeitsvorbereitung;Techniker;0;24;8;7
+M10968;Produktion;3600 Arbeitsvorbereitung;Techniker;6;30;6;6
+M10970;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;1;30;5;7
+M10971;Produktion;3600 Arbeitsvorbereitung;Techniker;6;30;11;10
+M10973;Produktion;3600 Arbeitsvorbereitung;Qualitätsprüfer;1;30;10;3
+M10974;Produktion;3600 Arbeitsvorbereitung;Techniker;1;22;7;7
+M10976;Produktion;3600 Arbeitsvorbereitung;Ingenieur;2;22;5;3
+M10977;Produktion;3600 Arbeitsvorbereitung;Ingenieur;7;30;6;3
+M10978;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;1;30;9;3
+M11234;Produktion;3600 Arbeitsvorbereitung;Techniker;3;30;11;5
+M11321;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;0;15;4;4
+M11353;Produktion;3600 Arbeitsvorbereitung;Techniker;3;30;6;12
+M11355;Produktion;3600 Arbeitsvorbereitung;Ingenieur;3;30;6;9
+M11366;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;5;30;9;10
+M11367;Produktion;3600 Arbeitsvorbereitung;Techniker;4;30;10;5
+M11410;Produktion;3600 Arbeitsvorbereitung;Instandhaltungsmechaniker;2;30;6;9
+M11524;Produktion;3600 Arbeitsvorbereitung;Techniker;3;30;11;2
+M10979;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;1;30;10;8
+M10981;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;4;30;10;8
+M10984;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;1;30;9;4
+M10986;Produktion;3700 Qualitätssicherung;Techniker;4;30;11;4
+M10988;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;3;30;12;5
+M10989;Produktion;3700 Qualitätssicherung;Ingenieur;0;30;9;8
+M10990;Produktion;3700 Qualitätssicherung;Techniker;4;30;13;7
+M10991;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;4;30;9;11
+M10992;Produktion;3700 Qualitätssicherung;Techniker;1;30;8;6
+M10994;Produktion;3700 Qualitätssicherung;Ingenieur;6;30;7;7
+M10995;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;7;30;10;8
+M10996;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;1;30;13;7
+M10999;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;0;30;9;7
+M11000;Produktion;3700 Qualitätssicherung;Ingenieur;0;22;6;7
+M11001;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;0;30;8;4
+M11002;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;5;30;11;8
+M11004;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;2;30;9;7
+M11005;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;5;30;11;6
+M11006;Produktion;3700 Qualitätssicherung;Ingenieur;1;30;11;7
+M11007;Produktion;3700 Qualitätssicherung;Ingenieur;1;24;7;8
+M11008;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;1;30;9;6
+M11009;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;2;24;7;8
+M11198;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;2;30;12;8
+M11235;Produktion;3700 Qualitätssicherung;Techniker;2;30;11;8
+M11255;Produktion;3700 Qualitätssicherung;Ingenieur;0;30;7;8
+M11303;Produktion;3700 Qualitätssicherung;Techniker;0;30;11;5
+M11304;Produktion;3700 Qualitätssicherung;Techniker;4;30;8;8
+M11391;Produktion;3700 Qualitätssicherung;Instandhaltungsmechaniker;0;30;9;7
+M11450;Produktion;3700 Qualitätssicherung;Techniker;1;30;12;6
+M11525;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;6;30;8;12
+M11569;Produktion;3700 Qualitätssicherung;Qualitätsprüfer;0;20;6;3
+M11010;Produktion;3800 Instandhaltung;Techniker;4;30;8;13
+M11012;Produktion;3800 Instandhaltung;Techniker;7;30;7;13
+M11014;Produktion;3800 Instandhaltung;Techniker;4;30;13;8
+M11016;Produktion;3800 Instandhaltung;Qualitätsprüfer;5;30;7;13
+M11017;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;1;30;10;5
+M11018;Produktion;3800 Instandhaltung;Techniker;1;30;11;8
+M11020;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;0;30;10;3
+M11021;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;1;30;11;4
+M11022;Produktion;3800 Instandhaltung;Techniker;3;30;11;9
+M11023;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;3;30;11;6
+M11024;Produktion;3800 Instandhaltung;Qualitätsprüfer;5;30;11;4
+M11025;Produktion;3800 Instandhaltung;Qualitätsprüfer;1;30;12;3
+M11027;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;0;30;8;9
+M11028;Produktion;3800 Instandhaltung;Techniker;0;30;13;2
+M11029;Produktion;3800 Instandhaltung;Qualitätsprüfer;2;30;11;11
+M11030;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;4;30;8;9
+M11031;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;0;30;10;9
+M11032;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;4;30;11;11
+M11034;Produktion;3800 Instandhaltung;Techniker;1;30;10;4
+M11035;Produktion;3800 Instandhaltung;Techniker;3;30;9;8
+M11036;Produktion;3800 Instandhaltung;Qualitätsprüfer;4;30;13;10
+M11037;Produktion;3800 Instandhaltung;Techniker;0;30;10;4
+M11038;Produktion;3800 Instandhaltung;Techniker;1;30;13;8
+M11039;Produktion;3800 Instandhaltung;Ingenieur;6;30;11;11
+M11040;Produktion;3800 Instandhaltung;Techniker;1;30;12;4
+M11041;Produktion;3800 Instandhaltung;Instandhaltungsmechaniker;5;30;7;14
+M11042;Produktion;3800 Instandhaltung;Qualitätsprüfer;2;30;9;9
+M11306;Produktion;3800 Instandhaltung;Techniker;0;30;8;9
+M11333;Produktion;3800 Instandhaltung;Qualitätsprüfer;4;30;14;4
+M11356;Produktion;3800 Instandhaltung;Qualitätsprüfer;0;30;11;3
+M11380;Produktion;3800 Instandhaltung;Techniker;2;30;9;11
+M11421;Produktion;3800 Instandhaltung;Techniker;0;30;7;4
+M11494;Produktion;3800 Instandhaltung;Qualitätsprüfer;7;30;12;7
+M11512;Produktion;3800 Instandhaltung;Qualitätsprüfer;5;30;12;8
+M11044;Vertrieb;4100 Vertriebsinnendienst;Industriekaufmann/-frau;1;15;6;2
+M11045;Vertrieb;4100 Vertriebsinnendienst;Betriebswirt/-in;4;30;14;8
+M11046;Vertrieb;4100 Vertriebsinnendienst;Informatiker/-in;5;30;7;7
+M11049;Vertrieb;4100 Vertriebsinnendienst;Einkäufer/-in;6;30;11;8
+M11050;Vertrieb;4100 Vertriebsinnendienst;Vertriebsingenieur/-in;1;18;5;7
+M11256;Vertrieb;4100 Vertriebsinnendienst;Einkäufer/-in;3;18;7;2
+M11278;Vertrieb;4100 Vertriebsinnendienst;Industriekaufmann/-frau;1;30;9;8
+M11436;Vertrieb;4100 Vertriebsinnendienst;Vertriebsingenieur/-in;1;15;3;5
+M11051;Vertrieb;4200 Außendienst;Betriebswirt/-in;0;30;12;2
+M11053;Vertrieb;4200 Außendienst;Betriebswirt/-in;4;30;12;6
+M11054;Vertrieb;4200 Außendienst;Informatiker/-in;5;30;11;11
+M11055;Vertrieb;4200 Außendienst;Einkäufer/-in;0;30;11;5
+M11056;Vertrieb;4200 Außendienst;Vertriebsingenieur/-in;4;30;8;9
+M11057;Vertrieb;4200 Außendienst;Einkäufer/-in;0;30;11;3
+M11060;Vertrieb;4200 Außendienst;Einkäufer/-in;0;30;8;3
+M11061;Vertrieb;4200 Außendienst;Industriekaufmann/-frau;1;30;6;10
+M11062;Vertrieb;4200 Außendienst;Vertriebsingenieur/-in;4;30;13;5
+M11202;Vertrieb;4200 Außendienst;Betriebswirt/-in;5;30;8;12
+M11399;Vertrieb;4200 Außendienst;Einkäufer/-in;2;30;8;9
+M11526;Vertrieb;4200 Außendienst;Einkäufer/-in;7;30;7;11
+M11557;Vertrieb;4200 Außendienst;Industriekaufmann/-frau;0;25;8;6
+M11570;Vertrieb;4200 Außendienst;Vertriebsingenieur/-in;0;20;4;2
+M11065;Vertrieb;4300 Marketing;Betriebswirt/-in;2;30;7;8
+M11067;Vertrieb;4300 Marketing;Einkäufer/-in;2;30;8;3
+M11068;Vertrieb;4300 Marketing;Industriekaufmann/-frau;3;15;4;2
+M11069;Vertrieb;4300 Marketing;Informatiker/-in;0;30;7;3
+M11248;Vertrieb;4300 Marketing;Vertriebsingenieur/-in;4;30;12;9
+M11070;Produktion;5100 Montageservice Objektprojekte;Monteur;0;30;6;3
+M11071;Produktion;5100 Montageservice Objektprojekte;Bauleiter;2;30;9;6
+M11074;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;12;7
+M11077;Produktion;5100 Montageservice Objektprojekte;Bauleiter;6;30;10;3
+M11079;Produktion;5100 Montageservice Objektprojekte;Monteur;3;30;9;3
+M11080;Produktion;5100 Montageservice Objektprojekte;Monteur;4;30;7;3
+M11081;Produktion;5100 Montageservice Objektprojekte;Monteur;1;30;6;3
+M11082;Produktion;5100 Montageservice Objektprojekte;Bauleiter;5;30;6;11
+M11083;Produktion;5100 Montageservice Objektprojekte;Bauleiter;2;30;11;8
+M11084;Produktion;5100 Montageservice Objektprojekte;Monteur;3;30;8;7
+M11086;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;10;2
+M11087;Produktion;5100 Montageservice Objektprojekte;Bauleiter;6;30;7;4
+M11089;Produktion;5100 Montageservice Objektprojekte;Elektriker;3;30;11;6
+M11091;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;5;3
+M11092;Produktion;5100 Montageservice Objektprojekte;Bauleiter;3;30;9;8
+M11093;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;8;4
+M11094;Produktion;5100 Montageservice Objektprojekte;Monteur;4;30;8;8
+M11095;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;11;7
+M11096;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;30;6;2
+M11097;Produktion;5100 Montageservice Objektprojekte;Bauleiter;3;30;5;3
+M11098;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;9;10
+M11099;Produktion;5100 Montageservice Objektprojekte;Monteur;6;30;8;10
+M11101;Produktion;5100 Montageservice Objektprojekte;Bauleiter;1;30;11;3
+M11102;Produktion;5100 Montageservice Objektprojekte;Elektriker;5;30;12;5
+M11103;Produktion;5100 Montageservice Objektprojekte;Monteur;4;30;8;4
+M11104;Produktion;5100 Montageservice Objektprojekte;Bauleiter;7;30;11;5
+M11105;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;12;5
+M11107;Produktion;5100 Montageservice Objektprojekte;Bauleiter;0;30;11;4
+M11108;Produktion;5100 Montageservice Objektprojekte;Bauleiter;0;30;7;5
+M11110;Produktion;5100 Montageservice Objektprojekte;Monteur;3;30;12;9
+M11111;Produktion;5100 Montageservice Objektprojekte;Bauleiter;5;30;11;10
+M11114;Produktion;5100 Montageservice Objektprojekte;Monteur;1;30;11;3
+M11115;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;5;11
+M11116;Produktion;5100 Montageservice Objektprojekte;Elektriker;5;30;11;6
+M11118;Produktion;5100 Montageservice Objektprojekte;Bauleiter;3;30;10;5
+M11119;Produktion;5100 Montageservice Objektprojekte;Bauleiter;3;30;11;4
+M11120;Produktion;5100 Montageservice Objektprojekte;Bauleiter;5;30;10;9
+M11121;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;9;5
+M11123;Produktion;5100 Montageservice Objektprojekte;Monteur;0;30;7;3
+M11124;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;30;9;3
+M11126;Produktion;5100 Montageservice Objektprojekte;Monteur;3;30;10;8
+M11128;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;5;4
+M11129;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;7;10
+M11131;Produktion;5100 Montageservice Objektprojekte;Bauleiter;3;30;12;8
+M11132;Produktion;5100 Montageservice Objektprojekte;Bauleiter;3;30;6;9
+M11134;Produktion;5100 Montageservice Objektprojekte;Bauleiter;0;30;7;7
+M11135;Produktion;5100 Montageservice Objektprojekte;Monteur;3;30;11;8
+M11137;Produktion;5100 Montageservice Objektprojekte;Monteur;4;30;11;10
+M11138;Produktion;5100 Montageservice Objektprojekte;Bauleiter;0;30;10;6
+M11139;Produktion;5100 Montageservice Objektprojekte;Elektriker;4;30;8;5
+M11140;Produktion;5100 Montageservice Objektprojekte;Bauleiter;6;30;9;8
+M11143;Produktion;5100 Montageservice Objektprojekte;Monteur;9;30;10;9
+M11145;Produktion;5100 Montageservice Objektprojekte;Monteur;5;30;10;11
+M11146;Produktion;5100 Montageservice Objektprojekte;Bauleiter;2;30;10;9
+M11147;Produktion;5100 Montageservice Objektprojekte;Bauleiter;2;30;7;9
+M11189;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;30;10;7
+M11190;Produktion;5100 Montageservice Objektprojekte;Elektriker;5;30;11;5
+M11203;Produktion;5100 Montageservice Objektprojekte;Monteur;3;30;9;4
+M11204;Produktion;5100 Montageservice Objektprojekte;Elektriker;3;30;8;8
+M11236;Produktion;5100 Montageservice Objektprojekte;Bauleiter;1;30;8;8
+M11258;Produktion;5100 Montageservice Objektprojekte;Monteur;1;30;6;10
+M11287;Produktion;5100 Montageservice Objektprojekte;Elektriker;3;30;7;6
+M11322;Produktion;5100 Montageservice Objektprojekte;Monteur;5;30;8;12
+M11334;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;30;9;10
+M11347;Produktion;5100 Montageservice Objektprojekte;Bauleiter;4;30;11;8
+M11392;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;30;9;4
+M11393;Produktion;5100 Montageservice Objektprojekte;Bauleiter;2;30;9;9
+M11400;Produktion;5100 Montageservice Objektprojekte;Elektriker;3;30;6;4
+M11411;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;5;10
+M11422;Produktion;5100 Montageservice Objektprojekte;Bauleiter;4;30;7;12
+M11423;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;6;5
+M11437;Produktion;5100 Montageservice Objektprojekte;Elektriker;2;30;6;3
+M11438;Produktion;5100 Montageservice Objektprojekte;Monteur;2;30;12;3
+M11465;Produktion;5100 Montageservice Objektprojekte;Bauleiter;1;30;6;7
+M11495;Produktion;5100 Montageservice Objektprojekte;Elektriker;3;30;11;6
+M11505;Produktion;5100 Montageservice Objektprojekte;Monteur;1;30;11;9
+M11527;Produktion;5100 Montageservice Objektprojekte;Elektriker;1;30;8;10
+M11547;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;28;8;2
+M11571;Produktion;5100 Montageservice Objektprojekte;Monteur;0;20;5;3
+M11581;Produktion;5100 Montageservice Objektprojekte;Elektriker;0;18;5;6
+M11148;Sonstige;6100 Entwicklung;Techniker;2;30;11;4
+M11149;Sonstige;6100 Entwicklung;Instandhaltungsmechaniker;6;30;11;6
+M11151;Sonstige;6100 Entwicklung;Techniker;3;30;8;10
+M11152;Sonstige;6100 Entwicklung;Qualitätsprüfer;4;30;15;4
+M11153;Sonstige;6100 Entwicklung;Instandhaltungsmechaniker;6;30;11;8
+M11155;Sonstige;6100 Entwicklung;Qualitätsprüfer;1;30;7;7
+M11156;Sonstige;6100 Entwicklung;Ingenieur;4;30;11;12
+M11158;Sonstige;6100 Entwicklung;Techniker;0;15;4;4
+M11160;Sonstige;6100 Entwicklung;Ingenieur;0;30;7;4
+M11161;Sonstige;6100 Entwicklung;Techniker;2;30;11;11
+M11162;Sonstige;6100 Entwicklung;Instandhaltungsmechaniker;0;30;8;3
+M11164;Sonstige;6100 Entwicklung;Qualitätsprüfer;1;30;8;10
+M11270;Sonstige;6100 Entwicklung;Instandhaltungsmechaniker;1;30;11;8
+M11279;Sonstige;6100 Entwicklung;Qualitätsprüfer;0;30;7;9
+M11374;Sonstige;6100 Entwicklung;Techniker;4;30;7;4
+M11466;Sonstige;6100 Entwicklung;Qualitätsprüfer;7;30;10;6
+M11548;Sonstige;6100 Entwicklung;Instandhaltungsmechaniker;0;22;8;5

@@ -2797,6 +2797,30 @@
    ],
    "alt": "Cockpitseite Vertrieb zur Liefertreue im Versand: Bullet-Charts für Liefertreue, Wunschtermintreue, durchschnittliche Lieferzeit und Verzug im ersten Halbjahr 2027 gegen Ziel und Vorjahr sowie die Liefertreue je Monat mit Ziellinie bei 95 Prozent. Darunter die verspäteten Aufträge des Monats mit Terminen, Lieferzeit und Verzug; die Liefertreue fällt auf 85,1 Prozent, im Februar auf 75,8 Prozent."
   },
+  "3.121": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Lieferqualitaet",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Produktgeschäft, Liefermenge = Absatz 9,63 Mio. Stück Januar–Juni 2027): Reklamationsquote 0,34 % (Plan 0,25 %, Vorjahr 0,30 %) wie Start-Cockpit, Rücklaufquote 0,22 %, Gutschriftenquote 0,32 % vom Umsatz; Originalwerte 4,0 % / 5,7 % / 17,6 % nicht übernommen.",
+    "Bullet-Charts mit Ampelquoten und drei verschiedenfarbige Monatsdiagramme (Anzahlen) zusammengeführt zu drei Quotendiagrammen je Monat mit Vorjahresmonat, Reklamationsquote mit Plan.",
+    "Tabelle: Spaltengruppen Reklamation › Rücklauf › Gutschrift, Quoten mit einem Maßstab (0–0,8 %) statt roter Zellbalken mit je eigener Skala; Stornos bei ihrer Ursache; je Kundengruppe sechs Kunden mit den meisten Reklamationen, übrige zusammengefasst.",
+    "Annahme: Reklamationsfälle, Rücknahmen, Gutschriften und Stornos im Bereichsmodul erfunden und auf die Reklamationsmengen des Basismodells abgestimmt; Gutschriften sind im Basismodell nicht als Erlösschmälerung gebucht (Umsatz vor Gutschriften) – ggf. im Modell nachziehen.",
+    "Filter Auftrag, Verkäufer, Produktgruppe und Datum entfallen; Region, Kundengruppe, Kundentyp bleiben."
+   ],
+   "alt": "Cockpitseite Vertrieb zur Lieferqualität im ersten Halbjahr 2027: drei Säulendiagramme mit Reklamationsquote, Rücklaufquote und Gutschriftenquote je Monat im Vergleich zum Vorjahresmonat, die Reklamationsquote zusätzlich mit dem Plan. Darunter eine Tabelle nach Kundengruppen und Kunden mit Liefermenge, Umsatz, Reklamationen, Rückläufen, Gutschriften und Stornos; die Reklamationsquote liegt mit 0,34 Prozent über Plan und Vorjahr."
+  },
+  "3.122": {
+   "status": "pruefung",
+   "datei": "Forderungsanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: offene Rechnungen am 30.06.2027 = Forderungen LuL der Bilanz 33,7 Mio. €, davon 8,2 Mio. € überfällig (24 %, Vorjahr 15 %); Debitorenziel Januar–Juni 39,6 Tage (Vorjahr 30,8) wie Start-Cockpit Leitung; fristgerecht bezahlt 49 % nach 65 %. Originalwerte (1,3 Mio. € offen, Rechnungen 2018) nicht übernommen.",
+    "Tagesklassen des Originals (>10, >20, >30, >60 Tage) auf nicht fällig, 1–10, 11–20, 21–30, über 30 Tage umgestellt (über 60 Tage kommt im Modell kaum vor); Farbverlauf Gelb–Rot durch Ist/Vorjahr ersetzt.",
+    "Torte fristgerecht/überfällig ersetzt durch Anteil fristgerecht bezahlter Zahlungen je Monat mit Vorjahresmonat; Debitorenziel je Monat ergänzt.",
+    "Mahnstufen-Ampelsymbole durch Zahl nach Regel ersetzt (ab 11/21/31 Tagen über Fälligkeit – Annahme, bitte bestätigen); Rechnungstypen WR (Warenrechnung), TS/SR (Objektprojekte) statt AZ/TS/SR; Spalten Zahlung/fristgerecht in Diagramm und Tooltip.",
+    "Knopf „Link zur OP-Buchhaltung“ entfällt (Nachbau: Drillthrough); Filter Firma, Organisation, Projekte, Monat entfallen, Kundentyp „Neukunden“ durch Key Account/Standard ersetzt; Bereichszuordnung Vertrieb, Kurztitel ohne „Vertrieb:“ wie in der Inventur."
+   ],
+   "alt": "Cockpitseite Vertrieb zur Forderungsanalyse am 30. Juni 2027: offene Forderungen nach Fälligkeitsklassen im Vergleich zum Vorjahresstichtag, Anteil fristgerecht bezahlter Rechnungen je Monat und Debitorenziel je Monat. Darunter eine Tabelle der Kunden mit den größten Überfälligkeiten, aufklappbar bis zur einzelnen Rechnung mit Fälligkeit und Mahnstufe; 24 Prozent der Forderungen sind überfällig, das Debitorenziel steigt auf 39,6 Tage."
+  },
   "3.123": {
    "status": "pruefung",
    "datei": "Start-Cockpit_des_operativen_Produktions-Controllings",
@@ -2969,6 +2993,17 @@
     "Filter Firma, Kostenstellen entfallen; Datenschnitte Werk und Produktgruppe."
    ],
    "alt": "Qualitäts-Cockpit Januar–Juni 2027: oben links Produktionsfehlerquote 1,59 % gegen Plan 1,24 % sowie Ausschuss-, 2.-Wahl- und Reklamationsquote als Bullet-Charts auf einem Maßstab, oben rechts dieselben Quoten je Monat gegen Plan (höchste PFQ im April). Unten eine Matrix der Produktgruppen mit Produktions- und Gutmenge, Ausschuss, 2. Wahl, Reklamationen, Teilquoten, PFQ und deren Abweichung zum Plan als Balken; alle Produktgruppen liegen über Plan."
+  },
+  "3.137": {
+   "status": "pruefung",
+   "datei": "Qualitaets-Cockpit_-_Fehlerart-Fehlergrund",
+   "kommentare": [
+    "Liniendiagramm mit neun Fehlergründen und Treemap → Balken der Fehlergründe (Ist, Vorjahr als Strich, ΔVJ nach Wirkung, Kategorien durch Linien getrennt), kleine Vielfache der vier Kategorien je Monat und Matrix Gründe × Monate mit Anteil und ΔVJ.",
+    "Fehlerfälle neu im Bereichsmodul (README_produktion_a.md Abschnitt 9): fehlerhafte Mengen je Monat, Produktgruppe, Fehlerart und Grund – Summe = Ausschuss + 2. Wahl + Reklamation des Modells (162.161 Stück Jan–Jun 2027, Abb. 3.136); Anzahl Meldungen umschaltbar. Original zeigte 0–9 Fälle ohne Mengenbezug.",
+    "Fehlergründe wie im Original; „Maschineller Fehler Störung A/B“ als Störung Druckgießzelle bzw. Bearbeitungszentrum benannt (passt zu Abb. 3.131) – bitte bestätigen. Geschichte 2027: Materialfehler (Zinklegierung, Lieferant) März–Mai, Störungen Druckgießzelle 2.",
+    "„F-Kategorie“ des Originals = Datenschnitt Fehlerart (Ausschuss, 2. Wahl, Reklamation); Filter Firma, Kostenstellen, Produkt, Fehlergrund entfallen (Grund per Klick); Werk nach Produktgruppe."
+   ],
+   "alt": "Qualitäts-Cockpit Fehlerart/Fehlergrund Januar–Juni 2027: oben links die fehlerhaften Mengen nach neun Fehlergründen in vier Kategorien als Balken gegen Vorjahr (häufigster Grund Störung Druckgießzelle, starker Anstieg bei Vorgang zu schnell ausgelöst und Lieferantenproblem), oben rechts die Kategorien Fehlbedienung, Einsatzmaterial, Auftrag und Maschine je Monat. Unten eine Matrix der Fehlergründe je Monat mit Summe, Anteil und Veränderung zum Vorjahr; Datenschnitte Fehlerart, Werk und Menge/Meldungen."
   },
   "3.138": {
    "status": "pruefung",
@@ -3364,6 +3399,30 @@
     "Wunsch an das Basismodell: Die Fremdeinsatzquote ist je Halbjahr in allen Monaten und allen Fertigungskostenstellen gleich (16,5 % bzw. 20,6 %); ein Monats- und Kostenstellenprofil würde die Analyse aussagekräftiger machen."
    ],
    "alt": "Cockpitseite Fremdeinsatzanalyse: links Fremdeinsatzquote (16,5 %, Plan 13,0 %), Fremdstunden, Fremdeinsatz in FTE und Leiharbeitskosten mit Abweichungen; rechts die Quote je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichung zum Plan. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Gesamt- und Fremdstunden und der Quote, jeweils Plan, Ist und Abweichung. Aussage: Der Fremdeinsatz liegt in allen Monaten 3,5 Prozentpunkte über Plan, vor allem in der Fertigung."
+  },
+  "3.169": {
+   "status": "pruefung",
+   "datei": "Personal_Mehrarbeitsanalyse",
+   "kommentare": [
+    "Neu auf den Monatswerten des Basismodells: Mehrarbeitsquote Januar–Juni 2027 8,7 % der Sollstunden (Plan 6,5 %, Vorjahr 7,8 %; Original 10,1 % / 8,4 % für „Bereich 1“), 94.211 Stunden, Mehrarbeitskosten 3,82 Mio. € (+950 T€ zum Plan; Zuschlag 25 % auf den Stundensatz).",
+    "Zwei Diagramme mit abgeschnittenen Achsen (ab 870 h bzw. 9,2 %) ersetzt durch ein Monatsdiagramm 2027 mit Schalter Quote/Stunden/Kosten, Plan als Rahmen, Vorjahr, Forecast und Abweichungszeile.",
+    "Tabelle mit drei Spaltengruppen (Stunden, Quote, Kosten – Vorjahr, Ist, ΔVJ als Balken nach Wirkung); die Juni-Spalten des Originals entfallen (Einzelmonat per Klick im Diagramm). Vorzeichenfehler des Originals bei den Kosten („−2.794 €“ bei Anstieg) behoben.",
+    "Kennzahl Mehrarbeitskosten zum Plan ergänzt; Wirkung: mehr Mehrarbeit = ungünstig.",
+    "Wunsch an das Basismodell: Die Mehrarbeitsquote ist je Kostenstellengruppe konstant (Fertigung 9,3 %, Gemeinkostenstellen 7,9 %, Verwaltung 4,2 %); ein individuelles Profil je Kostenstelle würde Unterschiede zeigen."
+   ],
+   "alt": "Cockpitseite Mehrarbeitsanalyse: links Mehrarbeitsquote (8,7 %, Plan 6,5 %), Mehrarbeitsstunden, Mehrarbeitskosten und deren Abweichung zum Plan; rechts die Mehrarbeitsquote je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile, umschaltbar auf Stunden oder Kosten. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Stunden, Quote und Kosten jeweils für Vorjahr und Ist mit Abweichungsbalken. Aussage: Die Mehrarbeit liegt in allen Monaten des Halbjahres über Plan, vor allem in der Fertigung."
+  },
+  "3.170": {
+   "status": "pruefung",
+   "datei": "Personal_Urlaubsanalyse",
+   "kommentare": [
+    "Neu auf dem Bereichsmodul Personal (Ergänzung urlaub_a): Urlaubskonten der 1.192 Beschäftigten am 30.06.2027 in Vollzeittagen – Anspruch 30 Tage × FTE (anteilig bei Eintritt 2027), Resturlaub 2026, genommen Januar–Juni (= Urlaubsstunden des Basismodells / 7,6; 10.632 Tage) und beantragt Juli–Dezember (40 % des erwarteten Urlaubs).",
+    "Verplanungsquote = (genommen + beantragt) / Anspruch gesamt = 49,7 % gegen Ziel 50 % (Original 42,2 % (50 %) für KST 1010); bitte Definition bestätigen.",
+    "Monatsdiagramm mit Ist (anthrazit), erwartetem Urlaub Juli–Dezember (grau), Plan (Rahmen) und Vorjahr (Strich) statt Ist blau/Plan rot und Durchschnittslinie; Original-Stand 06-2024 auf 30.06.2027 verschoben.",
+    "Rot-Gelb-Grün-Skala der Verplanungsquote ersetzt durch Balken ab null; Personenebene (erfundene Personalnummern, Beruf) bei Auswahl einer Kostenstelle bis 10 Köpfe statt „Mitarbeiter 1 … 6“.",
+    "Urlaub von im Halbjahr Ausgeschiedenen ist den Beschäftigten der Kostenstelle zugerechnet (Vereinfachung). Filter Mitarbeitergruppe entfällt."
+   ],
+   "alt": "Cockpitseite Urlaubsanalyse zum Stichtag 30.06.2027: links Verplanungsquote (49,7 %, Ziel 50 %), unverplanter Urlaub, Resturlaub aus 2026 und genommener Urlaub; rechts Urlaubstage je Monat 2027 mit Ist, Erwartung, Plan und Vorjahr. Darunter Urlaubskonten nach Bereichen und Kostenstellen mit Resturlaub, Anspruch, genommenem, beantragtem und unverplantem Urlaub und der Verplanungsquote, für kleine Kostenstellen bis auf Personen. Aussage: Gut die Hälfte des Urlaubs ist zur Jahresmitte noch nicht verplant, der Schwerpunkt liegt im Juli und August."
   },
   "3.9.8.a": {
    "status": "pruefung",

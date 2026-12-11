@@ -1,0 +1,961 @@
+﻿Szenario;Jahr;Monat;Art;Bereich;Kostenstelle;Mehrarbeit_Stunden;Soll_Stunden;Mehrarbeitskosten_TEUR
+Ist/Forecast;2026;1;Ist;Verwaltung;1100 Geschäftsleitung;14,3;478,8;2,33
+Ist/Forecast;2026;1;Ist;Verwaltung;1200 Finanzen und Controlling;34,4;1149,1;2,03
+Ist/Forecast;2026;1;Ist;Verwaltung;1300 Personal;19,1;638,4;0,99
+Ist/Forecast;2026;1;Ist;Verwaltung;1400 IT;28,6;957,6;1,73
+Ist/Forecast;2026;1;Ist;Einkauf;2100 Einkauf;92,4;1635,9;4,91
+Ist/Forecast;2026;1;Ist;Lager;2200 Lager und Versand Werk Nord;444,0;7860,3;15,09
+Ist/Forecast;2026;1;Ist;Lager;2300 Lager und Versand Werk Süd;314,6;5570,0;10,69
+Ist/Forecast;2026;1;Ist;Produktion;3100 Druckguss;1255,8;18896,6;50,09
+Ist/Forecast;2026;1;Ist;Produktion;3200 Mechanische Bearbeitung;1780,3;26788,9;72,32
+Ist/Forecast;2026;1;Ist;Produktion;3300 Oberflächentechnik;732,9;11028,4;27,61
+Ist/Forecast;2026;1;Ist;Produktion;3400 Montage Lineartechnik;2204,5;33172,9;81,42
+Ist/Forecast;2026;1;Ist;Produktion;3500 Montage Antriebstechnik;2744,4;41296,5;101,35
+Ist/Forecast;2026;1;Ist;Produktion;3600 Arbeitsvorbereitung;201,0;3559,1;10,39
+Ist/Forecast;2026;1;Ist;Produktion;3700 Qualitätssicherung;269,1;4764,1;12,32
+Ist/Forecast;2026;1;Ist;Produktion;3800 Instandhaltung;306,5;5426,4;13,58
+Ist/Forecast;2026;1;Ist;Vertrieb;4100 Vertriebsinnendienst;32,0;1069,3;1,46
+Ist/Forecast;2026;1;Ist;Vertrieb;4200 Außendienst;66,8;2234,4;4,74
+Ist/Forecast;2026;1;Ist;Vertrieb;4300 Marketing;21,5;718,2;1,11
+Ist/Forecast;2026;1;Ist;Produktion;5100 Montageservice Objektprojekte;712,2;12608,4;29,46
+Ist/Forecast;2026;1;Ist;Sonstige;6100 Entwicklung;78,8;2633,4;4,89
+Ist/Forecast;2026;2;Ist;Verwaltung;1100 Geschäftsleitung;15,3;456,0;2,49
+Ist/Forecast;2026;2;Ist;Verwaltung;1200 Finanzen und Controlling;36,8;1094,4;2,18
+Ist/Forecast;2026;2;Ist;Verwaltung;1300 Personal;20,5;608,0;1,06
+Ist/Forecast;2026;2;Ist;Verwaltung;1400 IT;30,7;912,0;1,86
+Ist/Forecast;2026;2;Ist;Einkauf;2100 Einkauf;99,0;1558,0;5,26
+Ist/Forecast;2026;2;Ist;Lager;2200 Lager und Versand Werk Nord;475,7;7486,0;16,16
+Ist/Forecast;2026;2;Ist;Lager;2300 Lager und Versand Werk Süd;337,1;5304,8;11,45
+Ist/Forecast;2026;2;Ist;Produktion;3100 Druckguss;1345,5;17996,8;53,67
+Ist/Forecast;2026;2;Ist;Produktion;3200 Mechanische Bearbeitung;1914,2;25604,4;77,77
+Ist/Forecast;2026;2;Ist;Produktion;3300 Oberflächentechnik;785,2;10503,2;29,58
+Ist/Forecast;2026;2;Ist;Produktion;3400 Montage Lineartechnik;2362,0;31593,2;87,23
+Ist/Forecast;2026;2;Ist;Produktion;3500 Montage Antriebstechnik;2946,1;39406,0;108,8
+Ist/Forecast;2026;2;Ist;Produktion;3600 Arbeitsvorbereitung;215,4;3389,6;11,14
+Ist/Forecast;2026;2;Ist;Produktion;3700 Qualitätssicherung;288,3;4537,2;13,2
+Ist/Forecast;2026;2;Ist;Produktion;3800 Instandhaltung;328,4;5168,0;14,55
+Ist/Forecast;2026;2;Ist;Vertrieb;4100 Vertriebsinnendienst;34,3;1018,4;1,57
+Ist/Forecast;2026;2;Ist;Vertrieb;4200 Außendienst;71,6;2128,0;5,08
+Ist/Forecast;2026;2;Ist;Vertrieb;4300 Marketing;23,0;684,0;1,19
+Ist/Forecast;2026;2;Ist;Produktion;5100 Montageservice Objektprojekte;763,1;12008,0;31,56
+Ist/Forecast;2026;2;Ist;Sonstige;6100 Entwicklung;84,4;2508,0;5,24
+Ist/Forecast;2026;3;Ist;Verwaltung;1100 Geschäftsleitung;18,8;501,6;3,05
+Ist/Forecast;2026;3;Ist;Verwaltung;1200 Finanzen und Controlling;45,0;1203,8;2,66
+Ist/Forecast;2026;3;Ist;Verwaltung;1300 Personal;25,0;668,8;1,29
+Ist/Forecast;2026;3;Ist;Verwaltung;1400 IT;37,5;1003,2;2,27
+Ist/Forecast;2026;3;Ist;Einkauf;2100 Einkauf;121,0;1713,8;6,43
+Ist/Forecast;2026;3;Ist;Lager;2200 Lager und Versand Werk Nord;581,4;8234,6;19,76
+Ist/Forecast;2026;3;Ist;Lager;2300 Lager und Versand Werk Süd;412,0;5835,3;14,0
+Ist/Forecast;2026;3;Ist;Produktion;3100 Druckguss;1644,5;19796,5;65,59
+Ist/Forecast;2026;3;Ist;Produktion;3200 Mechanische Bearbeitung;2339,6;28164,8;95,05
+Ist/Forecast;2026;3;Ist;Produktion;3300 Oberflächentechnik;959,7;11553,5;36,15
+Ist/Forecast;2026;3;Ist;Produktion;3400 Montage Lineartechnik;2892,4;34819,4;106,82
+Ist/Forecast;2026;3;Ist;Produktion;3500 Montage Antriebstechnik;3600,8;43346,6;132,98
+Ist/Forecast;2026;3;Ist;Produktion;3600 Arbeitsvorbereitung;263,3;3728,6;13,61
+Ist/Forecast;2026;3;Ist;Produktion;3700 Qualitätssicherung;352,4;4990,9;16,14
+Ist/Forecast;2026;3;Ist;Produktion;3800 Instandhaltung;401,4;5684,8;17,79
+Ist/Forecast;2026;3;Ist;Vertrieb;4100 Vertriebsinnendienst;41,9;1120,2;1,92
+Ist/Forecast;2026;3;Ist;Vertrieb;4200 Außendienst;87,5;2340,8;6,21
+Ist/Forecast;2026;3;Ist;Vertrieb;4300 Marketing;28,1;752,4;1,45
+Ist/Forecast;2026;3;Ist;Produktion;5100 Montageservice Objektprojekte;932,7;13208,8;38,58
+Ist/Forecast;2026;3;Ist;Sonstige;6100 Entwicklung;103,1;2758,8;6,4
+Ist/Forecast;2026;4;Ist;Verwaltung;1100 Geschäftsleitung;17,9;456,0;2,91
+Ist/Forecast;2026;4;Ist;Verwaltung;1200 Finanzen und Controlling;43,0;1094,4;2,54
+Ist/Forecast;2026;4;Ist;Verwaltung;1300 Personal;23,9;608,0;1,23
+Ist/Forecast;2026;4;Ist;Verwaltung;1400 IT;35,8;912,0;2,17
+Ist/Forecast;2026;4;Ist;Einkauf;2100 Einkauf;115,5;1558,0;6,14
+Ist/Forecast;2026;4;Ist;Lager;2200 Lager und Versand Werk Nord;555,0;7486,0;18,86
+Ist/Forecast;2026;4;Ist;Lager;2300 Lager und Versand Werk Süd;393,3;5304,8;13,36
+Ist/Forecast;2026;4;Ist;Produktion;3100 Druckguss;1580,3;18118,4;63,03
+Ist/Forecast;2026;4;Ist;Produktion;3200 Mechanische Bearbeitung;2233,3;25604,4;90,73
+Ist/Forecast;2026;4;Ist;Produktion;3300 Oberflächentechnik;916,1;10503,2;34,51
+Ist/Forecast;2026;4;Ist;Produktion;3400 Montage Lineartechnik;2760,9;31654,0;101,97
+Ist/Forecast;2026;4;Ist;Produktion;3500 Montage Antriebstechnik;3437,1;39406,0;126,94
+Ist/Forecast;2026;4;Ist;Produktion;3600 Arbeitsvorbereitung;251,3;3389,6;12,99
+Ist/Forecast;2026;4;Ist;Produktion;3700 Qualitätssicherung;336,4;4537,2;15,4
+Ist/Forecast;2026;4;Ist;Produktion;3800 Instandhaltung;383,1;5168,0;16,98
+Ist/Forecast;2026;4;Ist;Vertrieb;4100 Vertriebsinnendienst;37,0;942,4;1,69
+Ist/Forecast;2026;4;Ist;Vertrieb;4200 Außendienst;83,5;2128,0;5,92
+Ist/Forecast;2026;4;Ist;Vertrieb;4300 Marketing;26,8;684,0;1,39
+Ist/Forecast;2026;4;Ist;Produktion;5100 Montageservice Objektprojekte;890,3;12008,0;36,82
+Ist/Forecast;2026;4;Ist;Sonstige;6100 Entwicklung;98,4;2508,0;6,11
+Ist/Forecast;2026;5;Ist;Verwaltung;1100 Geschäftsleitung;16,9;410,4;2,74
+Ist/Forecast;2026;5;Ist;Verwaltung;1200 Finanzen und Controlling;40,5;985,0;2,39
+Ist/Forecast;2026;5;Ist;Verwaltung;1300 Personal;22,5;547,2;1,16
+Ist/Forecast;2026;5;Ist;Verwaltung;1400 IT;33,8;820,8;2,04
+Ist/Forecast;2026;5;Ist;Einkauf;2100 Einkauf;108,9;1402,2;5,79
+Ist/Forecast;2026;5;Ist;Lager;2200 Lager und Versand Werk Nord;523,3;6737,4;17,78
+Ist/Forecast;2026;5;Ist;Lager;2300 Lager und Versand Werk Süd;370,8;4774,3;12,6
+Ist/Forecast;2026;5;Ist;Produktion;3100 Druckguss;1490,0;16306,6;59,43
+Ist/Forecast;2026;5;Ist;Produktion;3200 Mechanische Bearbeitung;2105,7;23044,0;85,54
+Ist/Forecast;2026;5;Ist;Produktion;3300 Oberflächentechnik;863,8;9452,9;32,54
+Ist/Forecast;2026;5;Ist;Produktion;3400 Montage Lineartechnik;2603,2;28488,6;96,14
+Ist/Forecast;2026;5;Ist;Produktion;3500 Montage Antriebstechnik;3240,7;35465,4;119,68
+Ist/Forecast;2026;5;Ist;Produktion;3600 Arbeitsvorbereitung;236,9;3050,6;12,25
+Ist/Forecast;2026;5;Ist;Produktion;3700 Qualitätssicherung;317,2;4083,5;14,53
+Ist/Forecast;2026;5;Ist;Produktion;3800 Instandhaltung;361,3;4651,2;16,01
+Ist/Forecast;2026;5;Ist;Vertrieb;4100 Vertriebsinnendienst;34,9;848,2;1,6
+Ist/Forecast;2026;5;Ist;Vertrieb;4200 Außendienst;78,8;1915,2;5,58
+Ist/Forecast;2026;5;Ist;Vertrieb;4300 Marketing;25,3;615,6;1,31
+Ist/Forecast;2026;5;Ist;Produktion;5100 Montageservice Objektprojekte;839,4;10807,2;34,72
+Ist/Forecast;2026;5;Ist;Sonstige;6100 Entwicklung;92,8;2257,2;5,76
+Ist/Forecast;2026;6;Ist;Verwaltung;1100 Geschäftsleitung;21,6;501,6;3,5
+Ist/Forecast;2026;6;Ist;Verwaltung;1200 Finanzen und Controlling;51,8;1203,8;3,06
+Ist/Forecast;2026;6;Ist;Verwaltung;1300 Personal;28,8;668,8;1,49
+Ist/Forecast;2026;6;Ist;Verwaltung;1400 IT;43,1;1003,2;2,61
+Ist/Forecast;2026;6;Ist;Einkauf;2100 Einkauf;139,2;1713,8;7,4
+Ist/Forecast;2026;6;Ist;Lager;2200 Lager und Versand Werk Nord;668,6;8234,6;22,72
+Ist/Forecast;2026;6;Ist;Lager;2300 Lager und Versand Werk Süd;473,8;5835,3;16,1
+Ist/Forecast;2026;6;Ist;Produktion;3100 Druckguss;1903,9;19930,2;75,94
+Ist/Forecast;2026;6;Ist;Produktion;3200 Mechanische Bearbeitung;2698,6;28248,4;109,63
+Ist/Forecast;2026;6;Ist;Produktion;3300 Oberflächentechnik;1103,7;11553,5;41,58
+Ist/Forecast;2026;6;Ist;Produktion;3400 Montage Lineartechnik;3319,9;34752,5;122,61
+Ist/Forecast;2026;6;Ist;Produktion;3500 Montage Antriebstechnik;4140,9;43346,6;152,93
+Ist/Forecast;2026;6;Ist;Produktion;3600 Arbeitsvorbereitung;302,8;3728,6;15,65
+Ist/Forecast;2026;6;Ist;Produktion;3700 Qualitätssicherung;405,3;4990,9;18,56
+Ist/Forecast;2026;6;Ist;Produktion;3800 Instandhaltung;461,6;5684,8;20,46
+Ist/Forecast;2026;6;Ist;Vertrieb;4100 Vertriebsinnendienst;44,6;1036,6;2,04
+Ist/Forecast;2026;6;Ist;Vertrieb;4200 Außendienst;100,6;2340,8;7,13
+Ist/Forecast;2026;6;Ist;Vertrieb;4300 Marketing;32,3;752,4;1,67
+Ist/Forecast;2026;6;Ist;Produktion;5100 Montageservice Objektprojekte;1072,6;13208,8;44,37
+Ist/Forecast;2026;6;Ist;Sonstige;6100 Entwicklung;118,6;2758,8;7,36
+Ist/Forecast;2026;7;Ist;Verwaltung;1100 Geschäftsleitung;13,7;524,4;2,23
+Ist/Forecast;2026;7;Ist;Verwaltung;1200 Finanzen und Controlling;32,9;1258,6;1,95
+Ist/Forecast;2026;7;Ist;Verwaltung;1300 Personal;18,3;699,2;0,95
+Ist/Forecast;2026;7;Ist;Verwaltung;1400 IT;27,4;1048,8;1,66
+Ist/Forecast;2026;7;Ist;Einkauf;2100 Einkauf;88,6;1791,7;4,71
+Ist/Forecast;2026;7;Ist;Lager;2200 Lager und Versand Werk Nord;425,5;8608,9;14,46
+Ist/Forecast;2026;7;Ist;Lager;2300 Lager und Versand Werk Süd;301,5;6100,5;10,24
+Ist/Forecast;2026;7;Ist;Produktion;3100 Druckguss;1211,6;20836,2;48,33
+Ist/Forecast;2026;7;Ist;Produktion;3200 Mechanische Bearbeitung;1717,3;29532,5;69,76
+Ist/Forecast;2026;7;Ist;Produktion;3300 Oberflächentechnik;702,4;12078,7;26,46
+Ist/Forecast;2026;7;Ist;Produktion;3400 Montage Lineartechnik;2112,7;36332,2;78,02
+Ist/Forecast;2026;7;Ist;Produktion;3500 Montage Antriebstechnik;2640,2;45404,3;97,51
+Ist/Forecast;2026;7;Ist;Produktion;3600 Arbeitsvorbereitung;192,7;3898,0;9,96
+Ist/Forecast;2026;7;Ist;Produktion;3700 Qualitätssicherung;257,9;5217,8;11,81
+Ist/Forecast;2026;7;Ist;Produktion;3800 Instandhaltung;293,7;5943,2;13,02
+Ist/Forecast;2026;7;Ist;Vertrieb;4100 Vertriebsinnendienst;28,4;1083,8;1,3
+Ist/Forecast;2026;7;Ist;Vertrieb;4200 Außendienst;64,0;2447,2;4,54
+Ist/Forecast;2026;7;Ist;Vertrieb;4300 Marketing;20,6;786,6;1,06
+Ist/Forecast;2026;7;Ist;Produktion;5100 Montageservice Objektprojekte;682,5;13809,2;28,23
+Ist/Forecast;2026;7;Ist;Sonstige;6100 Entwicklung;75,5;2884,2;4,68
+Ist/Forecast;2026;8;Ist;Verwaltung;1100 Geschäftsleitung;10,7;478,8;1,75
+Ist/Forecast;2026;8;Ist;Verwaltung;1200 Finanzen und Controlling;25,8;1149,1;1,52
+Ist/Forecast;2026;8;Ist;Verwaltung;1300 Personal;14,3;638,4;0,74
+Ist/Forecast;2026;8;Ist;Verwaltung;1400 IT;21,5;957,6;1,3
+Ist/Forecast;2026;8;Ist;Einkauf;2100 Einkauf;69,3;1635,9;3,69
+Ist/Forecast;2026;8;Ist;Lager;2200 Lager und Versand Werk Nord;339,8;8019,9;11,54
+Ist/Forecast;2026;8;Ist;Lager;2300 Lager und Versand Werk Süd;236,0;5570,0;8,02
+Ist/Forecast;2026;8;Ist;Produktion;3100 Druckguss;948,2;19024,3;37,82
+Ist/Forecast;2026;8;Ist;Produktion;3200 Mechanische Bearbeitung;1343,9;26964,4;54,6
+Ist/Forecast;2026;8;Ist;Produktion;3300 Oberflächentechnik;557,6;11188,0;21,01
+Ist/Forecast;2026;8;Ist;Produktion;3400 Montage Lineartechnik;1661,3;33332,5;61,36
+Ist/Forecast;2026;8;Ist;Produktion;3500 Montage Antriebstechnik;2066,2;41456,1;76,31
+Ist/Forecast;2026;8;Ist;Produktion;3600 Arbeitsvorbereitung;150,8;3559,1;7,8
+Ist/Forecast;2026;8;Ist;Produktion;3700 Qualitätssicherung;201,8;4764,1;9,24
+Ist/Forecast;2026;8;Ist;Produktion;3800 Instandhaltung;229,9;5426,4;10,19
+Ist/Forecast;2026;8;Ist;Vertrieb;4100 Vertriebsinnendienst;22,2;989,5;1,02
+Ist/Forecast;2026;8;Ist;Vertrieb;4200 Außendienst;50,1;2234,4;3,55
+Ist/Forecast;2026;8;Ist;Vertrieb;4300 Marketing;16,1;718,2;0,83
+Ist/Forecast;2026;8;Ist;Produktion;5100 Montageservice Objektprojekte;540,9;12768,0;22,37
+Ist/Forecast;2026;8;Ist;Sonstige;6100 Entwicklung;59,1;2633,4;3,67
+Ist/Forecast;2026;9;Ist;Verwaltung;1100 Geschäftsleitung;18,8;501,6;3,05
+Ist/Forecast;2026;9;Ist;Verwaltung;1200 Finanzen und Controlling;45,0;1203,8;2,66
+Ist/Forecast;2026;9;Ist;Verwaltung;1300 Personal;25,0;668,8;1,29
+Ist/Forecast;2026;9;Ist;Verwaltung;1400 IT;37,5;1003,2;2,27
+Ist/Forecast;2026;9;Ist;Einkauf;2100 Einkauf;121,0;1713,8;6,43
+Ist/Forecast;2026;9;Ist;Lager;2200 Lager und Versand Werk Nord;593,2;8401,8;20,16
+Ist/Forecast;2026;9;Ist;Lager;2300 Lager und Versand Werk Süd;412,0;5835,3;14,0
+Ist/Forecast;2026;9;Ist;Produktion;3100 Druckguss;1655,6;19930,2;66,03
+Ist/Forecast;2026;9;Ist;Produktion;3200 Mechanische Bearbeitung;2346,6;28248,4;95,33
+Ist/Forecast;2026;9;Ist;Produktion;3300 Oberflächentechnik;973,6;11720,7;36,68
+Ist/Forecast;2026;9;Ist;Produktion;3400 Montage Lineartechnik;2900,7;34919,7;107,13
+Ist/Forecast;2026;9;Ist;Produktion;3500 Montage Antriebstechnik;3616,0;43530,5;133,55
+Ist/Forecast;2026;9;Ist;Produktion;3600 Arbeitsvorbereitung;263,3;3728,6;13,61
+Ist/Forecast;2026;9;Ist;Produktion;3700 Qualitätssicherung;352,4;4990,9;16,14
+Ist/Forecast;2026;9;Ist;Produktion;3800 Instandhaltung;401,4;5684,8;17,79
+Ist/Forecast;2026;9;Ist;Vertrieb;4100 Vertriebsinnendienst;38,8;1036,6;1,77
+Ist/Forecast;2026;9;Ist;Vertrieb;4200 Außendienst;87,5;2340,8;6,21
+Ist/Forecast;2026;9;Ist;Vertrieb;4300 Marketing;28,1;752,4;1,45
+Ist/Forecast;2026;9;Ist;Produktion;5100 Montageservice Objektprojekte;944,5;13376,0;39,07
+Ist/Forecast;2026;9;Ist;Sonstige;6100 Entwicklung;103,1;2758,8;6,4
+Ist/Forecast;2026;10;Ist;Verwaltung;1100 Geschäftsleitung;19,7;501,6;3,2
+Ist/Forecast;2026;10;Ist;Verwaltung;1200 Finanzen und Controlling;47,3;1203,8;2,79
+Ist/Forecast;2026;10;Ist;Verwaltung;1300 Personal;26,2;668,8;1,36
+Ist/Forecast;2026;10;Ist;Verwaltung;1400 IT;39,4;1003,2;2,38
+Ist/Forecast;2026;10;Ist;Einkauf;2100 Einkauf;127,1;1713,8;6,76
+Ist/Forecast;2026;10;Ist;Lager;2200 Lager und Versand Werk Nord;622,9;8401,8;21,16
+Ist/Forecast;2026;10;Ist;Lager;2300 Lager und Versand Werk Süd;432,6;5835,3;14,7
+Ist/Forecast;2026;10;Ist;Produktion;3100 Druckguss;1738,4;19930,2;69,34
+Ist/Forecast;2026;10;Ist;Produktion;3200 Mechanische Bearbeitung;2463,9;28248,4;100,1
+Ist/Forecast;2026;10;Ist;Produktion;3300 Oberflächentechnik;1022,3;11720,7;38,51
+Ist/Forecast;2026;10;Ist;Produktion;3400 Montage Lineartechnik;3045,8;34919,7;112,49
+Ist/Forecast;2026;10;Ist;Produktion;3500 Montage Antriebstechnik;3796,8;43530,5;140,22
+Ist/Forecast;2026;10;Ist;Produktion;3600 Arbeitsvorbereitung;276,4;3728,6;14,29
+Ist/Forecast;2026;10;Ist;Produktion;3700 Qualitätssicherung;370,0;4990,9;16,95
+Ist/Forecast;2026;10;Ist;Produktion;3800 Instandhaltung;421,5;5684,8;18,68
+Ist/Forecast;2026;10;Ist;Vertrieb;4100 Vertriebsinnendienst;40,7;1036,6;1,86
+Ist/Forecast;2026;10;Ist;Vertrieb;4200 Außendienst;91,9;2340,8;6,51
+Ist/Forecast;2026;10;Ist;Vertrieb;4300 Marketing;29,5;752,4;1,53
+Ist/Forecast;2026;10;Ist;Produktion;5100 Montageservice Objektprojekte;991,7;13376,0;41,02
+Ist/Forecast;2026;10;Ist;Sonstige;6100 Entwicklung;108,3;2758,8;6,72
+Ist/Forecast;2026;11;Ist;Verwaltung;1100 Geschäftsleitung;17,9;478,8;2,91
+Ist/Forecast;2026;11;Ist;Verwaltung;1200 Finanzen und Controlling;43,0;1149,1;2,54
+Ist/Forecast;2026;11;Ist;Verwaltung;1300 Personal;23,9;638,4;1,23
+Ist/Forecast;2026;11;Ist;Verwaltung;1400 IT;35,8;957,6;2,17
+Ist/Forecast;2026;11;Ist;Einkauf;2100 Einkauf;115,5;1635,9;6,14
+Ist/Forecast;2026;11;Ist;Lager;2200 Lager und Versand Werk Nord;566,3;8019,9;19,24
+Ist/Forecast;2026;11;Ist;Lager;2300 Lager und Versand Werk Süd;393,3;5570,0;13,36
+Ist/Forecast;2026;11;Ist;Produktion;3100 Druckguss;1580,3;19024,3;63,03
+Ist/Forecast;2026;11;Ist;Produktion;3200 Mechanische Bearbeitung;2249,8;27084,1;91,4
+Ist/Forecast;2026;11;Ist;Produktion;3300 Oberflächentechnik;929,4;11188,0;35,01
+Ist/Forecast;2026;11;Ist;Produktion;3400 Montage Lineartechnik;2768,9;33332,5;102,26
+Ist/Forecast;2026;11;Ist;Produktion;3500 Montage Antriebstechnik;3451,7;41551,9;127,48
+Ist/Forecast;2026;11;Ist;Produktion;3600 Arbeitsvorbereitung;245,7;3479,3;12,7
+Ist/Forecast;2026;11;Ist;Produktion;3700 Qualitätssicherung;336,4;4764,1;15,4
+Ist/Forecast;2026;11;Ist;Produktion;3800 Instandhaltung;383,1;5426,4;16,98
+Ist/Forecast;2026;11;Ist;Vertrieb;4100 Vertriebsinnendienst;37,0;989,5;1,69
+Ist/Forecast;2026;11;Ist;Vertrieb;4200 Außendienst;83,5;2234,4;5,92
+Ist/Forecast;2026;11;Ist;Vertrieb;4300 Marketing;26,8;718,2;1,39
+Ist/Forecast;2026;11;Ist;Produktion;5100 Montageservice Objektprojekte;901,5;12768,0;37,29
+Ist/Forecast;2026;11;Ist;Sonstige;6100 Entwicklung;98,4;2633,4;6,11
+Ist/Forecast;2026;12;Ist;Verwaltung;1100 Geschäftsleitung;13,1;501,6;2,13
+Ist/Forecast;2026;12;Ist;Verwaltung;1200 Finanzen und Controlling;31,5;1203,8;1,86
+Ist/Forecast;2026;12;Ist;Verwaltung;1300 Personal;17,5;668,8;0,91
+Ist/Forecast;2026;12;Ist;Verwaltung;1400 IT;26,2;1003,2;1,59
+Ist/Forecast;2026;12;Ist;Einkauf;2100 Einkauf;84,7;1713,8;4,5
+Ist/Forecast;2026;12;Ist;Lager;2200 Lager und Versand Werk Nord;415,3;8401,8;14,11
+Ist/Forecast;2026;12;Ist;Lager;2300 Lager und Versand Werk Süd;288,4;5835,3;9,8
+Ist/Forecast;2026;12;Ist;Produktion;3100 Druckguss;1158,9;19930,2;46,23
+Ist/Forecast;2026;12;Ist;Produktion;3200 Mechanische Bearbeitung;1649,9;28373,8;67,03
+Ist/Forecast;2026;12;Ist;Produktion;3300 Oberflächentechnik;681,5;11720,7;25,67
+Ist/Forecast;2026;12;Ist;Produktion;3400 Montage Lineartechnik;2030,5;34919,7;74,99
+Ist/Forecast;2026;12;Ist;Produktion;3500 Montage Antriebstechnik;2536,1;43614,1;93,66
+Ist/Forecast;2026;12;Ist;Produktion;3600 Arbeitsvorbereitung;180,2;3645,0;9,31
+Ist/Forecast;2026;12;Ist;Produktion;3700 Qualitätssicherung;246,7;4990,9;11,3
+Ist/Forecast;2026;12;Ist;Produktion;3800 Instandhaltung;281,0;5684,8;12,45
+Ist/Forecast;2026;12;Ist;Vertrieb;4100 Vertriebsinnendienst;27,1;1036,6;1,24
+Ist/Forecast;2026;12;Ist;Vertrieb;4200 Außendienst;61,3;2340,8;4,34
+Ist/Forecast;2026;12;Ist;Vertrieb;4300 Marketing;19,7;752,4;1,02
+Ist/Forecast;2026;12;Ist;Produktion;5100 Montageservice Objektprojekte;661,1;13376,0;27,35
+Ist/Forecast;2026;12;Ist;Sonstige;6100 Entwicklung;72,2;2758,8;4,48
+Ist/Forecast;2027;1;Ist;Verwaltung;1100 Geschäftsleitung;15,2;456,0;2,52
+Ist/Forecast;2027;1;Ist;Verwaltung;1200 Finanzen und Controlling;33,8;1018,4;2,05
+Ist/Forecast;2027;1;Ist;Verwaltung;1300 Personal;20,2;608,0;1,07
+Ist/Forecast;2027;1;Ist;Verwaltung;1400 IT;30,3;912,0;1,88
+Ist/Forecast;2027;1;Ist;Einkauf;2100 Einkauf;97,8;1558,0;5,33
+Ist/Forecast;2027;1;Ist;Lager;2200 Lager und Versand Werk Nord;479,4;7638,0;16,71
+Ist/Forecast;2027;1;Ist;Lager;2300 Lager und Versand Werk Süd;332,9;5304,8;11,6
+Ist/Forecast;2027;1;Ist;Produktion;3100 Druckguss;1337,8;18118,4;54,73
+Ist/Forecast;2027;1;Ist;Produktion;3200 Mechanische Bearbeitung;1904,6;25794,4;79,36
+Ist/Forecast;2027;1;Ist;Produktion;3300 Oberflächentechnik;786,8;10655,2;30,4
+Ist/Forecast;2027;1;Ist;Produktion;3400 Montage Lineartechnik;2350,8;31836,4;89,04
+Ist/Forecast;2027;1;Ist;Produktion;3500 Montage Antriebstechnik;2927,7;39649,2;110,9
+Ist/Forecast;2027;1;Ist;Produktion;3600 Arbeitsvorbereitung;208,0;3313,6;11,03
+Ist/Forecast;2027;1;Ist;Produktion;3700 Qualitätssicherung;284,8;4537,2;13,38
+Ist/Forecast;2027;1;Ist;Produktion;3800 Instandhaltung;324,4;5168,0;14,74
+Ist/Forecast;2027;1;Ist;Vertrieb;4100 Vertriebsinnendienst;31,3;942,4;1,47
+Ist/Forecast;2027;1;Ist;Vertrieb;4200 Außendienst;70,7;2128,0;5,14
+Ist/Forecast;2027;1;Ist;Vertrieb;4300 Marketing;22,7;684,0;1,21
+Ist/Forecast;2027;1;Ist;Produktion;5100 Montageservice Objektprojekte;763,2;12160,0;32,38
+Ist/Forecast;2027;1;Ist;Sonstige;6100 Entwicklung;83,3;2508,0;5,3
+Ist/Forecast;2027;2;Ist;Verwaltung;1100 Geschäftsleitung;17,0;456,0;2,84
+Ist/Forecast;2027;2;Ist;Verwaltung;1200 Finanzen und Controlling;38,1;1018,4;2,31
+Ist/Forecast;2027;2;Ist;Verwaltung;1300 Personal;22,7;608,0;1,21
+Ist/Forecast;2027;2;Ist;Verwaltung;1400 IT;34,1;912,0;2,12
+Ist/Forecast;2027;2;Ist;Einkauf;2100 Einkauf;110,0;1558,0;6,0
+Ist/Forecast;2027;2;Ist;Lager;2200 Lager und Versand Werk Nord;539,3;7638,0;18,79
+Ist/Forecast;2027;2;Ist;Lager;2300 Lager und Versand Werk Süd;374,6;5304,8;13,05
+Ist/Forecast;2027;2;Ist;Produktion;3100 Druckguss;1517,7;18270,4;62,09
+Ist/Forecast;2027;2;Ist;Produktion;3200 Mechanische Bearbeitung;2136,4;25718,4;89,02
+Ist/Forecast;2027;2;Ist;Produktion;3300 Oberflächentechnik;885,1;10655,2;34,2
+Ist/Forecast;2027;2;Ist;Produktion;3400 Montage Lineartechnik;2644,6;31836,4;100,17
+Ist/Forecast;2027;2;Ist;Produktion;3500 Montage Antriebstechnik;3293,6;39649,2;124,76
+Ist/Forecast;2027;2;Ist;Produktion;3600 Arbeitsvorbereitung;234,0;3313,6;12,41
+Ist/Forecast;2027;2;Ist;Produktion;3700 Qualitätssicherung;320,4;4537,2;15,05
+Ist/Forecast;2027;2;Ist;Produktion;3800 Instandhaltung;364,9;5168,0;16,59
+Ist/Forecast;2027;2;Ist;Vertrieb;4100 Vertriebsinnendienst;35,2;942,4;1,66
+Ist/Forecast;2027;2;Ist;Vertrieb;4200 Außendienst;79,5;2128,0;5,79
+Ist/Forecast;2027;2;Ist;Vertrieb;4300 Marketing;25,6;684,0;1,36
+Ist/Forecast;2027;2;Ist;Produktion;5100 Montageservice Objektprojekte;858,6;12160,0;36,42
+Ist/Forecast;2027;2;Ist;Sonstige;6100 Entwicklung;92,6;2477,6;5,89
+Ist/Forecast;2027;3;Ist;Verwaltung;1100 Geschäftsleitung;19,9;478,8;3,31
+Ist/Forecast;2027;3;Ist;Verwaltung;1200 Finanzen und Controlling;44,4;1069,3;2,69
+Ist/Forecast;2027;3;Ist;Verwaltung;1300 Personal;26,5;638,4;1,41
+Ist/Forecast;2027;3;Ist;Verwaltung;1400 IT;39,8;957,6;2,47
+Ist/Forecast;2027;3;Ist;Einkauf;2100 Einkauf;128,3;1635,9;7,0
+Ist/Forecast;2027;3;Ist;Lager;2200 Lager und Versand Werk Nord;629,2;8019,9;21,93
+Ist/Forecast;2027;3;Ist;Lager;2300 Lager und Versand Werk Süd;437,0;5570,0;15,23
+Ist/Forecast;2027;3;Ist;Produktion;3100 Druckguss;1770,7;19183,9;72,44
+Ist/Forecast;2027;3;Ist;Produktion;3200 Mechanische Bearbeitung;2503,5;27124,0;104,31
+Ist/Forecast;2027;3;Ist;Produktion;3300 Oberflächentechnik;1032,6;11188,0;39,9
+Ist/Forecast;2027;3;Ist;Produktion;3400 Montage Lineartechnik;3085,4;33428,2;116,87
+Ist/Forecast;2027;3;Ist;Produktion;3500 Montage Antriebstechnik;3857,3;41791,3;146,11
+Ist/Forecast;2027;3;Ist;Produktion;3600 Arbeitsvorbereitung;273,0;3479,3;14,47
+Ist/Forecast;2027;3;Ist;Produktion;3700 Qualitätssicherung;373,8;4764,1;17,55
+Ist/Forecast;2027;3;Ist;Produktion;3800 Instandhaltung;425,7;5426,4;19,35
+Ist/Forecast;2027;3;Ist;Vertrieb;4100 Vertriebsinnendienst;41,1;989,5;1,93
+Ist/Forecast;2027;3;Ist;Vertrieb;4200 Außendienst;92,8;2234,4;6,75
+Ist/Forecast;2027;3;Ist;Vertrieb;4300 Marketing;29,8;718,2;1,58
+Ist/Forecast;2027;3;Ist;Produktion;5100 Montageservice Objektprojekte;1001,7;12768,0;42,5
+Ist/Forecast;2027;3;Ist;Sonstige;6100 Entwicklung;108,1;2601,5;6,88
+Ist/Forecast;2027;4;Ist;Verwaltung;1100 Geschäftsleitung;21,9;501,6;3,65
+Ist/Forecast;2027;4;Ist;Verwaltung;1200 Finanzen und Controlling;48,9;1120,2;2,96
+Ist/Forecast;2027;4;Ist;Verwaltung;1300 Personal;29,2;668,8;1,55
+Ist/Forecast;2027;4;Ist;Verwaltung;1400 IT;43,8;1003,2;2,72
+Ist/Forecast;2027;4;Ist;Einkauf;2100 Einkauf;141,2;1713,8;7,7
+Ist/Forecast;2027;4;Ist;Lager;2200 Lager und Versand Werk Nord;692,1;8401,8;24,12
+Ist/Forecast;2027;4;Ist;Lager;2300 Lager und Versand Werk Süd;480,7;5835,3;16,75
+Ist/Forecast;2027;4;Ist;Produktion;3100 Druckguss;1947,7;20097,4;79,68
+Ist/Forecast;2027;4;Ist;Produktion;3200 Mechanische Bearbeitung;2753,9;28415,6;114,74
+Ist/Forecast;2027;4;Ist;Produktion;3300 Oberflächentechnik;1135,9;11720,7;43,89
+Ist/Forecast;2027;4;Ist;Produktion;3400 Montage Lineartechnik;3393,9;35020,0;128,56
+Ist/Forecast;2027;4;Ist;Produktion;3500 Montage Antriebstechnik;4243,0;43781,3;160,72
+Ist/Forecast;2027;4;Ist;Produktion;3600 Arbeitsvorbereitung;300,3;3645,0;15,92
+Ist/Forecast;2027;4;Ist;Produktion;3700 Qualitätssicherung;411,1;4990,9;19,31
+Ist/Forecast;2027;4;Ist;Produktion;3800 Instandhaltung;468,3;5684,8;21,29
+Ist/Forecast;2027;4;Ist;Vertrieb;4100 Vertriebsinnendienst;45,2;1036,6;2,12
+Ist/Forecast;2027;4;Ist;Vertrieb;4200 Außendienst;102,1;2340,8;7,42
+Ist/Forecast;2027;4;Ist;Vertrieb;4300 Marketing;32,8;752,4;1,74
+Ist/Forecast;2027;4;Ist;Produktion;5100 Montageservice Objektprojekte;1101,9;13376,0;46,75
+Ist/Forecast;2027;4;Ist;Sonstige;6100 Entwicklung;118,9;2725,4;7,56
+Ist/Forecast;2027;5;Ist;Verwaltung;1100 Geschäftsleitung;19,8;433,2;3,3
+Ist/Forecast;2027;5;Ist;Verwaltung;1200 Finanzen und Controlling;44,2;967,5;2,68
+Ist/Forecast;2027;5;Ist;Verwaltung;1300 Personal;26,4;577,6;1,4
+Ist/Forecast;2027;5;Ist;Verwaltung;1400 IT;39,6;866,4;2,46
+Ist/Forecast;2027;5;Ist;Einkauf;2100 Einkauf;127,7;1480,1;6,97
+Ist/Forecast;2027;5;Ist;Lager;2200 Lager und Versand Werk Nord;621,2;7198,3;21,65
+Ist/Forecast;2027;5;Ist;Lager;2300 Lager und Versand Werk Süd;434,9;5039,6;15,16
+Ist/Forecast;2027;5;Ist;Produktion;3100 Druckguss;1754,9;17284,7;71,79
+Ist/Forecast;2027;5;Ist;Produktion;3200 Mechanische Bearbeitung;2491,6;24540,8;103,82
+Ist/Forecast;2027;5;Ist;Produktion;3300 Oberflächentechnik;1027,7;10122,4;39,71
+Ist/Forecast;2027;5;Ist;Produktion;3400 Montage Lineartechnik;3085,4;30389,0;116,87
+Ist/Forecast;2027;5;Ist;Produktion;3500 Montage Antriebstechnik;3838,9;37811,1;145,41
+Ist/Forecast;2027;5;Ist;Produktion;3600 Arbeitsvorbereitung;271,7;3147,9;14,41
+Ist/Forecast;2027;5;Ist;Produktion;3700 Qualitätssicherung;378,2;4382,5;17,76
+Ist/Forecast;2027;5;Ist;Produktion;3800 Instandhaltung;423,7;4909,6;19,26
+Ist/Forecast;2027;5;Ist;Vertrieb;4100 Vertriebsinnendienst;40,9;895,3;1,92
+Ist/Forecast;2027;5;Ist;Vertrieb;4200 Außendienst;92,4;2021,6;6,72
+Ist/Forecast;2027;5;Ist;Vertrieb;4300 Marketing;29,7;649,8;1,57
+Ist/Forecast;2027;5;Ist;Produktion;5100 Montageservice Objektprojekte;996,9;11552,0;42,29
+Ist/Forecast;2027;5;Ist;Sonstige;6100 Entwicklung;107,5;2353,7;6,84
+Ist/Forecast;2027;6;Ist;Verwaltung;1100 Geschäftsleitung;24,0;501,6;3,99
+Ist/Forecast;2027;6;Ist;Verwaltung;1200 Finanzen und Controlling;53,5;1120,2;3,24
+Ist/Forecast;2027;6;Ist;Verwaltung;1300 Personal;35,9;752,4;1,91
+Ist/Forecast;2027;6;Ist;Verwaltung;1400 IT;47,9;1003,2;2,98
+Ist/Forecast;2027;6;Ist;Einkauf;2100 Einkauf;154,6;1713,8;8,43
+Ist/Forecast;2027;6;Ist;Lager;2200 Lager und Versand Werk Nord;752,0;8334,9;26,21
+Ist/Forecast;2027;6;Ist;Lager;2300 Lager und Versand Werk Süd;526,5;5835,3;18,35
+Ist/Forecast;2027;6;Ist;Produktion;3100 Druckguss;2124,3;20013,8;86,91
+Ist/Forecast;2027;6;Ist;Produktion;3200 Mechanische Bearbeitung;3016,1;28415,6;125,67
+Ist/Forecast;2027;6;Ist;Produktion;3300 Oberflächentechnik;1244,1;11720,7;48,07
+Ist/Forecast;2027;6;Ist;Produktion;3400 Montage Lineartechnik;3734,9;35187,2;141,47
+Ist/Forecast;2027;6;Ist;Produktion;3500 Montage Antriebstechnik;4647,1;43781,3;176,03
+Ist/Forecast;2027;6;Ist;Produktion;3600 Arbeitsvorbereitung;328,9;3645,0;17,44
+Ist/Forecast;2027;6;Ist;Produktion;3700 Qualitätssicherung;457,8;5074,5;21,5
+Ist/Forecast;2027;6;Ist;Produktion;3800 Instandhaltung;512,9;5684,8;23,31
+Ist/Forecast;2027;6;Ist;Vertrieb;4100 Vertriebsinnendienst;49,5;1036,6;2,33
+Ist/Forecast;2027;6;Ist;Vertrieb;4200 Außendienst;111,8;2340,8;8,13
+Ist/Forecast;2027;6;Ist;Vertrieb;4300 Marketing;35,9;752,4;1,91
+Ist/Forecast;2027;6;Ist;Produktion;5100 Montageservice Objektprojekte;1206,8;13376,0;51,2
+Ist/Forecast;2027;6;Ist;Sonstige;6100 Entwicklung;130,2;2725,4;8,28
+Ist/Forecast;2027;7;Forecast;Verwaltung;1100 Geschäftsleitung;10,9;501,6;1,82
+Ist/Forecast;2027;7;Forecast;Verwaltung;1200 Finanzen und Controlling;25,5;1170,4;1,55
+Ist/Forecast;2027;7;Forecast;Verwaltung;1300 Personal;15,3;702,2;0,81
+Ist/Forecast;2027;7;Forecast;Verwaltung;1400 IT;21,9;1003,2;1,36
+Ist/Forecast;2027;7;Forecast;Einkauf;2100 Einkauf;71,0;1723,9;3,87
+Ist/Forecast;2027;7;Forecast;Lager;2200 Lager und Versand Werk Nord;344,7;8368,4;12,01
+Ist/Forecast;2027;7;Forecast;Lager;2300 Lager und Versand Werk Süd;241,3;5857,9;8,41
+Ist/Forecast;2027;7;Forecast;Produktion;3100 Druckguss;973,2;20084,1;39,81
+Ist/Forecast;2027;7;Forecast;Produktion;3200 Mechanische Bearbeitung;1378,7;28452,4;57,45
+Ist/Forecast;2027;7;Forecast;Produktion;3300 Oberflächentechnik;567,7;11715,7;21,93
+Ist/Forecast;2027;7;Forecast;Produktion;3400 Montage Lineartechnik;1703,1;35147,1;64,51
+Ist/Forecast;2027;7;Forecast;Produktion;3500 Montage Antriebstechnik;2124,8;43850,2;80,49
+Ist/Forecast;2027;7;Forecast;Produktion;3600 Arbeitsvorbereitung;151,5;3678,4;8,03
+Ist/Forecast;2027;7;Forecast;Produktion;3700 Qualitätssicherung;206,6;5016,0;9,7
+Ist/Forecast;2027;7;Forecast;Produktion;3800 Instandhaltung;234,1;5684,8;10,64
+Ist/Forecast;2027;7;Forecast;Vertrieb;4100 Vertriebsinnendienst;23,3;1070,1;1,1
+Ist/Forecast;2027;7;Forecast;Vertrieb;4200 Außendienst;51,0;2340,8;3,71
+Ist/Forecast;2027;7;Forecast;Vertrieb;4300 Marketing;14,6;668,8;0,77
+Ist/Forecast;2027;7;Forecast;Produktion;5100 Montageservice Objektprojekte;551,5;13389,4;23,4
+Ist/Forecast;2027;7;Forecast;Sonstige;6100 Entwicklung;59,8;2742,1;3,81
+Ist/Forecast;2027;8;Forecast;Verwaltung;1100 Geschäftsleitung;9,4;501,6;1,56
+Ist/Forecast;2027;8;Forecast;Verwaltung;1200 Finanzen und Controlling;21,9;1170,4;1,33
+Ist/Forecast;2027;8;Forecast;Verwaltung;1300 Personal;13,1;702,2;0,7
+Ist/Forecast;2027;8;Forecast;Verwaltung;1400 IT;18,8;1003,2;1,17
+Ist/Forecast;2027;8;Forecast;Einkauf;2100 Einkauf;60,9;1725,6;3,32
+Ist/Forecast;2027;8;Forecast;Lager;2200 Lager und Versand Werk Nord;295,7;8376,7;10,31
+Ist/Forecast;2027;8;Forecast;Lager;2300 Lager und Versand Werk Süd;207,0;5863,7;7,21
+Ist/Forecast;2027;8;Forecast;Produktion;3100 Druckguss;835,0;20104,1;34,16
+Ist/Forecast;2027;8;Forecast;Produktion;3200 Mechanische Bearbeitung;1182,9;28480,8;49,29
+Ist/Forecast;2027;8;Forecast;Produktion;3300 Oberflächentechnik;487,1;11727,4;18,82
+Ist/Forecast;2027;8;Forecast;Produktion;3400 Montage Lineartechnik;1461,3;35182,2;55,35
+Ist/Forecast;2027;8;Forecast;Produktion;3500 Montage Antriebstechnik;1823,1;43894,0;69,06
+Ist/Forecast;2027;8;Forecast;Produktion;3600 Arbeitsvorbereitung;129,9;3678,4;6,89
+Ist/Forecast;2027;8;Forecast;Produktion;3700 Qualitätssicherung;177,1;5016,0;8,32
+Ist/Forecast;2027;8;Forecast;Produktion;3800 Instandhaltung;200,7;5684,8;9,12
+Ist/Forecast;2027;8;Forecast;Vertrieb;4100 Vertriebsinnendienst;20,0;1070,1;0,94
+Ist/Forecast;2027;8;Forecast;Vertrieb;4200 Außendienst;43,8;2340,8;3,18
+Ist/Forecast;2027;8;Forecast;Vertrieb;4300 Marketing;12,5;668,8;0,66
+Ist/Forecast;2027;8;Forecast;Produktion;5100 Montageservice Objektprojekte;473,2;13402,8;20,07
+Ist/Forecast;2027;8;Forecast;Sonstige;6100 Entwicklung;51,3;2742,1;3,26
+Ist/Forecast;2027;9;Forecast;Verwaltung;1100 Geschäftsleitung;15,6;501,6;2,6
+Ist/Forecast;2027;9;Forecast;Verwaltung;1200 Finanzen und Controlling;36,5;1170,4;2,21
+Ist/Forecast;2027;9;Forecast;Verwaltung;1300 Personal;21,9;702,2;1,16
+Ist/Forecast;2027;9;Forecast;Verwaltung;1400 IT;31,3;1003,2;1,94
+Ist/Forecast;2027;9;Forecast;Einkauf;2100 Einkauf;101,6;1727,3;5,54
+Ist/Forecast;2027;9;Forecast;Lager;2200 Lager und Versand Werk Nord;493,4;8385,1;17,19
+Ist/Forecast;2027;9;Forecast;Lager;2300 Lager und Versand Werk Süd;345,4;5869,6;12,04
+Ist/Forecast;2027;9;Forecast;Produktion;3100 Druckguss;1393,1;20124,2;56,99
+Ist/Forecast;2027;9;Forecast;Produktion;3200 Mechanische Bearbeitung;1973,5;28509,3;82,23
+Ist/Forecast;2027;9;Forecast;Produktion;3300 Oberflächentechnik;812,6;11739,1;31,4
+Ist/Forecast;2027;9;Forecast;Produktion;3400 Montage Lineartechnik;2437,9;35217,3;92,34
+Ist/Forecast;2027;9;Forecast;Produktion;3500 Montage Antriebstechnik;3041,6;43937,8;115,21
+Ist/Forecast;2027;9;Forecast;Produktion;3600 Arbeitsvorbereitung;216,4;3678,4;11,48
+Ist/Forecast;2027;9;Forecast;Produktion;3700 Qualitätssicherung;295,1;5016,0;13,86
+Ist/Forecast;2027;9;Forecast;Produktion;3800 Instandhaltung;334,5;5684,8;15,2
+Ist/Forecast;2027;9;Forecast;Vertrieb;4100 Vertriebsinnendienst;33,3;1070,1;1,57
+Ist/Forecast;2027;9;Forecast;Vertrieb;4200 Außendienst;72,9;2340,8;5,3
+Ist/Forecast;2027;9;Forecast;Vertrieb;4300 Marketing;20,8;668,8;1,1
+Ist/Forecast;2027;9;Forecast;Produktion;5100 Montageservice Objektprojekte;789,4;13416,1;33,49
+Ist/Forecast;2027;9;Forecast;Sonstige;6100 Entwicklung;85,4;2742,1;5,44
+Ist/Forecast;2027;10;Forecast;Verwaltung;1100 Geschäftsleitung;15,7;478,8;2,61
+Ist/Forecast;2027;10;Forecast;Verwaltung;1200 Finanzen und Controlling;36,5;1117,2;2,21
+Ist/Forecast;2027;10;Forecast;Verwaltung;1300 Personal;21,9;670,3;1,16
+Ist/Forecast;2027;10;Forecast;Verwaltung;1400 IT;31,3;957,6;1,95
+Ist/Forecast;2027;10;Forecast;Einkauf;2100 Einkauf;102,0;1650,5;5,56
+Ist/Forecast;2027;10;Forecast;Lager;2200 Lager und Versand Werk Nord;495,0;8011,9;17,25
+Ist/Forecast;2027;10;Forecast;Lager;2300 Lager und Versand Werk Süd;346,5;5608,3;12,07
+Ist/Forecast;2027;10;Forecast;Produktion;3100 Druckguss;1397,6;19228,6;57,18
+Ist/Forecast;2027;10;Forecast;Produktion;3200 Mechanische Bearbeitung;1980,0;27240,5;82,5
+Ist/Forecast;2027;10;Forecast;Produktion;3300 Oberflächentechnik;815,3;11216,7;31,5
+Ist/Forecast;2027;10;Forecast;Produktion;3400 Montage Lineartechnik;2445,9;33650,1;92,65
+Ist/Forecast;2027;10;Forecast;Produktion;3500 Montage Antriebstechnik;3051,5;41982,5;115,59
+Ist/Forecast;2027;10;Forecast;Produktion;3600 Arbeitsvorbereitung;216,9;3511,2;11,5
+Ist/Forecast;2027;10;Forecast;Produktion;3700 Qualitätssicherung;295,8;4788,0;13,89
+Ist/Forecast;2027;10;Forecast;Produktion;3800 Instandhaltung;335,3;5426,4;15,24
+Ist/Forecast;2027;10;Forecast;Vertrieb;4100 Vertriebsinnendienst;33,4;1021,4;1,57
+Ist/Forecast;2027;10;Forecast;Vertrieb;4200 Außendienst;73,1;2234,4;5,32
+Ist/Forecast;2027;10;Forecast;Vertrieb;4300 Marketing;20,9;638,4;1,11
+Ist/Forecast;2027;10;Forecast;Produktion;5100 Montageservice Objektprojekte;792,0;12819,1;33,6
+Ist/Forecast;2027;10;Forecast;Sonstige;6100 Entwicklung;85,6;2617,4;5,45
+Ist/Forecast;2027;11;Forecast;Verwaltung;1100 Geschäftsleitung;15,6;501,6;2,6
+Ist/Forecast;2027;11;Forecast;Verwaltung;1200 Finanzen und Controlling;36,5;1170,4;2,21
+Ist/Forecast;2027;11;Forecast;Verwaltung;1300 Personal;21,9;702,2;1,16
+Ist/Forecast;2027;11;Forecast;Verwaltung;1400 IT;31,3;1003,2;1,94
+Ist/Forecast;2027;11;Forecast;Einkauf;2100 Einkauf;101,8;1730,8;5,55
+Ist/Forecast;2027;11;Forecast;Lager;2200 Lager und Versand Werk Nord;494,4;8401,8;17,23
+Ist/Forecast;2027;11;Forecast;Lager;2300 Lager und Versand Werk Süd;346,1;5881,3;12,06
+Ist/Forecast;2027;11;Forecast;Produktion;3100 Druckguss;1395,9;20164,3;57,1
+Ist/Forecast;2027;11;Forecast;Produktion;3200 Mechanische Bearbeitung;1977,5;28566,1;82,39
+Ist/Forecast;2027;11;Forecast;Produktion;3300 Oberflächentechnik;814,2;11762,5;31,46
+Ist/Forecast;2027;11;Forecast;Produktion;3400 Montage Lineartechnik;2442,8;35287,6;92,53
+Ist/Forecast;2027;11;Forecast;Produktion;3500 Montage Antriebstechnik;3047,6;44025,4;115,44
+Ist/Forecast;2027;11;Forecast;Produktion;3600 Arbeitsvorbereitung;216,4;3678,4;11,48
+Ist/Forecast;2027;11;Forecast;Produktion;3700 Qualitätssicherung;295,1;5016,0;13,86
+Ist/Forecast;2027;11;Forecast;Produktion;3800 Instandhaltung;334,5;5684,8;15,2
+Ist/Forecast;2027;11;Forecast;Vertrieb;4100 Vertriebsinnendienst;33,3;1070,1;1,57
+Ist/Forecast;2027;11;Forecast;Vertrieb;4200 Außendienst;72,9;2340,8;5,3
+Ist/Forecast;2027;11;Forecast;Vertrieb;4300 Marketing;20,8;668,8;1,1
+Ist/Forecast;2027;11;Forecast;Produktion;5100 Montageservice Objektprojekte;791,0;13442,9;33,56
+Ist/Forecast;2027;11;Forecast;Sonstige;6100 Entwicklung;85,4;2742,1;5,44
+Ist/Forecast;2027;12;Forecast;Verwaltung;1100 Geschäftsleitung;11,4;524,4;1,91
+Ist/Forecast;2027;12;Forecast;Verwaltung;1200 Finanzen und Controlling;26,7;1223,6;1,62
+Ist/Forecast;2027;12;Forecast;Verwaltung;1300 Personal;16,0;734,2;0,85
+Ist/Forecast;2027;12;Forecast;Verwaltung;1400 IT;22,9;1048,8;1,42
+Ist/Forecast;2027;12;Forecast;Einkauf;2100 Einkauf;74,6;1811,2;4,07
+Ist/Forecast;2027;12;Forecast;Lager;2200 Lager und Versand Werk Nord;362,1;8792,4;12,62
+Ist/Forecast;2027;12;Forecast;Lager;2300 Lager und Versand Werk Süd;253,5;6154,7;8,83
+Ist/Forecast;2027;12;Forecast;Produktion;3100 Druckguss;1022,5;21101,9;41,83
+Ist/Forecast;2027;12;Forecast;Produktion;3200 Mechanische Bearbeitung;1448,6;29894,3;60,36
+Ist/Forecast;2027;12;Forecast;Produktion;3300 Oberflächentechnik;596,5;12309,4;23,05
+Ist/Forecast;2027;12;Forecast;Produktion;3400 Montage Lineartechnik;1789,4;36928,2;67,78
+Ist/Forecast;2027;12;Forecast;Produktion;3500 Montage Antriebstechnik;2232,5;46072,4;84,56
+Ist/Forecast;2027;12;Forecast;Produktion;3600 Arbeitsvorbereitung;158,4;3845,6;8,4
+Ist/Forecast;2027;12;Forecast;Produktion;3700 Qualitätssicherung;216,0;5244,0;10,14
+Ist/Forecast;2027;12;Forecast;Produktion;3800 Instandhaltung;244,8;5943,2;11,13
+Ist/Forecast;2027;12;Forecast;Vertrieb;4100 Vertriebsinnendienst;24,4;1118,7;1,15
+Ist/Forecast;2027;12;Forecast;Vertrieb;4200 Außendienst;53,4;2447,2;3,88
+Ist/Forecast;2027;12;Forecast;Vertrieb;4300 Marketing;15,2;699,2;0,81
+Ist/Forecast;2027;12;Forecast;Produktion;5100 Montageservice Objektprojekte;579,4;14067,9;24,58
+Ist/Forecast;2027;12;Forecast;Sonstige;6100 Entwicklung;62,5;2866,7;3,98
+Plan;2026;1;Plan;Verwaltung;1100 Geschäftsleitung;11,1;476,4;1,8
+Plan;2026;1;Plan;Verwaltung;1200 Finanzen und Controlling;25,9;1111,5;1,53
+Plan;2026;1;Plan;Verwaltung;1300 Personal;15,5;666,9;0,8
+Plan;2026;1;Plan;Verwaltung;1400 IT;22,2;952,7;1,34
+Plan;2026;1;Plan;Einkauf;2100 Einkauf;71,5;1627,3;3,8
+Plan;2026;1;Plan;Lager;2200 Lager und Versand Werk Nord;347,1;7899,4;11,79
+Plan;2026;1;Plan;Lager;2300 Lager und Versand Werk Süd;242,9;5529,6;8,25
+Plan;2026;1;Plan;Produktion;3100 Druckguss;979,9;18958,5;39,09
+Plan;2026;1;Plan;Produktion;3200 Mechanische Bearbeitung;1388,2;26857,9;56,4
+Plan;2026;1;Plan;Produktion;3300 Oberflächentechnik;571,6;11059,1;21,53
+Plan;2026;1;Plan;Produktion;3400 Montage Lineartechnik;1714,8;33177,4;63,33
+Plan;2026;1;Plan;Produktion;3500 Montage Antriebstechnik;2139,5;41392,7;79,02
+Plan;2026;1;Plan;Produktion;3600 Arbeitsvorbereitung;153,5;3493,3;7,93
+Plan;2026;1;Plan;Produktion;3700 Qualitätssicherung;209,3;4763,6;9,58
+Plan;2026;1;Plan;Produktion;3800 Instandhaltung;237,2;5398,8;10,51
+Plan;2026;1;Plan;Vertrieb;4100 Vertriebsinnendienst;23,6;1016,2;1,08
+Plan;2026;1;Plan;Vertrieb;4200 Außendienst;51,7;2223,0;3,67
+Plan;2026;1;Plan;Vertrieb;4300 Marketing;14,8;635,1;0,76
+Plan;2026;1;Plan;Produktion;5100 Montageservice Objektprojekte;555,3;12639,0;22,97
+Plan;2026;1;Plan;Sonstige;6100 Entwicklung;60,6;2604,1;3,76
+Plan;2026;2;Plan;Verwaltung;1100 Geschäftsleitung;11,9;453,9;1,93
+Plan;2026;2;Plan;Verwaltung;1200 Finanzen und Controlling;27,7;1059,0;1,64
+Plan;2026;2;Plan;Verwaltung;1300 Personal;16,6;635,4;0,86
+Plan;2026;2;Plan;Verwaltung;1400 IT;23,8;907,7;1,44
+Plan;2026;2;Plan;Einkauf;2100 Einkauf;76,6;1550,4;4,08
+Plan;2026;2;Plan;Lager;2200 Lager und Versand Werk Nord;372,0;7526,4;12,64
+Plan;2026;2;Plan;Lager;2300 Lager und Versand Werk Süd;260,4;5268,5;8,85
+Plan;2026;2;Plan;Produktion;3100 Druckguss;1050,4;18063,3;41,9
+Plan;2026;2;Plan;Produktion;3200 Mechanische Bearbeitung;1488,0;25589,7;60,45
+Plan;2026;2;Plan;Produktion;3300 Oberflächentechnik;612,7;10536,9;23,08
+Plan;2026;2;Plan;Produktion;3400 Montage Lineartechnik;1838,1;31610,8;67,89
+Plan;2026;2;Plan;Produktion;3500 Montage Antriebstechnik;2293,3;39438,3;84,69
+Plan;2026;2;Plan;Produktion;3600 Arbeitsvorbereitung;164,5;3328,4;8,51
+Plan;2026;2;Plan;Produktion;3700 Qualitätssicherung;224,3;4538,7;10,27
+Plan;2026;2;Plan;Produktion;3800 Instandhaltung;254,2;5143,8;11,27
+Plan;2026;2;Plan;Vertrieb;4100 Vertriebsinnendienst;25,3;968,3;1,16
+Plan;2026;2;Plan;Vertrieb;4200 Außendienst;55,4;2118,0;3,93
+Plan;2026;2;Plan;Vertrieb;4300 Marketing;15,8;605,2;0,82
+Plan;2026;2;Plan;Produktion;5100 Montageservice Objektprojekte;595,2;12042,2;24,62
+Plan;2026;2;Plan;Sonstige;6100 Entwicklung;64,9;2481,1;4,03
+Plan;2026;3;Plan;Verwaltung;1100 Geschäftsleitung;14,5;499,5;2,36
+Plan;2026;3;Plan;Verwaltung;1200 Finanzen und Controlling;33,9;1165,4;2,0
+Plan;2026;3;Plan;Verwaltung;1300 Personal;20,3;699,2;1,05
+Plan;2026;3;Plan;Verwaltung;1400 IT;29,0;998,9;1,76
+Plan;2026;3;Plan;Einkauf;2100 Einkauf;93,7;1706,2;4,98
+Plan;2026;3;Plan;Lager;2200 Lager und Versand Werk Nord;454,9;8282,5;15,46
+Plan;2026;3;Plan;Lager;2300 Lager und Versand Werk Süd;318,4;5797,8;10,82
+Plan;2026;3;Plan;Produktion;3100 Druckguss;1284,3;19878,0;51,23
+Plan;2026;3;Plan;Produktion;3200 Mechanische Bearbeitung;1819,4;28160,6;73,91
+Plan;2026;3;Plan;Produktion;3300 Oberflächentechnik;749,2;11595,5;28,22
+Plan;2026;3;Plan;Produktion;3400 Montage Lineartechnik;2247,5;34786,6;83,0
+Plan;2026;3;Plan;Produktion;3500 Montage Antriebstechnik;2804,1;43400,4;103,56
+Plan;2026;3;Plan;Produktion;3600 Arbeitsvorbereitung;201,1;3662,7;10,4
+Plan;2026;3;Plan;Produktion;3700 Qualitätssicherung;274,3;4994,6;12,56
+Plan;2026;3;Plan;Produktion;3800 Instandhaltung;310,9;5660,6;13,78
+Plan;2026;3;Plan;Vertrieb;4100 Vertriebsinnendienst;31,0;1065,5;1,42
+Plan;2026;3;Plan;Vertrieb;4200 Außendienst;67,8;2330,8;4,8
+Plan;2026;3;Plan;Vertrieb;4300 Marketing;19,4;666,0;1,0
+Plan;2026;3;Plan;Produktion;5100 Montageservice Objektprojekte;727,8;13252,0;30,1
+Plan;2026;3;Plan;Sonstige;6100 Entwicklung;79,4;2730,4;4,92
+Plan;2026;4;Plan;Verwaltung;1100 Geschäftsleitung;13,9;454,2;2,25
+Plan;2026;4;Plan;Verwaltung;1200 Finanzen und Controlling;32,4;1059,9;1,91
+Plan;2026;4;Plan;Verwaltung;1300 Personal;19,4;635,9;1,0
+Plan;2026;4;Plan;Verwaltung;1400 IT;27,7;908,5;1,68
+Plan;2026;4;Plan;Einkauf;2100 Einkauf;89,5;1551,7;4,76
+Plan;2026;4;Plan;Lager;2200 Lager und Versand Werk Nord;434,4;7532,7;14,76
+Plan;2026;4;Plan;Lager;2300 Lager und Versand Werk Süd;304,1;5272,9;10,33
+Plan;2026;4;Plan;Produktion;3100 Druckguss;1226,4;18078,6;48,92
+Plan;2026;4;Plan;Produktion;3200 Mechanische Bearbeitung;1737,5;25611,3;70,58
+Plan;2026;4;Plan;Produktion;3300 Oberflächentechnik;715,4;10545,8;26,95
+Plan;2026;4;Plan;Produktion;3400 Montage Lineartechnik;2146,3;31637,5;79,27
+Plan;2026;4;Plan;Produktion;3500 Montage Antriebstechnik;2677,7;39471,5;98,89
+Plan;2026;4;Plan;Produktion;3600 Arbeitsvorbereitung;192,1;3331,2;9,93
+Plan;2026;4;Plan;Produktion;3700 Qualitätssicherung;261,9;4542,5;11,99
+Plan;2026;4;Plan;Produktion;3800 Instandhaltung;296,9;5148,1;13,16
+Plan;2026;4;Plan;Vertrieb;4100 Vertriebsinnendienst;29,6;969,1;1,35
+Plan;2026;4;Plan;Vertrieb;4200 Außendienst;64,7;2119,8;4,59
+Plan;2026;4;Plan;Vertrieb;4300 Marketing;18,5;605,7;0,96
+Plan;2026;4;Plan;Produktion;5100 Montageservice Objektprojekte;695,0;12052,4;28,75
+Plan;2026;4;Plan;Sonstige;6100 Entwicklung;75,8;2483,2;4,7
+Plan;2026;5;Plan;Verwaltung;1100 Geschäftsleitung;13,1;409,0;2,13
+Plan;2026;5;Plan;Verwaltung;1200 Finanzen und Controlling;30,5;954,3;1,8
+Plan;2026;5;Plan;Verwaltung;1300 Personal;18,3;572,6;0,95
+Plan;2026;5;Plan;Verwaltung;1400 IT;26,2;818,0;1,58
+Plan;2026;5;Plan;Einkauf;2100 Einkauf;84,4;1397,2;4,49
+Plan;2026;5;Plan;Lager;2200 Lager und Versand Werk Nord;409,7;6782,3;13,92
+Plan;2026;5;Plan;Lager;2300 Lager und Versand Werk Süd;286,8;4747,6;9,74
+Plan;2026;5;Plan;Produktion;3100 Druckguss;1156,8;16277,6;46,14
+Plan;2026;5;Plan;Produktion;3200 Mechanische Bearbeitung;1638,9;23059,9;66,58
+Plan;2026;5;Plan;Produktion;3300 Oberflächentechnik;674,8;9495,2;25,42
+Plan;2026;5;Plan;Produktion;3400 Montage Lineartechnik;2024,5;28485,7;74,77
+Plan;2026;5;Plan;Produktion;3500 Montage Antriebstechnik;2525,8;35539,3;93,28
+Plan;2026;5;Plan;Produktion;3600 Arbeitsvorbereitung;181,2;2999,3;9,37
+Plan;2026;5;Plan;Produktion;3700 Qualitätssicherung;247,1;4089,9;11,31
+Plan;2026;5;Plan;Produktion;3800 Instandhaltung;280,0;4635,3;12,41
+Plan;2026;5;Plan;Vertrieb;4100 Vertriebsinnendienst;27,9;872,5;1,28
+Plan;2026;5;Plan;Vertrieb;4200 Außendienst;61,0;1908,6;4,33
+Plan;2026;5;Plan;Vertrieb;4300 Marketing;17,4;545,3;0,9
+Plan;2026;5;Plan;Produktion;5100 Montageservice Objektprojekte;655,5;10851,7;27,12
+Plan;2026;5;Plan;Sonstige;6100 Entwicklung;71,5;2235,8;4,44
+Plan;2026;6;Plan;Verwaltung;1100 Geschäftsleitung;16,7;500,1;2,72
+Plan;2026;6;Plan;Verwaltung;1200 Finanzen und Controlling;39,0;1166,9;2,31
+Plan;2026;6;Plan;Verwaltung;1300 Personal;23,4;700,1;1,21
+Plan;2026;6;Plan;Verwaltung;1400 IT;33,4;1000,2;2,02
+Plan;2026;6;Plan;Einkauf;2100 Einkauf;107,9;1708,4;5,74
+Plan;2026;6;Plan;Lager;2200 Lager und Versand Werk Nord;523,7;8293,0;17,8
+Plan;2026;6;Plan;Lager;2300 Lager und Versand Werk Süd;366,6;5805,1;12,46
+Plan;2026;6;Plan;Produktion;3100 Druckguss;1478,8;19903,2;58,98
+Plan;2026;6;Plan;Produktion;3200 Mechanische Bearbeitung;2095,0;28196,2;85,11
+Plan;2026;6;Plan;Produktion;3300 Oberflächentechnik;862,6;11610,2;32,5
+Plan;2026;6;Plan;Produktion;3400 Montage Lineartechnik;2587,9;34830,5;95,58
+Plan;2026;6;Plan;Produktion;3500 Montage Antriebstechnik;3228,7;43455,2;119,24
+Plan;2026;6;Plan;Produktion;3600 Arbeitsvorbereitung;231,6;3667,3;11,97
+Plan;2026;6;Plan;Produktion;3700 Qualitätssicherung;315,8;5000,9;14,46
+Plan;2026;6;Plan;Produktion;3800 Instandhaltung;357,9;5667,7;15,86
+Plan;2026;6;Plan;Vertrieb;4100 Vertriebsinnendienst;35,7;1066,9;1,63
+Plan;2026;6;Plan;Vertrieb;4200 Außendienst;78,0;2333,8;5,53
+Plan;2026;6;Plan;Vertrieb;4300 Marketing;22,3;666,8;1,15
+Plan;2026;6;Plan;Produktion;5100 Montageservice Objektprojekte;838,0;13268,8;34,66
+Plan;2026;6;Plan;Sonstige;6100 Entwicklung;91,4;2733,8;5,67
+Plan;2026;7;Plan;Verwaltung;1100 Geschäftsleitung;10,6;523,0;1,73
+Plan;2026;7;Plan;Verwaltung;1200 Finanzen und Controlling;24,8;1220,4;1,47
+Plan;2026;7;Plan;Verwaltung;1300 Personal;14,9;732,3;0,77
+Plan;2026;7;Plan;Verwaltung;1400 IT;21,3;1046,1;1,29
+Plan;2026;7;Plan;Einkauf;2100 Einkauf;68,7;1787,5;3,65
+Plan;2026;7;Plan;Lager;2200 Lager und Versand Werk Nord;333,6;8677,2;11,33
+Plan;2026;7;Plan;Lager;2300 Lager und Versand Werk Süd;233,5;6074,1;7,93
+Plan;2026;7;Plan;Produktion;3100 Druckguss;941,9;20825,4;37,57
+Plan;2026;7;Plan;Produktion;3200 Mechanische Bearbeitung;1334,3;29502,6;54,21
+Plan;2026;7;Plan;Produktion;3300 Oberflächentechnik;549,4;12148,1;20,7
+Plan;2026;7;Plan;Produktion;3400 Montage Lineartechnik;1648,2;36444,4;60,87
+Plan;2026;7;Plan;Produktion;3500 Montage Antriebstechnik;2056,4;45468,7;75,95
+Plan;2026;7;Plan;Produktion;3600 Arbeitsvorbereitung;147,5;3835,6;7,62
+Plan;2026;7;Plan;Produktion;3700 Qualitätssicherung;201,1;5230,4;9,21
+Plan;2026;7;Plan;Produktion;3800 Instandhaltung;227,9;5927,8;10,1
+Plan;2026;7;Plan;Vertrieb;4100 Vertriebsinnendienst;22,7;1115,8;1,04
+Plan;2026;7;Plan;Vertrieb;4200 Außendienst;49,7;2440,9;3,52
+Plan;2026;7;Plan;Vertrieb;4300 Marketing;14,2;697,4;0,73
+Plan;2026;7;Plan;Produktion;5100 Montageservice Objektprojekte;533,7;13883,6;22,08
+Plan;2026;7;Plan;Sonstige;6100 Entwicklung;58,2;2859,3;3,61
+Plan;2026;8;Plan;Verwaltung;1100 Geschäftsleitung;8,3;477,8;1,35
+Plan;2026;8;Plan;Verwaltung;1200 Finanzen und Controlling;19,4;1114,8;1,15
+Plan;2026;8;Plan;Verwaltung;1300 Personal;11,7;668,9;0,6
+Plan;2026;8;Plan;Verwaltung;1400 IT;16,7;955,5;1,01
+Plan;2026;8;Plan;Einkauf;2100 Einkauf;53,8;1633,4;2,86
+Plan;2026;8;Plan;Lager;2200 Lager und Versand Werk Nord;261,3;7929,4;8,88
+Plan;2026;8;Plan;Lager;2300 Lager und Versand Werk Süd;182,9;5550,6;6,21
+Plan;2026;8;Plan;Produktion;3100 Druckguss;737,7;19030,5;29,43
+Plan;2026;8;Plan;Produktion;3200 Mechanische Bearbeitung;1045,1;26959,8;42,46
+Plan;2026;8;Plan;Produktion;3300 Oberflächentechnik;430,3;11101,1;16,21
+Plan;2026;8;Plan;Produktion;3400 Montage Lineartechnik;1291,0;33303,3;47,68
+Plan;2026;8;Plan;Produktion;3500 Montage Antriebstechnik;1610,7;41549,8;59,49
+Plan;2026;8;Plan;Produktion;3600 Arbeitsvorbereitung;115,4;3503,6;5,97
+Plan;2026;8;Plan;Produktion;3700 Qualitätssicherung;157,4;4777,6;7,21
+Plan;2026;8;Plan;Produktion;3800 Instandhaltung;178,4;5414,6;7,91
+Plan;2026;8;Plan;Vertrieb;4100 Vertriebsinnendienst;17,8;1019,2;0,81
+Plan;2026;8;Plan;Vertrieb;4200 Außendienst;38,9;2229,5;2,76
+Plan;2026;8;Plan;Vertrieb;4300 Marketing;11,1;637,0;0,57
+Plan;2026;8;Plan;Produktion;5100 Montageservice Objektprojekte;418,0;12687,0;17,29
+Plan;2026;8;Plan;Sonstige;6100 Entwicklung;45,6;2611,8;2,83
+Plan;2026;9;Plan;Verwaltung;1100 Geschäftsleitung;14,6;500,7;2,37
+Plan;2026;9;Plan;Verwaltung;1200 Finanzen und Controlling;34,0;1168,3;2,01
+Plan;2026;9;Plan;Verwaltung;1300 Personal;20,4;701,0;1,05
+Plan;2026;9;Plan;Verwaltung;1400 IT;29,1;1001,4;1,76
+Plan;2026;9;Plan;Einkauf;2100 Einkauf;94,1;1712,7;5,0
+Plan;2026;9;Plan;Lager;2200 Lager und Versand Werk Nord;456,6;8313,9;15,51
+Plan;2026;9;Plan;Lager;2300 Lager und Versand Werk Süd;319,6;5819,7;10,86
+Plan;2026;9;Plan;Produktion;3100 Druckguss;1289,2;19953,4;51,42
+Plan;2026;9;Plan;Produktion;3200 Mechanische Bearbeitung;1826,3;28267,4;74,19
+Plan;2026;9;Plan;Produktion;3300 Oberflächentechnik;752,0;11639,5;28,33
+Plan;2026;9;Plan;Produktion;3400 Montage Lineartechnik;2256,1;34918,5;83,32
+Plan;2026;9;Plan;Produktion;3500 Montage Antriebstechnik;2814,7;43565,0;103,95
+Plan;2026;9;Plan;Produktion;3600 Arbeitsvorbereitung;201,7;3671,9;10,43
+Plan;2026;9;Plan;Produktion;3700 Qualitätssicherung;275,0;5007,2;12,59
+Plan;2026;9;Plan;Produktion;3800 Instandhaltung;311,6;5674,8;13,81
+Plan;2026;9;Plan;Vertrieb;4100 Vertriebsinnendienst;31,1;1068,2;1,42
+Plan;2026;9;Plan;Vertrieb;4200 Außendienst;67,9;2336,7;4,82
+Plan;2026;9;Plan;Vertrieb;4300 Marketing;19,4;667,6;1,0
+Plan;2026;9;Plan;Produktion;5100 Montageservice Objektprojekte;730,5;13302,3;30,22
+Plan;2026;9;Plan;Sonstige;6100 Entwicklung;79,6;2737,3;4,94
+Plan;2026;10;Plan;Verwaltung;1100 Geschäftsleitung;15,3;500,9;2,48
+Plan;2026;10;Plan;Verwaltung;1200 Finanzen und Controlling;35,7;1168,8;2,11
+Plan;2026;10;Plan;Verwaltung;1300 Personal;21,4;701,3;1,11
+Plan;2026;10;Plan;Verwaltung;1400 IT;30,6;1001,9;1,85
+Plan;2026;10;Plan;Einkauf;2100 Einkauf;98,8;1714,1;5,26
+Plan;2026;10;Plan;Lager;2200 Lager und Versand Werk Nord;479,8;8320,9;16,3
+Plan;2026;10;Plan;Lager;2300 Lager und Versand Werk Süd;335,9;5824,6;11,41
+Plan;2026;10;Plan;Produktion;3100 Druckguss;1354,8;19970,2;54,04
+Plan;2026;10;Plan;Produktion;3200 Mechanische Bearbeitung;1919,3;28291,1;77,97
+Plan;2026;10;Plan;Produktion;3300 Oberflächentechnik;790,3;11649,3;29,77
+Plan;2026;10;Plan;Produktion;3400 Montage Lineartechnik;2370,8;34947,8;87,56
+Plan;2026;10;Plan;Produktion;3500 Montage Antriebstechnik;2957,9;43601,6;109,24
+Plan;2026;10;Plan;Produktion;3600 Arbeitsvorbereitung;211,8;3673,5;10,95
+Plan;2026;10;Plan;Produktion;3700 Qualitätssicherung;288,9;5009,3;13,23
+Plan;2026;10;Plan;Produktion;3800 Instandhaltung;327,4;5677,2;14,51
+Plan;2026;10;Plan;Vertrieb;4100 Vertriebsinnendienst;32,6;1068,7;1,49
+Plan;2026;10;Plan;Vertrieb;4200 Außendienst;71,4;2337,7;5,06
+Plan;2026;10;Plan;Vertrieb;4300 Marketing;20,4;667,9;1,05
+Plan;2026;10;Plan;Produktion;5100 Montageservice Objektprojekte;767,7;13313,5;31,75
+Plan;2026;10;Plan;Sonstige;6100 Entwicklung;83,6;2738,4;5,19
+Plan;2026;11;Plan;Verwaltung;1100 Geschäftsleitung;13,9;478,4;2,26
+Plan;2026;11;Plan;Verwaltung;1200 Finanzen und Controlling;32,5;1116,2;1,92
+Plan;2026;11;Plan;Verwaltung;1300 Personal;19,5;669,7;1,01
+Plan;2026;11;Plan;Verwaltung;1400 IT;27,8;956,7;1,69
+Plan;2026;11;Plan;Einkauf;2100 Einkauf;89,9;1637,6;4,78
+Plan;2026;11;Plan;Lager;2200 Lager und Versand Werk Nord;436,6;7949,3;14,83
+Plan;2026;11;Plan;Lager;2300 Lager und Versand Werk Süd;305,6;5564,5;10,38
+Plan;2026;11;Plan;Produktion;3100 Druckguss;1232,6;19078,4;49,17
+Plan;2026;11;Plan;Produktion;3200 Mechanische Bearbeitung;1746,2;27027,8;70,94
+Plan;2026;11;Plan;Produktion;3300 Oberflächentechnik;719,0;11129,1;27,09
+Plan;2026;11;Plan;Produktion;3400 Montage Lineartechnik;2157,1;33387,3;79,67
+Plan;2026;11;Plan;Produktion;3500 Montage Antriebstechnik;2691,3;41654,6;99,39
+Plan;2026;11;Plan;Produktion;3600 Arbeitsvorbereitung;192,7;3508,0;9,96
+Plan;2026;11;Plan;Produktion;3700 Qualitätssicherung;262,7;4783,6;12,03
+Plan;2026;11;Plan;Produktion;3800 Instandhaltung;297,7;5421,4;13,2
+Plan;2026;11;Plan;Vertrieb;4100 Vertriebsinnendienst;29,7;1020,5;1,36
+Plan;2026;11;Plan;Vertrieb;4200 Außendienst;64,9;2232,3;4,6
+Plan;2026;11;Plan;Vertrieb;4300 Marketing;18,5;637,8;0,96
+Plan;2026;11;Plan;Produktion;5100 Montageservice Objektprojekte;698,5;12719,0;28,89
+Plan;2026;11;Plan;Sonstige;6100 Entwicklung;76,0;2615,0;4,72
+Plan;2026;12;Plan;Verwaltung;1100 Geschäftsleitung;10,2;501,3;1,66
+Plan;2026;12;Plan;Verwaltung;1200 Finanzen und Controlling;23,8;1169,8;1,41
+Plan;2026;12;Plan;Verwaltung;1300 Personal;14,3;701,9;0,74
+Plan;2026;12;Plan;Verwaltung;1400 IT;20,4;1002,7;1,24
+Plan;2026;12;Plan;Einkauf;2100 Einkauf;66,0;1717,0;3,51
+Plan;2026;12;Plan;Lager;2200 Lager und Versand Werk Nord;320,4;8334,9;10,89
+Plan;2026;12;Plan;Lager;2300 Lager und Versand Werk Süd;224,3;5834,4;7,62
+Plan;2026;12;Plan;Produktion;3100 Druckguss;904,7;20003,7;36,09
+Plan;2026;12;Plan;Produktion;3200 Mechanische Bearbeitung;1281,7;28338,6;52,07
+Plan;2026;12;Plan;Produktion;3300 Oberflächentechnik;527,7;11668,8;19,88
+Plan;2026;12;Plan;Produktion;3400 Montage Lineartechnik;1583,2;35006,5;58,47
+Plan;2026;12;Plan;Produktion;3500 Montage Antriebstechnik;1975,3;43674,7;72,95
+Plan;2026;12;Plan;Produktion;3600 Arbeitsvorbereitung;141,3;3676,6;7,31
+Plan;2026;12;Plan;Produktion;3700 Qualitätssicherung;192,7;5013,5;8,83
+Plan;2026;12;Plan;Produktion;3800 Instandhaltung;218,4;5682,0;9,68
+Plan;2026;12;Plan;Vertrieb;4100 Vertriebsinnendienst;21,8;1069,5;1,0
+Plan;2026;12;Plan;Vertrieb;4200 Außendienst;47,6;2339,6;3,38
+Plan;2026;12;Plan;Vertrieb;4300 Marketing;13,6;668,5;0,7
+Plan;2026;12;Plan;Produktion;5100 Montageservice Objektprojekte;512,7;13335,8;21,21
+Plan;2026;12;Plan;Sonstige;6100 Entwicklung;55,8;2740,7;3,46
+Plan;2027;1;Plan;Verwaltung;1100 Geschäftsleitung;11,4;456,0;1,89
+Plan;2027;1;Plan;Verwaltung;1200 Finanzen und Controlling;26,5;1063,9;1,61
+Plan;2027;1;Plan;Verwaltung;1300 Personal;15,9;638,3;0,84
+Plan;2027;1;Plan;Verwaltung;1400 IT;22,7;911,9;1,41
+Plan;2027;1;Plan;Einkauf;2100 Einkauf;73,5;1562,2;4,01
+Plan;2027;1;Plan;Lager;2200 Lager und Versand Werk Nord;357,0;7583,5;12,44
+Plan;2027;1;Plan;Lager;2300 Lager und Versand Werk Süd;249,9;5308,4;8,71
+Plan;2027;1;Plan;Produktion;3100 Druckguss;1007,9;18200,4;41,23
+Plan;2027;1;Plan;Produktion;3200 Mechanische Bearbeitung;1427,9;25783,9;59,5
+Plan;2027;1;Plan;Produktion;3300 Oberflächentechnik;588,0;10616,9;22,72
+Plan;2027;1;Plan;Produktion;3400 Montage Lineartechnik;1763,9;31850,7;66,81
+Plan;2027;1;Plan;Produktion;3500 Montage Antriebstechnik;2200,6;39737,5;83,36
+Plan;2027;1;Plan;Produktion;3600 Arbeitsvorbereitung;157,4;3343,7;8,35
+Plan;2027;1;Plan;Produktion;3700 Qualitätssicherung;214,6;4559,6;10,08
+Plan;2027;1;Plan;Produktion;3800 Instandhaltung;243,2;5167,6;11,06
+Plan;2027;1;Plan;Vertrieb;4100 Vertriebsinnendienst;24,2;972,7;1,14
+Plan;2027;1;Plan;Vertrieb;4200 Außendienst;53,0;2127,8;3,86
+Plan;2027;1;Plan;Vertrieb;4300 Marketing;15,2;607,9;0,8
+Plan;2027;1;Plan;Produktion;5100 Montageservice Objektprojekte;571,2;12133,6;24,23
+Plan;2027;1;Plan;Sonstige;6100 Entwicklung;62,1;2492,6;3,95
+Plan;2027;2;Plan;Verwaltung;1100 Geschäftsleitung;12,8;456,2;2,13
+Plan;2027;2;Plan;Verwaltung;1200 Finanzen und Controlling;29,8;1064,4;1,81
+Plan;2027;2;Plan;Verwaltung;1300 Personal;17,9;638,6;0,95
+Plan;2027;2;Plan;Verwaltung;1400 IT;25,6;912,3;1,59
+Plan;2027;2;Plan;Einkauf;2100 Einkauf;82,8;1563,5;4,52
+Plan;2027;2;Plan;Lager;2200 Lager und Versand Werk Nord;401,9;7589,8;14,01
+Plan;2027;2;Plan;Lager;2300 Lager und Versand Werk Süd;281,4;5312,9;9,8
+Plan;2027;2;Plan;Produktion;3100 Druckguss;1134,9;18215,6;46,43
+Plan;2027;2;Plan;Produktion;3200 Mechanische Bearbeitung;1607,7;25805,5;66,99
+Plan;2027;2;Plan;Produktion;3300 Oberflächentechnik;662,0;10625,8;25,58
+Plan;2027;2;Plan;Produktion;3400 Montage Lineartechnik;1986,0;31877,4;75,23
+Plan;2027;2;Plan;Produktion;3500 Montage Antriebstechnik;2477,8;39770,8;93,86
+Plan;2027;2;Plan;Produktion;3600 Arbeitsvorbereitung;177,1;3345,1;9,39
+Plan;2027;2;Plan;Produktion;3700 Qualitätssicherung;241,6;4561,5;11,35
+Plan;2027;2;Plan;Produktion;3800 Instandhaltung;273,8;5169,7;12,44
+Plan;2027;2;Plan;Vertrieb;4100 Vertriebsinnendienst;27,3;973,1;1,28
+Plan;2027;2;Plan;Vertrieb;4200 Außendienst;59,7;2128,7;4,34
+Plan;2027;2;Plan;Vertrieb;4300 Marketing;17,1;608,2;0,9
+Plan;2027;2;Plan;Produktion;5100 Montageservice Objektprojekte;643,1;12143,8;27,28
+Plan;2027;2;Plan;Sonstige;6100 Entwicklung;69,9;2493,6;4,45
+Plan;2027;3;Plan;Verwaltung;1100 Geschäftsleitung;14,9;479,2;2,49
+Plan;2027;3;Plan;Verwaltung;1200 Finanzen und Controlling;34,8;1118,0;2,11
+Plan;2027;3;Plan;Verwaltung;1300 Personal;20,9;670,8;1,11
+Plan;2027;3;Plan;Verwaltung;1400 IT;29,9;958,3;1,85
+Plan;2027;3;Plan;Einkauf;2100 Einkauf;96,7;1643,1;5,27
+Plan;2027;3;Plan;Lager;2200 Lager und Versand Werk Nord;469,3;7976,0;16,36
+Plan;2027;3;Plan;Lager;2300 Lager und Versand Werk Süd;328,5;5583,2;11,45
+Plan;2027;3;Plan;Produktion;3100 Druckguss;1325,1;19142,4;54,21
+Plan;2027;3;Plan;Produktion;3200 Mechanische Bearbeitung;1877,2;27118,4;78,22
+Plan;2027;3;Plan;Produktion;3300 Oberflächentechnik;773,0;11166,4;29,86
+Plan;2027;3;Plan;Produktion;3400 Montage Lineartechnik;2319,0;33499,2;87,84
+Plan;2027;3;Plan;Produktion;3500 Montage Antriebstechnik;2893,2;41794,3;109,59
+Plan;2027;3;Plan;Produktion;3600 Arbeitsvorbereitung;206,8;3513,8;10,96
+Plan;2027;3;Plan;Produktion;3700 Qualitätssicherung;281,9;4791,6;13,24
+Plan;2027;3;Plan;Produktion;3800 Instandhaltung;319,5;5430,5;14,52
+Plan;2027;3;Plan;Vertrieb;4100 Vertriebsinnendienst;31,8;1022,2;1,5
+Plan;2027;3;Plan;Vertrieb;4200 Außendienst;69,7;2236,1;5,07
+Plan;2027;3;Plan;Vertrieb;4300 Marketing;19,9;638,9;1,05
+Plan;2027;3;Plan;Produktion;5100 Montageservice Objektprojekte;750,9;12761,6;31,86
+Plan;2027;3;Plan;Sonstige;6100 Entwicklung;81,6;2619,4;5,19
+Plan;2027;4;Plan;Verwaltung;1100 Geschäftsleitung;16,4;502,2;2,74
+Plan;2027;4;Plan;Verwaltung;1200 Finanzen und Controlling;38,3;1171,8;2,32
+Plan;2027;4;Plan;Verwaltung;1300 Personal;23,0;703,1;1,22
+Plan;2027;4;Plan;Verwaltung;1400 IT;32,9;1004,4;2,04
+Plan;2027;4;Plan;Einkauf;2100 Einkauf;106,4;1722,7;5,81
+Plan;2027;4;Plan;Lager;2200 Lager und Versand Werk Nord;516,7;8362,8;18,0
+Plan;2027;4;Plan;Lager;2300 Lager und Versand Werk Süd;361,7;5854,0;12,6
+Plan;2027;4;Plan;Produktion;3100 Druckguss;1458,8;20070,7;59,68
+Plan;2027;4;Plan;Produktion;3200 Mechanische Bearbeitung;2066,7;28433,5;86,11
+Plan;2027;4;Plan;Produktion;3300 Oberflächentechnik;851,0;11707,9;32,88
+Plan;2027;4;Plan;Produktion;3400 Montage Lineartechnik;2553,0;35123,7;96,7
+Plan;2027;4;Plan;Produktion;3500 Montage Antriebstechnik;3185,1;43821,0;120,65
+Plan;2027;4;Plan;Produktion;3600 Arbeitsvorbereitung;227,5;3682,7;12,07
+Plan;2027;4;Plan;Produktion;3700 Qualitätssicherung;310,3;5021,9;14,57
+Plan;2027;4;Plan;Produktion;3800 Instandhaltung;351,6;5691,4;15,98
+Plan;2027;4;Plan;Vertrieb;4100 Vertriebsinnendienst;35,0;1071,3;1,65
+Plan;2027;4;Plan;Vertrieb;4200 Außendienst;76,7;2343,5;5,58
+Plan;2027;4;Plan;Vertrieb;4300 Marketing;21,9;669,6;1,16
+Plan;2027;4;Plan;Produktion;5100 Montageservice Objektprojekte;826,7;13380,5;35,07
+Plan;2027;4;Plan;Sonstige;6100 Entwicklung;89,8;2745,3;5,71
+Plan;2027;5;Plan;Verwaltung;1100 Geschäftsleitung;14,9;433,9;2,48
+Plan;2027;5;Plan;Verwaltung;1200 Finanzen und Controlling;34,7;1012,4;2,1
+Plan;2027;5;Plan;Verwaltung;1300 Personal;20,8;607,4;1,1
+Plan;2027;5;Plan;Verwaltung;1400 IT;29,7;867,8;1,85
+Plan;2027;5;Plan;Einkauf;2100 Einkauf;96,4;1489,1;5,26
+Plan;2027;5;Plan;Lager;2200 Lager und Versand Werk Nord;467,9;7228,4;16,3
+Plan;2027;5;Plan;Lager;2300 Lager und Versand Werk Süd;327,5;5059,9;11,41
+Plan;2027;5;Plan;Produktion;3100 Druckguss;1321,0;17348,3;54,04
+Plan;2027;5;Plan;Produktion;3200 Mechanische Bearbeitung;1871,4;24576,7;77,98
+Plan;2027;5;Plan;Produktion;3300 Oberflächentechnik;770,6;10119,8;29,77
+Plan;2027;5;Plan;Produktion;3400 Montage Lineartechnik;2311,8;30359,4;87,57
+Plan;2027;5;Plan;Produktion;3500 Montage Antriebstechnik;2884,2;37877,0;109,25
+Plan;2027;5;Plan;Produktion;3600 Arbeitsvorbereitung;205,9;3181,8;10,92
+Plan;2027;5;Plan;Produktion;3700 Qualitätssicherung;280,8;4338,9;13,19
+Plan;2027;5;Plan;Produktion;3800 Instandhaltung;318,3;4917,4;14,47
+Plan;2027;5;Plan;Vertrieb;4100 Vertriebsinnendienst;31,7;925,6;1,49
+Plan;2027;5;Plan;Vertrieb;4200 Außendienst;69,4;2024,8;5,05
+Plan;2027;5;Plan;Vertrieb;4300 Marketing;19,8;578,5;1,05
+Plan;2027;5;Plan;Produktion;5100 Montageservice Objektprojekte;748,6;11565,5;31,76
+Plan;2027;5;Plan;Sonstige;6100 Entwicklung;81,3;2371,9;5,17
+Plan;2027;6;Plan;Verwaltung;1100 Geschäftsleitung;18,0;502,6;3,0
+Plan;2027;6;Plan;Verwaltung;1200 Finanzen und Controlling;42,0;1172,7;2,55
+Plan;2027;6;Plan;Verwaltung;1300 Personal;25,2;703,6;1,34
+Plan;2027;6;Plan;Verwaltung;1400 IT;36,0;1005,2;2,24
+Plan;2027;6;Plan;Einkauf;2100 Einkauf;116,8;1725,6;6,37
+Plan;2027;6;Plan;Lager;2200 Lager und Versand Werk Nord;566,8;8376,8;19,75
+Plan;2027;6;Plan;Lager;2300 Lager und Versand Werk Süd;396,8;5863,7;13,83
+Plan;2027;6;Plan;Produktion;3100 Druckguss;1600,5;20104,2;65,47
+Plan;2027;6;Plan;Produktion;3200 Mechanische Bearbeitung;2267,3;28481,0;94,47
+Plan;2027;6;Plan;Produktion;3300 Oberflächentechnik;933,6;11727,5;36,07
+Plan;2027;6;Plan;Produktion;3400 Montage Lineartechnik;2800,8;35182,4;106,09
+Plan;2027;6;Plan;Produktion;3500 Montage Antriebstechnik;3494,3;43894,2;132,36
+Plan;2027;6;Plan;Produktion;3600 Arbeitsvorbereitung;249,4;3685,8;13,23
+Plan;2027;6;Plan;Produktion;3700 Qualitätssicherung;340,1;5026,1;15,97
+Plan;2027;6;Plan;Produktion;3800 Instandhaltung;385,4;5696,2;17,52
+Plan;2027;6;Plan;Vertrieb;4100 Vertriebsinnendienst;38,4;1072,2;1,8
+Plan;2027;6;Plan;Vertrieb;4200 Außendienst;84,0;2345,5;6,11
+Plan;2027;6;Plan;Vertrieb;4300 Marketing;24,0;670,1;1,27
+Plan;2027;6;Plan;Produktion;5100 Montageservice Objektprojekte;906,9;13402,8;38,48
+Plan;2027;6;Plan;Sonstige;6100 Entwicklung;98,4;2747,6;6,26
+Plan;2027;7;Plan;Verwaltung;1100 Geschäftsleitung;11,0;502,6;1,83
+Plan;2027;7;Plan;Verwaltung;1200 Finanzen und Controlling;25,6;1172,7;1,55
+Plan;2027;7;Plan;Verwaltung;1300 Personal;15,3;703,6;0,81
+Plan;2027;7;Plan;Verwaltung;1400 IT;21,9;1005,2;1,36
+Plan;2027;7;Plan;Einkauf;2100 Einkauf;71,1;1727,3;3,88
+Plan;2027;7;Plan;Lager;2200 Lager und Versand Werk Nord;345,4;8385,1;12,04
+Plan;2027;7;Plan;Lager;2300 Lager und Versand Werk Süd;241,8;5869,6;8,43
+Plan;2027;7;Plan;Produktion;3100 Druckguss;975,2;20124,3;39,89
+Plan;2027;7;Plan;Produktion;3200 Mechanische Bearbeitung;1381,5;28509,4;57,56
+Plan;2027;7;Plan;Produktion;3300 Oberflächentechnik;568,8;11739,2;21,98
+Plan;2027;7;Plan;Produktion;3400 Montage Lineartechnik;1706,5;35217,5;64,64
+Plan;2027;7;Plan;Produktion;3500 Montage Antriebstechnik;2129,1;43938,1;80,65
+Plan;2027;7;Plan;Produktion;3600 Arbeitsvorbereitung;151,8;3685,8;8,05
+Plan;2027;7;Plan;Produktion;3700 Qualitätssicherung;207,0;5026,1;9,72
+Plan;2027;7;Plan;Produktion;3800 Instandhaltung;234,6;5696,2;10,66
+Plan;2027;7;Plan;Vertrieb;4100 Vertriebsinnendienst;23,4;1072,2;1,1
+Plan;2027;7;Plan;Vertrieb;4200 Außendienst;51,1;2345,5;3,72
+Plan;2027;7;Plan;Vertrieb;4300 Marketing;14,6;670,1;0,78
+Plan;2027;7;Plan;Produktion;5100 Montageservice Objektprojekte;552,6;13416,2;23,44
+Plan;2027;7;Plan;Sonstige;6100 Entwicklung;59,9;2747,6;3,81
+Plan;2027;8;Plan;Verwaltung;1100 Geschäftsleitung;9,4;502,6;1,57
+Plan;2027;8;Plan;Verwaltung;1200 Finanzen und Controlling;21,9;1172,7;1,33
+Plan;2027;8;Plan;Verwaltung;1300 Personal;13,2;703,6;0,7
+Plan;2027;8;Plan;Verwaltung;1400 IT;18,8;1005,2;1,17
+Plan;2027;8;Plan;Einkauf;2100 Einkauf;61,0;1729,1;3,33
+Plan;2027;8;Plan;Lager;2200 Lager und Versand Werk Nord;296,3;8393,5;10,33
+Plan;2027;8;Plan;Lager;2300 Lager und Versand Werk Süd;207,4;5875,5;7,23
+Plan;2027;8;Plan;Produktion;3100 Druckguss;836,7;20144,4;34,23
+Plan;2027;8;Plan;Produktion;3200 Mechanische Bearbeitung;1185,3;28537,9;49,39
+Plan;2027;8;Plan;Produktion;3300 Oberflächentechnik;488,1;11750,9;18,86
+Plan;2027;8;Plan;Produktion;3400 Montage Lineartechnik;1464,2;35252,7;55,46
+Plan;2027;8;Plan;Produktion;3500 Montage Antriebstechnik;1826,8;43982,0;69,2
+Plan;2027;8;Plan;Produktion;3600 Arbeitsvorbereitung;130,1;3685,8;6,9
+Plan;2027;8;Plan;Produktion;3700 Qualitätssicherung;177,4;5026,1;8,33
+Plan;2027;8;Plan;Produktion;3800 Instandhaltung;201,1;5696,2;9,14
+Plan;2027;8;Plan;Vertrieb;4100 Vertriebsinnendienst;20,0;1072,2;0,94
+Plan;2027;8;Plan;Vertrieb;4200 Außendienst;43,8;2345,5;3,19
+Plan;2027;8;Plan;Vertrieb;4300 Marketing;12,5;670,1;0,66
+Plan;2027;8;Plan;Produktion;5100 Montageservice Objektprojekte;474,1;13429,6;20,11
+Plan;2027;8;Plan;Sonstige;6100 Entwicklung;51,4;2747,6;3,27
+Plan;2027;9;Plan;Verwaltung;1100 Geschäftsleitung;15,7;502,6;2,61
+Plan;2027;9;Plan;Verwaltung;1200 Finanzen und Controlling;36,5;1172,7;2,21
+Plan;2027;9;Plan;Verwaltung;1300 Personal;21,9;703,6;1,16
+Plan;2027;9;Plan;Verwaltung;1400 IT;31,3;1005,2;1,95
+Plan;2027;9;Plan;Einkauf;2100 Einkauf;101,8;1730,8;5,55
+Plan;2027;9;Plan;Lager;2200 Lager und Versand Werk Nord;494,4;8401,9;17,23
+Plan;2027;9;Plan;Lager;2300 Lager und Versand Werk Süd;346,1;5881,3;12,06
+Plan;2027;9;Plan;Produktion;3100 Druckguss;1395,9;20164,5;57,1
+Plan;2027;9;Plan;Produktion;3200 Mechanische Bearbeitung;1977,5;28566,4;82,39
+Plan;2027;9;Plan;Produktion;3300 Oberflächentechnik;814,3;11762,6;31,46
+Plan;2027;9;Plan;Produktion;3400 Montage Lineartechnik;2442,8;35287,9;92,53
+Plan;2027;9;Plan;Produktion;3500 Montage Antriebstechnik;3047,7;44025,9;115,44
+Plan;2027;9;Plan;Produktion;3600 Arbeitsvorbereitung;216,9;3685,8;11,5
+Plan;2027;9;Plan;Produktion;3700 Qualitätssicherung;295,7;5026,1;13,89
+Plan;2027;9;Plan;Produktion;3800 Instandhaltung;335,2;5696,2;15,23
+Plan;2027;9;Plan;Vertrieb;4100 Vertriebsinnendienst;33,4;1072,2;1,57
+Plan;2027;9;Plan;Vertrieb;4200 Außendienst;73,1;2345,5;5,31
+Plan;2027;9;Plan;Vertrieb;4300 Marketing;20,9;670,1;1,11
+Plan;2027;9;Plan;Produktion;5100 Montageservice Objektprojekte;791,0;13443,0;33,56
+Plan;2027;9;Plan;Sonstige;6100 Entwicklung;85,6;2747,6;5,45
+Plan;2027;10;Plan;Verwaltung;1100 Geschäftsleitung;15,7;479,8;2,62
+Plan;2027;10;Plan;Verwaltung;1200 Finanzen und Controlling;36,6;1119,4;2,22
+Plan;2027;10;Plan;Verwaltung;1300 Personal;22,0;671,7;1,17
+Plan;2027;10;Plan;Verwaltung;1400 IT;31,4;959,5;1,95
+Plan;2027;10;Plan;Einkauf;2100 Einkauf;102,2;1653,8;5,57
+Plan;2027;10;Plan;Lager;2200 Lager und Versand Werk Nord;496,0;8028,0;17,28
+Plan;2027;10;Plan;Lager;2300 Lager und Versand Werk Süd;347,2;5619,6;12,1
+Plan;2027;10;Plan;Produktion;3100 Druckguss;1400,4;19267,1;57,29
+Plan;2027;10;Plan;Produktion;3200 Mechanische Bearbeitung;1984,0;27295,1;82,67
+Plan;2027;10;Plan;Produktion;3300 Oberflächentechnik;816,9;11239,2;31,56
+Plan;2027;10;Plan;Produktion;3400 Montage Lineartechnik;2450,8;33717,5;92,83
+Plan;2027;10;Plan;Produktion;3500 Montage Antriebstechnik;3057,6;42066,6;115,82
+Plan;2027;10;Plan;Produktion;3600 Arbeitsvorbereitung;217,4;3518,2;11,53
+Plan;2027;10;Plan;Produktion;3700 Qualitätssicherung;296,4;4797,6;13,92
+Plan;2027;10;Plan;Produktion;3800 Instandhaltung;335,9;5437,3;15,27
+Plan;2027;10;Plan;Vertrieb;4100 Vertriebsinnendienst;33,5;1023,5;1,57
+Plan;2027;10;Plan;Vertrieb;4200 Außendienst;73,2;2238,9;5,33
+Plan;2027;10;Plan;Vertrieb;4300 Marketing;20,9;639,7;1,11
+Plan;2027;10;Plan;Produktion;5100 Montageservice Objektprojekte;793,6;12844,8;33,67
+Plan;2027;10;Plan;Sonstige;6100 Entwicklung;85,8;2622,7;5,46
+Plan;2027;11;Plan;Verwaltung;1100 Geschäftsleitung;15,7;502,6;2,61
+Plan;2027;11;Plan;Verwaltung;1200 Finanzen und Controlling;36,5;1172,7;2,21
+Plan;2027;11;Plan;Verwaltung;1300 Personal;21,9;703,6;1,16
+Plan;2027;11;Plan;Verwaltung;1400 IT;31,3;1005,2;1,95
+Plan;2027;11;Plan;Einkauf;2100 Einkauf;102,0;1734,2;5,57
+Plan;2027;11;Plan;Lager;2200 Lager und Versand Werk Nord;495,4;8418,6;17,26
+Plan;2027;11;Plan;Lager;2300 Lager und Versand Werk Süd;346,8;5893,0;12,08
+Plan;2027;11;Plan;Produktion;3100 Druckguss;1398,7;20204,7;57,22
+Plan;2027;11;Plan;Produktion;3200 Mechanische Bearbeitung;1981,4;28623,4;82,56
+Plan;2027;11;Plan;Produktion;3300 Oberflächentechnik;815,9;11786,1;31,52
+Plan;2027;11;Plan;Produktion;3400 Montage Lineartechnik;2447,6;35358,3;92,71
+Plan;2027;11;Plan;Produktion;3500 Montage Antriebstechnik;3053,7;44113,7;115,67
+Plan;2027;11;Plan;Produktion;3600 Arbeitsvorbereitung;216,9;3685,8;11,5
+Plan;2027;11;Plan;Produktion;3700 Qualitätssicherung;295,7;5026,1;13,89
+Plan;2027;11;Plan;Produktion;3800 Instandhaltung;335,2;5696,2;15,23
+Plan;2027;11;Plan;Vertrieb;4100 Vertriebsinnendienst;33,4;1072,2;1,57
+Plan;2027;11;Plan;Vertrieb;4200 Außendienst;73,1;2345,5;5,31
+Plan;2027;11;Plan;Vertrieb;4300 Marketing;20,9;670,1;1,11
+Plan;2027;11;Plan;Produktion;5100 Montageservice Objektprojekte;792,6;13469,8;33,62
+Plan;2027;11;Plan;Sonstige;6100 Entwicklung;85,6;2747,6;5,45
+Plan;2027;12;Plan;Verwaltung;1100 Geschäftsleitung;11,5;525,5;1,91
+Plan;2027;12;Plan;Verwaltung;1200 Finanzen und Controlling;26,7;1226,1;1,62
+Plan;2027;12;Plan;Verwaltung;1300 Personal;16,0;735,6;0,85
+Plan;2027;12;Plan;Verwaltung;1400 IT;22,9;1050,9;1,42
+Plan;2027;12;Plan;Einkauf;2100 Einkauf;74,8;1814,9;4,08
+Plan;2027;12;Plan;Lager;2200 Lager und Versand Werk Nord;362,9;8810,1;12,65
+Plan;2027;12;Plan;Lager;2300 Lager und Versand Werk Süd;254,0;6167,0;8,85
+Plan;2027;12;Plan;Produktion;3100 Druckguss;1024,6;21144,1;41,91
+Plan;2027;12;Plan;Produktion;3200 Mechanische Bearbeitung;1451,5;29954,2;60,48
+Plan;2027;12;Plan;Produktion;3300 Oberflächentechnik;597,7;12334,1;23,09
+Plan;2027;12;Plan;Produktion;3400 Montage Lineartechnik;1793,0;37002,3;67,92
+Plan;2027;12;Plan;Produktion;3500 Montage Antriebstechnik;2237,0;46164,7;84,73
+Plan;2027;12;Plan;Produktion;3600 Arbeitsvorbereitung;158,7;3853,3;8,42
+Plan;2027;12;Plan;Produktion;3700 Qualitätssicherung;216,4;5254,5;10,16
+Plan;2027;12;Plan;Produktion;3800 Instandhaltung;245,3;5955,1;11,15
+Plan;2027;12;Plan;Vertrieb;4100 Vertriebsinnendienst;24,4;1121,0;1,15
+Plan;2027;12;Plan;Vertrieb;4200 Außendienst;53,5;2452,1;3,89
+Plan;2027;12;Plan;Vertrieb;4300 Marketing;15,3;700,6;0,81
+Plan;2027;12;Plan;Produktion;5100 Montageservice Objektprojekte;580,6;14096,1;24,63
+Plan;2027;12;Plan;Sonstige;6100 Entwicklung;62,6;2872,5;3,99

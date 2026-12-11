@@ -1,0 +1,1726 @@
+﻿Rechnung;Typ;Kunde;Region;Kundengruppe;Kundentyp;Rechnungsdatum;Faelligkeit;Betrag_TEUR;Tage_ueberfaellig;Mahnstufe
+R001043;WR;Kunde 101;West;Möbelindustrie;Key Account;07.04.2027;06.06.2027;45,79;24;2
+R000280;WR;Kunde 101;West;Möbelindustrie;Key Account;16.04.2027;15.06.2027;97,51;15;1
+R001350;WR;Kunde 101;West;Möbelindustrie;Key Account;16.04.2027;15.06.2027;70,38;15;1
+R001351;WR;Kunde 101;West;Möbelindustrie;Key Account;16.04.2027;15.06.2027;70,27;15;1
+R000128;WR;Kunde 101;West;Möbelindustrie;Key Account;20.04.2027;19.06.2027;92,12;11;1
+R000739;WR;Kunde 101;West;Möbelindustrie;Key Account;21.04.2027;20.06.2027;41,58;10;0
+R000892;WR;Kunde 101;West;Möbelindustrie;Key Account;23.04.2027;22.06.2027;109,95;8;0
+R000585;WR;Kunde 101;West;Möbelindustrie;Key Account;26.04.2027;25.06.2027;23,38;5;0
+R001349;WR;Kunde 101;West;Möbelindustrie;Key Account;28.04.2027;27.06.2027;70,38;3;0
+R000587;WR;Kunde 101;West;Möbelindustrie;Key Account;05.05.2027;04.07.2027;27,64;0;0
+R001046;WR;Kunde 101;West;Möbelindustrie;Key Account;05.05.2027;04.07.2027;44,12;0;0
+R001048;WR;Kunde 101;West;Möbelindustrie;Key Account;05.05.2027;04.07.2027;44,12;0;0
+R000588;WR;Kunde 101;West;Möbelindustrie;Key Account;14.05.2027;13.07.2027;27,62;0;0
+R000283;WR;Kunde 101;West;Möbelindustrie;Key Account;19.05.2027;18.07.2027;73,81;0;0
+R000894;WR;Kunde 101;West;Möbelindustrie;Key Account;19.05.2027;18.07.2027;94,39;0;0
+R000285;WR;Kunde 101;West;Möbelindustrie;Key Account;26.05.2027;25.07.2027;73,8;0;0
+R000895;WR;Kunde 101;West;Möbelindustrie;Key Account;27.05.2027;26.07.2027;94,37;0;0
+R000133;WR;Kunde 101;West;Möbelindustrie;Key Account;01.06.2027;31.07.2027;119,5;0;0
+R001663;WR;Kunde 101;West;Möbelindustrie;Key Account;01.06.2027;31.07.2027;56,08;0;0
+R000896;WR;Kunde 101;West;Möbelindustrie;Key Account;04.06.2027;03.08.2027;125,62;0;0
+R000286;WR;Kunde 101;West;Möbelindustrie;Key Account;11.06.2027;10.08.2027;76,17;0;0
+R000440;WR;Kunde 101;West;Möbelindustrie;Key Account;14.06.2027;13.08.2027;146,49;0;0
+R000743;WR;Kunde 101;West;Möbelindustrie;Key Account;14.06.2027;13.08.2027;42,13;0;0
+R001049;WR;Kunde 101;West;Möbelindustrie;Key Account;14.06.2027;13.08.2027;42,68;0;0
+R001509;WR;Kunde 101;West;Möbelindustrie;Key Account;14.06.2027;13.08.2027;83,14;0;0
+R000591;WR;Kunde 101;West;Möbelindustrie;Key Account;16.06.2027;15.08.2027;33,25;0;0
+R000898;WR;Kunde 101;West;Möbelindustrie;Key Account;21.06.2027;20.08.2027;125,6;0;0
+R000441;WR;Kunde 101;West;Möbelindustrie;Key Account;22.06.2027;21.08.2027;146,49;0;0
+R000288;WR;Kunde 101;West;Möbelindustrie;Key Account;23.06.2027;22.08.2027;76,17;0;0
+R001508;WR;Kunde 101;West;Möbelindustrie;Key Account;23.06.2027;22.08.2027;83,14;0;0
+R001510;WR;Kunde 101;West;Möbelindustrie;Key Account;23.06.2027;22.08.2027;83,14;0;0
+R001355;WR;Kunde 101;West;Möbelindustrie;Key Account;24.06.2027;23.08.2027;66,86;0;0
+R001357;WR;Kunde 101;West;Möbelindustrie;Key Account;24.06.2027;23.08.2027;66,75;0;0
+R001662;WR;Kunde 101;West;Möbelindustrie;Key Account;24.06.2027;23.08.2027;56,08;0;0
+R000287;WR;Kunde 101;West;Möbelindustrie;Key Account;25.06.2027;24.08.2027;76,17;0;0
+R001202;WR;Kunde 101;West;Möbelindustrie;Key Account;28.06.2027;27.08.2027;95,73;0;0
+R000744;WR;Kunde 101;West;Möbelindustrie;Key Account;30.06.2027;29.08.2027;41,95;0;0
+R001051;WR;Kunde 101;West;Möbelindustrie;Key Account;30.06.2027;29.08.2027;42,61;0;0
+R001204;WR;Kunde 101;West;Möbelindustrie;Key Account;30.06.2027;29.08.2027;95,55;0;0
+R002218;WR;Kunde 102;West;Küchenindustrie;Key Account;19.04.2027;18.06.2027;35,03;12;1
+R002064;WR;Kunde 102;West;Küchenindustrie;Key Account;30.04.2027;29.06.2027;39,64;1;0
+R001811;WR;Kunde 102;West;Küchenindustrie;Key Account;05.05.2027;04.07.2027;27,55;0;0
+R003507;WR;Kunde 102;West;Küchenindustrie;Key Account;07.05.2027;06.07.2027;50,56;0;0
+R001809;WR;Kunde 102;West;Küchenindustrie;Key Account;11.05.2027;10.07.2027;27,58;0;0
+R002330;WR;Kunde 102;West;Küchenindustrie;Key Account;12.05.2027;11.07.2027;23,74;0;0
+R003354;WR;Kunde 102;West;Küchenindustrie;Key Account;12.05.2027;11.07.2027;61,62;0;0
+R002067;WR;Kunde 102;West;Küchenindustrie;Key Account;13.05.2027;12.07.2027;40,3;0;0
+R001921;WR;Kunde 102;West;Küchenindustrie;Key Account;20.05.2027;19.07.2027;28,41;0;0
+R002221;WR;Kunde 102;West;Küchenindustrie;Key Account;21.05.2027;20.07.2027;37,51;0;0
+R002480;WR;Kunde 102;West;Küchenindustrie;Key Account;01.06.2027;31.07.2027;42,49;0;0
+R002224;WR;Kunde 102;West;Küchenindustrie;Key Account;11.06.2027;10.08.2027;41,97;0;0
+R002070;WR;Kunde 102;West;Küchenindustrie;Key Account;15.06.2027;14.08.2027;43,18;0;0
+R003512;WR;Kunde 102;West;Küchenindustrie;Key Account;15.06.2027;14.08.2027;54,52;0;0
+R003064;WR;Kunde 102;West;Küchenindustrie;Key Account;16.06.2027;15.08.2027;45,53;0;0
+R003766;WR;Kunde 102;West;Küchenindustrie;Key Account;21.06.2027;20.08.2027;41,06;0;0
+R002632;WR;Kunde 102;West;Küchenindustrie;Key Account;22.06.2027;21.08.2027;38,93;0;0
+R002910;WR;Kunde 102;West;Küchenindustrie;Key Account;22.06.2027;21.08.2027;75,61;0;0
+R003357;WR;Kunde 102;West;Küchenindustrie;Key Account;22.06.2027;21.08.2027;54,94;0;0
+R003767;WR;Kunde 102;West;Küchenindustrie;Key Account;22.06.2027;21.08.2027;41,06;0;0
+R002478;WR;Kunde 102;West;Küchenindustrie;Key Account;23.06.2027;22.08.2027;42,49;0;0
+R003358;WR;Kunde 102;West;Küchenindustrie;Key Account;23.06.2027;22.08.2027;54,94;0;0
+R001813;WR;Kunde 102;West;Küchenindustrie;Key Account;24.06.2027;23.08.2027;28,79;0;0
+R003207;WR;Kunde 102;West;Küchenindustrie;Key Account;24.06.2027;23.08.2027;28,23;0;0
+R003359;WR;Kunde 102;West;Küchenindustrie;Key Account;24.06.2027;23.08.2027;54,94;0;0
+R003510;WR;Kunde 102;West;Küchenindustrie;Key Account;24.06.2027;23.08.2027;54,6;0;0
+R002633;WR;Kunde 102;West;Küchenindustrie;Key Account;25.06.2027;24.08.2027;38,93;0;0
+R003206;WR;Kunde 102;West;Küchenindustrie;Key Account;29.06.2027;28.08.2027;28,23;0;0
+R003765;WR;Kunde 102;West;Küchenindustrie;Key Account;29.06.2027;28.08.2027;41,06;0;0
+R002631;WR;Kunde 102;West;Küchenindustrie;Key Account;30.06.2027;29.08.2027;38,94;0;0
+R002911;WR;Kunde 102;West;Küchenindustrie;Key Account;30.06.2027;29.08.2027;75,61;0;0
+R003205;WR;Kunde 102;West;Küchenindustrie;Key Account;30.06.2027;29.08.2027;28,23;0;0
+R004052;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;21.04.2027;20.06.2027;20,78;10;0
+R004778;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;21.04.2027;20.06.2027;22,42;10;0
+R004487;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;22.04.2027;21.06.2027;49,73;9;0
+R005045;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;23.04.2027;22.06.2027;24,09;8;0
+R004336;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;27.04.2027;26.06.2027;22,02;4;0
+R003914;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.04.2027;27.06.2027;30,05;3;0
+R004205;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.04.2027;27.06.2027;43,54;3;0
+R004206;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.04.2027;27.06.2027;43,48;3;0
+R004640;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.04.2027;27.06.2027;26,82;3;0
+R005044;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;29.04.2027;28.06.2027;24,09;2;0
+R005188;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;30.04.2027;29.06.2027;20,24;1;0
+R004489;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;05.05.2027;04.07.2027;35,67;0;0
+R005048;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;05.05.2027;04.07.2027;31,55;0;0
+R005192;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;05.05.2027;04.07.2027;21,51;0;0
+R004781;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;07.05.2027;06.07.2027;20,23;0;0
+R005442;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;07.05.2027;06.07.2027;34,3;0;0
+R004056;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;10.05.2027;09.07.2027;24,6;0;0
+R004642;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;10.05.2027;09.07.2027;25,02;0;0
+R004054;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;11.05.2027;10.07.2027;24,6;0;0
+R005047;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;11.05.2027;10.07.2027;31,55;0;0
+R004209;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;12.05.2027;11.07.2027;47,59;0;0
+R004641;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;12.05.2027;11.07.2027;25,02;0;0
+R004897;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;12.05.2027;11.07.2027;27,19;0;0
+R005440;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;13.05.2027;12.07.2027;34,3;0;0
+R004338;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;14.05.2027;13.07.2027;29,76;0;0
+R004780;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;14.05.2027;13.07.2027;20,23;0;0
+R005049;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;14.05.2027;13.07.2027;31,55;0;0
+R004643;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;18.05.2027;17.07.2027;25,01;0;0
+R005299;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;19.05.2027;18.07.2027;15,35;0;0
+R004339;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;20.05.2027;19.07.2027;29,76;0;0
+R004490;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;20.05.2027;19.07.2027;35,49;0;0
+R004208;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;21.05.2027;20.07.2027;47,59;0;0
+R003916;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;24.05.2027;23.07.2027;40,32;0;0
+R003917;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;24.05.2027;23.07.2027;40,21;0;0
+R004055;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;24.05.2027;23.07.2027;24,6;0;0
+R004896;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;24.05.2027;23.07.2027;27,27;0;0
+R004779;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;25.05.2027;24.07.2027;20,23;0;0
+R005441;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;25.05.2027;24.07.2027;34,3;0;0
+R003915;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;26.05.2027;25.07.2027;40,32;0;0
+R004207;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;27.05.2027;26.07.2027;47,65;0;0
+R005298;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;27.05.2027;26.07.2027;15,35;0;0
+R005190;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.05.2027;27.07.2027;21,53;0;0
+R004488;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;31.05.2027;30.07.2027;35,67;0;0
+R005050;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;01.06.2027;31.07.2027;27,5;0;0
+R005301;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;02.06.2027;01.08.2027;15,36;0;0
+R004057;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;03.06.2027;02.08.2027;24,6;0;0
+R004058;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;03.06.2027;02.08.2027;24,36;0;0
+R004646;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;03.06.2027;02.08.2027;29,9;0;0
+R005444;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;03.06.2027;02.08.2027;25,63;0;0
+R004211;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;04.06.2027;03.08.2027;44,23;0;0
+R004645;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;04.06.2027;03.08.2027;29,9;0;0
+R004491;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;07.06.2027;06.08.2027;40,9;0;0
+R004059;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;08.06.2027;07.08.2027;24,36;0;0
+R004341;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;08.06.2027;07.08.2027;24,83;0;0
+R004342;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;09.06.2027;08.08.2027;24,83;0;0
+R005300;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;09.06.2027;08.08.2027;15,38;0;0
+R004783;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;10.06.2027;09.08.2027;24,39;0;0
+R004900;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;10.06.2027;09.08.2027;21,88;0;0
+R005052;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;10.06.2027;09.08.2027;27,5;0;0
+R005051;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;11.06.2027;10.08.2027;27,5;0;0
+R005193;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;11.06.2027;10.08.2027;23,94;0;0
+R004493;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;15.06.2027;14.08.2027;40,9;0;0
+R004784;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;15.06.2027;14.08.2027;24,39;0;0
+R005195;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;15.06.2027;14.08.2027;23,92;0;0
+R004340;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;17.06.2027;16.08.2027;24,83;0;0
+R004644;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;18.06.2027;17.08.2027;29,91;0;0
+R004898;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;18.06.2027;17.08.2027;21,96;0;0
+R005194;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;18.06.2027;17.08.2027;23,94;0;0
+R005445;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;18.06.2027;17.08.2027;25,63;0;0
+R004492;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;22.06.2027;21.08.2027;40,9;0;0
+R003920;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;23.06.2027;22.08.2027;33,3;0;0
+R005443;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;23.06.2027;22.08.2027;25,63;0;0
+R004210;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;25.06.2027;24.08.2027;44,23;0;0
+R003918;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.06.2027;27.08.2027;33,4;0;0
+R004899;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;28.06.2027;27.08.2027;21,96;0;0
+R003919;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;29.06.2027;28.08.2027;33,4;0;0
+R004212;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;30.06.2027;29.08.2027;44,18;0;0
+R004782;WR;Kunde 103;Österreich;Möbelindustrie;Key Account;30.06.2027;29.08.2027;24,39;0;0
+R006054;WR;Kunde 104;Ost;Möbelindustrie;Key Account;30.03.2027;29.05.2027;41,14;32;3
+R005806;WR;Kunde 104;Ost;Möbelindustrie;Key Account;31.03.2027;30.05.2027;25,55;31;3
+R006056;WR;Kunde 104;Ost;Möbelindustrie;Key Account;05.04.2027;04.06.2027;35,91;26;2
+R006058;WR;Kunde 104;Ost;Möbelindustrie;Key Account;05.04.2027;04.06.2027;35,91;26;2
+R005694;WR;Kunde 104;Ost;Möbelindustrie;Key Account;07.04.2027;06.06.2027;22,45;24;2
+R006344;WR;Kunde 104;Ost;Möbelindustrie;Key Account;08.04.2027;07.06.2027;20,52;23;2
+R006057;WR;Kunde 104;Ost;Möbelindustrie;Key Account;12.04.2027;11.06.2027;35,91;19;1
+R006610;WR;Kunde 104;Ost;Möbelindustrie;Key Account;12.04.2027;11.06.2027;29,37;19;1
+R005585;WR;Kunde 104;Ost;Möbelindustrie;Key Account;13.04.2027;12.06.2027;24,34;18;1
+R006827;WR;Kunde 104;Ost;Möbelindustrie;Key Account;15.04.2027;14.06.2027;20,15;16;1
+R006209;WR;Kunde 104;Ost;Möbelindustrie;Key Account;16.04.2027;15.06.2027;31,3;15;1
+R005912;WR;Kunde 104;Ost;Möbelindustrie;Key Account;20.04.2027;19.06.2027;11,54;11;1
+R005584;WR;Kunde 104;Ost;Möbelindustrie;Key Account;21.04.2027;20.06.2027;24,34;10;0
+R006719;WR;Kunde 104;Ost;Möbelindustrie;Key Account;21.04.2027;20.06.2027;26,62;10;0
+R005913;WR;Kunde 104;Ost;Möbelindustrie;Key Account;22.04.2027;21.06.2027;11,51;9;0
+R005695;WR;Kunde 104;Ost;Möbelindustrie;Key Account;23.04.2027;22.06.2027;22,45;8;0
+R006210;WR;Kunde 104;Ost;Möbelindustrie;Key Account;23.04.2027;22.06.2027;31,3;8;0
+R006828;WR;Kunde 104;Ost;Möbelindustrie;Key Account;23.04.2027;22.06.2027;20,15;8;0
+R005586;WR;Kunde 104;Ost;Möbelindustrie;Key Account;26.04.2027;25.06.2027;24,33;5;0
+R006208;WR;Kunde 104;Ost;Möbelindustrie;Key Account;26.04.2027;25.06.2027;31,3;5;0
+R006466;WR;Kunde 104;Ost;Möbelindustrie;Key Account;26.04.2027;25.06.2027;22,91;5;0
+R005809;WR;Kunde 104;Ost;Möbelindustrie;Key Account;27.04.2027;26.06.2027;20,38;4;0
+R006342;WR;Kunde 104;Ost;Möbelindustrie;Key Account;28.04.2027;27.06.2027;20,52;3;0
+R005808;WR;Kunde 104;Ost;Möbelindustrie;Key Account;29.04.2027;28.06.2027;20,38;2;0
+R006826;WR;Kunde 104;Ost;Möbelindustrie;Key Account;29.04.2027;28.06.2027;20,15;2;0
+R006343;WR;Kunde 104;Ost;Möbelindustrie;Key Account;30.04.2027;29.06.2027;20,52;1;0
+R005696;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.05.2027;02.07.2027;27,25;0;0
+R005915;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.05.2027;02.07.2027;14,05;0;0
+R006211;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.05.2027;02.07.2027;37,47;0;0
+R006212;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.05.2027;02.07.2027;37,47;0;0
+R006213;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.05.2027;02.07.2027;37,3;0;0
+R006345;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.05.2027;02.07.2027;26,24;0;0
+R005697;WR;Kunde 104;Ost;Möbelindustrie;Key Account;04.05.2027;03.07.2027;27,25;0;0
+R006470;WR;Kunde 104;Ost;Möbelindustrie;Key Account;04.05.2027;03.07.2027;21,3;0;0
+R005589;WR;Kunde 104;Ost;Möbelindustrie;Key Account;05.05.2027;04.07.2027;23,3;0;0
+R006612;WR;Kunde 104;Ost;Möbelindustrie;Key Account;05.05.2027;04.07.2027;27,44;0;0
+R006830;WR;Kunde 104;Ost;Möbelindustrie;Key Account;07.05.2027;06.07.2027;25,67;0;0
+R006347;WR;Kunde 104;Ost;Möbelindustrie;Key Account;10.05.2027;09.07.2027;26,24;0;0
+R006721;WR;Kunde 104;Ost;Möbelindustrie;Key Account;11.05.2027;10.07.2027;22,88;0;0
+R006471;WR;Kunde 104;Ost;Möbelindustrie;Key Account;12.05.2027;11.07.2027;21,07;0;0
+R006469;WR;Kunde 104;Ost;Möbelindustrie;Key Account;14.05.2027;13.07.2027;21,3;0;0
+R005914;WR;Kunde 104;Ost;Möbelindustrie;Key Account;19.05.2027;18.07.2027;14,05;0;0
+R006059;WR;Kunde 104;Ost;Möbelindustrie;Key Account;19.05.2027;18.07.2027;30,8;0;0
+R006061;WR;Kunde 104;Ost;Möbelindustrie;Key Account;19.05.2027;18.07.2027;30,68;0;0
+R006722;WR;Kunde 104;Ost;Möbelindustrie;Key Account;20.05.2027;19.07.2027;22,88;0;0
+R006829;WR;Kunde 104;Ost;Möbelindustrie;Key Account;20.05.2027;19.07.2027;25,68;0;0
+R005588;WR;Kunde 104;Ost;Möbelindustrie;Key Account;24.05.2027;23.07.2027;23,3;0;0
+R006060;WR;Kunde 104;Ost;Möbelindustrie;Key Account;24.05.2027;23.07.2027;30,8;0;0
+R005811;WR;Kunde 104;Ost;Möbelindustrie;Key Account;27.05.2027;26.07.2027;28,18;0;0
+R006346;WR;Kunde 104;Ost;Möbelindustrie;Key Account;27.05.2027;26.07.2027;26,24;0;0
+R006613;WR;Kunde 104;Ost;Möbelindustrie;Key Account;28.05.2027;27.07.2027;27,44;0;0
+R006614;WR;Kunde 104;Ost;Möbelindustrie;Key Account;28.05.2027;27.07.2027;27,44;0;0
+R005587;WR;Kunde 104;Ost;Möbelindustrie;Key Account;31.05.2027;30.07.2027;23,31;0;0
+R005812;WR;Kunde 104;Ost;Möbelindustrie;Key Account;31.05.2027;30.07.2027;28,17;0;0
+R005698;WR;Kunde 104;Ost;Möbelindustrie;Key Account;01.06.2027;31.07.2027;24,91;0;0
+R006831;WR;Kunde 104;Ost;Möbelindustrie;Key Account;02.06.2027;01.08.2027;23,9;0;0
+R006349;WR;Kunde 104;Ost;Möbelindustrie;Key Account;03.06.2027;02.08.2027;23,76;0;0
+R005699;WR;Kunde 104;Ost;Möbelindustrie;Key Account;04.06.2027;03.08.2027;24,91;0;0
+R006063;WR;Kunde 104;Ost;Möbelindustrie;Key Account;04.06.2027;03.08.2027;50,35;0;0
+R006348;WR;Kunde 104;Ost;Möbelindustrie;Key Account;10.06.2027;09.08.2027;23,76;0;0
+R005814;WR;Kunde 104;Ost;Möbelindustrie;Key Account;11.06.2027;10.08.2027;22,63;0;0
+R005591;WR;Kunde 104;Ost;Möbelindustrie;Key Account;14.06.2027;13.08.2027;20,43;0;0
+R006064;WR;Kunde 104;Ost;Möbelindustrie;Key Account;14.06.2027;13.08.2027;50,35;0;0
+R006216;WR;Kunde 104;Ost;Möbelindustrie;Key Account;14.06.2027;13.08.2027;33,97;0;0
+R006472;WR;Kunde 104;Ost;Möbelindustrie;Key Account;15.06.2027;14.08.2027;31,38;0;0
+R005813;WR;Kunde 104;Ost;Möbelindustrie;Key Account;17.06.2027;16.08.2027;22,63;0;0
+R006062;WR;Kunde 104;Ost;Möbelindustrie;Key Account;17.06.2027;16.08.2027;50,35;0;0
+R006215;WR;Kunde 104;Ost;Möbelindustrie;Key Account;17.06.2027;16.08.2027;33,97;0;0
+R006350;WR;Kunde 104;Ost;Möbelindustrie;Key Account;17.06.2027;16.08.2027;23,76;0;0
+R006832;WR;Kunde 104;Ost;Möbelindustrie;Key Account;17.06.2027;16.08.2027;23,89;0;0
+R005590;WR;Kunde 104;Ost;Möbelindustrie;Key Account;18.06.2027;17.08.2027;20,43;0;0
+R006615;WR;Kunde 104;Ost;Möbelindustrie;Key Account;21.06.2027;20.08.2027;26,81;0;0
+R006616;WR;Kunde 104;Ost;Möbelindustrie;Key Account;21.06.2027;20.08.2027;26,81;0;0
+R006473;WR;Kunde 104;Ost;Möbelindustrie;Key Account;22.06.2027;21.08.2027;31,38;0;0
+R006723;WR;Kunde 104;Ost;Möbelindustrie;Key Account;22.06.2027;21.08.2027;29,21;0;0
+R005916;WR;Kunde 104;Ost;Möbelindustrie;Key Account;24.06.2027;23.08.2027;15,67;0;0
+R005917;WR;Kunde 104;Ost;Möbelindustrie;Key Account;24.06.2027;23.08.2027;15,63;0;0
+R006724;WR;Kunde 104;Ost;Möbelindustrie;Key Account;24.06.2027;23.08.2027;29,2;0;0
+R005592;WR;Kunde 104;Ost;Möbelindustrie;Key Account;25.06.2027;24.08.2027;20,43;0;0
+R006474;WR;Kunde 104;Ost;Möbelindustrie;Key Account;25.06.2027;24.08.2027;31,38;0;0
+R006214;WR;Kunde 104;Ost;Möbelindustrie;Key Account;30.06.2027;29.08.2027;34,13;0;0
+R006617;WR;Kunde 104;Ost;Möbelindustrie;Key Account;30.06.2027;29.08.2027;26,81;0;0
+R007393;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;13.04.2027;12.06.2027;39,02;18;1
+R008045;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;14.04.2027;13.06.2027;9,08;17;1
+R007769;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;19.04.2027;18.06.2027;29,55;12;1
+R007135;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;26.04.2027;25.06.2027;25,59;5;0
+R007945;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;27.04.2027;26.06.2027;26,33;4;0
+R007033;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;29.04.2027;28.06.2027;21,74;2;0
+R007503;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;29.04.2027;28.06.2027;11,2;2;0
+R007634;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;30.04.2027;29.06.2027;29,54;1;0
+R008044;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;30.04.2027;29.06.2027;9,08;1;0
+R007771;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;03.05.2027;02.07.2027;22,1;0;0
+R007395;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;04.05.2027;03.07.2027;31,05;0;0
+R007505;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;05.05.2027;04.07.2027;10,32;0;0
+R007636;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;07.05.2027;06.07.2027;24,15;0;0
+R006931;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;10.05.2027;09.07.2027;23,91;0;0
+R007635;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;11.05.2027;10.07.2027;24,15;0;0
+R007136;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;12.05.2027;11.07.2027;22,03;0;0
+R007137;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;13.05.2027;12.07.2027;22,01;0;0
+R007772;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;13.05.2027;12.07.2027;22,1;0;0
+R007849;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;13.05.2027;12.07.2027;9,29;0;0
+R007035;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;14.05.2027;13.07.2027;22,27;0;0
+R007394;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;14.05.2027;13.07.2027;31,05;0;0
+R007637;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;14.05.2027;13.07.2027;24,15;0;0
+R007850;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;18.05.2027;17.07.2027;9,29;0;0
+R008046;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;19.05.2027;18.07.2027;8,92;0;0
+R007504;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;20.05.2027;19.07.2027;10,32;0;0
+R006932;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;21.05.2027;20.07.2027;23,91;0;0
+R007034;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;24.05.2027;23.07.2027;22,27;0;0
+R007248;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;24.05.2027;23.07.2027;27,78;0;0
+R007948;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;24.05.2027;23.07.2027;20,99;0;0
+R008047;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;24.05.2027;23.07.2027;8,92;0;0
+R007947;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;25.05.2027;24.07.2027;21,02;0;0
+R007396;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;27.05.2027;26.07.2027;31,05;0;0
+R007249;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;31.05.2027;30.07.2027;27,78;0;0
+R007773;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;31.05.2027;30.07.2027;22,1;0;0
+R007250;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;02.06.2027;01.08.2027;21,87;0;0
+R007507;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;02.06.2027;01.08.2027;11,77;0;0
+R007852;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;02.06.2027;01.08.2027;8,36;0;0
+R007036;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;03.06.2027;02.08.2027;27,39;0;0
+R007774;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;03.06.2027;02.08.2027;29,54;0;0
+R007775;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;03.06.2027;02.08.2027;29,54;0;0
+R008049;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;03.06.2027;02.08.2027;9,86;0;0
+R007251;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;07.06.2027;06.08.2027;21,87;0;0
+R007037;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;14.06.2027;13.08.2027;27,39;0;0
+R007506;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;14.06.2027;13.08.2027;11,78;0;0
+R006934;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;15.06.2027;14.08.2027;20,1;0;0
+R007138;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;15.06.2027;14.08.2027;22,86;0;0
+R006933;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;16.06.2027;15.08.2027;20,1;0;0
+R007398;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;21.06.2027;20.08.2027;30,61;0;0
+R006935;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;22.06.2027;21.08.2027;20,1;0;0
+R007252;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;24.06.2027;23.08.2027;21,87;0;0
+R008048;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;24.06.2027;23.08.2027;9,86;0;0
+R007397;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;25.06.2027;24.08.2027;30,61;0;0
+R007639;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;25.06.2027;24.08.2027;22,52;0;0
+R007640;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;28.06.2027;27.08.2027;22,52;0;0
+R007139;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;29.06.2027;28.08.2027;22,84;0;0
+R007399;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;29.06.2027;28.08.2027;30,46;0;0
+R007851;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;29.06.2027;28.08.2027;8,36;0;0
+R007950;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;29.06.2027;28.08.2027;26,39;0;0
+R007638;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;30.06.2027;29.08.2027;22,52;0;0
+R007949;WR;Kunde 105;Mitte;Möbelindustrie;Key Account;30.06.2027;29.08.2027;26,39;0;0
+R008652;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;03.05.2027;02.07.2027;11,09;0;0
+R009428;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;07.05.2027;06.07.2027;21,65;0;0
+R009046;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;11.05.2027;10.07.2027;23,99;0;0
+R009290;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;13.05.2027;12.07.2027;27,37;0;0
+R008487;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;18.05.2027;17.07.2027;22,08;0;0
+R008588;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;19.05.2027;18.07.2027;9,2;0;0
+R008385;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;20.05.2027;19.07.2027;20,62;0;0
+R008833;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;20.05.2027;19.07.2027;8,3;0;0
+R009292;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;20.05.2027;19.07.2027;27,3;0;0
+R008384;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;26.05.2027;25.07.2027;20,64;0;0
+R008386;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;02.06.2027;01.08.2027;22,53;0;0
+R008488;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;03.06.2027;02.08.2027;21,49;0;0
+R008835;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;04.06.2027;03.08.2027;8,03;0;0
+R009540;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;07.06.2027;06.08.2027;16,77;0;0
+R008653;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;08.06.2027;07.08.2027;12,72;0;0
+R008749;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;09.06.2027;08.08.2027;14,2;0;0
+R009050;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;14.06.2027;13.08.2027;21,06;0;0
+R008748;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;17.06.2027;16.08.2027;14,2;0;0
+R008940;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;24.06.2027;23.08.2027;20,01;0;0
+R009431;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;24.06.2027;23.08.2027;26,82;0;0
+R008172;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;25.06.2027;24.08.2027;22,75;0;0
+R009433;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;25.06.2027;24.08.2027;26,72;0;0
+R008285;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;28.06.2027;27.08.2027;21,25;0;0
+R008489;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;28.06.2027;27.08.2027;21,3;0;0
+R009432;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;28.06.2027;27.08.2027;26,82;0;0
+R008171;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;29.06.2027;28.08.2027;22,75;0;0
+R008939;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;29.06.2027;28.08.2027;20,01;0;0
+R008941;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;29.06.2027;28.08.2027;20,01;0;0
+R009048;WR;Kunde 106;Schweiz;Küchenindustrie;Key Account;29.06.2027;28.08.2027;21,06;0;0
+R009702;WR;Kunde 107;Nord;Möbelindustrie;Key Account;28.04.2027;27.06.2027;22,56;3;0
+R010629;WR;Kunde 107;Nord;Möbelindustrie;Key Account;29.04.2027;28.06.2027;18,6;2;0
+R010193;WR;Kunde 107;Nord;Möbelindustrie;Key Account;07.05.2027;06.07.2027;23,42;0;0
+R009917;WR;Kunde 107;Nord;Möbelindustrie;Key Account;11.05.2027;10.07.2027;7,58;0;0
+R009843;WR;Kunde 107;Nord;Möbelindustrie;Key Account;12.05.2027;11.07.2027;23,65;0;0
+R009610;WR;Kunde 107;Nord;Möbelindustrie;Key Account;20.05.2027;19.07.2027;12,44;0;0
+R010091;WR;Kunde 107;Nord;Möbelindustrie;Key Account;24.05.2027;23.07.2027;24,78;0;0
+R010522;WR;Kunde 107;Nord;Möbelindustrie;Key Account;25.05.2027;24.07.2027;20,36;0;0
+R010523;WR;Kunde 107;Nord;Möbelindustrie;Key Account;26.05.2027;25.07.2027;20,36;0;0
+R010839;WR;Kunde 107;Nord;Möbelindustrie;Key Account;04.06.2027;03.08.2027;14,78;0;0
+R010633;WR;Kunde 107;Nord;Möbelindustrie;Key Account;22.06.2027;21.08.2027;18,36;0;0
+R010525;WR;Kunde 107;Nord;Möbelindustrie;Key Account;23.06.2027;22.08.2027;25,63;0;0
+R010634;WR;Kunde 107;Nord;Möbelindustrie;Key Account;24.06.2027;23.08.2027;18,13;0;0
+R010195;WR;Kunde 107;Nord;Möbelindustrie;Key Account;25.06.2027;24.08.2027;23,11;0;0
+R009611;WR;Kunde 107;Nord;Möbelindustrie;Key Account;28.06.2027;27.08.2027;13,27;0;0
+R009847;WR;Kunde 107;Nord;Möbelindustrie;Key Account;30.06.2027;29.08.2027;23,99;0;0
+R010527;WR;Kunde 107;Nord;Möbelindustrie;Key Account;30.06.2027;29.08.2027;25,51;0;0
+R011656;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;20.04.2027;19.06.2027;23,91;11;1
+R011090;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;22.04.2027;21.06.2027;17,89;9;0
+R012061;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;22.04.2027;21.06.2027;16,39;9;0
+R012163;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;22.04.2027;21.06.2027;19,6;9;0
+R011192;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;23.04.2027;22.06.2027;15,06;8;0
+R010936;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;26.04.2027;25.06.2027;17,19;5;0
+R011089;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;26.04.2027;25.06.2027;17,89;5;0
+R011553;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;27.04.2027;26.06.2027;15,73;4;0
+R011294;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.04.2027;27.06.2027;17,21;3;0
+R011960;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.04.2027;27.06.2027;16,05;3;0
+R011191;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;30.04.2027;29.06.2027;15,2;1;0
+R011460;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;30.04.2027;29.06.2027;12,14;1;0
+R012268;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;03.05.2027;02.07.2027;13,78;0;0
+R011091;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;04.05.2027;03.07.2027;22,13;0;0
+R012064;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;04.05.2027;03.07.2027;15,36;0;0
+R010997;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;05.05.2027;04.07.2027;6,41;0;0
+R011398;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;07.05.2027;06.07.2027;14,11;0;0
+R011194;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;10.05.2027;09.07.2027;13,33;0;0
+R011295;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;10.05.2027;09.07.2027;18,96;0;0
+R011193;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;11.05.2027;10.07.2027;13,46;0;0
+R011657;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;12.05.2027;11.07.2027;20,66;0;0
+R011760;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;12.05.2027;11.07.2027;14,43;0;0
+R012267;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;12.05.2027;11.07.2027;13,79;0;0
+R012063;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;13.05.2027;12.07.2027;15,38;0;0
+R010938;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;20.05.2027;19.07.2027;16,41;0;0
+R010939;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;20.05.2027;19.07.2027;16,22;0;0
+R011555;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;20.05.2027;19.07.2027;15,66;0;0
+R011296;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;21.05.2027;20.07.2027;18,96;0;0
+R011556;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;25.05.2027;24.07.2027;15,66;0;0
+R012166;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;25.05.2027;24.07.2027;18,58;0;0
+R011658;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;26.05.2027;25.07.2027;20,66;0;0
+R011962;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;26.05.2027;25.07.2027;12,62;0;0
+R011759;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;27.05.2027;26.07.2027;14,51;0;0
+R011397;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.05.2027;27.07.2027;14,13;0;0
+R011461;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.05.2027;27.07.2027;12,79;0;0
+R011859;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.05.2027;27.07.2027;12,0;0;0
+R011961;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.05.2027;27.07.2027;12,63;0;0
+R011092;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;31.05.2027;30.07.2027;22,13;0;0
+R011860;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;31.05.2027;30.07.2027;11,84;0;0
+R012165;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;31.05.2027;30.07.2027;18,59;0;0
+R011297;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;01.06.2027;31.07.2027;19,17;0;0
+R012270;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;01.06.2027;31.07.2027;12,82;0;0
+R011195;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;03.06.2027;02.08.2027;13,6;0;0
+R011400;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;03.06.2027;02.08.2027;12,44;0;0
+R012066;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;03.06.2027;02.08.2027;16,55;0;0
+R011963;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;04.06.2027;03.08.2027;12,77;0;0
+R010940;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;07.06.2027;06.08.2027;21,63;0;0
+R010998;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;07.06.2027;06.08.2027;8,19;0;0
+R011094;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;10.06.2027;09.08.2027;26,58;0;0
+R011557;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;10.06.2027;09.08.2027;18,25;0;0
+R011660;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;11.06.2027;10.08.2027;21,99;0;0
+R012065;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;11.06.2027;10.08.2027;16,57;0;0
+R012269;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;11.06.2027;10.08.2027;12,83;0;0
+R010941;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;15.06.2027;14.08.2027;21,63;0;0
+R011861;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;16.06.2027;15.08.2027;9,12;0;0
+R011558;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;18.06.2027;17.08.2027;18,25;0;0
+R011762;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;21.06.2027;20.08.2027;15,86;0;0
+R011298;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;22.06.2027;21.08.2027;19,17;0;0
+R011093;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;23.06.2027;22.08.2027;26,58;0;0
+R011659;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;23.06.2027;22.08.2027;21,99;0;0
+R011761;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;23.06.2027;22.08.2027;15,86;0;0
+R011196;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;25.06.2027;24.08.2027;13,6;0;0
+R011462;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.06.2027;27.08.2027;13,79;0;0
+R011862;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;28.06.2027;27.08.2027;8,96;0;0
+R011399;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;29.06.2027;28.08.2027;12,46;0;0
+R011964;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;29.06.2027;28.08.2027;12,77;0;0
+R012167;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;30.06.2027;29.08.2027;18,57;0;0
+R012168;WR;Kunde 108;Mitte;Küchenindustrie;Key Account;30.06.2027;29.08.2027;18,56;0;0
+R012586;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;20.04.2027;19.06.2027;14,77;11;1
+R012720;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;27.04.2027;26.06.2027;26,64;4;0
+R012724;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;03.05.2027;02.07.2027;27,22;0;0
+R013343;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;04.05.2027;03.07.2027;15,52;0;0
+R012723;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;05.05.2027;04.07.2027;27,32;0;0
+R012589;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;07.05.2027;06.07.2027;18,15;0;0
+R013037;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;07.05.2027;06.07.2027;16,59;0;0
+R013240;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;07.05.2027;06.07.2027;11,8;0;0
+R012487;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;12.05.2027;11.07.2027;19,02;0;0
+R012380;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;22,53;0;0
+R012722;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;27,32;0;0
+R012839;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;26,95;0;0
+R012840;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;26,8;0;0
+R012935;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;11,57;0;0
+R013138;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;24,36;0;0
+R013342;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;15,52;0;0
+R012381;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;14.05.2027;13.07.2027;22,53;0;0
+R013036;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;18.05.2027;17.07.2027;16,66;0;0
+R013401;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;20.05.2027;19.07.2027;11,1;0;0
+R012588;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;24.05.2027;23.07.2027;18,31;0;0
+R012934;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;24.05.2027;23.07.2027;11,57;0;0
+R013139;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;24.05.2027;23.07.2027;24,08;0;0
+R013241;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;24.05.2027;23.07.2027;11,76;0;0
+R012382;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;28.05.2027;27.07.2027;22,53;0;0
+R012486;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;31.05.2027;30.07.2027;19,02;0;0
+R012383;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;03.06.2027;02.08.2027;29,76;0;0
+R012843;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;03.06.2027;02.08.2027;20,43;0;0
+R012488;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;07.06.2027;06.08.2027;21,12;0;0
+R013344;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;07.06.2027;06.08.2027;24,61;0;0
+R013345;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;08.06.2027;07.08.2027;24,6;0;0
+R013243;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;09.06.2027;08.08.2027;14,97;0;0
+R012937;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;14.06.2027;13.08.2027;10,47;0;0
+R013140;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;14.06.2027;13.08.2027;22,42;0;0
+R012727;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;21.06.2027;20.08.2027;25,48;0;0
+R013402;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;21.06.2027;20.08.2027;13,44;0;0
+R012384;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;22.06.2027;21.08.2027;29,76;0;0
+R012936;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;22.06.2027;21.08.2027;10,55;0;0
+R012591;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;23.06.2027;22.08.2027;14,62;0;0
+R013242;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;23.06.2027;22.08.2027;15,01;0;0
+R012726;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;24.06.2027;23.08.2027;25,57;0;0
+R013038;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;25.06.2027;24.08.2027;20,51;0;0
+R013039;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;25.06.2027;24.08.2027;20,51;0;0
+R012590;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;28.06.2027;27.08.2027;14,62;0;0
+R012725;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;28.06.2027;27.08.2027;25,57;0;0
+R012841;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;28.06.2027;27.08.2027;20,57;0;0
+R012842;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;29.06.2027;28.08.2027;20,57;0;0
+R012489;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;30.06.2027;29.08.2027;21,12;0;0
+R013141;WR;Kunde 109;Schweiz;Möbelindustrie;Key Account;30.06.2027;29.08.2027;22,42;0;0
+R014194;WR;Kunde 110;West;Möbelindustrie;Key Account;08.04.2027;07.06.2027;13,32;23;2
+R014687;WR;Kunde 110;West;Möbelindustrie;Key Account;09.04.2027;08.06.2027;12,19;22;2
+R014092;WR;Kunde 110;West;Möbelindustrie;Key Account;12.04.2027;11.06.2027;22,95;19;1
+R014688;WR;Kunde 110;West;Möbelindustrie;Key Account;13.04.2027;12.06.2027;12,18;18;1
+R013744;WR;Kunde 110;West;Möbelindustrie;Key Account;15.04.2027;14.06.2027;8,22;16;1
+R013684;WR;Kunde 110;West;Möbelindustrie;Key Account;16.04.2027;15.06.2027;9,36;15;1
+R014519;WR;Kunde 110;West;Möbelindustrie;Key Account;16.04.2027;15.06.2027;12,3;15;1
+R013990;WR;Kunde 110;West;Möbelindustrie;Key Account;19.04.2027;18.06.2027;16,79;12;1
+R014366;WR;Kunde 110;West;Möbelindustrie;Key Account;19.04.2027;18.06.2027;18,27;12;1
+R014590;WR;Kunde 110;West;Möbelindustrie;Key Account;19.04.2027;18.06.2027;7,67;12;1
+R014520;WR;Kunde 110;West;Möbelindustrie;Key Account;22.04.2027;21.06.2027;12,3;9;0
+R014093;WR;Kunde 110;West;Möbelindustrie;Key Account;23.04.2027;22.06.2027;22,95;8;0
+R014589;WR;Kunde 110;West;Möbelindustrie;Key Account;23.04.2027;22.06.2027;7,91;8;0
+R013685;WR;Kunde 110;West;Möbelindustrie;Key Account;26.04.2027;25.06.2027;9,36;5;0
+R014267;WR;Kunde 110;West;Möbelindustrie;Key Account;26.04.2027;25.06.2027;9,29;5;0
+R014367;WR;Kunde 110;West;Möbelindustrie;Key Account;26.04.2027;25.06.2027;18,27;5;0
+R013586;WR;Kunde 110;West;Möbelindustrie;Key Account;03.05.2027;02.07.2027;18,35;0;0
+R014269;WR;Kunde 110;West;Möbelindustrie;Key Account;03.05.2027;02.07.2027;7,66;0;0
+R014522;WR;Kunde 110;West;Möbelindustrie;Key Account;03.05.2027;02.07.2027;15,22;0;0
+R013890;WR;Kunde 110;West;Möbelindustrie;Key Account;05.05.2027;04.07.2027;14,73;0;0
+R014095;WR;Kunde 110;West;Möbelindustrie;Key Account;05.05.2027;04.07.2027;22,58;0;0
+R014592;WR;Kunde 110;West;Möbelindustrie;Key Account;07.05.2027;06.07.2027;7,44;0;0
+R014521;WR;Kunde 110;West;Möbelindustrie;Key Account;10.05.2027;09.07.2027;15,22;0;0
+R013796;WR;Kunde 110;West;Möbelindustrie;Key Account;11.05.2027;10.07.2027;6,4;0;0
+R014094;WR;Kunde 110;West;Möbelindustrie;Key Account;11.05.2027;10.07.2027;22,64;0;0
+R013484;WR;Kunde 110;West;Möbelindustrie;Key Account;13.05.2027;12.07.2027;9,32;0;0
+R013745;WR;Kunde 110;West;Möbelindustrie;Key Account;13.05.2027;12.07.2027;7,88;0;0
+R014369;WR;Kunde 110;West;Möbelindustrie;Key Account;14.05.2027;13.07.2027;19,54;0;0
+R013485;WR;Kunde 110;West;Möbelindustrie;Key Account;18.05.2027;17.07.2027;9,32;0;0
+R013992;WR;Kunde 110;West;Möbelindustrie;Key Account;18.05.2027;17.07.2027;15,08;0;0
+R014427;WR;Kunde 110;West;Möbelindustrie;Key Account;18.05.2027;17.07.2027;11,68;0;0
+R014268;WR;Kunde 110;West;Möbelindustrie;Key Account;19.05.2027;18.07.2027;7,71;0;0
+R014591;WR;Kunde 110;West;Möbelindustrie;Key Account;19.05.2027;18.07.2027;7,67;0;0
+R013587;WR;Kunde 110;West;Möbelindustrie;Key Account;20.05.2027;19.07.2027;18,25;0;0
+R014196;WR;Kunde 110;West;Möbelindustrie;Key Account;20.05.2027;19.07.2027;14,7;0;0
+R014197;WR;Kunde 110;West;Möbelindustrie;Key Account;21.05.2027;20.07.2027;14,43;0;0
+R013686;WR;Kunde 110;West;Möbelindustrie;Key Account;24.05.2027;23.07.2027;9,7;0;0
+R014690;WR;Kunde 110;West;Möbelindustrie;Key Account;24.05.2027;23.07.2027;14,27;0;0
+R013891;WR;Kunde 110;West;Möbelindustrie;Key Account;25.05.2027;24.07.2027;14,73;0;0
+R013687;WR;Kunde 110;West;Möbelindustrie;Key Account;27.05.2027;26.07.2027;9,69;0;0
+R013993;WR;Kunde 110;West;Möbelindustrie;Key Account;28.05.2027;27.07.2027;15,08;0;0
+R014689;WR;Kunde 110;West;Möbelindustrie;Key Account;28.05.2027;27.07.2027;14,27;0;0
+R014368;WR;Kunde 110;West;Möbelindustrie;Key Account;31.05.2027;30.07.2027;19,54;0;0
+R013746;WR;Kunde 110;West;Möbelindustrie;Key Account;02.06.2027;01.08.2027;8,05;0;0
+R013797;WR;Kunde 110;West;Möbelindustrie;Key Account;02.06.2027;01.08.2027;6,08;0;0
+R014371;WR;Kunde 110;West;Möbelindustrie;Key Account;02.06.2027;01.08.2027;21,13;0;0
+R013689;WR;Kunde 110;West;Möbelindustrie;Key Account;03.06.2027;02.08.2027;10,01;0;0
+R014370;WR;Kunde 110;West;Möbelindustrie;Key Account;03.06.2027;02.08.2027;21,13;0;0
+R013688;WR;Kunde 110;West;Möbelindustrie;Key Account;04.06.2027;03.08.2027;10,03;0;0
+R014523;WR;Kunde 110;West;Möbelindustrie;Key Account;04.06.2027;03.08.2027;13,03;0;0
+R013588;WR;Kunde 110;West;Möbelindustrie;Key Account;07.06.2027;06.08.2027;14,86;0;0
+R014096;WR;Kunde 110;West;Möbelindustrie;Key Account;07.06.2027;06.08.2027;24,64;0;0
+R014691;WR;Kunde 110;West;Möbelindustrie;Key Account;07.06.2027;06.08.2027;16,63;0;0
+R013589;WR;Kunde 110;West;Möbelindustrie;Key Account;08.06.2027;07.08.2027;14,86;0;0
+R014593;WR;Kunde 110;West;Möbelindustrie;Key Account;08.06.2027;07.08.2027;14,88;0;0
+R014524;WR;Kunde 110;West;Möbelindustrie;Key Account;10.06.2027;09.08.2027;13,03;0;0
+R013892;WR;Kunde 110;West;Möbelindustrie;Key Account;11.06.2027;10.08.2027;21,17;0;0
+R014692;WR;Kunde 110;West;Möbelindustrie;Key Account;11.06.2027;10.08.2027;16,63;0;0
+R014270;WR;Kunde 110;West;Möbelindustrie;Key Account;14.06.2027;13.08.2027;7,77;0;0
+R013487;WR;Kunde 110;West;Möbelindustrie;Key Account;15.06.2027;14.08.2027;10,08;0;0
+R013893;WR;Kunde 110;West;Möbelindustrie;Key Account;21.06.2027;20.08.2027;21,16;0;0
+R014271;WR;Kunde 110;West;Möbelindustrie;Key Account;21.06.2027;20.08.2027;7,71;0;0
+R014097;WR;Kunde 110;West;Möbelindustrie;Key Account;22.06.2027;21.08.2027;24,64;0;0
+R013486;WR;Kunde 110;West;Möbelindustrie;Key Account;23.06.2027;22.08.2027;10,08;0;0
+R013994;WR;Kunde 110;West;Möbelindustrie;Key Account;24.06.2027;23.08.2027;15,42;0;0
+R013995;WR;Kunde 110;West;Möbelindustrie;Key Account;28.06.2027;27.08.2027;15,42;0;0
+R014198;WR;Kunde 110;West;Möbelindustrie;Key Account;28.06.2027;27.08.2027;16,09;0;0
+R014199;WR;Kunde 110;West;Möbelindustrie;Key Account;28.06.2027;27.08.2027;16,09;0;0
+R014428;WR;Kunde 110;West;Möbelindustrie;Key Account;28.06.2027;27.08.2027;12,16;0;0
+R014789;WR;Kunde 111;Süd;Küchenindustrie;Key Account;28.04.2027;27.06.2027;13,91;3;0
+R014893;WR;Kunde 111;Süd;Küchenindustrie;Key Account;05.05.2027;04.07.2027;17,17;0;0
+R015439;WR;Kunde 111;Süd;Küchenindustrie;Key Account;05.05.2027;04.07.2027;9,29;0;0
+R015839;WR;Kunde 111;Süd;Küchenindustrie;Key Account;12.05.2027;11.07.2027;18,86;0;0
+R015636;WR;Kunde 111;Süd;Küchenindustrie;Key Account;21.05.2027;20.07.2027;13,13;0;0
+R015536;WR;Kunde 111;Süd;Küchenindustrie;Key Account;01.06.2027;31.07.2027;10,19;0;0
+R014895;WR;Kunde 111;Süd;Küchenindustrie;Key Account;03.06.2027;02.08.2027;19,79;0;0
+R015050;WR;Kunde 111;Süd;Küchenindustrie;Key Account;08.06.2027;07.08.2027;15,41;0;0
+R015343;WR;Kunde 111;Süd;Küchenindustrie;Key Account;14.06.2027;13.08.2027;10,57;0;0
+R015241;WR;Kunde 111;Süd;Küchenindustrie;Key Account;15.06.2027;14.08.2027;11,15;0;0
+R015441;WR;Kunde 111;Süd;Küchenindustrie;Key Account;21.06.2027;20.08.2027;10,43;0;0
+R015740;WR;Kunde 111;Süd;Küchenindustrie;Key Account;21.06.2027;20.08.2027;18,23;0;0
+R015049;WR;Kunde 111;Süd;Küchenindustrie;Key Account;22.06.2027;21.08.2027;15,43;0;0
+R015242;WR;Kunde 111;Süd;Küchenindustrie;Key Account;23.06.2027;22.08.2027;11,14;0;0
+R015638;WR;Kunde 111;Süd;Küchenindustrie;Key Account;24.06.2027;23.08.2027;15,06;0;0
+R015842;WR;Kunde 111;Süd;Küchenindustrie;Key Account;24.06.2027;23.08.2027;21,76;0;0
+R016623;WR;Kunde 112;Nord;Möbelindustrie;Key Account;15.04.2027;14.06.2027;13,57;16;1
+R016821;WR;Kunde 112;Nord;Möbelindustrie;Key Account;19.04.2027;18.06.2027;10,49;12;1
+R016036;WR;Kunde 112;Nord;Möbelindustrie;Key Account;22.04.2027;21.06.2027;11,98;9;0
+R016534;WR;Kunde 112;Nord;Möbelindustrie;Key Account;22.04.2027;21.06.2027;14,93;9;0
+R015940;WR;Kunde 112;Nord;Möbelindustrie;Key Account;28.04.2027;27.06.2027;10,05;3;0
+R016721;WR;Kunde 112;Nord;Möbelindustrie;Key Account;30.04.2027;29.06.2027;16,8;1;0
+R016824;WR;Kunde 112;Nord;Möbelindustrie;Key Account;04.05.2027;03.07.2027;10,9;0;0
+R016723;WR;Kunde 112;Nord;Möbelindustrie;Key Account;07.05.2027;06.07.2027;12,17;0;0
+R016926;WR;Kunde 112;Nord;Möbelindustrie;Key Account;10.05.2027;09.07.2027;13,21;0;0
+R016334;WR;Kunde 112;Nord;Möbelindustrie;Key Account;19.05.2027;18.07.2027;9,2;0;0
+R016241;WR;Kunde 112;Nord;Möbelindustrie;Key Account;31.05.2027;30.07.2027;13,8;0;0
+R016536;WR;Kunde 112;Nord;Möbelindustrie;Key Account;31.05.2027;30.07.2027;15,48;0;0
+R016243;WR;Kunde 112;Nord;Möbelindustrie;Key Account;03.06.2027;02.08.2027;15,04;0;0
+R016141;WR;Kunde 112;Nord;Möbelindustrie;Key Account;09.06.2027;08.08.2027;12,19;0;0
+R016437;WR;Kunde 112;Nord;Möbelindustrie;Key Account;10.06.2027;09.08.2027;12,73;0;0
+R016927;WR;Kunde 112;Nord;Möbelindustrie;Key Account;14.06.2027;13.08.2027;11,39;0;0
+R016725;WR;Kunde 112;Nord;Möbelindustrie;Key Account;21.06.2027;20.08.2027;15,95;0;0
+R015943;WR;Kunde 112;Nord;Möbelindustrie;Key Account;23.06.2027;22.08.2027;15,27;0;0
+R016244;WR;Kunde 112;Nord;Möbelindustrie;Key Account;23.06.2027;22.08.2027;15,04;0;0
+R016336;WR;Kunde 112;Nord;Möbelindustrie;Key Account;23.06.2027;22.08.2027;9,53;0;0
+R016538;WR;Kunde 112;Nord;Möbelindustrie;Key Account;24.06.2027;23.08.2027;18,16;0;0
+R016337;WR;Kunde 112;Nord;Möbelindustrie;Key Account;25.06.2027;24.08.2027;9,53;0;0
+R016040;WR;Kunde 112;Nord;Möbelindustrie;Key Account;29.06.2027;28.08.2027;13,12;0;0
+R016928;WR;Kunde 112;Nord;Möbelindustrie;Key Account;29.06.2027;28.08.2027;11,38;0;0
+R017936;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;22.04.2027;21.06.2027;14,97;9;0
+R017427;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;26.04.2027;25.06.2027;10,18;5;0
+R017328;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;07.05.2027;06.07.2027;9,66;0;0
+R018138;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;19.05.2027;18.07.2027;5,67;0;0
+R017024;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;24.05.2027;23.07.2027;10,74;0;0
+R017082;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;26.05.2027;25.07.2027;8,03;0;0
+R018079;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;26.05.2027;25.07.2027;9,88;0;0
+R017235;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;28.05.2027;27.07.2027;9,79;0;0
+R017703;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;28.05.2027;27.07.2027;8,39;0;0
+R017330;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;04.06.2027;03.08.2027;8,48;0;0
+R017629;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;07.06.2027;06.08.2027;10,15;0;0
+R017178;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;16.06.2027;15.08.2027;10,61;0;0
+R017431;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;16.06.2027;15.08.2027;9,29;0;0
+R017527;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;22.06.2027;21.08.2027;11,61;0;0
+R018082;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;22.06.2027;21.08.2027;11,44;0;0
+R017083;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;23.06.2027;22.08.2027;10,57;0;0
+R017528;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;23.06.2027;22.08.2027;11,47;0;0
+R017991;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;24.06.2027;23.08.2027;9,03;0;0
+R017329;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;25.06.2027;24.08.2027;8,48;0;0
+R017179;WR;Kunde 113;Schweiz;Küchenindustrie;Key Account;28.06.2027;27.08.2027;10,61;0;0
+R018463;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;22.04.2027;21.06.2027;11,84;9;0
+R019016;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;26.04.2027;25.06.2027;8,15;5;0
+R018566;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;28.04.2027;27.06.2027;13,88;3;0
+R018230;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;29.04.2027;28.06.2027;14,85;2;0
+R018936;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;29.04.2027;28.06.2027;9,73;2;0
+R019017;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;29.04.2027;28.06.2027;8,15;2;0
+R018937;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;30.04.2027;29.06.2027;9,72;1;0
+R018466;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;04.05.2027;03.07.2027;16,54;0;0
+R019018;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;05.05.2027;04.07.2027;9,29;0;0
+R018366;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;10.05.2027;09.07.2027;8,96;0;0
+R018839;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;10.05.2027;09.07.2027;8,36;0;0
+R019117;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;10.05.2027;09.07.2027;12,94;0;0
+R018465;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;11.05.2027;10.07.2027;16,54;0;0
+R018719;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;13.05.2027;12.07.2027;10,51;0;0
+R018233;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;14.05.2027;13.07.2027;12,9;0;0
+R018720;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;14.05.2027;13.07.2027;10,51;0;0
+R018838;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;14.05.2027;13.07.2027;8,36;0;0
+R018232;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;18.05.2027;17.07.2027;12,9;0;0
+R018626;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;19.05.2027;18.07.2027;11,53;0;0
+R018293;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;20.05.2027;19.07.2027;14,7;0;0
+R018568;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;24.05.2027;23.07.2027;15,92;0;0
+R019019;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;24.05.2027;23.07.2027;9,29;0;0
+R018367;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;25.05.2027;24.07.2027;8,89;0;0
+R018567;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;26.05.2027;25.07.2027;15,93;0;0
+R018938;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;27.05.2027;26.07.2027;13,86;0;0
+R018781;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;31.05.2027;30.07.2027;13,96;0;0
+R019118;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;31.05.2027;30.07.2027;12,94;0;0
+R018234;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;01.06.2027;31.07.2027;15,75;0;0
+R018467;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;02.06.2027;01.08.2027;14,54;0;0
+R019020;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;02.06.2027;01.08.2027;8,84;0;0
+R018294;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;04.06.2027;03.08.2027;14,05;0;0
+R018940;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;04.06.2027;03.08.2027;9,29;0;0
+R018368;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;07.06.2027;06.08.2027;14,71;0;0
+R018627;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;15.06.2027;14.08.2027;9,77;0;0
+R018570;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;16.06.2027;15.08.2027;13,76;0;0
+R018941;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;16.06.2027;15.08.2027;9,29;0;0
+R018841;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;17.06.2027;16.08.2027;7,59;0;0
+R018235;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;18.06.2027;17.08.2027;15,72;0;0
+R019119;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;18.06.2027;17.08.2027;10,52;0;0
+R019021;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;21.06.2027;20.08.2027;8,84;0;0
+R018468;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;22.06.2027;21.08.2027;14,54;0;0
+R018722;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;22.06.2027;21.08.2027;10,55;0;0
+R018782;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;23.06.2027;22.08.2027;12,56;0;0
+R018840;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;24.06.2027;23.08.2027;7,59;0;0
+R019120;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;24.06.2027;23.08.2027;10,52;0;0
+R018569;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;28.06.2027;27.08.2027;13,77;0;0
+R018721;WR;Kunde 114;Schweiz;Möbelindustrie;Key Account;28.06.2027;27.08.2027;10,55;0;0
+R019821;WR;Kunde 115;Ost;Küchenindustrie;Standard;12.05.2027;11.06.2027;12,81;19;1
+R019319;WR;Kunde 115;Ost;Küchenindustrie;Standard;14.05.2027;13.06.2027;22,06;17;1
+R019198;WR;Kunde 115;Ost;Küchenindustrie;Standard;02.06.2027;02.07.2027;8,13;0;0
+R019529;WR;Kunde 115;Ost;Küchenindustrie;Standard;24.06.2027;24.07.2027;16,61;0;0
+R019197;WR;Kunde 115;Ost;Küchenindustrie;Standard;25.06.2027;25.07.2027;8,13;0;0
+R019528;WR;Kunde 115;Ost;Küchenindustrie;Standard;25.06.2027;25.07.2027;16,61;0;0
+R019925;WR;Kunde 115;Ost;Küchenindustrie;Standard;25.06.2027;25.07.2027;16,23;0;0
+R019426;WR;Kunde 115;Ost;Küchenindustrie;Standard;28.06.2027;28.07.2027;29,92;0;0
+R019823;WR;Kunde 115;Ost;Küchenindustrie;Standard;29.06.2027;29.07.2027;14,65;0;0
+R020025;WR;Kunde 116;Nord;Küchenindustrie;Standard;28.05.2027;27.06.2027;13,48;3;0
+R020430;WR;Kunde 116;Nord;Küchenindustrie;Standard;31.05.2027;30.06.2027;9,26;0;0
+R020332;WR;Kunde 116;Nord;Küchenindustrie;Standard;02.06.2027;02.07.2027;18,15;0;0
+R020432;WR;Kunde 116;Nord;Küchenindustrie;Standard;02.06.2027;02.07.2027;14,0;0;0
+R020535;WR;Kunde 116;Nord;Küchenindustrie;Standard;18.06.2027;18.07.2027;15,03;0;0
+R020433;WR;Kunde 116;Nord;Küchenindustrie;Standard;23.06.2027;23.07.2027;13,99;0;0
+R020534;WR;Kunde 116;Nord;Küchenindustrie;Standard;24.06.2027;24.07.2027;15,03;0;0
+R020128;WR;Kunde 116;Nord;Küchenindustrie;Standard;25.06.2027;25.07.2027;18,82;0;0
+R020838;WR;Kunde 117;Süd;Möbelindustrie;Standard;26.05.2027;25.06.2027;19,36;5;0
+R020944;WR;Kunde 117;Süd;Möbelindustrie;Standard;07.06.2027;07.07.2027;26,59;0;0
+R021176;WR;Kunde 117;Süd;Möbelindustrie;Standard;07.06.2027;07.07.2027;16,69;0;0
+R021026;WR;Kunde 117;Süd;Möbelindustrie;Standard;18.06.2027;18.07.2027;9,51;0;0
+R021025;WR;Kunde 117;Süd;Möbelindustrie;Standard;23.06.2027;23.07.2027;9,52;0;0
+R020636;WR;Kunde 117;Süd;Möbelindustrie;Standard;30.06.2027;30.07.2027;27,4;0;0
+R021375;WR;Kunde 118;Ost;Küchenindustrie;Standard;27.04.2027;26.06.2027;17,28;4;0
+R021951;WR;Kunde 118;Ost;Küchenindustrie;Standard;27.04.2027;26.06.2027;12,91;4;0
+R021488;WR;Kunde 118;Ost;Küchenindustrie;Standard;28.04.2027;27.06.2027;21,1;3;0
+R021953;WR;Kunde 118;Ost;Küchenindustrie;Standard;10.05.2027;09.07.2027;15,09;0;0
+R021852;WR;Kunde 118;Ost;Küchenindustrie;Standard;11.05.2027;10.07.2027;8,58;0;0
+R021757;WR;Kunde 118;Ost;Küchenindustrie;Standard;14.05.2027;13.07.2027;28,08;0;0
+R021491;WR;Kunde 118;Ost;Küchenindustrie;Standard;27.05.2027;26.07.2027;29,35;0;0
+R021494;WR;Kunde 118;Ost;Küchenindustrie;Standard;17.06.2027;16.08.2027;21,38;0;0
+R021493;WR;Kunde 118;Ost;Küchenindustrie;Standard;21.06.2027;20.08.2027;21,38;0;0
+R021380;WR;Kunde 118;Ost;Küchenindustrie;Standard;23.06.2027;22.08.2027;18,15;0;0
+R021955;WR;Kunde 118;Ost;Küchenindustrie;Standard;23.06.2027;22.08.2027;19,96;0;0
+R021598;WR;Kunde 118;Ost;Küchenindustrie;Standard;24.06.2027;23.08.2027;16,94;0;0
+R022447;WR;Kunde 119;Österreich;Möbelindustrie;Standard;25.03.2027;24.05.2027;20,26;37;3
+R022142;WR;Kunde 119;Österreich;Möbelindustrie;Standard;01.04.2027;31.05.2027;16,8;30;2
+R022648;WR;Kunde 119;Österreich;Möbelindustrie;Standard;06.04.2027;05.06.2027;8,7;25;2
+R022245;WR;Kunde 119;Österreich;Möbelindustrie;Standard;09.04.2027;08.06.2027;14,23;22;2
+R022143;WR;Kunde 119;Österreich;Möbelindustrie;Standard;12.04.2027;11.06.2027;16,75;19;1
+R022346;WR;Kunde 119;Österreich;Möbelindustrie;Standard;12.04.2027;11.06.2027;19,26;19;1
+R022647;WR;Kunde 119;Österreich;Möbelindustrie;Standard;13.04.2027;12.06.2027;8,7;18;1
+R022550;WR;Kunde 119;Österreich;Möbelindustrie;Standard;14.04.2027;13.06.2027;17,17;17;1
+R022347;WR;Kunde 119;Österreich;Möbelindustrie;Standard;20.04.2027;19.06.2027;19,26;11;1
+R022449;WR;Kunde 119;Österreich;Möbelindustrie;Standard;22.04.2027;21.06.2027;17,2;9;0
+R022040;WR;Kunde 119;Österreich;Möbelindustrie;Standard;23.04.2027;22.06.2027;9,87;8;0
+R022244;WR;Kunde 119;Österreich;Möbelindustrie;Standard;23.04.2027;22.06.2027;14,23;8;0
+R022041;WR;Kunde 119;Österreich;Möbelindustrie;Standard;27.04.2027;26.06.2027;9,87;4;0
+R022551;WR;Kunde 119;Österreich;Möbelindustrie;Standard;27.04.2027;26.06.2027;17,17;4;0
+R022448;WR;Kunde 119;Österreich;Möbelindustrie;Standard;30.04.2027;29.06.2027;17,22;1;0
+R022043;WR;Kunde 119;Österreich;Möbelindustrie;Standard;03.05.2027;02.07.2027;8,48;0;0
+R022246;WR;Kunde 119;Österreich;Möbelindustrie;Standard;03.05.2027;02.07.2027;14,49;0;0
+R022042;WR;Kunde 119;Österreich;Möbelindustrie;Standard;04.05.2027;03.07.2027;8,48;0;0
+R022553;WR;Kunde 119;Österreich;Möbelindustrie;Standard;05.05.2027;04.07.2027;14,93;0;0
+R022348;WR;Kunde 119;Österreich;Möbelindustrie;Standard;07.05.2027;06.07.2027;14,33;0;0
+R022650;WR;Kunde 119;Österreich;Möbelindustrie;Standard;07.05.2027;06.07.2027;8,05;0;0
+R022649;WR;Kunde 119;Österreich;Möbelindustrie;Standard;12.05.2027;11.07.2027;8,06;0;0
+R022145;WR;Kunde 119;Österreich;Möbelindustrie;Standard;14.05.2027;13.07.2027;17,98;0;0
+R022552;WR;Kunde 119;Österreich;Möbelindustrie;Standard;14.05.2027;13.07.2027;14,93;0;0
+R022451;WR;Kunde 119;Österreich;Möbelindustrie;Standard;19.05.2027;18.07.2027;21,72;0;0
+R022247;WR;Kunde 119;Österreich;Möbelindustrie;Standard;21.05.2027;20.07.2027;14,49;0;0
+R022144;WR;Kunde 119;Österreich;Möbelindustrie;Standard;26.05.2027;25.07.2027;17,98;0;0
+R022450;WR;Kunde 119;Österreich;Möbelindustrie;Standard;26.05.2027;25.07.2027;21,74;0;0
+R022349;WR;Kunde 119;Österreich;Möbelindustrie;Standard;31.05.2027;30.07.2027;14,33;0;0
+R022652;WR;Kunde 119;Österreich;Möbelindustrie;Standard;01.06.2027;31.07.2027;10,41;0;0
+R022554;WR;Kunde 119;Österreich;Möbelindustrie;Standard;03.06.2027;02.08.2027;17,47;0;0
+R022555;WR;Kunde 119;Österreich;Möbelindustrie;Standard;10.06.2027;09.08.2027;17,47;0;0
+R022249;WR;Kunde 119;Österreich;Möbelindustrie;Standard;11.06.2027;10.08.2027;15,16;0;0
+R022044;WR;Kunde 119;Österreich;Möbelindustrie;Standard;14.06.2027;13.08.2027;10,73;0;0
+R022351;WR;Kunde 119;Österreich;Möbelindustrie;Standard;15.06.2027;14.08.2027;20,31;0;0
+R022651;WR;Kunde 119;Österreich;Möbelindustrie;Standard;15.06.2027;14.08.2027;10,42;0;0
+R022350;WR;Kunde 119;Österreich;Möbelindustrie;Standard;21.06.2027;20.08.2027;20,31;0;0
+R022452;WR;Kunde 119;Österreich;Möbelindustrie;Standard;21.06.2027;20.08.2027;21,45;0;0
+R022146;WR;Kunde 119;Österreich;Möbelindustrie;Standard;25.06.2027;24.08.2027;17,94;0;0
+R022045;WR;Kunde 119;Österreich;Möbelindustrie;Standard;28.06.2027;27.08.2027;10,56;0;0
+R022453;WR;Kunde 119;Österreich;Möbelindustrie;Standard;28.06.2027;27.08.2027;21,42;0;0
+R022248;WR;Kunde 119;Österreich;Möbelindustrie;Standard;29.06.2027;28.08.2027;15,16;0;0
+R022147;WR;Kunde 119;Österreich;Möbelindustrie;Standard;30.06.2027;29.08.2027;17,89;0;0
+R022997;WR;Kunde 120;Süd;Möbelindustrie;Standard;06.04.2027;05.06.2027;31,81;25;2
+R022865;WR;Kunde 120;Süd;Möbelindustrie;Standard;12.04.2027;11.06.2027;12,98;19;1
+R022804;WR;Kunde 120;Süd;Möbelindustrie;Standard;13.04.2027;12.06.2027;28,16;18;1
+R022996;WR;Kunde 120;Süd;Möbelindustrie;Standard;16.04.2027;15.06.2027;31,96;15;1
+R023107;WR;Kunde 120;Süd;Möbelindustrie;Standard;19.04.2027;18.06.2027;15,84;12;1
+R022805;WR;Kunde 120;Süd;Möbelindustrie;Standard;20.04.2027;19.06.2027;28,16;11;1
+R022709;WR;Kunde 120;Süd;Möbelindustrie;Standard;22.04.2027;21.06.2027;10,12;9;0
+R023106;WR;Kunde 120;Süd;Möbelindustrie;Standard;26.04.2027;25.06.2027;15,84;5;0
+R022995;WR;Kunde 120;Süd;Möbelindustrie;Standard;29.04.2027;28.06.2027;31,96;2;0
+R022806;WR;Kunde 120;Süd;Möbelindustrie;Standard;07.05.2027;06.07.2027;22,48;0;0
+R022807;WR;Kunde 120;Süd;Möbelindustrie;Standard;12.05.2027;11.07.2027;22,48;0;0
+R022866;WR;Kunde 120;Süd;Möbelindustrie;Standard;13.05.2027;12.07.2027;13,0;0;0
+R022710;WR;Kunde 120;Süd;Möbelindustrie;Standard;18.05.2027;17.07.2027;11,6;0;0
+R023108;WR;Kunde 120;Süd;Möbelindustrie;Standard;18.05.2027;17.07.2027;18,96;0;0
+R023109;WR;Kunde 120;Süd;Möbelindustrie;Standard;18.05.2027;17.07.2027;18,96;0;0
+R022998;WR;Kunde 120;Süd;Möbelindustrie;Standard;20.05.2027;19.07.2027;29,78;0;0
+R023000;WR;Kunde 120;Süd;Möbelindustrie;Standard;24.05.2027;23.07.2027;29,63;0;0
+R022999;WR;Kunde 120;Süd;Möbelindustrie;Standard;28.05.2027;27.07.2027;29,63;0;0
+R022809;WR;Kunde 120;Süd;Möbelindustrie;Standard;01.06.2027;31.07.2027;24,33;0;0
+R022711;WR;Kunde 120;Süd;Möbelindustrie;Standard;02.06.2027;01.08.2027;12,99;0;0
+R023002;WR;Kunde 120;Süd;Möbelindustrie;Standard;07.06.2027;06.08.2027;35,55;0;0
+R023003;WR;Kunde 120;Süd;Möbelindustrie;Standard;07.06.2027;06.08.2027;35,55;0;0
+R022867;WR;Kunde 120;Süd;Möbelindustrie;Standard;09.06.2027;08.08.2027;12,2;0;0
+R023110;WR;Kunde 120;Süd;Möbelindustrie;Standard;23.06.2027;22.08.2027;18,04;0;0
+R023111;WR;Kunde 120;Süd;Möbelindustrie;Standard;24.06.2027;23.08.2027;18,04;0;0
+R022808;WR;Kunde 120;Süd;Möbelindustrie;Standard;25.06.2027;24.08.2027;24,35;0;0
+R023001;WR;Kunde 120;Süd;Möbelindustrie;Standard;30.06.2027;29.08.2027;35,71;0;0
+R023591;WR;Kunde 121;West;Möbelindustrie;Standard;19.05.2027;18.06.2027;21,82;12;1
+R023693;WR;Kunde 121;West;Möbelindustrie;Standard;19.05.2027;18.06.2027;21,0;12;1
+R023390;WR;Kunde 121;West;Möbelindustrie;Standard;25.05.2027;24.06.2027;7,9;6;0
+R023753;WR;Kunde 121;West;Möbelindustrie;Standard;04.06.2027;04.07.2027;12,38;0;0
+R023270;WR;Kunde 121;West;Möbelindustrie;Standard;21.06.2027;21.07.2027;8,11;0;0
+R023323;WR;Kunde 121;West;Möbelindustrie;Standard;23.06.2027;23.07.2027;10,96;0;0
+R023491;WR;Kunde 121;West;Möbelindustrie;Standard;25.06.2027;25.07.2027;25,66;0;0
+R023492;WR;Kunde 121;West;Möbelindustrie;Standard;30.06.2027;30.07.2027;25,58;0;0
+R023594;WR;Kunde 121;West;Möbelindustrie;Standard;30.06.2027;30.07.2027;21,63;0;0
+R023695;WR;Kunde 121;West;Möbelindustrie;Standard;30.06.2027;30.07.2027;22,75;0;0
+R023696;WR;Kunde 121;West;Möbelindustrie;Standard;30.06.2027;30.07.2027;22,75;0;0
+R024143;WR;Kunde 122;Schweiz;Möbelindustrie;Standard;24.05.2027;23.06.2027;7,79;7;0
+R024085;WR;Kunde 122;Schweiz;Möbelindustrie;Standard;08.06.2027;08.07.2027;16,96;0;0
+R023977;WR;Kunde 122;Schweiz;Möbelindustrie;Standard;15.06.2027;15.07.2027;24,06;0;0
+R023976;WR;Kunde 122;Schweiz;Möbelindustrie;Standard;30.06.2027;30.07.2027;24,08;0;0
+R024440;WR;Kunde 123;Nord;Fachhandel;Standard;25.03.2027;24.05.2027;21,36;37;3
+R024674;WR;Kunde 123;Nord;Fachhandel;Standard;12.04.2027;11.06.2027;17,7;19;1
+R024566;WR;Kunde 123;Nord;Fachhandel;Standard;28.04.2027;27.06.2027;29,64;3;0
+R024570;WR;Kunde 123;Nord;Fachhandel;Standard;03.05.2027;02.07.2027;27,7;0;0
+R024568;WR;Kunde 123;Nord;Fachhandel;Standard;10.05.2027;09.07.2027;27,7;0;0
+R024822;WR;Kunde 123;Nord;Fachhandel;Standard;26.05.2027;25.07.2027;26,14;0;0
+R024344;WR;Kunde 123;Nord;Fachhandel;Standard;04.06.2027;03.08.2027;24,82;0;0
+R024240;WR;Kunde 123;Nord;Fachhandel;Standard;23.06.2027;22.08.2027;19,84;0;0
+R024825;WR;Kunde 123;Nord;Fachhandel;Standard;23.06.2027;22.08.2027;34,79;0;0
+R024826;WR;Kunde 123;Nord;Fachhandel;Standard;23.06.2027;22.08.2027;34,79;0;0
+R024446;WR;Kunde 123;Nord;Fachhandel;Standard;29.06.2027;28.08.2027;16,64;0;0
+R025175;WR;Kunde 124;Süd;Fachhandel;Standard;11.06.2027;11.07.2027;18,42;0;0
+R025479;WR;Kunde 124;Süd;Fachhandel;Standard;14.06.2027;14.07.2027;9,43;0;0
+R025076;WR;Kunde 124;Süd;Fachhandel;Standard;21.06.2027;21.07.2027;8,04;0;0
+R025174;WR;Kunde 124;Süd;Fachhandel;Standard;21.06.2027;21.07.2027;18,42;0;0
+R025275;WR;Kunde 124;Süd;Fachhandel;Standard;23.06.2027;23.07.2027;11,58;0;0
+R025357;WR;Kunde 124;Süd;Fachhandel;Standard;24.06.2027;24.07.2027;10,45;0;0
+R025414;WR;Kunde 124;Süd;Fachhandel;Standard;28.06.2027;28.07.2027;7,06;0;0
+R025629;WR;Kunde 124;Süd;Fachhandel;Standard;28.06.2027;28.07.2027;13,93;0;0
+R025973;WR;Kunde 125;Süd;Möbelindustrie;Standard;03.05.2027;02.06.2027;9,71;28;2
+R026036;WR;Kunde 125;Süd;Möbelindustrie;Standard;31.05.2027;30.06.2027;8,78;0;0
+R025917;WR;Kunde 125;Süd;Möbelindustrie;Standard;08.06.2027;08.07.2027;9,02;0;0
+R026037;WR;Kunde 125;Süd;Möbelindustrie;Standard;15.06.2027;15.07.2027;10,17;0;0
+R026139;WR;Kunde 125;Süd;Möbelindustrie;Standard;22.06.2027;22.07.2027;19,57;0;0
+R025974;WR;Kunde 125;Süd;Möbelindustrie;Standard;25.06.2027;25.07.2027;10,46;0;0
+R026138;WR;Kunde 125;Süd;Möbelindustrie;Standard;25.06.2027;25.07.2027;19,63;0;0
+R025732;WR;Kunde 125;Süd;Möbelindustrie;Standard;29.06.2027;29.07.2027;15,61;0;0
+R025916;WR;Kunde 125;Süd;Möbelindustrie;Standard;30.06.2027;30.07.2027;9,02;0;0
+R026038;WR;Kunde 125;Süd;Möbelindustrie;Standard;30.06.2027;30.07.2027;9,94;0;0
+R026584;WR;Kunde 126;Mitte;Möbelindustrie;Standard;04.05.2027;03.06.2027;9,35;27;2
+R026325;WR;Kunde 126;Mitte;Möbelindustrie;Standard;11.05.2027;10.06.2027;9,75;20;1
+R026732;WR;Kunde 126;Mitte;Möbelindustrie;Standard;14.05.2027;13.06.2027;23,73;17;1
+R026808;WR;Kunde 126;Mitte;Möbelindustrie;Standard;14.05.2027;13.06.2027;14,93;17;1
+R026326;WR;Kunde 126;Mitte;Möbelindustrie;Standard;20.05.2027;19.06.2027;9,72;11;1
+R026525;WR;Kunde 126;Mitte;Möbelindustrie;Standard;20.05.2027;19.06.2027;18,19;11;1
+R026424;WR;Kunde 126;Mitte;Möbelindustrie;Standard;24.05.2027;23.06.2027;9,78;7;0
+R026526;WR;Kunde 126;Mitte;Möbelindustrie;Standard;26.05.2027;25.06.2027;18,19;5;0
+R026731;WR;Kunde 126;Mitte;Möbelindustrie;Standard;27.05.2027;26.06.2027;23,92;4;0
+R026865;WR;Kunde 126;Mitte;Möbelindustrie;Standard;03.06.2027;03.07.2027;12,1;0;0
+R026328;WR;Kunde 126;Mitte;Möbelindustrie;Standard;04.06.2027;04.07.2027;10,24;0;0
+R026734;WR;Kunde 126;Mitte;Möbelindustrie;Standard;07.06.2027;07.07.2027;21,62;0;0
+R026637;WR;Kunde 126;Mitte;Möbelindustrie;Standard;11.06.2027;11.07.2027;8,37;0;0
+R026810;WR;Kunde 126;Mitte;Möbelindustrie;Standard;11.06.2027;11.07.2027;8,68;0;0
+R026427;WR;Kunde 126;Mitte;Möbelindustrie;Standard;16.06.2027;16.07.2027;9,36;0;0
+R026528;WR;Kunde 126;Mitte;Möbelindustrie;Standard;18.06.2027;18.07.2027;14,69;0;0
+R026636;WR;Kunde 126;Mitte;Möbelindustrie;Standard;21.06.2027;21.07.2027;8,37;0;0
+R026426;WR;Kunde 126;Mitte;Möbelindustrie;Standard;24.06.2027;24.07.2027;9,36;0;0
+R026527;WR;Kunde 126;Mitte;Möbelindustrie;Standard;25.06.2027;25.07.2027;14,69;0;0
+R026733;WR;Kunde 126;Mitte;Möbelindustrie;Standard;25.06.2027;25.07.2027;21,81;0;0
+R026809;WR;Kunde 126;Mitte;Möbelindustrie;Standard;28.06.2027;28.07.2027;8,68;0;0
+R026327;WR;Kunde 126;Mitte;Möbelindustrie;Standard;29.06.2027;29.07.2027;10,24;0;0
+R026585;WR;Kunde 126;Mitte;Möbelindustrie;Standard;30.06.2027;30.07.2027;12,84;0;0
+R027287;WR;Kunde 127;Mitte;Fachhandel;Standard;11.05.2027;25.06.2027;8,28;5;0
+R027059;WR;Kunde 127;Mitte;Fachhandel;Standard;13.05.2027;27.06.2027;15,72;3;0
+R027229;WR;Kunde 127;Mitte;Fachhandel;Standard;13.05.2027;27.06.2027;15,23;3;0
+R027228;WR;Kunde 127;Mitte;Fachhandel;Standard;14.05.2027;28.06.2027;15,42;2;0
+R026957;WR;Kunde 127;Mitte;Fachhandel;Standard;20.05.2027;04.07.2027;10,89;0;0
+R027129;WR;Kunde 127;Mitte;Fachhandel;Standard;21.05.2027;05.07.2027;7,96;0;0
+R027381;WR;Kunde 127;Mitte;Fachhandel;Standard;21.05.2027;05.07.2027;13,79;0;0
+R027484;WR;Kunde 127;Mitte;Fachhandel;Standard;21.05.2027;05.07.2027;20,3;0;0
+R027483;WR;Kunde 127;Mitte;Fachhandel;Standard;25.05.2027;09.07.2027;20,46;0;0
+R027130;WR;Kunde 127;Mitte;Fachhandel;Standard;31.05.2027;15.07.2027;7,96;0;0
+R027579;WR;Kunde 127;Mitte;Fachhandel;Standard;03.06.2027;18.07.2027;8,48;0;0
+R027384;WR;Kunde 127;Mitte;Fachhandel;Standard;04.06.2027;19.07.2027;11,04;0;0
+R027578;WR;Kunde 127;Mitte;Fachhandel;Standard;08.06.2027;23.07.2027;8,48;0;0
+R027485;WR;Kunde 127;Mitte;Fachhandel;Standard;09.06.2027;24.07.2027;22,61;0;0
+R027060;WR;Kunde 127;Mitte;Fachhandel;Standard;10.06.2027;25.07.2027;13,6;0;0
+R027486;WR;Kunde 127;Mitte;Fachhandel;Standard;10.06.2027;25.07.2027;22,61;0;0
+R027383;WR;Kunde 127;Mitte;Fachhandel;Standard;11.06.2027;26.07.2027;11,04;0;0
+R027132;WR;Kunde 127;Mitte;Fachhandel;Standard;14.06.2027;29.07.2027;8,33;0;0
+R026958;WR;Kunde 127;Mitte;Fachhandel;Standard;15.06.2027;30.07.2027;10,74;0;0
+R027061;WR;Kunde 127;Mitte;Fachhandel;Standard;15.06.2027;30.07.2027;13,59;0;0
+R026959;WR;Kunde 127;Mitte;Fachhandel;Standard;17.06.2027;01.08.2027;10,74;0;0
+R027131;WR;Kunde 127;Mitte;Fachhandel;Standard;22.06.2027;06.08.2027;8,33;0;0
+R027288;WR;Kunde 127;Mitte;Fachhandel;Standard;22.06.2027;06.08.2027;10,72;0;0
+R027636;WR;Kunde 127;Mitte;Fachhandel;Standard;25.06.2027;09.08.2027;7,94;0;0
+R027230;WR;Kunde 127;Mitte;Fachhandel;Standard;29.06.2027;13.08.2027;14,5;0;0
+R027231;WR;Kunde 127;Mitte;Fachhandel;Standard;29.06.2027;13.08.2027;14,5;0;0
+R027730;WR;Kunde 128;Österreich;Fachhandel;Standard;26.05.2027;25.06.2027;18,23;5;0
+R027959;WR;Kunde 128;Österreich;Fachhandel;Standard;27.05.2027;26.06.2027;21,5;4;0
+R028066;WR;Kunde 128;Österreich;Fachhandel;Standard;10.06.2027;10.07.2027;11,02;0;0
+R027963;WR;Kunde 128;Österreich;Fachhandel;Standard;14.06.2027;14.07.2027;23,35;0;0
+R027732;WR;Kunde 128;Österreich;Fachhandel;Standard;30.06.2027;30.07.2027;17,28;0;0
+R028735;WR;Kunde 129;Österreich;Küchenindustrie;Standard;21.05.2027;20.06.2027;10,49;10;0
+R028424;WR;Kunde 129;Österreich;Küchenindustrie;Standard;11.06.2027;11.07.2027;16,21;0;0
+R028423;WR;Kunde 129;Österreich;Küchenindustrie;Standard;16.06.2027;16.07.2027;16,21;0;0
+R028525;WR;Kunde 129;Österreich;Küchenindustrie;Standard;16.06.2027;16.07.2027;12,54;0;0
+R028685;WR;Kunde 129;Österreich;Küchenindustrie;Standard;16.06.2027;16.07.2027;7,39;0;0
+R028168;WR;Kunde 129;Österreich;Küchenindustrie;Standard;28.06.2027;28.07.2027;12,71;0;0
+R028627;WR;Kunde 129;Österreich;Küchenindustrie;Standard;29.06.2027;29.07.2027;17,72;0;0
+R029006;WR;Kunde 130;Ost;Fachhandel;Standard;07.05.2027;06.06.2027;21,27;24;2
+R029007;WR;Kunde 130;Ost;Fachhandel;Standard;11.05.2027;10.06.2027;21,27;20;1
+R029214;WR;Kunde 130;Ost;Fachhandel;Standard;11.05.2027;10.06.2027;22,42;20;1
+R028888;WR;Kunde 130;Ost;Fachhandel;Standard;14.05.2027;13.06.2027;29,85;17;1
+R029113;WR;Kunde 130;Ost;Fachhandel;Standard;14.05.2027;13.06.2027;18,15;17;1
+R029008;WR;Kunde 130;Ost;Fachhandel;Standard;18.05.2027;17.06.2027;21,27;13;1
+R029112;WR;Kunde 130;Ost;Fachhandel;Standard;19.05.2027;18.06.2027;18,15;12;1
+R028887;WR;Kunde 130;Ost;Fachhandel;Standard;20.05.2027;19.06.2027;29,9;11;1
+R029215;WR;Kunde 130;Ost;Fachhandel;Standard;25.05.2027;24.06.2027;22,24;6;0
+R028891;WR;Kunde 130;Ost;Fachhandel;Standard;04.06.2027;04.07.2027;20,28;0;0
+R029114;WR;Kunde 130;Ost;Fachhandel;Standard;04.06.2027;04.07.2027;19,08;0;0
+R028889;WR;Kunde 130;Ost;Fachhandel;Standard;08.06.2027;08.07.2027;20,34;0;0
+R029010;WR;Kunde 130;Ost;Fachhandel;Standard;10.06.2027;10.07.2027;21,74;0;0
+R029011;WR;Kunde 130;Ost;Fachhandel;Standard;10.06.2027;10.07.2027;21,62;0;0
+R028890;WR;Kunde 130;Ost;Fachhandel;Standard;21.06.2027;21.07.2027;20,34;0;0
+R029217;WR;Kunde 130;Ost;Fachhandel;Standard;24.06.2027;24.07.2027;24,4;0;0
+R029115;WR;Kunde 130;Ost;Fachhandel;Standard;25.06.2027;25.07.2027;19,08;0;0
+R029009;WR;Kunde 130;Ost;Fachhandel;Standard;29.06.2027;29.07.2027;21,74;0;0
+R029216;WR;Kunde 130;Ost;Fachhandel;Standard;29.06.2027;29.07.2027;24,4;0;0
+R029725;WR;Kunde 131;West;Fachhandel;Standard;27.05.2027;26.06.2027;17,32;4;0
+R029573;WR;Kunde 131;West;Fachhandel;Standard;21.06.2027;21.07.2027;14,29;0;0
+R029784;WR;Kunde 131;West;Fachhandel;Standard;21.06.2027;21.07.2027;7,31;0;0
+R029726;WR;Kunde 131;West;Fachhandel;Standard;22.06.2027;22.07.2027;17,39;0;0
+R029478;WR;Kunde 131;West;Fachhandel;Standard;23.06.2027;23.07.2027;8,37;0;0
+R030369;WR;Kunde 132;Mitte;Fachhandel;Standard;21.05.2027;20.06.2027;10,58;10;0
+R030018;WR;Kunde 132;Mitte;Fachhandel;Standard;25.05.2027;24.06.2027;9,65;6;0
+R029924;WR;Kunde 132;Mitte;Fachhandel;Standard;25.06.2027;25.07.2027;11,21;0;0
+R030121;WR;Kunde 132;Mitte;Fachhandel;Standard;28.06.2027;28.07.2027;13,23;0;0
+R030372;WR;Kunde 132;Mitte;Fachhandel;Standard;29.06.2027;29.07.2027;11,52;0;0
+R030019;WR;Kunde 132;Mitte;Fachhandel;Standard;30.06.2027;30.07.2027;8,53;0;0
+R031308;WR;Kunde 134;Süd;Fachhandel;Standard;23.04.2027;22.06.2027;8,22;8;0
+R031116;WR;Kunde 134;Süd;Fachhandel;Standard;28.04.2027;27.06.2027;8,93;3;0
+R031030;WR;Kunde 134;Süd;Fachhandel;Standard;30.04.2027;29.06.2027;11,02;1;0
+R031408;WR;Kunde 134;Süd;Fachhandel;Standard;20.05.2027;19.07.2027;9,4;0;0
+R031409;WR;Kunde 134;Süd;Fachhandel;Standard;21.05.2027;20.07.2027;9,4;0;0
+R031309;WR;Kunde 134;Süd;Fachhandel;Standard;24.05.2027;23.07.2027;8,76;0;0
+R031031;WR;Kunde 134;Süd;Fachhandel;Standard;27.05.2027;26.07.2027;12,45;0;0
+R030871;WR;Kunde 134;Süd;Fachhandel;Standard;28.05.2027;27.07.2027;8,64;0;0
+R031410;WR;Kunde 134;Süd;Fachhandel;Standard;03.06.2027;02.08.2027;11,63;0;0
+R031311;WR;Kunde 134;Süd;Fachhandel;Standard;07.06.2027;06.08.2027;11,41;0;0
+R031120;WR;Kunde 134;Süd;Fachhandel;Standard;21.06.2027;20.08.2027;8,42;0;0
+R031411;WR;Kunde 134;Süd;Fachhandel;Standard;23.06.2027;22.08.2027;11,63;0;0
+R031312;WR;Kunde 134;Süd;Fachhandel;Standard;24.06.2027;23.08.2027;11,41;0;0
+R031951;WR;Kunde 135;Österreich;Fachhandel;Standard;18.05.2027;17.06.2027;8,26;13;1
+R031864;WR;Kunde 135;Österreich;Fachhandel;Standard;28.05.2027;27.06.2027;11,9;3;0
+R031713;WR;Kunde 135;Österreich;Fachhandel;Standard;31.05.2027;30.06.2027;7,89;0;0
+R032103;WR;Kunde 135;Österreich;Fachhandel;Standard;03.06.2027;03.07.2027;14,63;0;0
+R031953;WR;Kunde 135;Österreich;Fachhandel;Standard;14.06.2027;14.07.2027;9,85;0;0
+R032455;WR;Kunde 136;Mitte;Fachhandel;Standard;26.05.2027;10.07.2027;13,52;0;0
+R032355;WR;Kunde 136;Mitte;Fachhandel;Standard;10.06.2027;25.07.2027;8,79;0;0
+R032457;WR;Kunde 136;Mitte;Fachhandel;Standard;24.06.2027;08.08.2027;16,93;0;0
+R032458;WR;Kunde 136;Mitte;Fachhandel;Standard;29.06.2027;13.08.2027;16,93;0;0
+R033045;WR;Kunde 137;Schweiz;Fachhandel;Standard;21.05.2027;20.06.2027;5,29;10;0
+R033240;WR;Kunde 137;Schweiz;Fachhandel;Standard;21.05.2027;20.06.2027;11,18;10;0
+R033046;WR;Kunde 137;Schweiz;Fachhandel;Standard;11.06.2027;11.07.2027;5,52;0;0
+R032859;WR;Kunde 137;Schweiz;Fachhandel;Standard;14.06.2027;14.07.2027;9,31;0;0
+R033142;WR;Kunde 137;Schweiz;Fachhandel;Standard;23.06.2027;23.07.2027;13,4;0;0
+R032770;WR;Kunde 137;Schweiz;Fachhandel;Standard;25.06.2027;25.07.2027;5,51;0;0
+R032719;WR;Kunde 137;Schweiz;Fachhandel;Standard;29.06.2027;29.07.2027;9,13;0;0
+R033241;WR;Kunde 137;Schweiz;Fachhandel;Standard;29.06.2027;29.07.2027;13,18;0;0
+R033501;WR;Kunde 138;West;Möbelindustrie;Standard;11.05.2027;25.06.2027;10,1;5;0
+R033414;WR;Kunde 138;West;Möbelindustrie;Standard;24.05.2027;08.07.2027;8,59;0;0
+R033669;WR;Kunde 138;West;Möbelindustrie;Standard;03.06.2027;18.07.2027;8,91;0;0
+R033415;WR;Kunde 138;West;Möbelindustrie;Standard;21.06.2027;05.08.2027;7,69;0;0
+R033299;WR;Kunde 138;West;Möbelindustrie;Standard;23.06.2027;07.08.2027;11,93;0;0
+R033350;WR;Kunde 138;West;Möbelindustrie;Standard;25.06.2027;09.08.2027;10,71;0;0
+R033416;WR;Kunde 138;West;Möbelindustrie;Standard;28.06.2027;12.08.2027;7,68;0;0
+R034171;WR;Kunde 139;Mitte;Fachhandel;Standard;02.04.2027;01.06.2027;14,67;29;2
+R034172;WR;Kunde 139;Mitte;Fachhandel;Standard;07.04.2027;06.06.2027;14,67;24;2
+R033967;WR;Kunde 139;Mitte;Fachhandel;Standard;30.04.2027;29.06.2027;11,11;1;0
+R034232;WR;Kunde 139;Mitte;Fachhandel;Standard;04.05.2027;03.07.2027;7,5;0;0
+R034173;WR;Kunde 139;Mitte;Fachhandel;Standard;12.05.2027;11.07.2027;16,8;0;0
+R034073;WR;Kunde 139;Mitte;Fachhandel;Standard;08.06.2027;07.08.2027;12,41;0;0
+R033871;WR;Kunde 139;Mitte;Fachhandel;Standard;09.06.2027;08.08.2027;15,57;0;0
+R033971;WR;Kunde 139;Mitte;Fachhandel;Standard;09.06.2027;08.08.2027;11,85;0;0
+R034176;WR;Kunde 139;Mitte;Fachhandel;Standard;10.06.2027;09.08.2027;15,98;0;0
+R034233;WR;Kunde 139;Mitte;Fachhandel;Standard;23.06.2027;22.08.2027;7,99;0;0
+R034729;WR;Kunde 140;Ost;Fachhandel;Standard;25.05.2027;24.06.2027;15,11;6;0
+R034526;WR;Kunde 140;Ost;Fachhandel;Standard;31.05.2027;30.06.2027;14,03;0;0
+R034630;WR;Kunde 140;Ost;Fachhandel;Standard;07.06.2027;07.07.2027;15,92;0;0
+R034324;WR;Kunde 140;Ost;Fachhandel;Standard;18.06.2027;18.07.2027;11,64;0;0
+R034731;WR;Kunde 140;Ost;Fachhandel;Standard;23.06.2027;23.07.2027;13,72;0;0
+R034732;WR;Kunde 140;Ost;Fachhandel;Standard;24.06.2027;24.07.2027;13,72;0;0
+R035036;WR;Kunde 141;Nord;Küchenindustrie;Standard;07.05.2027;21.06.2027;16,59;9;0
+R035252;WR;Kunde 141;Nord;Küchenindustrie;Standard;07.05.2027;21.06.2027;12,22;9;0
+R035035;WR;Kunde 141;Nord;Küchenindustrie;Standard;13.05.2027;27.06.2027;16,59;3;0
+R035200;WR;Kunde 141;Nord;Küchenindustrie;Standard;21.05.2027;05.07.2027;11,54;0;0
+R035137;WR;Kunde 141;Nord;Küchenindustrie;Standard;24.05.2027;08.07.2027;13,01;0;0
+R034839;WR;Kunde 141;Nord;Küchenindustrie;Standard;27.05.2027;11.07.2027;10,23;0;0
+R034933;WR;Kunde 141;Nord;Küchenindustrie;Standard;27.05.2027;11.07.2027;15,14;0;0
+R034788;WR;Kunde 141;Nord;Küchenindustrie;Standard;28.05.2027;12.07.2027;11,1;0;0
+R034934;WR;Kunde 141;Nord;Küchenindustrie;Standard;28.05.2027;12.07.2027;15,14;0;0
+R034789;WR;Kunde 141;Nord;Küchenindustrie;Standard;01.06.2027;16.07.2027;9,3;0;0
+R035038;WR;Kunde 141;Nord;Küchenindustrie;Standard;01.06.2027;16.07.2027;19,28;0;0
+R035140;WR;Kunde 141;Nord;Küchenindustrie;Standard;01.06.2027;16.07.2027;13,93;0;0
+R035037;WR;Kunde 141;Nord;Küchenindustrie;Standard;11.06.2027;26.07.2027;19,31;0;0
+R035139;WR;Kunde 141;Nord;Küchenindustrie;Standard;11.06.2027;26.07.2027;13,97;0;0
+R034935;WR;Kunde 141;Nord;Küchenindustrie;Standard;17.06.2027;01.08.2027;15,49;0;0
+R035253;WR;Kunde 141;Nord;Küchenindustrie;Standard;18.06.2027;02.08.2027;12,36;0;0
+R034840;WR;Kunde 141;Nord;Küchenindustrie;Standard;21.06.2027;05.08.2027;11,1;0;0
+R034936;WR;Kunde 141;Nord;Küchenindustrie;Standard;21.06.2027;05.08.2027;15,49;0;0
+R035201;WR;Kunde 141;Nord;Küchenindustrie;Standard;22.06.2027;06.08.2027;12,89;0;0
+R035302;WR;Kunde 142;Ost;Fachhandel;Standard;21.04.2027;20.06.2027;7,31;10;0
+R035582;WR;Kunde 142;Ost;Fachhandel;Standard;04.05.2027;03.07.2027;9,04;0;0
+R035735;WR;Kunde 142;Ost;Fachhandel;Standard;31.05.2027;30.07.2027;17,88;0;0
+R035399;WR;Kunde 142;Ost;Fachhandel;Standard;03.06.2027;02.08.2027;17,78;0;0
+R035583;WR;Kunde 142;Ost;Fachhandel;Standard;21.06.2027;20.08.2027;9,62;0;0
+R035641;WR;Kunde 142;Ost;Fachhandel;Standard;24.06.2027;23.08.2027;6,66;0;0
+R035485;WR;Kunde 142;Ost;Fachhandel;Standard;28.06.2027;27.08.2027;9,78;0;0
+R035736;WR;Kunde 142;Ost;Fachhandel;Standard;30.06.2027;29.08.2027;16,98;0;0
+R036159;WR;Kunde 143;West;Fachhandel;Standard;21.05.2027;20.06.2027;8,31;10;0
+R035989;WR;Kunde 143;West;Fachhandel;Standard;03.06.2027;03.07.2027;13,16;0;0
+R036098;WR;Kunde 143;West;Fachhandel;Standard;15.06.2027;15.07.2027;7,08;0;0
+R036318;WR;Kunde 143;West;Fachhandel;Standard;22.06.2027;22.07.2027;14,9;0;0
+R036216;WR;Kunde 143;West;Fachhandel;Standard;23.06.2027;23.07.2027;11,03;0;0
+R035990;WR;Kunde 143;West;Fachhandel;Standard;24.06.2027;24.07.2027;13,03;0;0
+R036161;WR;Kunde 143;West;Fachhandel;Standard;25.06.2027;25.07.2027;8,63;0;0
+R036047;WR;Kunde 143;West;Fachhandel;Standard;30.06.2027;30.07.2027;12,71;0;0
+R036686;WR;Kunde 144;Mitte;Fachhandel;Standard;26.05.2027;10.07.2027;16,13;0;0
+R036687;WR;Kunde 144;Mitte;Fachhandel;Standard;28.05.2027;12.07.2027;16,13;0;0
+R036481;WR;Kunde 144;Mitte;Fachhandel;Standard;23.06.2027;07.08.2027;24,43;0;0
+R036587;WR;Kunde 144;Mitte;Fachhandel;Standard;23.06.2027;07.08.2027;19,56;0;0
+R036820;WR;Kunde 144;Mitte;Fachhandel;Standard;28.06.2027;12.08.2027;21,41;0;0
+R036480;WR;Kunde 144;Mitte;Fachhandel;Standard;29.06.2027;13.08.2027;24,43;0;0
+R037327;WR;Kunde 145;Schweiz;Fachhandel;Standard;08.06.2027;08.07.2027;7,78;0;0
+R037210;WR;Kunde 145;Schweiz;Fachhandel;Standard;11.06.2027;11.07.2027;4,77;0;0
+R036882;WR;Kunde 145;Schweiz;Fachhandel;Standard;21.06.2027;21.07.2027;7,54;0;0
+R036977;WR;Kunde 145;Schweiz;Fachhandel;Standard;21.06.2027;21.07.2027;11,34;0;0
+R037275;WR;Kunde 145;Schweiz;Fachhandel;Standard;25.06.2027;25.07.2027;7,96;0;0
+R037274;WR;Kunde 145;Schweiz;Fachhandel;Standard;30.06.2027;30.07.2027;7,96;0;0
+R037338;WR;Kunde 146;Süd;Küchenindustrie;Standard;20.05.2027;19.06.2027;11,84;11;1
+R037393;WR;Kunde 146;Süd;Küchenindustrie;Standard;21.05.2027;20.06.2027;12,72;10;0
+R037362;WR;Kunde 146;Süd;Küchenindustrie;Standard;31.05.2027;30.06.2027;8,1;0;0
+R037394;WR;Kunde 146;Süd;Küchenindustrie;Standard;04.06.2027;04.07.2027;12,1;0;0
+R037418;WR;Kunde 146;Süd;Küchenindustrie;Standard;22.06.2027;22.07.2027;12,4;0;0
+R037351;WR;Kunde 146;Süd;Küchenindustrie;Standard;23.06.2027;23.07.2027;12,28;0;0
+R037382;WR;Kunde 146;Süd;Küchenindustrie;Standard;28.06.2027;28.07.2027;7,9;0;0
+R037430;WR;Kunde 146;Süd;Küchenindustrie;Standard;28.06.2027;28.07.2027;5,46;0;0
+R037406;WR;Kunde 146;Süd;Küchenindustrie;Standard;29.06.2027;29.07.2027;6,5;0;0
+R037659;WR;Kunde 147;West;Objektkunden;Standard;12.05.2027;11.06.2027;20,07;19;1
+R037550;WR;Kunde 147;West;Objektkunden;Standard;14.05.2027;13.06.2027;23,05;17;1
+R037657;WR;Kunde 147;West;Objektkunden;Standard;21.05.2027;20.06.2027;20,07;10;0
+R037761;WR;Kunde 147;West;Objektkunden;Standard;24.05.2027;23.06.2027;18,46;7;0
+R037658;WR;Kunde 147;West;Objektkunden;Standard;26.05.2027;25.06.2027;20,07;5;0
+R037857;WR;Kunde 147;West;Objektkunden;Standard;01.06.2027;01.07.2027;8,69;0;0
+R037763;WR;Kunde 147;West;Objektkunden;Standard;07.06.2027;07.07.2027;20,99;0;0
+R037856;WR;Kunde 147;West;Objektkunden;Standard;08.06.2027;08.07.2027;8,74;0;0
+R037661;WR;Kunde 147;West;Objektkunden;Standard;15.06.2027;15.07.2027;25,8;0;0
+R037660;WR;Kunde 147;West;Objektkunden;Standard;17.06.2027;17.07.2027;25,8;0;0
+R037762;WR;Kunde 147;West;Objektkunden;Standard;21.06.2027;21.07.2027;20,99;0;0
+R037553;WR;Kunde 147;West;Objektkunden;Standard;28.06.2027;28.07.2027;29,63;0;0
+R037554;WR;Kunde 147;West;Objektkunden;Standard;30.06.2027;30.07.2027;29,57;0;0
+R038115;WR;Kunde 148;Schweiz;Fachhandel;Standard;09.04.2027;24.05.2027;6,13;37;3
+R038166;WR;Kunde 148;Schweiz;Fachhandel;Standard;20.04.2027;04.06.2027;9,56;26;2
+R037953;WR;Kunde 148;Schweiz;Fachhandel;Standard;21.04.2027;05.06.2027;22,05;25;2
+R038369;WR;Kunde 148;Schweiz;Fachhandel;Standard;21.04.2027;05.06.2027;9,52;25;2
+R037954;WR;Kunde 148;Schweiz;Fachhandel;Standard;26.04.2027;10.06.2027;21,94;20;1
+R038055;WR;Kunde 148;Schweiz;Fachhandel;Standard;30.04.2027;14.06.2027;16,3;16;1
+R038116;WR;Kunde 148;Schweiz;Fachhandel;Standard;05.05.2027;19.06.2027;9,91;11;1
+R038167;WR;Kunde 148;Schweiz;Fachhandel;Standard;10.05.2027;24.06.2027;11,67;6;0
+R038276;WR;Kunde 148;Schweiz;Fachhandel;Standard;10.05.2027;24.06.2027;10,93;6;0
+R038370;WR;Kunde 148;Schweiz;Fachhandel;Standard;11.05.2027;25.06.2027;11,01;5;0
+R038058;WR;Kunde 148;Schweiz;Fachhandel;Standard;14.05.2027;28.06.2027;18,82;2;0
+R037956;WR;Kunde 148;Schweiz;Fachhandel;Standard;18.05.2027;02.07.2027;15,9;0;0
+R038371;WR;Kunde 148;Schweiz;Fachhandel;Standard;19.05.2027;03.07.2027;11,01;0;0
+R037955;WR;Kunde 148;Schweiz;Fachhandel;Standard;21.05.2027;05.07.2027;16,01;0;0
+R038057;WR;Kunde 148;Schweiz;Fachhandel;Standard;24.05.2027;08.07.2027;18,95;0;0
+R038225;WR;Kunde 148;Schweiz;Fachhandel;Standard;31.05.2027;15.07.2027;13,93;0;0
+R038277;WR;Kunde 148;Schweiz;Fachhandel;Standard;02.06.2027;17.07.2027;10,43;0;0
+R037958;WR;Kunde 148;Schweiz;Fachhandel;Standard;08.06.2027;23.07.2027;17,22;0;0
+R038117;WR;Kunde 148;Schweiz;Fachhandel;Standard;14.06.2027;29.07.2027;8,06;0;0
+R038226;WR;Kunde 148;Schweiz;Fachhandel;Standard;16.06.2027;31.07.2027;14,63;0;0
+R038372;WR;Kunde 148;Schweiz;Fachhandel;Standard;17.06.2027;01.08.2027;10,47;0;0
+R037957;WR;Kunde 148;Schweiz;Fachhandel;Standard;22.06.2027;06.08.2027;17,33;0;0
+R038373;WR;Kunde 148;Schweiz;Fachhandel;Standard;24.06.2027;08.08.2027;10,46;0;0
+R038059;WR;Kunde 148;Schweiz;Fachhandel;Standard;30.06.2027;14.08.2027;19,35;0;0
+R038060;WR;Kunde 148;Schweiz;Fachhandel;Standard;30.06.2027;14.08.2027;19,22;0;0
+R038168;WR;Kunde 148;Schweiz;Fachhandel;Standard;30.06.2027;14.08.2027;11,41;0;0
+R038738;WR;Kunde 149;West;Fachhandel;Standard;14.05.2027;28.06.2027;8,6;2;0
+R038893;WR;Kunde 149;West;Fachhandel;Standard;14.05.2027;28.06.2027;3,05;2;0
+R038429;WR;Kunde 149;West;Fachhandel;Standard;21.05.2027;05.07.2027;8,41;0;0
+R038842;WR;Kunde 149;West;Fachhandel;Standard;21.05.2027;05.07.2027;3,25;0;0
+R038483;WR;Kunde 149;West;Fachhandel;Standard;25.05.2027;09.07.2027;13,3;0;0
+R038624;WR;Kunde 149;West;Fachhandel;Standard;25.05.2027;09.07.2027;10,4;0;0
+R038687;WR;Kunde 149;West;Fachhandel;Standard;27.05.2027;11.07.2027;7,53;0;0
+R038686;WR;Kunde 149;West;Fachhandel;Standard;31.05.2027;15.07.2027;7,59;0;0
+R038430;WR;Kunde 149;West;Fachhandel;Standard;03.06.2027;18.07.2027;9,55;0;0
+R038792;WR;Kunde 149;West;Fachhandel;Standard;09.06.2027;24.07.2027;14,02;0;0
+R038625;WR;Kunde 149;West;Fachhandel;Standard;10.06.2027;25.07.2027;8,28;0;0
+R038626;WR;Kunde 149;West;Fachhandel;Standard;16.06.2027;31.07.2027;8,24;0;0
+R038688;WR;Kunde 149;West;Fachhandel;Standard;21.06.2027;05.08.2027;12,54;0;0
+R038535;WR;Kunde 149;West;Fachhandel;Standard;22.06.2027;06.08.2027;8,83;0;0
+R038894;WR;Kunde 149;West;Fachhandel;Standard;24.06.2027;08.08.2027;2,81;0;0
+R038484;WR;Kunde 149;West;Fachhandel;Standard;25.06.2027;09.08.2027;13,47;0;0
+R038739;WR;Kunde 149;West;Fachhandel;Standard;29.06.2027;13.08.2027;9,73;0;0
+R038843;WR;Kunde 149;West;Fachhandel;Standard;30.06.2027;14.08.2027;2,89;0;0
+R039239;WR;Kunde 150;Süd;Objektkunden;Standard;07.05.2027;06.06.2027;7,56;24;2
+R039452;WR;Kunde 150;Süd;Objektkunden;Standard;14.05.2027;13.06.2027;15,52;17;1
+R039294;WR;Kunde 150;Süd;Objektkunden;Standard;18.05.2027;17.06.2027;6,99;13;1
+R039168;WR;Kunde 150;Süd;Objektkunden;Standard;20.05.2027;19.06.2027;8,76;11;1
+R039238;WR;Kunde 150;Süd;Objektkunden;Standard;20.05.2027;19.06.2027;7,56;11;1
+R039553;WR;Kunde 150;Süd;Objektkunden;Standard;20.05.2027;19.06.2027;21,03;11;1
+R038986;WR;Kunde 150;Süd;Objektkunden;Standard;21.05.2027;20.06.2027;13,09;10;0
+R039355;WR;Kunde 150;Süd;Objektkunden;Standard;24.05.2027;23.06.2027;8,07;7;0
+R039072;WR;Kunde 150;Süd;Objektkunden;Standard;25.05.2027;24.06.2027;8,73;6;0
+R039554;WR;Kunde 150;Süd;Objektkunden;Standard;25.05.2027;24.06.2027;20,98;6;0
+P2604-03;TS;Kunde 150;Süd;Objektkunden;Standard;26.05.2027;25.06.2027;1080,0;5;0
+R039169;WR;Kunde 150;Süd;Objektkunden;Standard;27.05.2027;26.06.2027;8,76;4;0
+R039451;WR;Kunde 150;Süd;Objektkunden;Standard;27.05.2027;26.06.2027;15,63;4;0
+R038987;WR;Kunde 150;Süd;Objektkunden;Standard;31.05.2027;30.06.2027;13,09;0;0
+R039357;WR;Kunde 150;Süd;Objektkunden;Standard;03.06.2027;03.07.2027;9,78;0;0
+R038989;WR;Kunde 150;Süd;Objektkunden;Standard;04.06.2027;04.07.2027;11,43;0;0
+R039295;WR;Kunde 150;Süd;Objektkunden;Standard;07.06.2027;07.07.2027;6,92;0;0
+R039241;WR;Kunde 150;Süd;Objektkunden;Standard;14.06.2027;14.07.2027;7,9;0;0
+R039555;WR;Kunde 150;Süd;Objektkunden;Standard;15.06.2027;15.07.2027;21,86;0;0
+R038988;WR;Kunde 150;Süd;Objektkunden;Standard;18.06.2027;18.07.2027;11,43;0;0
+R039074;WR;Kunde 150;Süd;Objektkunden;Standard;21.06.2027;21.07.2027;11,32;0;0
+R039356;WR;Kunde 150;Süd;Objektkunden;Standard;21.06.2027;21.07.2027;9,78;0;0
+R039454;WR;Kunde 150;Süd;Objektkunden;Standard;23.06.2027;23.07.2027;19,92;0;0
+R039453;WR;Kunde 150;Süd;Objektkunden;Standard;24.06.2027;24.07.2027;19,92;0;0
+R039171;WR;Kunde 150;Süd;Objektkunden;Standard;25.06.2027;25.07.2027;11,86;0;0
+R039556;WR;Kunde 150;Süd;Objektkunden;Standard;25.06.2027;25.07.2027;21,86;0;0
+R039075;WR;Kunde 150;Süd;Objektkunden;Standard;29.06.2027;29.07.2027;11,29;0;0
+R039170;WR;Kunde 150;Süd;Objektkunden;Standard;29.06.2027;29.07.2027;11,86;0;0
+R039240;WR;Kunde 150;Süd;Objektkunden;Standard;29.06.2027;29.07.2027;8,07;0;0
+R039783;WR;Kunde 151;Ost;Küchenindustrie;Standard;26.04.2027;10.06.2027;8,32;20;1
+R039625;WR;Kunde 151;Ost;Küchenindustrie;Standard;29.04.2027;13.06.2027;14,97;17;1
+R039909;WR;Kunde 151;Ost;Küchenindustrie;Standard;07.05.2027;21.06.2027;6,63;9;0
+R039857;WR;Kunde 151;Ost;Küchenindustrie;Standard;10.05.2027;24.06.2027;13,84;6;0
+R039704;WR;Kunde 151;Ost;Küchenindustrie;Standard;12.05.2027;26.06.2027;8,44;4;0
+R039626;WR;Kunde 151;Ost;Küchenindustrie;Standard;14.05.2027;28.06.2027;14,48;2;0
+R039786;WR;Kunde 151;Ost;Küchenindustrie;Standard;14.05.2027;28.06.2027;9,89;2;0
+R039960;WR;Kunde 151;Ost;Küchenindustrie;Standard;19.05.2027;03.07.2027;9,49;0;0
+R039703;WR;Kunde 151;Ost;Küchenindustrie;Standard;24.05.2027;08.07.2027;8,44;0;0
+R039785;WR;Kunde 151;Ost;Küchenindustrie;Standard;27.05.2027;11.07.2027;9,93;0;0
+R039787;WR;Kunde 151;Ost;Küchenindustrie;Standard;02.06.2027;17.07.2027;10,22;0;0
+R039910;WR;Kunde 151;Ost;Küchenindustrie;Standard;08.06.2027;23.07.2027;5,84;0;0
+R039961;WR;Kunde 151;Ost;Küchenindustrie;Standard;08.06.2027;23.07.2027;9,9;0;0
+R039858;WR;Kunde 151;Ost;Küchenindustrie;Standard;10.06.2027;25.07.2027;7,71;0;0
+R039627;WR;Kunde 151;Ost;Küchenindustrie;Standard;11.06.2027;26.07.2027;9,15;0;0
+R039628;WR;Kunde 151;Ost;Küchenindustrie;Standard;11.06.2027;26.07.2027;9,15;0;0
+R039788;WR;Kunde 151;Ost;Küchenindustrie;Standard;14.06.2027;29.07.2027;10,22;0;0
+R039706;WR;Kunde 151;Ost;Küchenindustrie;Standard;15.06.2027;30.07.2027;7,53;0;0
+R039705;WR;Kunde 151;Ost;Küchenindustrie;Standard;18.06.2027;02.08.2027;7,53;0;0
+R039859;WR;Kunde 151;Ost;Küchenindustrie;Standard;30.06.2027;14.08.2027;7,7;0;0
+R040629;WR;Kunde 152;Süd;Objektkunden;Standard;18.05.2027;17.06.2027;10,1;13;1
+R040630;WR;Kunde 152;Süd;Objektkunden;Standard;21.05.2027;20.06.2027;10,03;10;0
+R040292;WR;Kunde 152;Süd;Objektkunden;Standard;24.05.2027;23.06.2027;12,67;7;0
+R040431;WR;Kunde 152;Süd;Objektkunden;Standard;26.05.2027;25.06.2027;9,69;5;0
+R040055;WR;Kunde 152;Süd;Objektkunden;Standard;31.05.2027;30.06.2027;13,61;0;0
+R040113;WR;Kunde 152;Süd;Objektkunden;Standard;31.05.2027;30.06.2027;6,21;0;0
+R040165;WR;Kunde 152;Süd;Objektkunden;Standard;01.06.2027;01.07.2027;7,3;0;0
+R040490;WR;Kunde 152;Süd;Objektkunden;Standard;04.06.2027;04.07.2027;13,33;0;0
+R040346;WR;Kunde 152;Süd;Objektkunden;Standard;09.06.2027;09.07.2027;8,14;0;0
+R040057;WR;Kunde 152;Süd;Objektkunden;Standard;10.06.2027;10.07.2027;10,72;0;0
+R040114;WR;Kunde 152;Süd;Objektkunden;Standard;10.06.2027;10.07.2027;5,52;0;0
+R040433;WR;Kunde 152;Süd;Objektkunden;Standard;14.06.2027;14.07.2027;7,67;0;0
+R040631;WR;Kunde 152;Süd;Objektkunden;Standard;14.06.2027;14.07.2027;9,48;0;0
+R040293;WR;Kunde 152;Süd;Objektkunden;Standard;16.06.2027;16.07.2027;14,62;0;0
+R040541;WR;Kunde 152;Süd;Objektkunden;Standard;17.06.2027;17.07.2027;7,62;0;0
+R040632;WR;Kunde 152;Süd;Objektkunden;Standard;17.06.2027;17.07.2027;9,48;0;0
+R040432;WR;Kunde 152;Süd;Objektkunden;Standard;18.06.2027;18.07.2027;7,8;0;0
+R040056;WR;Kunde 152;Süd;Objektkunden;Standard;24.06.2027;24.07.2027;10,76;0;0
+R040232;WR;Kunde 152;Süd;Objektkunden;Standard;30.06.2027;30.07.2027;9,62;0;0
+R040233;WR;Kunde 152;Süd;Objektkunden;Standard;30.06.2027;30.07.2027;9,56;0;0
+R040725;WR;Kunde 153;Mitte;Objektkunden;Standard;29.04.2027;13.06.2027;10,38;17;1
+R040663;WR;Kunde 153;Mitte;Objektkunden;Standard;30.04.2027;14.06.2027;11,87;16;1
+R040697;WR;Kunde 153;Mitte;Objektkunden;Standard;30.04.2027;14.06.2027;10,62;16;1
+R040747;WR;Kunde 153;Mitte;Objektkunden;Standard;30.04.2027;14.06.2027;7,61;16;1
+R040818;WR;Kunde 153;Mitte;Objektkunden;Standard;05.05.2027;19.06.2027;6,5;11;1
+R040699;WR;Kunde 153;Mitte;Objektkunden;Standard;10.05.2027;24.06.2027;11,45;6;0
+R040748;WR;Kunde 153;Mitte;Objektkunden;Standard;10.05.2027;24.06.2027;14,97;6;0
+R040794;WR;Kunde 153;Mitte;Objektkunden;Standard;11.05.2027;25.06.2027;8,73;5;0
+R040843;WR;Kunde 153;Mitte;Objektkunden;Standard;11.05.2027;25.06.2027;11,05;5;0
+R040726;WR;Kunde 153;Mitte;Objektkunden;Standard;19.05.2027;03.07.2027;10,78;0;0
+R040700;WR;Kunde 153;Mitte;Objektkunden;Standard;20.05.2027;04.07.2027;11,45;0;0
+R040772;WR;Kunde 153;Mitte;Objektkunden;Standard;24.05.2027;08.07.2027;5,09;0;0
+R040664;WR;Kunde 153;Mitte;Objektkunden;Standard;25.05.2027;09.07.2027;10,68;0;0
+R040665;WR;Kunde 153;Mitte;Objektkunden;Standard;26.05.2027;10.07.2027;10,65;0;0
+R040844;WR;Kunde 153;Mitte;Objektkunden;Standard;27.05.2027;11.07.2027;11,05;0;0
+R040750;WR;Kunde 153;Mitte;Objektkunden;Standard;01.06.2027;16.07.2027;8,34;0;0
+R040702;WR;Kunde 153;Mitte;Objektkunden;Standard;03.06.2027;18.07.2027;13,1;0;0
+R040727;WR;Kunde 153;Mitte;Objektkunden;Standard;07.06.2027;22.07.2027;12,18;0;0
+R040796;WR;Kunde 153;Mitte;Objektkunden;Standard;08.06.2027;23.07.2027;7,74;0;0
+R040819;WR;Kunde 153;Mitte;Objektkunden;Standard;09.06.2027;24.07.2027;10,27;0;0
+R040846;WR;Kunde 153;Mitte;Objektkunden;Standard;09.06.2027;24.07.2027;9,5;0;0
+R040701;WR;Kunde 153;Mitte;Objektkunden;Standard;10.06.2027;25.07.2027;13,24;0;0
+R040666;WR;Kunde 153;Mitte;Objektkunden;Standard;16.06.2027;31.07.2027;10,65;0;0
+R040773;WR;Kunde 153;Mitte;Objektkunden;Standard;16.06.2027;31.07.2027;6,51;0;0
+R040795;WR;Kunde 153;Mitte;Objektkunden;Standard;18.06.2027;02.08.2027;7,74;0;0
+R040667;WR;Kunde 153;Mitte;Objektkunden;Standard;25.06.2027;09.08.2027;10,62;0;0
+R040845;WR;Kunde 153;Mitte;Objektkunden;Standard;29.06.2027;13.08.2027;9,57;0;0
+R040749;WR;Kunde 153;Mitte;Objektkunden;Standard;30.06.2027;14.08.2027;8,34;0;0
+R041235;WR;Kunde 154;Österreich;Objektkunden;Standard;15.04.2027;30.05.2027;12,96;31;3
+R040965;WR;Kunde 154;Österreich;Objektkunden;Standard;19.04.2027;03.06.2027;10,09;27;2
+R041085;WR;Kunde 154;Österreich;Objektkunden;Standard;19.04.2027;03.06.2027;10,54;27;2
+R041338;WR;Kunde 154;Österreich;Objektkunden;Standard;19.04.2027;03.06.2027;12,0;27;2
+R041425;WR;Kunde 154;Österreich;Objektkunden;Standard;20.04.2027;04.06.2027;8,19;26;2
+R041029;WR;Kunde 154;Österreich;Objektkunden;Standard;21.04.2027;05.06.2027;8,52;25;2
+R041175;WR;Kunde 154;Österreich;Objektkunden;Standard;27.04.2027;11.06.2027;8,84;19;1
+R040900;WR;Kunde 154;Österreich;Objektkunden;Standard;28.04.2027;12.06.2027;5,37;18;1
+R041176;WR;Kunde 154;Österreich;Objektkunden;Standard;28.04.2027;12.06.2027;8,76;18;1
+R041286;WR;Kunde 154;Österreich;Objektkunden;Standard;29.04.2027;13.06.2027;8,73;17;1
+R041427;WR;Kunde 154;Österreich;Objektkunden;Standard;03.05.2027;17.06.2027;10,44;13;1
+R041236;WR;Kunde 154;Österreich;Objektkunden;Standard;04.05.2027;18.06.2027;9,95;12;1
+R041178;WR;Kunde 154;Österreich;Objektkunden;Standard;07.05.2027;21.06.2027;11,92;9;0
+R041086;WR;Kunde 154;Österreich;Objektkunden;Standard;14.05.2027;28.06.2027;11,35;2;0
+R041287;WR;Kunde 154;Österreich;Objektkunden;Standard;14.05.2027;28.06.2027;8,2;2;0
+R041031;WR;Kunde 154;Österreich;Objektkunden;Standard;18.05.2027;02.07.2027;7,66;0;0
+R040966;WR;Kunde 154;Österreich;Objektkunden;Standard;20.05.2027;04.07.2027;8,53;0;0
+R040967;WR;Kunde 154;Österreich;Objektkunden;Standard;20.05.2027;04.07.2027;8,53;0;0
+R041030;WR;Kunde 154;Österreich;Objektkunden;Standard;25.05.2027;09.07.2027;7,66;0;0
+R040901;WR;Kunde 154;Österreich;Objektkunden;Standard;28.05.2027;12.07.2027;5,2;0;0
+R041428;WR;Kunde 154;Österreich;Objektkunden;Standard;28.05.2027;12.07.2027;10,32;0;0
+R041177;WR;Kunde 154;Österreich;Objektkunden;Standard;31.05.2027;15.07.2027;12,0;0;0
+R041339;WR;Kunde 154;Österreich;Objektkunden;Standard;31.05.2027;15.07.2027;13,4;0;0
+R041087;WR;Kunde 154;Österreich;Objektkunden;Standard;01.06.2027;16.07.2027;13,38;0;0
+R041032;WR;Kunde 154;Österreich;Objektkunden;Standard;04.06.2027;19.07.2027;9,73;0;0
+R040968;WR;Kunde 154;Österreich;Objektkunden;Standard;07.06.2027;22.07.2027;8,7;0;0
+R040969;WR;Kunde 154;Österreich;Objektkunden;Standard;07.06.2027;22.07.2027;8,7;0;0
+R041288;WR;Kunde 154;Österreich;Objektkunden;Standard;09.06.2027;24.07.2027;7,84;0;0
+R041340;WR;Kunde 154;Österreich;Objektkunden;Standard;09.06.2027;24.07.2027;7,75;0;0
+R041429;WR;Kunde 154;Österreich;Objektkunden;Standard;09.06.2027;24.07.2027;9,54;0;0
+R041430;WR;Kunde 154;Österreich;Objektkunden;Standard;14.06.2027;29.07.2027;9,43;0;0
+R041033;WR;Kunde 154;Österreich;Objektkunden;Standard;22.06.2027;06.08.2027;9,61;0;0
+R040902;WR;Kunde 154;Österreich;Objektkunden;Standard;23.06.2027;07.08.2027;5,54;0;0
+R041341;WR;Kunde 154;Österreich;Objektkunden;Standard;23.06.2027;07.08.2027;7,68;0;0
+R041237;WR;Kunde 154;Österreich;Objektkunden;Standard;25.06.2027;09.08.2027;13,24;0;0
+R041179;WR;Kunde 154;Österreich;Objektkunden;Standard;28.06.2027;12.08.2027;11,84;0;0
+R041180;WR;Kunde 154;Österreich;Objektkunden;Standard;29.06.2027;13.08.2027;11,84;0;0
+R041486;WR;Kunde 155;Süd;Fachhandel;Standard;20.05.2027;19.06.2027;11,81;11;1
+R041675;WR;Kunde 155;Süd;Fachhandel;Standard;26.05.2027;25.06.2027;7,95;5;0
+R041678;WR;Kunde 155;Süd;Fachhandel;Standard;22.06.2027;22.07.2027;8,76;0;0
+R041538;WR;Kunde 155;Süd;Fachhandel;Standard;23.06.2027;23.07.2027;10,11;0;0
+R041895;WR;Kunde 156;Nord;Küchenindustrie;Standard;14.05.2027;28.06.2027;4,87;2;0
+R041896;WR;Kunde 156;Nord;Küchenindustrie;Standard;09.06.2027;24.07.2027;8,08;0;0
+R041919;WR;Kunde 156;Nord;Küchenindustrie;Standard;22.06.2027;06.08.2027;7,54;0;0
+R041904;WR;Kunde 156;Nord;Küchenindustrie;Standard;25.06.2027;09.08.2027;7,78;0;0
+R042028;WR;Kunde 157;Schweiz;Fachhandel;Standard;03.05.2027;17.06.2027;7,53;13;1
+R042280;WR;Kunde 157;Schweiz;Fachhandel;Standard;03.05.2027;17.06.2027;10,5;13;1
+R042338;WR;Kunde 157;Schweiz;Fachhandel;Standard;11.05.2027;25.06.2027;11,63;5;0
+R042279;WR;Kunde 157;Schweiz;Fachhandel;Standard;13.05.2027;27.06.2027;10,5;3;0
+R042179;WR;Kunde 157;Schweiz;Fachhandel;Standard;20.05.2027;04.07.2027;14,89;0;0
+R042085;WR;Kunde 157;Schweiz;Fachhandel;Standard;25.05.2027;09.07.2027;9,5;0;0
+R042180;WR;Kunde 157;Schweiz;Fachhandel;Standard;25.05.2027;09.07.2027;14,89;0;0
+R042029;WR;Kunde 157;Schweiz;Fachhandel;Standard;28.05.2027;12.07.2027;7,53;0;0
+R042031;WR;Kunde 157;Schweiz;Fachhandel;Standard;04.06.2027;19.07.2027;8,68;0;0
+R042340;WR;Kunde 157;Schweiz;Fachhandel;Standard;09.06.2027;24.07.2027;7,75;0;0
+R042182;WR;Kunde 157;Schweiz;Fachhandel;Standard;10.06.2027;25.07.2027;13,22;0;0
+R042281;WR;Kunde 157;Schweiz;Fachhandel;Standard;25.06.2027;09.08.2027;9,4;0;0
+R042282;WR;Kunde 157;Schweiz;Fachhandel;Standard;25.06.2027;09.08.2027;9,39;0;0
+R042030;WR;Kunde 157;Schweiz;Fachhandel;Standard;28.06.2027;12.08.2027;8,68;0;0
+R042086;WR;Kunde 157;Schweiz;Fachhandel;Standard;29.06.2027;13.08.2027;9,14;0;0
+R042181;WR;Kunde 157;Schweiz;Fachhandel;Standard;30.06.2027;14.08.2027;13,22;0;0
+R042339;WR;Kunde 157;Schweiz;Fachhandel;Standard;30.06.2027;14.08.2027;7,75;0;0
+R043124;WR;Kunde 160;Österreich;Objektkunden;Standard;05.05.2027;04.07.2027;11,19;0;0
+R043225;WR;Kunde 160;Österreich;Objektkunden;Standard;12.05.2027;11.07.2027;15,26;0;0
+R043226;WR;Kunde 160;Österreich;Objektkunden;Standard;19.05.2027;18.07.2027;15,26;0;0
+R043167;WR;Kunde 160;Österreich;Objektkunden;Standard;24.05.2027;23.07.2027;11,44;0;0
+R043354;WR;Kunde 160;Österreich;Objektkunden;Standard;23.06.2027;22.08.2027;10,11;0;0
+R043355;WR;Kunde 160;Österreich;Objektkunden;Standard;24.06.2027;23.08.2027;10,11;0;0
+R043292;WR;Kunde 160;Österreich;Objektkunden;Standard;25.06.2027;24.08.2027;11,08;0;0
+R043126;WR;Kunde 160;Österreich;Objektkunden;Standard;28.06.2027;27.08.2027;11,51;0;0
+R043565;WR;Kunde 161;Süd;Fachhandel;Standard;11.05.2027;10.06.2027;7,97;20;1
+R043514;WR;Kunde 161;Süd;Fachhandel;Standard;12.05.2027;11.06.2027;8,59;19;1
+R043762;WR;Kunde 161;Süd;Fachhandel;Standard;19.05.2027;18.06.2027;11,16;12;1
+R043411;WR;Kunde 161;Süd;Fachhandel;Standard;25.05.2027;24.06.2027;6,1;6;0
+R043616;WR;Kunde 161;Süd;Fachhandel;Standard;27.05.2027;26.06.2027;4,27;4;0
+R043412;WR;Kunde 161;Süd;Fachhandel;Standard;01.06.2027;01.07.2027;5,57;0;0
+R043668;WR;Kunde 161;Süd;Fachhandel;Standard;01.06.2027;01.07.2027;9,88;0;0
+R043764;WR;Kunde 161;Süd;Fachhandel;Standard;15.06.2027;15.07.2027;12,18;0;0
+R043464;WR;Kunde 161;Süd;Fachhandel;Standard;22.06.2027;22.07.2027;12,17;0;0
+R043617;WR;Kunde 161;Süd;Fachhandel;Standard;25.06.2027;25.07.2027;4,5;0;0
+R043566;WR;Kunde 161;Süd;Fachhandel;Standard;29.06.2027;29.07.2027;9,18;0;0
+R043763;WR;Kunde 161;Süd;Fachhandel;Standard;29.06.2027;29.07.2027;12,24;0;0
+R043515;WR;Kunde 161;Süd;Fachhandel;Standard;30.06.2027;30.07.2027;9,26;0;0
+R044252;WR;Kunde 163;Süd;Fachhandel;Standard;28.04.2027;12.06.2027;7,98;18;1
+R044456;WR;Kunde 163;Süd;Fachhandel;Standard;04.05.2027;18.06.2027;16,82;12;1
+R044354;WR;Kunde 163;Süd;Fachhandel;Standard;12.05.2027;26.06.2027;24,54;4;0
+R044164;WR;Kunde 163;Süd;Fachhandel;Standard;14.05.2027;28.06.2027;8,48;2;0
+R044355;WR;Kunde 163;Süd;Fachhandel;Standard;19.05.2027;03.07.2027;24,5;0;0
+R044253;WR;Kunde 163;Süd;Fachhandel;Standard;25.05.2027;09.07.2027;9,1;0;0
+R044254;WR;Kunde 163;Süd;Fachhandel;Standard;25.05.2027;09.07.2027;9,09;0;0
+R044457;WR;Kunde 163;Süd;Fachhandel;Standard;28.05.2027;12.07.2027;16,82;0;0
+R044163;WR;Kunde 163;Süd;Fachhandel;Standard;31.05.2027;15.07.2027;8,48;0;0
+R044165;WR;Kunde 163;Süd;Fachhandel;Standard;09.06.2027;24.07.2027;7,93;0;0
+R044166;WR;Kunde 163;Süd;Fachhandel;Standard;15.06.2027;30.07.2027;7,91;0;0
+R044356;WR;Kunde 163;Süd;Fachhandel;Standard;15.06.2027;30.07.2027;25,69;0;0
+R044255;WR;Kunde 163;Süd;Fachhandel;Standard;17.06.2027;01.08.2027;9,21;0;0
+R044459;WR;Kunde 163;Süd;Fachhandel;Standard;17.06.2027;01.08.2027;17,84;0;0
+R044256;WR;Kunde 163;Süd;Fachhandel;Standard;23.06.2027;07.08.2027;9,2;0;0
+R044357;WR;Kunde 163;Süd;Fachhandel;Standard;23.06.2027;07.08.2027;25,69;0;0
+R044458;WR;Kunde 163;Süd;Fachhandel;Standard;30.06.2027;14.08.2027;17,84;0;0
+R044698;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;24.05.2027;23.06.2027;10,49;7;0
+R044545;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;28.05.2027;27.06.2027;11,17;3;0
+R044902;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;12,79;0;0
+R045055;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;16,06;0;0
+R045154;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;11,87;0;0
+P2605-02;TS;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;1497,6;0;0
+R045056;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;14,53;0;0
+R045057;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;02.06.2027;02.07.2027;14,44;0;0
+R044699;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;03.06.2027;03.07.2027;12,8;0;0
+R044903;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;03.06.2027;03.07.2027;13,17;0;0
+R044961;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;04.06.2027;04.07.2027;11,43;0;0
+R044904;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;07.06.2027;07.07.2027;13,16;0;0
+R045157;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;10.07.2027;10,1;0;0
+R044801;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;16,34;0;0
+R045156;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;10,35;0;0
+R044802;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;24.06.2027;24.07.2027;16,34;0;0
+R044547;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;25.06.2027;25.07.2027;11,99;0;0
+R044700;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;25.06.2027;25.07.2027;12,77;0;0
+R044546;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;29.06.2027;29.07.2027;11,99;0;0
+R044604;WR;Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;30.06.2027;30.07.2027;7,01;0;0
+R045465;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;18.05.2027;17.06.2027;12,88;13;1
+R045352;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;25.05.2027;24.06.2027;9,34;6;0
+R045255;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;26.05.2027;25.06.2027;12,18;5;0
+R045256;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;28.05.2027;27.06.2027;12,16;3;0
+R045662;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;28.05.2027;27.06.2027;16,41;3;0
+R045562;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;11,13;0;0
+R045732;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;02.06.2027;02.07.2027;8,34;0;0
+R045257;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;03.06.2027;03.07.2027;13,78;0;0
+R045731;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;07.06.2027;07.07.2027;8,34;0;0
+R045415;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;09.06.2027;09.07.2027;8,37;0;0
+R045563;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;15.06.2027;15.07.2027;11,1;0;0
+R045258;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;13,76;0;0
+R045354;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;10,2;0;0
+R045355;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;10,2;0;0
+R045665;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;17,72;0;0
+R045467;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;22.06.2027;22.07.2027;7,64;0;0
+R045414;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;25.06.2027;25.07.2027;8,37;0;0
+R045466;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;28.06.2027;28.07.2027;7,64;0;0
+R045664;WR;Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;30.06.2027;30.07.2027;17,72;0;0
+R046011;WR;Kunde 166;West;Objektkunden;Standard;01.06.2027;01.07.2027;9,35;0;0
+R045926;WR;Kunde 166;West;Objektkunden;Standard;04.06.2027;04.07.2027;12,76;0;0
+R046012;WR;Kunde 166;West;Objektkunden;Standard;23.06.2027;23.07.2027;9,35;0;0
+P2601-04;SR;Kunde 166;West;Objektkunden;Standard;24.06.2027;24.07.2027;652,8;0;0
+R045925;WR;Kunde 166;West;Objektkunden;Standard;29.06.2027;29.07.2027;12,83;0;0
+R045963;WR;Kunde 166;West;Objektkunden;Standard;30.06.2027;30.07.2027;7,62;0;0
+R046069;WR;Kunde 167;Ost;Objektkunden;Standard;10.05.2027;24.06.2027;7,76;6;0
+R046328;WR;Kunde 167;Ost;Objektkunden;Standard;14.05.2027;28.06.2027;18,25;2;0
+R046329;WR;Kunde 167;Ost;Objektkunden;Standard;18.05.2027;02.07.2027;18,25;0;0
+R046430;WR;Kunde 167;Ost;Objektkunden;Standard;19.05.2027;03.07.2027;15,76;0;0
+R046070;WR;Kunde 167;Ost;Objektkunden;Standard;21.05.2027;05.07.2027;7,72;0;0
+R046164;WR;Kunde 167;Ost;Objektkunden;Standard;21.05.2027;05.07.2027;16,0;0;0
+R046165;WR;Kunde 167;Ost;Objektkunden;Standard;24.05.2027;08.07.2027;15,96;0;0
+R046231;WR;Kunde 167;Ost;Objektkunden;Standard;24.05.2027;08.07.2027;7,88;0;0
+R046230;WR;Kunde 167;Ost;Objektkunden;Standard;27.05.2027;11.07.2027;7,88;0;0
+R046072;WR;Kunde 167;Ost;Objektkunden;Standard;03.06.2027;18.07.2027;8,78;0;0
+R046433;WR;Kunde 167;Ost;Objektkunden;Standard;03.06.2027;18.07.2027;13,18;0;0
+R046071;WR;Kunde 167;Ost;Objektkunden;Standard;07.06.2027;22.07.2027;8,82;0;0
+R046432;WR;Kunde 167;Ost;Objektkunden;Standard;16.06.2027;31.07.2027;13,18;0;0
+R046330;WR;Kunde 167;Ost;Objektkunden;Standard;17.06.2027;01.08.2027;18,28;0;0
+R046166;WR;Kunde 167;Ost;Objektkunden;Standard;21.06.2027;05.08.2027;13,36;0;0
+R046167;WR;Kunde 167;Ost;Objektkunden;Standard;22.06.2027;06.08.2027;13,32;0;0
+R046331;WR;Kunde 167;Ost;Objektkunden;Standard;22.06.2027;06.08.2027;18,28;0;0
+R046233;WR;Kunde 167;Ost;Objektkunden;Standard;28.06.2027;12.08.2027;8,05;0;0
+R046232;WR;Kunde 167;Ost;Objektkunden;Standard;30.06.2027;14.08.2027;8,23;0;0
+R046518;WR;Kunde 168;West;Fachhandel;Standard;24.05.2027;08.07.2027;3,21;0;0
+R046457;WR;Kunde 168;West;Fachhandel;Standard;10.06.2027;25.07.2027;6,67;0;0
+R046475;WR;Kunde 168;West;Fachhandel;Standard;23.06.2027;07.08.2027;7,42;0;0
+R046448;WR;Kunde 168;West;Fachhandel;Standard;28.06.2027;12.08.2027;6,05;0;0
+R047034;WR;Kunde 169;Österreich;Fachhandel;Standard;31.05.2027;30.06.2027;2,55;0;0
+R046922;WR;Kunde 169;Österreich;Fachhandel;Standard;23.06.2027;23.07.2027;12,18;0;0
+R047035;WR;Kunde 169;Österreich;Fachhandel;Standard;23.06.2027;23.07.2027;4,14;0;0
+R046723;WR;Kunde 169;Österreich;Fachhandel;Standard;24.06.2027;24.07.2027;8,15;0;0
+R046774;WR;Kunde 169;Österreich;Fachhandel;Standard;24.06.2027;24.07.2027;12,0;0;0
+R047086;WR;Kunde 169;Österreich;Fachhandel;Standard;24.06.2027;24.07.2027;11,23;0;0
+R047749;WR;Kunde 171;Schweiz;Objektkunden;Standard;19.04.2027;03.06.2027;16,94;27;2
+R047748;WR;Kunde 171;Schweiz;Objektkunden;Standard;22.04.2027;06.06.2027;16,94;24;2
+R047547;WR;Kunde 171;Schweiz;Objektkunden;Standard;28.04.2027;12.06.2027;8,19;18;1
+R047493;WR;Kunde 171;Schweiz;Objektkunden;Standard;03.05.2027;17.06.2027;8,54;13;1
+R047750;WR;Kunde 171;Schweiz;Objektkunden;Standard;11.05.2027;25.06.2027;18,22;5;0
+R047751;WR;Kunde 171;Schweiz;Objektkunden;Standard;14.05.2027;28.06.2027;18,04;2;0
+R047549;WR;Kunde 171;Schweiz;Objektkunden;Standard;18.05.2027;02.07.2027;8,52;0;0
+R047649;WR;Kunde 171;Schweiz;Objektkunden;Standard;18.05.2027;02.07.2027;16,17;0;0
+R047648;WR;Kunde 171;Schweiz;Objektkunden;Standard;24.05.2027;08.07.2027;16,17;0;0
+R047550;WR;Kunde 171;Schweiz;Objektkunden;Standard;27.05.2027;11.07.2027;8,19;0;0
+R047651;WR;Kunde 171;Schweiz;Objektkunden;Standard;01.06.2027;16.07.2027;17,41;0;0
+R047552;WR;Kunde 171;Schweiz;Objektkunden;Standard;02.06.2027;17.07.2027;9,83;0;0
+R047551;WR;Kunde 171;Schweiz;Objektkunden;Standard;18.06.2027;02.08.2027;9,83;0;0
+R047650;WR;Kunde 171;Schweiz;Objektkunden;Standard;18.06.2027;02.08.2027;17,62;0;0
+R047753;WR;Kunde 171;Schweiz;Objektkunden;Standard;18.06.2027;02.08.2027;20,22;0;0
+R047494;WR;Kunde 171;Schweiz;Objektkunden;Standard;29.06.2027;13.08.2027;10,27;0;0
+R047752;WR;Kunde 171;Schweiz;Objektkunden;Standard;30.06.2027;14.08.2027;20,22;0;0
+R048091;WR;Kunde 172;Österreich;Fachhandel;Standard;25.05.2027;09.07.2027;7,02;0;0
+R047984;WR;Kunde 172;Österreich;Fachhandel;Standard;21.06.2027;05.08.2027;8,31;0;0
+R047983;WR;Kunde 172;Österreich;Fachhandel;Standard;29.06.2027;13.08.2027;8,49;0;0
+R048092;WR;Kunde 172;Österreich;Fachhandel;Standard;30.06.2027;14.08.2027;8,74;0;0
+R048556;WR;Kunde 174;West;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;9,14;0;0
+R048555;WR;Kunde 174;West;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;9,23;0;0
+R048652;WR;Kunde 174;West;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;23,71;0;0
+P2701-01;TS;Kunde 175;Mitte;Objektkunden;Standard;14.05.2027;13.06.2027;1040,4;17;1
+R049016;WR;Kunde 175;Mitte;Objektkunden;Standard;04.05.2027;18.06.2027;8,85;12;1
+R048871;WR;Kunde 175;Mitte;Objektkunden;Standard;05.05.2027;19.06.2027;14,17;11;1
+R049074;WR;Kunde 175;Mitte;Objektkunden;Standard;18.05.2027;02.07.2027;9,53;0;0
+R049169;WR;Kunde 175;Mitte;Objektkunden;Standard;18.05.2027;02.07.2027;14,71;0;0
+R049168;WR;Kunde 175;Mitte;Objektkunden;Standard;19.05.2027;03.07.2027;14,74;0;0
+R049015;WR;Kunde 175;Mitte;Objektkunden;Standard;25.05.2027;09.07.2027;9,18;0;0
+R048872;WR;Kunde 175;Mitte;Objektkunden;Standard;26.05.2027;10.07.2027;14,17;0;0
+R048930;WR;Kunde 175;Mitte;Objektkunden;Standard;28.05.2027;12.07.2027;11,04;0;0
+R048873;WR;Kunde 175;Mitte;Objektkunden;Standard;01.06.2027;16.07.2027;12,55;0;0
+R048874;WR;Kunde 175;Mitte;Objektkunden;Standard;01.06.2027;16.07.2027;12,15;0;0
+R049017;WR;Kunde 175;Mitte;Objektkunden;Standard;02.06.2027;17.07.2027;9,83;0;0
+R048931;WR;Kunde 175;Mitte;Objektkunden;Standard;04.06.2027;19.07.2027;11,6;0;0
+R049075;WR;Kunde 175;Mitte;Objektkunden;Standard;14.06.2027;29.07.2027;10,6;0;0
+R049171;WR;Kunde 175;Mitte;Objektkunden;Standard;16.06.2027;31.07.2027;17,83;0;0
+R049018;WR;Kunde 175;Mitte;Objektkunden;Standard;18.06.2027;02.08.2027;9,51;0;0
+R049170;WR;Kunde 175;Mitte;Objektkunden;Standard;18.06.2027;02.08.2027;17,83;0;0
+R049226;WR;Kunde 176;West;Objektkunden;Standard;27.04.2027;26.06.2027;11,56;4;0
+R049437;WR;Kunde 176;West;Objektkunden;Standard;29.04.2027;28.06.2027;18,01;2;0
+R049439;WR;Kunde 176;West;Objektkunden;Standard;04.05.2027;03.07.2027;17,74;0;0
+R049227;WR;Kunde 176;West;Objektkunden;Standard;05.05.2027;04.07.2027;12,08;0;0
+R049278;WR;Kunde 176;West;Objektkunden;Standard;18.05.2027;17.07.2027;7,3;0;0
+R049341;WR;Kunde 176;West;Objektkunden;Standard;19.05.2027;18.07.2027;13,95;0;0
+R049502;WR;Kunde 176;West;Objektkunden;Standard;19.05.2027;18.07.2027;7,91;0;0
+R049501;WR;Kunde 176;West;Objektkunden;Standard;26.05.2027;25.07.2027;7,91;0;0
+R049440;WR;Kunde 176;West;Objektkunden;Standard;31.05.2027;30.07.2027;17,74;0;0
+R049441;WR;Kunde 176;West;Objektkunden;Standard;02.06.2027;01.08.2027;17,19;0;0
+R049503;WR;Kunde 176;West;Objektkunden;Standard;07.06.2027;06.08.2027;14,03;0;0
+R049228;WR;Kunde 176;West;Objektkunden;Standard;09.06.2027;08.08.2027;11,62;0;0
+R049342;WR;Kunde 176;West;Objektkunden;Standard;28.06.2027;27.08.2027;7,78;0;0
+R049442;WR;Kunde 176;West;Objektkunden;Standard;28.06.2027;27.08.2027;17,06;0;0
+R049279;WR;Kunde 176;West;Objektkunden;Standard;29.06.2027;28.08.2027;9,47;0;0
+R049343;WR;Kunde 176;West;Objektkunden;Standard;29.06.2027;28.08.2027;7,78;0;0
+R050029;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;19.05.2027;18.06.2027;14,17;12;1
+R049970;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;25.05.2027;24.06.2027;10,53;6;0
+R049725;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;26.05.2027;25.06.2027;8,33;5;0
+R049618;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;28.05.2027;27.06.2027;8,12;3;0
+R049973;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;13,14;0;0
+R049972;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;02.06.2027;02.07.2027;13,14;0;0
+R049620;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;07.06.2027;07.07.2027;9,96;0;0
+R049828;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;07.06.2027;07.07.2027;14,53;0;0
+R049726;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;10.07.2027;8,39;0;0
+R049561;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;11.06.2027;11.07.2027;7,55;0;0
+R049777;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;14.06.2027;14.07.2027;7,34;0;0
+R049621;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;9,96;0;0
+R050030;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;18.06.2027;18.07.2027;12,96;0;0
+R049560;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;22.06.2027;22.07.2027;7,64;0;0
+R049675;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;24.06.2027;24.07.2027;8,56;0;0
+R049879;WR;Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;30.06.2027;30.07.2027;12,51;0;0
+R050233;WR;Kunde 178;Schweiz;Objektkunden;Standard;14.04.2027;13.06.2027;13,49;17;1
+R050480;WR;Kunde 178;Schweiz;Objektkunden;Standard;14.04.2027;13.06.2027;14,73;17;1
+R050285;WR;Kunde 178;Schweiz;Objektkunden;Standard;15.04.2027;14.06.2027;8,71;16;1
+R050345;WR;Kunde 178;Schweiz;Objektkunden;Standard;19.04.2027;18.06.2027;14,19;12;1
+R050181;WR;Kunde 178;Schweiz;Objektkunden;Standard;28.04.2027;27.06.2027;10,86;3;0
+R050346;WR;Kunde 178;Schweiz;Objektkunden;Standard;10.05.2027;09.07.2027;9,0;0;0
+R050080;WR;Kunde 178;Schweiz;Objektkunden;Standard;11.05.2027;10.07.2027;4,86;0;0
+R050234;WR;Kunde 178;Schweiz;Objektkunden;Standard;12.05.2027;11.07.2027;8,64;0;0
+R050131;WR;Kunde 178;Schweiz;Objektkunden;Standard;13.05.2027;12.07.2027;4,91;0;0
+R050481;WR;Kunde 178;Schweiz;Objektkunden;Standard;18.05.2027;17.07.2027;8,04;0;0
+R050235;WR;Kunde 178;Schweiz;Objektkunden;Standard;20.05.2027;19.07.2027;8,46;0;0
+R050286;WR;Kunde 178;Schweiz;Objektkunden;Standard;21.05.2027;20.07.2027;8,17;0;0
+R050407;WR;Kunde 178;Schweiz;Objektkunden;Standard;24.05.2027;23.07.2027;14,74;0;0
+R050482;WR;Kunde 178;Schweiz;Objektkunden;Standard;24.05.2027;23.07.2027;7,93;0;0
+R050347;WR;Kunde 178;Schweiz;Objektkunden;Standard;26.05.2027;25.07.2027;9,0;0;0
+R050182;WR;Kunde 178;Schweiz;Objektkunden;Standard;27.05.2027;26.07.2027;12,22;0;0
+R050483;WR;Kunde 178;Schweiz;Objektkunden;Standard;01.06.2027;31.07.2027;8,84;0;0
+R050408;WR;Kunde 178;Schweiz;Objektkunden;Standard;07.06.2027;06.08.2027;14,65;0;0
+R050132;WR;Kunde 178;Schweiz;Objektkunden;Standard;09.06.2027;08.08.2027;5,94;0;0
+R050348;WR;Kunde 178;Schweiz;Objektkunden;Standard;10.06.2027;09.08.2027;8,54;0;0
+R050349;WR;Kunde 178;Schweiz;Objektkunden;Standard;14.06.2027;13.08.2027;8,47;0;0
+R050081;WR;Kunde 178;Schweiz;Objektkunden;Standard;15.06.2027;14.08.2027;6,15;0;0
+R050236;WR;Kunde 178;Schweiz;Objektkunden;Standard;17.06.2027;16.08.2027;12,23;0;0
+R050183;WR;Kunde 178;Schweiz;Objektkunden;Standard;22.06.2027;21.08.2027;12,1;0;0
+R050287;WR;Kunde 178;Schweiz;Objektkunden;Standard;24.06.2027;23.08.2027;7,27;0;0
+R050484;WR;Kunde 178;Schweiz;Objektkunden;Standard;29.06.2027;28.08.2027;8,72;0;0
+R050856;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;12.04.2027;11.06.2027;6,94;19;1
+R050988;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;12.04.2027;11.06.2027;9,98;19;1
+R051050;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;13.04.2027;12.06.2027;7,99;18;1
+R050989;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;15.04.2027;14.06.2027;9,98;16;1
+R050805;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;22.04.2027;21.06.2027;9,96;9;0
+R050558;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;23.04.2027;22.06.2027;7,72;8;0
+R050907;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;23.04.2027;22.06.2027;5,29;8;0
+R050658;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;30.04.2027;29.06.2027;16,73;1;0
+R050661;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;03.05.2027;02.07.2027;14,16;0;0
+R050559;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;07.05.2027;06.07.2027;10,15;0;0
+R050747;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;07.05.2027;06.07.2027;9,31;0;0
+R050908;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;07.05.2027;06.07.2027;4,73;0;0
+R050991;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;07.05.2027;06.07.2027;8,22;0;0
+R051052;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;11.05.2027;10.07.2027;14,33;0;0
+R050748;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;13.05.2027;12.07.2027;9,27;0;0
+R050660;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;14.05.2027;13.07.2027;14,16;0;0
+R050560;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;18.05.2027;17.07.2027;9,75;0;0
+R050806;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;21.05.2027;20.07.2027;9,7;0;0
+R051103;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;26.05.2027;25.07.2027;10,56;0;0
+R050857;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;27.05.2027;26.07.2027;6,79;0;0
+R050990;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;27.05.2027;26.07.2027;8,26;0;0
+R050992;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;01.06.2027;31.07.2027;10,91;0;0
+R051104;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;02.06.2027;01.08.2027;10,33;0;0
+R050561;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;07.06.2027;06.08.2027;8,94;0;0
+R050750;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;08.06.2027;07.08.2027;10,63;0;0
+R050909;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;08.06.2027;07.08.2027;3,81;0;0
+R050663;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;09.06.2027;08.08.2027;16,4;0;0
+R050858;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;10.06.2027;09.08.2027;7,58;0;0
+R050662;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;17.06.2027;16.08.2027;16,41;0;0
+R050749;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;18.06.2027;17.08.2027;10,63;0;0
+R050807;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;21.06.2027;20.08.2027;11,57;0;0
+R050993;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;21.06.2027;20.08.2027;10,91;0;0
+R050562;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;22.06.2027;21.08.2027;8,53;0;0
+R051053;WR;Kunde 179;West;Öffentliche Auftraggeber;Standard;23.06.2027;22.08.2027;14,88;0;0
+R051160;WR;Kunde 180;Süd;Küchenindustrie;Standard;26.05.2027;10.07.2027;9,01;0;0
+R051159;WR;Kunde 180;Süd;Küchenindustrie;Standard;27.05.2027;11.07.2027;9,02;0;0
+R051212;WR;Kunde 180;Süd;Küchenindustrie;Standard;28.05.2027;12.07.2027;7,97;0;0
+R051127;WR;Kunde 180;Süd;Küchenindustrie;Standard;31.05.2027;15.07.2027;10,19;0;0
+R051128;WR;Kunde 180;Süd;Küchenindustrie;Standard;01.06.2027;16.07.2027;10,02;0;0
+R051161;WR;Kunde 180;Süd;Küchenindustrie;Standard;07.06.2027;22.07.2027;9,13;0;0
+R051189;WR;Kunde 180;Süd;Küchenindustrie;Standard;10.06.2027;25.07.2027;8,03;0;0
+R051213;WR;Kunde 180;Süd;Küchenindustrie;Standard;23.06.2027;07.08.2027;11,0;0;0
+R051162;WR;Kunde 180;Süd;Küchenindustrie;Standard;24.06.2027;08.08.2027;9,13;0;0
+R051405;WR;Kunde 181;Mitte;Objektkunden;Standard;07.05.2027;06.06.2027;8,6;24;2
+R051622;WR;Kunde 181;Mitte;Objektkunden;Standard;13.05.2027;12.06.2027;11,09;18;1
+R051306;WR;Kunde 181;Mitte;Objektkunden;Standard;19.05.2027;18.06.2027;14,66;12;1
+R051528;WR;Kunde 181;Mitte;Objektkunden;Standard;19.05.2027;18.06.2027;11,59;12;1
+R051307;WR;Kunde 181;Mitte;Objektkunden;Standard;20.05.2027;19.06.2027;14,66;11;1
+R051680;WR;Kunde 181;Mitte;Objektkunden;Standard;21.05.2027;20.06.2027;9,55;10;0
+R051476;WR;Kunde 181;Mitte;Objektkunden;Standard;26.05.2027;25.06.2027;13,79;5;0
+R051406;WR;Kunde 181;Mitte;Objektkunden;Standard;27.05.2027;26.06.2027;8,48;4;0
+R051477;WR;Kunde 181;Mitte;Objektkunden;Standard;01.06.2027;01.07.2027;14,66;0;0
+R051529;WR;Kunde 181;Mitte;Objektkunden;Standard;04.06.2027;04.07.2027;12,3;0;0
+R051623;WR;Kunde 181;Mitte;Objektkunden;Standard;04.06.2027;04.07.2027;12,94;0;0
+R051408;WR;Kunde 181;Mitte;Objektkunden;Standard;08.06.2027;08.07.2027;11,12;0;0
+R051681;WR;Kunde 181;Mitte;Objektkunden;Standard;09.06.2027;09.07.2027;8,59;0;0
+R051309;WR;Kunde 181;Mitte;Objektkunden;Standard;10.06.2027;10.07.2027;16,26;0;0
+R051624;WR;Kunde 181;Mitte;Objektkunden;Standard;11.06.2027;11.07.2027;12,94;0;0
+R051308;WR;Kunde 181;Mitte;Objektkunden;Standard;22.06.2027;22.07.2027;16,26;0;0
+R051407;WR;Kunde 181;Mitte;Objektkunden;Standard;23.06.2027;23.07.2027;11,23;0;0
+R052041;WR;Kunde 182;Schweiz;Fachhandel;Standard;21.05.2027;20.06.2027;6,22;10;0
+R051991;WR;Kunde 182;Schweiz;Fachhandel;Standard;21.06.2027;21.07.2027;5,29;0;0
+R051834;WR;Kunde 182;Schweiz;Fachhandel;Standard;22.06.2027;22.07.2027;2,96;0;0
+R052042;WR;Kunde 182;Schweiz;Fachhandel;Standard;28.06.2027;28.07.2027;6,22;0;0
+R052530;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;10.05.2027;24.06.2027;9,71;6;0
+R052288;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;21.05.2027;05.07.2027;10,25;0;0
+R052384;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;10.06.2027;25.07.2027;19,01;0;0
+R052531;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;11.06.2027;26.07.2027;10,11;0;0
+R052615;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;24.06.2027;08.08.2027;14,7;0;0
+R052289;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;25.06.2027;09.08.2027;10,25;0;0
+R052237;WR;Kunde 183;Süd;Öffentliche Auftraggeber;Standard;30.06.2027;14.08.2027;8,41;0;0
+R052851;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;14.05.2027;13.06.2027;27,8;17;1
+R052714;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;18.05.2027;17.06.2027;14,68;13;1
+R052991;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;19.05.2027;18.06.2027;11,52;12;1
+R052990;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;11,52;0;0
+R052853;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;04.06.2027;04.07.2027;25,26;0;0
+R052919;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;04.06.2027;04.07.2027;7,94;0;0
+R052992;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;04.06.2027;04.07.2027;9,09;0;0
+R052716;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;11.06.2027;11.07.2027;18,08;0;0
+R052715;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;15.06.2027;15.07.2027;18,08;0;0
+R052854;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;15.06.2027;15.07.2027;25,26;0;0
+R052993;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;17.06.2027;17.07.2027;8,89;0;0
+R052855;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;21.06.2027;21.07.2027;25,21;0;0
+R052920;WR;Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;28.06.2027;28.07.2027;7,88;0;0
+R053206;WR;Kunde 185;Ost;Fachhandel;Standard;25.06.2027;09.08.2027;15,61;0;0
+R053302;WR;Kunde 185;Ost;Fachhandel;Standard;28.06.2027;12.08.2027;10,63;0;0
+R053057;WR;Kunde 185;Ost;Fachhandel;Standard;29.06.2027;13.08.2027;14,73;0;0
+R053417;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;14.05.2027;13.06.2027;12,48;17;1
+R053379;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;21.05.2027;20.06.2027;16,55;10;0
+R053378;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;25.05.2027;24.06.2027;16,59;6;0
+R053418;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;27.05.2027;26.06.2027;12,47;4;0
+R053325;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;28.05.2027;27.06.2027;10,71;3;0
+R053458;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;7,88;0;0
+R053352;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;02.06.2027;02.07.2027;17,04;0;0
+R053381;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;03.06.2027;03.07.2027;19,45;0;0
+R053401;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;03.06.2027;03.07.2027;7,71;0;0
+R053442;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;03.06.2027;03.07.2027;8,78;0;0
+R053420;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;07.06.2027;07.07.2027;13,3;0;0
+R053353;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;08.06.2027;08.07.2027;17,04;0;0
+R053380;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;08.06.2027;08.07.2027;19,45;0;0
+R053326;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;14.06.2027;14.07.2027;10,29;0;0
+R053327;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;16.06.2027;16.07.2027;10,29;0;0
+R053441;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;22.06.2027;22.07.2027;8,78;0;0
+R053419;WR;Kunde 186;West;Öffentliche Auftraggeber;Standard;25.06.2027;25.07.2027;13,31;0;0
+R053600;WR;Kunde 187;Süd;Fachhandel;Standard;29.04.2027;13.06.2027;9,02;17;1
+R053603;WR;Kunde 187;Süd;Fachhandel;Standard;04.05.2027;18.06.2027;12,43;12;1
+R053509;WR;Kunde 187;Süd;Fachhandel;Standard;15.06.2027;30.07.2027;9,39;0;0
+R053758;WR;Kunde 187;Süd;Fachhandel;Standard;25.06.2027;09.08.2027;14,14;0;0
+R053815;WR;Kunde 187;Süd;Fachhandel;Standard;29.06.2027;13.08.2027;11,8;0;0
+R053919;WR;Kunde 188;Schweiz;Fachhandel;Standard;28.04.2027;27.06.2027;13,7;3;0
+R054101;WR;Kunde 188;Schweiz;Fachhandel;Standard;29.04.2027;28.06.2027;10,01;2;0
+R054225;WR;Kunde 188;Schweiz;Fachhandel;Standard;04.05.2027;03.07.2027;6,58;0;0
+R053920;WR;Kunde 188;Schweiz;Fachhandel;Standard;05.05.2027;04.07.2027;13,47;0;0
+R054010;WR;Kunde 188;Schweiz;Fachhandel;Standard;14.05.2027;13.07.2027;10,99;0;0
+R054102;WR;Kunde 188;Schweiz;Fachhandel;Standard;18.05.2027;17.07.2027;9,96;0;0
+R054103;WR;Kunde 188;Schweiz;Fachhandel;Standard;18.05.2027;17.07.2027;9,96;0;0
+R054172;WR;Kunde 188;Schweiz;Fachhandel;Standard;21.05.2027;20.07.2027;14,34;0;0
+R054011;WR;Kunde 188;Schweiz;Fachhandel;Standard;26.05.2027;25.07.2027;10,99;0;0
+R054104;WR;Kunde 188;Schweiz;Fachhandel;Standard;01.06.2027;31.07.2027;9,5;0;0
+R053921;WR;Kunde 188;Schweiz;Fachhandel;Standard;03.06.2027;02.08.2027;9,52;0;0
+R054013;WR;Kunde 188;Schweiz;Fachhandel;Standard;04.06.2027;03.08.2027;9,04;0;0
+R054226;WR;Kunde 188;Schweiz;Fachhandel;Standard;07.06.2027;06.08.2027;6,85;0;0
+R054173;WR;Kunde 188;Schweiz;Fachhandel;Standard;11.06.2027;10.08.2027;9,06;0;0
+R054105;WR;Kunde 188;Schweiz;Fachhandel;Standard;17.06.2027;16.08.2027;9,5;0;0
+R054174;WR;Kunde 188;Schweiz;Fachhandel;Standard;23.06.2027;22.08.2027;9,05;0;0
+R053922;WR;Kunde 188;Schweiz;Fachhandel;Standard;24.06.2027;23.08.2027;9,44;0;0
+R054012;WR;Kunde 188;Schweiz;Fachhandel;Standard;30.06.2027;29.08.2027;9,04;0;0
+R054270;WR;Kunde 189;Österreich;Fachhandel;Standard;11.05.2027;10.06.2027;9,21;20;1
+R054288;WR;Kunde 189;Österreich;Fachhandel;Standard;18.05.2027;17.06.2027;8,57;13;1
+R054238;WR;Kunde 189;Österreich;Fachhandel;Standard;19.05.2027;18.06.2027;9,65;12;1
+R054257;WR;Kunde 189;Österreich;Fachhandel;Standard;25.05.2027;24.06.2027;9,8;6;0
+R054269;WR;Kunde 189;Österreich;Fachhandel;Standard;27.05.2027;26.06.2027;9,21;4;0
+R054239;WR;Kunde 189;Österreich;Fachhandel;Standard;28.05.2027;27.06.2027;9,65;3;0
+R054271;WR;Kunde 189;Österreich;Fachhandel;Standard;03.06.2027;03.07.2027;10,22;0;0
+R054240;WR;Kunde 189;Österreich;Fachhandel;Standard;07.06.2027;07.07.2027;14,78;0;0
+R054272;WR;Kunde 189;Österreich;Fachhandel;Standard;16.06.2027;16.07.2027;10,18;0;0
+R054241;WR;Kunde 189;Österreich;Fachhandel;Standard;17.06.2027;17.07.2027;14,58;0;0
+R054289;WR;Kunde 189;Österreich;Fachhandel;Standard;22.06.2027;22.07.2027;12,23;0;0
+R054258;WR;Kunde 189;Österreich;Fachhandel;Standard;29.06.2027;29.07.2027;12,34;0;0
+R054501;WR;Kunde 190;Süd;Objektkunden;Standard;27.04.2027;11.06.2027;2,19;19;1
+R054459;WR;Kunde 190;Süd;Objektkunden;Standard;07.05.2027;21.06.2027;2,66;9;0
+R054502;WR;Kunde 190;Süd;Objektkunden;Standard;07.05.2027;21.06.2027;2,43;9;0
+R054330;WR;Kunde 190;Süd;Objektkunden;Standard;10.05.2027;24.06.2027;10,59;6;0
+R054353;WR;Kunde 190;Süd;Objektkunden;Standard;10.05.2027;24.06.2027;13,2;6;0
+R054309;WR;Kunde 190;Süd;Objektkunden;Standard;19.05.2027;03.07.2027;5,88;0;0
+R054395;WR;Kunde 190;Süd;Objektkunden;Standard;19.05.2027;03.07.2027;9,41;0;0
+R054438;WR;Kunde 190;Süd;Objektkunden;Standard;19.05.2027;03.07.2027;4,83;0;0
+R054480;WR;Kunde 190;Süd;Objektkunden;Standard;19.05.2027;03.07.2027;7,81;0;0
+R054481;WR;Kunde 190;Süd;Objektkunden;Standard;19.05.2027;03.07.2027;7,45;0;0
+R054417;WR;Kunde 190;Süd;Objektkunden;Standard;25.05.2027;09.07.2027;9,87;0;0
+R054374;WR;Kunde 190;Süd;Objektkunden;Standard;26.05.2027;10.07.2027;10,68;0;0
+R054375;WR;Kunde 190;Süd;Objektkunden;Standard;04.06.2027;19.07.2027;10,04;0;0
+R054503;WR;Kunde 190;Süd;Objektkunden;Standard;07.06.2027;22.07.2027;2,67;0;0
+R054354;WR;Kunde 190;Süd;Objektkunden;Standard;17.06.2027;01.08.2027;12,65;0;0
+R054331;WR;Kunde 190;Süd;Objektkunden;Standard;18.06.2027;02.08.2027;10,98;0;0
+R054396;WR;Kunde 190;Süd;Objektkunden;Standard;18.06.2027;02.08.2027;10,59;0;0
+R054460;WR;Kunde 190;Süd;Objektkunden;Standard;18.06.2027;02.08.2027;2,93;0;0
+R054482;WR;Kunde 190;Süd;Objektkunden;Standard;24.06.2027;08.08.2027;14,91;0;0
+R054310;WR;Kunde 190;Süd;Objektkunden;Standard;29.06.2027;13.08.2027;5,1;0;0
+R054418;WR;Kunde 190;Süd;Objektkunden;Standard;29.06.2027;13.08.2027;13,77;0;0
+R054439;WR;Kunde 190;Süd;Objektkunden;Standard;30.06.2027;14.08.2027;5,86;0;0
+R054701;WR;Kunde 191;Süd;Objektkunden;Standard;21.04.2027;05.06.2027;11,27;25;2
+R054700;WR;Kunde 191;Süd;Objektkunden;Standard;22.04.2027;06.06.2027;11,27;24;2
+R054882;WR;Kunde 191;Süd;Objektkunden;Standard;29.04.2027;13.06.2027;7,51;17;1
+R054553;WR;Kunde 191;Süd;Objektkunden;Standard;03.05.2027;17.06.2027;6,57;13;1
+R054608;WR;Kunde 191;Süd;Objektkunden;Standard;07.05.2027;21.06.2027;14,51;9;0
+R054797;WR;Kunde 191;Süd;Objektkunden;Standard;11.05.2027;25.06.2027;8,56;5;0
+R054940;WR;Kunde 191;Süd;Objektkunden;Standard;20.05.2027;04.07.2027;5,92;0;0
+R054883;WR;Kunde 191;Süd;Objektkunden;Standard;21.05.2027;05.07.2027;9,27;0;0
+R054703;WR;Kunde 191;Süd;Objektkunden;Standard;24.05.2027;08.07.2027;11,92;0;0
+R054702;WR;Kunde 191;Süd;Objektkunden;Standard;28.05.2027;12.07.2027;11,92;0;0
+R054796;WR;Kunde 191;Süd;Objektkunden;Standard;28.05.2027;12.07.2027;8,56;0;0
+R054884;WR;Kunde 191;Süd;Objektkunden;Standard;28.05.2027;12.07.2027;9,23;0;0
+R054609;WR;Kunde 191;Süd;Objektkunden;Standard;03.06.2027;18.07.2027;14,6;0;0
+R054704;WR;Kunde 191;Süd;Objektkunden;Standard;03.06.2027;18.07.2027;9,65;0;0
+R054799;WR;Kunde 191;Süd;Objektkunden;Standard;03.06.2027;18.07.2027;10,74;0;0
+R054798;WR;Kunde 191;Süd;Objektkunden;Standard;04.06.2027;19.07.2027;10,82;0;0
+R054554;WR;Kunde 191;Süd;Objektkunden;Standard;08.06.2027;23.07.2027;6,39;0;0
+R054886;WR;Kunde 191;Süd;Objektkunden;Standard;08.06.2027;23.07.2027;9,48;0;0
+R054885;WR;Kunde 191;Süd;Objektkunden;Standard;11.06.2027;26.07.2027;9,48;0;0
+R054941;WR;Kunde 191;Süd;Objektkunden;Standard;15.06.2027;30.07.2027;5,92;0;0
+R054705;WR;Kunde 191;Süd;Objektkunden;Standard;18.06.2027;02.08.2027;9,59;0;0
+R055063;WR;Kunde 192;Nord;Küchenindustrie;Standard;31.05.2027;30.06.2027;10,84;0;0
+R055126;WR;Kunde 192;Nord;Küchenindustrie;Standard;01.06.2027;01.07.2027;14,51;0;0
+R054997;WR;Kunde 192;Nord;Küchenindustrie;Standard;04.06.2027;04.07.2027;7,72;0;0
+R055025;WR;Kunde 192;Nord;Küchenindustrie;Standard;10.06.2027;10.07.2027;5,99;0;0
+R055097;WR;Kunde 192;Nord;Küchenindustrie;Standard;16.06.2027;16.07.2027;4,65;0;0
+R054998;WR;Kunde 192;Nord;Küchenindustrie;Standard;22.06.2027;22.07.2027;7,7;0;0
+R055064;WR;Kunde 192;Nord;Küchenindustrie;Standard;22.06.2027;22.07.2027;8,07;0;0
+R055065;WR;Kunde 192;Nord;Küchenindustrie;Standard;23.06.2027;23.07.2027;7,99;0;0
+R054968;WR;Kunde 192;Nord;Küchenindustrie;Standard;24.06.2027;24.07.2027;7,68;0;0
+R055173;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;27.04.2027;26.06.2027;14,76;4;0
+R055223;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;27.04.2027;26.06.2027;8,57;4;0
+R055197;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;28.04.2027;27.06.2027;10,29;3;0
+R055198;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;30.04.2027;29.06.2027;10,29;1;0
+R055263;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;30.04.2027;29.06.2027;6,93;1;0
+R055297;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;03.05.2027;02.07.2027;8,85;0;0
+R055141;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;05.05.2027;04.07.2027;4,27;0;0
+R055226;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;07.05.2027;06.07.2027;8,24;0;0
+R055157;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;10.05.2027;09.07.2027;11,11;0;0
+R055200;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;13.05.2027;12.07.2027;10,57;0;0
+R055199;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;14.05.2027;13.07.2027;10,57;0;0
+R055280;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;14.05.2027;13.07.2027;9,8;0;0
+R055175;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;18.05.2027;17.07.2027;7,56;0;0
+R055298;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;18.05.2027;17.07.2027;8,57;0;0
+R055174;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;19.05.2027;18.07.2027;7,56;0;0
+R055248;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;20.05.2027;19.07.2027;13,27;0;0
+R055225;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;21.05.2027;20.07.2027;8,24;0;0
+R055316;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;24.05.2027;23.07.2027;5,87;0;0
+R055264;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;26.05.2027;25.07.2027;6,52;0;0
+R055176;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;01.06.2027;31.07.2027;10,25;0;0
+R055317;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;01.06.2027;31.07.2027;6,33;0;0
+R055177;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;04.06.2027;03.08.2027;10,24;0;0
+R055202;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;04.06.2027;03.08.2027;8,94;0;0
+R055299;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;04.06.2027;03.08.2027;13,82;0;0
+R055249;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;09.08.2027;12,53;0;0
+R055227;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;15.06.2027;14.08.2027;9,56;0;0
+R055228;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;15.06.2027;14.08.2027;9,23;0;0
+R055142;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;18.06.2027;17.08.2027;4,39;0;0
+R055158;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;23.06.2027;22.08.2027;11,61;0;0
+R055281;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;24.06.2027;23.08.2027;10,34;0;0
+R055265;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;25.06.2027;24.08.2027;6,52;0;0
+R055201;WR;Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;29.06.2027;28.08.2027;8,94;0;0
+R055411;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;12.05.2027;11.06.2027;16,51;19;1
+R055512;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;13.05.2027;12.06.2027;14,84;18;1
+R055622;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;21.05.2027;20.06.2027;9,35;10;0
+R055767;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;26.05.2027;25.06.2027;17,73;5;0
+R055410;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;16,57;0;0
+R055571;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;10,55;0;0
+R055674;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;01.06.2027;01.07.2027;11,16;0;0
+R055412;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;10.07.2027;15,02;0;0
+R055413;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;10.07.2027;15,02;0;0
+R055514;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;10.07.2027;17,16;0;0
+R055770;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;10.06.2027;10.07.2027;17,35;0;0
+R055623;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;14.06.2027;14.07.2027;10,54;0;0
+R055515;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;15.06.2027;15.07.2027;17,16;0;0
+R055572;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;22.06.2027;22.07.2027;10,55;0;0
+R055769;WR;Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;29.06.2027;29.07.2027;17,35;0;0
+R056030;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;24.05.2027;23.06.2027;10,42;7;0
+R055972;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;27.05.2027;26.06.2027;22,07;4;0
+R055869;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;31.05.2027;30.06.2027;12,81;0;0
+R056134;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;23.06.2027;23.07.2027;20,08;0;0
+R055974;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;25.06.2027;25.07.2027;18,83;0;0
+R056236;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;25.06.2027;25.07.2027;16,55;0;0
+R055871;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;28.06.2027;28.07.2027;14,0;0;0
+R056326;WR;Kunde 195;Nord;Öffentliche Auftraggeber;Standard;30.06.2027;30.07.2027;10,57;0;0
+R056687;WR;Kunde 196;Nord;Fachhandel;Standard;12.05.2027;26.06.2027;5,98;4;0
+R056534;WR;Kunde 196;Nord;Fachhandel;Standard;20.05.2027;04.07.2027;4,48;0;0
+R056535;WR;Kunde 196;Nord;Fachhandel;Standard;01.06.2027;16.07.2027;6,36;0;0
+R056791;WR;Kunde 196;Nord;Fachhandel;Standard;09.06.2027;24.07.2027;4,29;0;0
+R056484;WR;Kunde 196;Nord;Fachhandel;Standard;10.06.2027;25.07.2027;6,13;0;0
+R056433;WR;Kunde 196;Nord;Fachhandel;Standard;15.06.2027;30.07.2027;7,7;0;0
+R056688;WR;Kunde 196;Nord;Fachhandel;Standard;28.06.2027;12.08.2027;7,21;0;0
+R056840;WR;Kunde 197;West;Küchenindustrie;Standard;20.04.2027;19.06.2027;7,33;11;1
+R056993;WR;Kunde 197;West;Küchenindustrie;Standard;21.04.2027;20.06.2027;7,66;10;0
+R057198;WR;Kunde 197;West;Küchenindustrie;Standard;03.05.2027;02.07.2027;2,37;0;0
+R056841;WR;Kunde 197;West;Küchenindustrie;Standard;18.05.2027;17.07.2027;8,18;0;0
+R056943;WR;Kunde 197;West;Küchenindustrie;Standard;18.05.2027;17.07.2027;1,77;0;0
+R057096;WR;Kunde 197;West;Küchenindustrie;Standard;19.05.2027;18.07.2027;8,74;0;0
+R057045;WR;Kunde 197;West;Küchenindustrie;Standard;21.05.2027;20.07.2027;3,82;0;0
+R057147;WR;Kunde 197;West;Küchenindustrie;Standard;21.05.2027;20.07.2027;6,73;0;0
+R056994;WR;Kunde 197;West;Küchenindustrie;Standard;24.05.2027;23.07.2027;8,89;0;0
+R056892;WR;Kunde 197;West;Küchenindustrie;Standard;31.05.2027;30.07.2027;7,91;0;0
+R057199;WR;Kunde 197;West;Küchenindustrie;Standard;01.06.2027;31.07.2027;2,98;0;0
+R057097;WR;Kunde 197;West;Küchenindustrie;Standard;08.06.2027;07.08.2027;7,49;0;0
+R057148;WR;Kunde 197;West;Küchenindustrie;Standard;08.06.2027;07.08.2027;8,38;0;0
+R056944;WR;Kunde 197;West;Küchenindustrie;Standard;09.06.2027;08.08.2027;1,83;0;0
+R057046;WR;Kunde 197;West;Küchenindustrie;Standard;23.06.2027;22.08.2027;3,62;0;0
+R056995;WR;Kunde 197;West;Küchenindustrie;Standard;24.06.2027;23.08.2027;7,28;0;0
+R056842;WR;Kunde 197;West;Küchenindustrie;Standard;25.06.2027;24.08.2027;10,66;0;0
+R056893;WR;Kunde 197;West;Küchenindustrie;Standard;28.06.2027;27.08.2027;10,54;0;0
+R057267;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;05.04.2027;04.06.2027;8,31;26;2
+R057367;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;05.04.2027;04.06.2027;11,72;26;2
+R057640;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;05.04.2027;04.06.2027;7,53;26;2
+R057368;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;07.04.2027;06.06.2027;11,72;24;2
+R057459;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;12.04.2027;11.06.2027;9,4;19;1
+R057458;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;14.04.2027;13.06.2027;9,4;17;1
+R057522;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;22.04.2027;21.06.2027;14,6;9;0
+R057639;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;30.04.2027;29.06.2027;7,54;1;0
+R057269;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;04.05.2027;03.07.2027;11,32;0;0
+R057461;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;04.05.2027;03.07.2027;8,31;0;0
+R057641;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;05.05.2027;04.07.2027;8,85;0;0
+R057523;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;10.05.2027;09.07.2027;8,12;0;0
+R057270;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;11.05.2027;10.07.2027;11,32;0;0
+R057577;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;20.05.2027;19.07.2027;14,23;0;0
+R057524;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;21.05.2027;20.07.2027;8,12;0;0
+R057370;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;26.05.2027;25.07.2027;11,14;0;0
+R057460;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;28.05.2027;27.07.2027;8,67;0;0
+R057642;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;28.05.2027;27.07.2027;8,85;0;0
+P2703-01;TS;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;30.06.2027;30.07.2027;826,8;0;0
+R057369;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;31.05.2027;30.07.2027;11,14;0;0
+R057462;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;10.06.2027;09.08.2027;10,12;0;0
+R057272;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;14.06.2027;13.08.2027;10,04;0;0
+R057271;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;15.06.2027;14.08.2027;10,13;0;0
+R057463;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;15.06.2027;14.08.2027;10,12;0;0
+R057578;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;17.06.2027;16.08.2027;13,58;0;0
+R057525;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;18.06.2027;17.08.2027;7,76;0;0
+R057644;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;18.06.2027;17.08.2027;8,18;0;0
+R057372;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;21.06.2027;20.08.2027;9,99;0;0
+R057526;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;21.06.2027;20.08.2027;7,76;0;0
+R057643;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;24.06.2027;23.08.2027;8,19;0;0
+R057371;WR;Kunde 198;Nord;Öffentliche Auftraggeber;Standard;29.06.2027;28.08.2027;10,04;0;0
+R058055;WR;Kunde 199;Schweiz;Fachhandel;Standard;26.05.2027;10.07.2027;6,98;0;0
+R057801;WR;Kunde 199;Schweiz;Fachhandel;Standard;01.06.2027;16.07.2027;8,08;0;0
+R057852;WR;Kunde 199;Schweiz;Fachhandel;Standard;02.06.2027;17.07.2027;6,44;0;0
+R057699;WR;Kunde 199;Schweiz;Fachhandel;Standard;07.06.2027;22.07.2027;2,3;0;0
+R057750;WR;Kunde 199;Schweiz;Fachhandel;Standard;08.06.2027;23.07.2027;5,09;0;0
+R057903;WR;Kunde 199;Schweiz;Fachhandel;Standard;24.06.2027;08.08.2027;7,6;0;0
+R058357;WR;Kunde 200;West;Möbelindustrie;Standard;05.05.2027;04.06.2027;12,73;26;2
+R058248;WR;Kunde 200;West;Möbelindustrie;Standard;10.05.2027;09.06.2027;8,91;21;2
+R058106;WR;Kunde 200;West;Möbelindustrie;Standard;20.05.2027;19.06.2027;11,3;11;1
+R058157;WR;Kunde 200;West;Möbelindustrie;Standard;20.05.2027;19.06.2027;10,68;11;1
+R058249;WR;Kunde 200;West;Möbelindustrie;Standard;28.05.2027;27.06.2027;8,8;3;0
+R058306;WR;Kunde 200;West;Möbelindustrie;Standard;28.05.2027;27.06.2027;8,06;3;0
+R058251;WR;Kunde 200;West;Möbelindustrie;Standard;04.06.2027;04.07.2027;11,59;0;0
+R058250;WR;Kunde 200;West;Möbelindustrie;Standard;07.06.2027;07.07.2027;11,7;0;0
+R058307;WR;Kunde 200;West;Möbelindustrie;Standard;09.06.2027;09.07.2027;8,01;0;0
+R058107;WR;Kunde 200;West;Möbelindustrie;Standard;11.06.2027;11.07.2027;12,61;0;0
+R058358;WR;Kunde 200;West;Möbelindustrie;Standard;11.06.2027;11.07.2027;13,77;0;0
+R058158;WR;Kunde 200;West;Möbelindustrie;Standard;30.06.2027;30.07.2027;12,41;0;0

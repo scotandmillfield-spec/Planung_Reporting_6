@@ -1,0 +1,1648 @@
+﻿Kunde;Region;Kundengruppe;Kundentyp;Monat;Liefermenge_Stueck;Umsatz_TEUR;Reklamationen_Anzahl;Reklamationsmenge_Stueck;Ruecknahme_Stueck;Gutschrift_TEUR;Storno_Lieferschein;Storno_Rechnung
+Kunde 101;West;Möbelindustrie;Key Account;2026-01;115402;2114,1;7;90;35;3,13;2;2
+Kunde 101;West;Möbelindustrie;Key Account;2026-02;118278;2160,19;10;179;5;6,49;3;4
+Kunde 101;West;Möbelindustrie;Key Account;2026-03;156875;2618,36;9;241;201;12,4;1;2
+Kunde 101;West;Möbelindustrie;Key Account;2026-04;130610;2235,13;7;220;211;5,88;1;2
+Kunde 101;West;Möbelindustrie;Key Account;2026-05;133822;2475,89;10;95;69;20,89;3;6
+Kunde 101;West;Möbelindustrie;Key Account;2026-06;145916;2544,51;10;452;388;9,0;3;3
+Kunde 101;West;Möbelindustrie;Key Account;2026-07;125722;2288,36;8;489;485;12,24;2;2
+Kunde 101;West;Möbelindustrie;Key Account;2026-08;117604;2030,53;7;170;63;7,42;0;1
+Kunde 101;West;Möbelindustrie;Key Account;2026-09;146470;2449,34;7;165;105;4,19;1;1
+Kunde 101;West;Möbelindustrie;Key Account;2026-10;132755;2277,16;8;131;41;11,18;1;3
+Kunde 101;West;Möbelindustrie;Key Account;2026-11;130258;2495,82;7;122;10;9,7;1;2
+Kunde 101;West;Möbelindustrie;Key Account;2026-12;126521;2242,12;10;591;384;15,76;3;4
+Kunde 101;West;Möbelindustrie;Key Account;2027-01;124002;2169,04;9;394;138;9,56;1;1
+Kunde 101;West;Möbelindustrie;Key Account;2027-02;127271;2254,94;10;873;414;17,82;2;3
+Kunde 101;West;Möbelindustrie;Key Account;2027-03;145966;2581,56;8;293;286;15,13;2;3
+Kunde 101;West;Möbelindustrie;Key Account;2027-04;133721;2395,65;5;830;827;5,44;1;1
+Kunde 101;West;Möbelindustrie;Key Account;2027-05;120790;2313,25;7;403;401;12,78;2;1
+Kunde 101;West;Möbelindustrie;Key Account;2027-06;143008;2662,2;6;252;242;6,29;2;1
+Kunde 102;West;Küchenindustrie;Key Account;2026-01;188589;1390,64;10;377;315;4,45;2;3
+Kunde 102;West;Küchenindustrie;Key Account;2026-02;198723;1359,2;10;1325;212;1,12;1;0
+Kunde 102;West;Küchenindustrie;Key Account;2026-03;239658;1681,82;12;479;286;6,35;1;3
+Kunde 102;West;Küchenindustrie;Key Account;2026-04;228182;1604,22;8;601;445;2,8;1;0
+Kunde 102;West;Küchenindustrie;Key Account;2026-05;223761;1579,37;10;832;598;4,48;1;1
+Kunde 102;West;Küchenindustrie;Key Account;2026-06;234097;1616,45;10;1137;554;3,72;0;0
+Kunde 102;West;Küchenindustrie;Key Account;2026-07;225731;1514,08;8;375;308;2,69;1;2
+Kunde 102;West;Küchenindustrie;Key Account;2026-08;189397;1283,15;7;519;338;3,63;0;1
+Kunde 102;West;Küchenindustrie;Key Account;2026-09;226902;1680,93;8;162;149;3,1;1;1
+Kunde 102;West;Küchenindustrie;Key Account;2026-10;214089;1504,14;11;669;27;5,88;1;3
+Kunde 102;West;Küchenindustrie;Key Account;2026-11;217315;1552,74;6;940;927;3,36;3;2
+Kunde 102;West;Küchenindustrie;Key Account;2026-12;206651;1466,99;11;664;429;3,86;2;2
+Kunde 102;West;Küchenindustrie;Key Account;2027-01;194618;1382,11;8;564;563;4,43;3;3
+Kunde 102;West;Küchenindustrie;Key Account;2027-02;204891;1490,67;9;946;29;6,14;1;1
+Kunde 102;West;Küchenindustrie;Key Account;2027-03;218495;1604,66;14;1161;349;10,91;1;4
+Kunde 102;West;Küchenindustrie;Key Account;2027-04;207353;1527,98;11;790;737;3,69;2;2
+Kunde 102;West;Küchenindustrie;Key Account;2027-05;215612;1625,73;7;451;413;2,19;2;2
+Kunde 102;West;Küchenindustrie;Key Account;2027-06;230295;1712,37;11;143;114;12,1;1;4
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-01;50835;810,14;5;125;105;3,28;1;1
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-02;54556;907,44;2;98;60;0,32;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-03;59987;968,96;6;295;184;2,94;1;1
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-04;55627;954,85;7;231;80;2,87;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-05;56392;896,49;5;86;43;2,08;1;2
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-06;62408;989,17;3;11;11;1,21;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-07;56738;911,56;5;391;374;2,83;1;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-08;45690;783,68;3;119;1;0,48;1;1
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-09;59430;979,22;6;201;193;2,2;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-10;61189;996,87;4;84;80;2,56;0;1
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-11;56512;959,09;2;19;12;0,67;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2026-12;55480;907,64;3;138;138;1,46;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2027-01;49398;854,04;6;196;194;1,88;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2027-02;55714;945,67;1;2;0;0,0;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2027-03;60935;1030,66;7;131;34;4,36;2;3
+Kunde 103;Österreich;Möbelindustrie;Key Account;2027-04;53316;938,01;5;108;31;0,79;0;0
+Kunde 103;Österreich;Möbelindustrie;Key Account;2027-05;55569;986,86;9;193;17;5,91;2;5
+Kunde 103;Österreich;Möbelindustrie;Key Account;2027-06;59136;993,89;3;159;0;0,85;1;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-01;83809;635,53;6;1033;52;1,16;2;2
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-02;104894;708,17;6;772;764;2,48;4;2
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-03;107383;725,11;4;312;311;2,02;2;2
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-04;91021;697,37;2;13;6;0,66;0;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-05;101752;731,76;4;119;15;0,93;1;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-06;107992;779,73;2;18;0;0,13;0;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-07;93066;668,55;8;510;438;3,13;2;3
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-08;82838;588,49;2;231;228;0,31;0;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-09;114501;771,06;5;196;194;2,11;1;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-10;102552;759,76;2;877;0;1,17;0;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-11;103466;733,83;4;209;4;0,6;0;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2026-12;105691;690,47;6;668;663;2,27;2;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2027-01;84365;678,53;4;135;5;0,33;1;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2027-02;86858;650,75;4;15;8;2,89;0;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2027-03;90816;738,05;4;742;742;1,89;0;0
+Kunde 104;Ost;Möbelindustrie;Key Account;2027-04;96287;706,21;6;149;39;1,29;1;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2027-05;100203;735,21;6;272;272;3,09;1;1
+Kunde 104;Ost;Möbelindustrie;Key Account;2027-06;90537;792,83;4;648;648;3,88;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-01;77481;469,64;1;5;5;0,14;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-02;75654;480,81;3;217;157;0,71;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-03;88361;567,9;1;49;0;0,96;1;1
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-04;83865;500,88;6;578;578;3,96;2;1
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-05;92067;562,86;1;8;0;0,08;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-06;88524;558,68;3;314;15;1,42;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-07;79801;506,69;5;213;210;1,44;1;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-08;70090;431,14;4;273;273;2,17;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-09;86190;536,35;2;54;52;0,39;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-10;91672;563,1;4;189;189;2,9;0;1
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-11;83202;531,82;3;72;72;1,54;1;2
+Kunde 105;Mitte;Möbelindustrie;Key Account;2026-12;74629;472,72;1;53;0;0,09;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2027-01;69896;463,44;4;120;114;2,51;1;2
+Kunde 105;Mitte;Möbelindustrie;Key Account;2027-02;78972;500,72;3;4;4;2,15;0;2
+Kunde 105;Mitte;Möbelindustrie;Key Account;2027-03;92789;613,32;5;290;100;1,11;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2027-04;77461;542,42;6;839;673;3,92;0;0
+Kunde 105;Mitte;Möbelindustrie;Key Account;2027-05;81150;522,94;3;227;227;1,1;1;1
+Kunde 105;Mitte;Möbelindustrie;Key Account;2027-06;87206;557,47;3;94;46;0,55;0;0
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-01;71463;525,9;5;687;76;2,02;1;1
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-02;78322;585,93;4;20;12;1,05;0;0
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-03;78028;651,73;6;212;96;1,08;2;1
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-04;76891;613,96;4;61;61;1,32;1;0
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-05;75959;609,52;3;10;1;0,12;0;0
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-06;80117;622,84;3;47;47;1,49;0;0
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-07;73487;575,31;6;40;10;1,93;0;1
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-08;69792;490,04;4;31;25;1,47;0;1
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-09;80817;619,44;7;75;58;3,25;0;2
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-10;81256;623,03;6;177;21;1,47;3;2
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-11;81494;597,71;7;545;347;1,56;3;2
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2026-12;61641;570,46;7;147;138;1,46;2;2
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2027-01;64099;513,45;4;92;91;0,84;1;1
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2027-02;73169;566,39;6;406;352;2,46;2;2
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2027-03;74208;645,15;7;18;5;3,04;2;2
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2027-04;82595;614,86;5;40;20;0,86;0;0
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2027-05;71041;611,8;7;172;43;2,08;3;3
+Kunde 106;Schweiz;Küchenindustrie;Key Account;2027-06;82309;640,02;5;22;21;0,93;2;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-01;57605;395,57;3;282;276;1,41;0;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-02;69938;482,58;6;88;20;1,1;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-03;76411;533,92;3;24;24;1,06;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-04;70692;501,1;5;228;228;1,92;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-05;71335;483,71;6;170;161;3,72;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-06;71940;499,73;3;16;0;0,55;0;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-07;66024;457,99;4;492;2;0,77;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-08;49962;389,65;4;6;0;1,73;0;2
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-09;65486;522,03;6;152;146;4,0;1;2
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-10;69179;509,6;1;4;0;0,04;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-11;65911;524,73;5;105;37;2,04;1;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2026-12;65279;462,73;3;59;15;1,31;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2027-01;56226;425,0;5;122;12;1,59;0;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2027-02;56535;472,8;2;10;0;1,32;0;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2027-03;63861;527,06;3;98;76;0,28;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2027-04;61084;508,23;3;28;4;1,04;1;1
+Kunde 107;Nord;Möbelindustrie;Key Account;2027-05;69178;513,78;4;368;27;1,59;0;0
+Kunde 107;Nord;Möbelindustrie;Key Account;2027-06;60754;526,18;3;19;0;2,35;0;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-01;51130;374,89;5;143;4;1,14;1;0
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-02;59475;401,19;5;554;553;1,38;0;0
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-03;61773;445,37;6;424;380;2,6;1;2
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-04;57110;406,38;4;77;77;2,05;1;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-05;57197;426,62;4;1415;1;0,65;1;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-06;66625;476,81;6;297;187;2,41;0;0
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-07;57173;415,71;3;5;5;0,65;1;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-08;48448;345,14;2;122;10;0,95;1;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-09;64891;439,36;4;291;0;1,36;2;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-10;60199;435,62;3;39;13;0,91;1;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-11;61187;433,55;6;113;110;1,79;0;1
+Kunde 108;Mitte;Küchenindustrie;Key Account;2026-12;51730;396,09;1;106;0;0,25;0;0
+Kunde 108;Mitte;Küchenindustrie;Key Account;2027-01;47622;376,45;5;93;65;0,86;3;3
+Kunde 108;Mitte;Küchenindustrie;Key Account;2027-02;54523;408,03;5;102;101;1,13;0;0
+Kunde 108;Mitte;Küchenindustrie;Key Account;2027-03;61376;462,34;3;70;10;0,65;1;0
+Kunde 108;Mitte;Küchenindustrie;Key Account;2027-04;58258;433,13;4;498;498;1,91;3;2
+Kunde 108;Mitte;Küchenindustrie;Key Account;2027-05;57821;435,21;5;352;350;1,71;2;2
+Kunde 108;Mitte;Küchenindustrie;Key Account;2027-06;62448;460,54;6;136;6;1,33;1;1
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-01;8474;398,12;3;23;21;0,58;2;2
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-02;8713;415,33;1;3;0;0,12;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-03;10061;485,08;4;94;45;1,97;1;1
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-04;9121;427,45;3;5;3;0,49;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-05;9919;461,89;2;12;0;0,13;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-06;9606;447,87;3;100;95;1,96;1;1
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-07;9362;410,52;1;4;4;0,23;1;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-08;7501;367,29;3;81;80;1,75;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-09;8925;440,84;2;4;3;0,38;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-10;9934;465,16;4;12;0;0,23;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-11;9634;454,89;5;67;60;1,4;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2026-12;8669;415,14;7;87;71;2,98;1;3
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2027-01;7914;422,7;3;5;5;0,64;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2027-02;8265;396,26;0;0;0;0,0;0;0
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2027-03;9451;483,44;4;13;1;1,63;0;2
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2027-04;8742;439,0;2;5;0;1,0;0;1
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2027-05;8135;448,2;3;14;14;1,65;1;1
+Kunde 109;Schweiz;Möbelindustrie;Key Account;2027-06;9595;468,69;4;33;27;2,26;1;1
+Kunde 110;West;Möbelindustrie;Key Account;2026-01;30696;312,6;1;1;1;0,27;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2026-02;34029;329,83;3;117;1;0,54;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2026-03;38653;374,11;4;64;18;1,69;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2026-04;33716;351,39;2;5;3;0,18;1;1
+Kunde 110;West;Möbelindustrie;Key Account;2026-05;36065;363,94;2;7;1;0,32;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2026-06;40105;371,48;4;12;10;2,05;1;2
+Kunde 110;West;Möbelindustrie;Key Account;2026-07;34669;341,98;1;111;111;0,41;1;1
+Kunde 110;West;Möbelindustrie;Key Account;2026-08;28081;293,89;3;7;4;0,33;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2026-09;35089;366,82;5;188;186;2,21;1;1
+Kunde 110;West;Möbelindustrie;Key Account;2026-10;33865;372,99;3;9;4;0,51;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2026-11;33893;371,51;1;4;4;0,18;1;1
+Kunde 110;West;Möbelindustrie;Key Account;2026-12;31145;328,37;1;1;0;0,11;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2027-01;31779;328,8;4;13;11;0,59;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2027-02;34346;348,42;2;171;162;0,79;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2027-03;35647;391,73;4;53;4;0,57;0;0
+Kunde 110;West;Möbelindustrie;Key Account;2027-04;32555;353,28;3;336;333;0,64;1;1
+Kunde 110;West;Möbelindustrie;Key Account;2027-05;34049;363,12;3;359;352;1,37;1;0
+Kunde 110;West;Möbelindustrie;Key Account;2027-06;37953;382,79;5;179;173;2,14;1;2
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-01;46594;276,86;0;0;0;0,0;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-02;46807;304,04;3;173;101;0,52;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-03;57251;330,98;4;62;0;1,26;1;2
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-04;56263;310,68;0;0;0;0,0;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-05;49918;308,9;2;26;26;0,95;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-06;58683;343,09;0;0;0;0,0;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-07;48694;297,2;3;794;719;2,1;1;1
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-08;41000;257,86;1;33;33;0,31;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-09;51921;302,22;4;847;845;1,58;0;1
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-10;51169;310,27;0;0;0;0,0;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-11;55823;328,88;4;291;113;1,6;0;1
+Kunde 111;Süd;Küchenindustrie;Key Account;2026-12;52160;304,79;2;108;3;0,67;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2027-01;42267;247,63;2;737;737;1,24;0;1
+Kunde 111;Süd;Küchenindustrie;Key Account;2027-02;43342;276,65;3;93;6;0,55;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2027-03;55762;322,6;1;0;0;0,1;0;1
+Kunde 111;Süd;Küchenindustrie;Key Account;2027-04;51063;304,32;4;635;3;0,41;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2027-05;47075;279,29;2;289;289;0,65;0;0
+Kunde 111;Süd;Küchenindustrie;Key Account;2027-06;52812;319,19;2;60;57;0,6;1;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-01;27024;228,78;2;10;6;0,4;2;2
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-02;30495;253,14;2;17;0;0,63;0;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-03;33472;293,12;2;147;147;0,64;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-04;33194;266,75;1;3;3;0,08;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-05;30917;256,14;2;82;82;1,14;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-06;32810;272,57;2;133;130;0,56;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-07;29502;244,99;2;126;126;1,25;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-08;26655;219,75;5;98;18;1,56;1;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-09;34229;269,17;2;92;0;0,24;1;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-10;33143;272,64;1;114;0;0,19;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-11;30198;256,9;1;3;3;0,09;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2026-12;31728;254,82;2;62;62;0,48;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2027-01;26311;235,2;1;0;0;0,35;0;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2027-02;29976;251,44;0;0;0;0,0;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2027-03;31071;277,48;1;8;0;0,24;1;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2027-04;32475;268,61;2;26;26;1,1;0;1
+Kunde 112;Nord;Möbelindustrie;Key Account;2027-05;31030;265,04;1;6;0;0,06;0;0
+Kunde 112;Nord;Möbelindustrie;Key Account;2027-06;33593;286,02;1;18;0;0,0;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-01;38471;220,64;3;392;6;0,67;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-02;37981;229,08;2;2;0;0,43;0;1
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-03;41834;256,99;2;444;444;1,38;1;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-04;39809;243,2;4;336;216;0,74;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-05;40686;234,64;3;124;119;0,73;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-06;45725;272,91;2;7;0;0,33;1;2
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-07;38353;225,75;4;116;72;1,03;0;1
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-08;33435;204,4;1;9;0;0,05;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-09;41635;243,11;0;0;0;0,0;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-10;42267;244,61;3;1107;1100;2,12;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-11;42390;257,22;1;133;133;0,88;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2026-12;36177;220,69;2;137;137;0,63;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2027-01;34465;217,42;0;0;0;0,0;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2027-02;34902;226,24;1;11;0;0,07;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2027-03;43354;270,16;5;859;168;2,27;1;2
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2027-04;39767;239,66;3;146;143;1,52;0;0
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2027-05;39550;252,45;3;173;130;2,33;1;1
+Kunde 113;Schweiz;Küchenindustrie;Key Account;2027-06;39164;241,46;2;43;12;0,36;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-01;28258;201,25;1;2;0;0,03;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-02;27856;207,47;4;477;189;2,64;1;1
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-03;32837;241,72;3;135;35;0,85;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-04;31103;222,81;5;222;209;2,21;2;1
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-05;30076;235,49;3;228;90;0,7;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-06;33539;257,46;0;0;0;0,0;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-07;30117;213,51;1;10;10;0,26;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-08;23662;180,99;3;137;133;1,72;1;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-09;32071;235,13;3;150;150;0,81;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-10;33205;246,48;0;0;0;0,0;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-11;29883;237,65;0;0;0;0,0;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2026-12;29111;214,67;3;198;189;0,58;1;1
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2027-01;26896;206,27;0;0;0;0,0;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2027-02;27300;215,18;1;18;0;0,1;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2027-03;30238;229,79;1;126;126;0,74;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2027-04;29858;224,3;1;44;44;0,54;0;0
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2027-05;34688;258,67;1;0;0;0,55;0;1
+Kunde 114;Schweiz;Möbelindustrie;Key Account;2027-06;30660;232,73;0;0;0;0,0;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-01;35003;225,11;2;7;1;0,3;1;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-02;40867;249,5;4;160;117;0,95;1;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-03;42297;296,25;3;187;9;1,36;1;1
+Kunde 115;Ost;Küchenindustrie;Standard;2026-04;38170;251,72;3;8;8;0,55;1;2
+Kunde 115;Ost;Küchenindustrie;Standard;2026-05;39210;253,59;2;9;7;0,31;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-06;41450;262,78;1;4;4;0,15;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-07;45184;258,15;2;3;0;0,23;0;1
+Kunde 115;Ost;Küchenindustrie;Standard;2026-08;30998;197,06;2;307;6;0,22;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-09;42053;276,3;1;9;0;0,14;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-10;44326;271,4;2;7;5;0,26;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2026-11;44051;275,84;2;101;1;0,19;1;1
+Kunde 115;Ost;Küchenindustrie;Standard;2026-12;36249;250,02;1;7;0;0,0;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2027-01;32605;233,27;1;0;0;0,4;0;1
+Kunde 115;Ost;Küchenindustrie;Standard;2027-02;34677;230,93;1;1;0;0,03;0;0
+Kunde 115;Ost;Küchenindustrie;Standard;2027-03;39259;272,72;2;6;0;0,2;1;1
+Kunde 115;Ost;Küchenindustrie;Standard;2027-04;38881;276,11;2;29;29;1,16;1;1
+Kunde 115;Ost;Küchenindustrie;Standard;2027-05;36811;260,67;2;8;8;0,39;1;0
+Kunde 115;Ost;Küchenindustrie;Standard;2027-06;44343;297,58;2;160;157;0,63;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-01;26980;167,28;2;56;56;0,57;1;1
+Kunde 116;Nord;Küchenindustrie;Standard;2026-02;30828;184,34;3;101;0;0,92;1;1
+Kunde 116;Nord;Küchenindustrie;Standard;2026-03;32219;197,65;3;115;22;0,72;1;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-04;29595;178,94;0;0;0;0,0;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-05;34006;198,04;1;62;62;0,41;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-06;33379;208,93;2;65;0;0,98;0;1
+Kunde 116;Nord;Küchenindustrie;Standard;2026-07;29007;176,8;1;53;53;0,5;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-08;25060;161,41;4;489;489;3,05;1;2
+Kunde 116;Nord;Küchenindustrie;Standard;2026-09;31478;195,27;3;437;185;1,64;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-10;32499;204,41;0;0;0;0,0;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-11;30662;185,5;2;212;75;0,97;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2026-12;28956;185,58;1;3;3;0,32;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2027-01;26330;167,54;2;257;0;0,74;1;0
+Kunde 116;Nord;Küchenindustrie;Standard;2027-02;29858;183,55;2;339;339;1,69;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2027-03;31294;200,16;0;0;0;0,0;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2027-04;25316;161,35;1;0;0;0,9;0;1
+Kunde 116;Nord;Küchenindustrie;Standard;2027-05;28595;177,12;0;0;0;0,0;0;0
+Kunde 116;Nord;Küchenindustrie;Standard;2027-06;36572;223,94;1;41;0;0,0;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-01;22607;191,73;2;41;41;0,7;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-02;24436;217,66;1;5;5;0,91;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-03;25692;228,26;1;1161;1161;1,57;1;1
+Kunde 117;Süd;Möbelindustrie;Standard;2026-04;28125;226,07;1;0;0;1,2;0;1
+Kunde 117;Süd;Möbelindustrie;Standard;2026-05;24349;235,78;1;0;0;0,29;0;1
+Kunde 117;Süd;Möbelindustrie;Standard;2026-06;29174;209,8;2;16;5;0,9;1;1
+Kunde 117;Süd;Möbelindustrie;Standard;2026-07;24797;200,52;0;0;0;0,0;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-08;22259;180,25;1;5;0;0,12;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-09;28186;237,78;2;3;3;1,41;0;1
+Kunde 117;Süd;Möbelindustrie;Standard;2026-10;26359;244,26;1;103;103;1,64;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-11;28329;226,01;0;0;0;0,0;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2026-12;26789;197,85;2;490;489;0,74;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2027-01;19015;179,21;2;2;2;0,97;0;1
+Kunde 117;Süd;Möbelindustrie;Standard;2027-02;21439;199,11;1;0;0;0,4;0;1
+Kunde 117;Süd;Möbelindustrie;Standard;2027-03;20481;213,44;0;0;0;0,0;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2027-04;21328;212,01;3;124;86;2,06;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2027-05;21527;215,74;2;439;435;0,83;0;0
+Kunde 117;Süd;Möbelindustrie;Standard;2027-06;24085;238,18;1;4;4;0,75;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-01;14182;220,52;4;140;138;2,29;0;1
+Kunde 118;Ost;Küchenindustrie;Standard;2026-02;15069;263,75;0;0;0;0,0;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-03;17595;294,44;2;5;2;0,32;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-04;15608;260,46;3;281;0;0,54;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-05;15837;256,68;4;8;8;0,99;2;2
+Kunde 118;Ost;Küchenindustrie;Standard;2026-06;16971;282,08;2;1;1;0,86;0;1
+Kunde 118;Ost;Küchenindustrie;Standard;2026-07;16021;247,34;2;5;5;0,56;1;1
+Kunde 118;Ost;Küchenindustrie;Standard;2026-08;13798;220,91;2;94;12;1,05;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-09;17769;277,25;1;1;0;0,0;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-10;17592;294,34;2;13;13;1,25;1;1
+Kunde 118;Ost;Küchenindustrie;Standard;2026-11;16801;274,18;2;5;2;0,29;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2026-12;16713;240,31;0;0;0;0,0;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2027-01;13937;243,59;4;121;0;0,29;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2027-02;15927;236,59;5;552;462;2,8;0;1
+Kunde 118;Ost;Küchenindustrie;Standard;2027-03;17958;298,24;3;7;4;0,54;1;0
+Kunde 118;Ost;Küchenindustrie;Standard;2027-04;14997;257,99;4;93;91;1,01;1;1
+Kunde 118;Ost;Küchenindustrie;Standard;2027-05;15675;264,0;1;3;3;0,33;0;0
+Kunde 118;Ost;Küchenindustrie;Standard;2027-06;16459;286,58;2;6;6;0,78;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-01;32165;199,98;2;17;8;1,06;1;1
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-02;30969;199,8;0;0;0;0,0;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-03;30578;207,74;1;15;0;0,26;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-04;30295;221,39;2;24;10;0,59;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-05;29355;215,32;2;53;3;0,07;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-06;34048;228,98;4;415;352;0,8;1;1
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-07;29694;191,6;1;5;0;0,17;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-08;23481;165,95;2;17;17;0,63;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-09;31896;199,24;1;971;0;1,38;1;1
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-10;33933;210,35;2;17;0;0,05;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-11;32091;218,07;0;0;0;0,0;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2026-12;31959;191,69;4;556;0;0,67;1;1
+Kunde 119;Österreich;Möbelindustrie;Standard;2027-01;28869;188,24;2;12;12;0,45;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2027-02;28964;195,57;2;11;11;0,47;1;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2027-03;31798;229,18;1;25;25;1,1;1;1
+Kunde 119;Österreich;Möbelindustrie;Standard;2027-04;31892;206,42;0;0;0;0,0;0;0
+Kunde 119;Österreich;Möbelindustrie;Standard;2027-05;28851;200,01;1;123;123;0,47;1;1
+Kunde 119;Österreich;Möbelindustrie;Standard;2027-06;33730;226,72;0;0;0;0,0;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-01;6925;172,15;1;6;0;0,0;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-02;7020;174,93;1;6;0;0,04;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-03;7944;190,52;3;31;27;0,84;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-04;8599;200,16;1;7;7;0,13;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-05;8027;201,55;1;11;0;0,1;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-06;8242;189,45;2;9;9;0,56;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-07;7141;179,86;1;9;9;0,17;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-08;6368;141,51;0;0;0;0,0;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-09;7886;200,69;2;53;51;1,18;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2026-10;9623;225,28;3;21;17;2,13;0;1
+Kunde 120;Süd;Möbelindustrie;Standard;2026-11;8030;198,81;2;11;5;0,78;1;1
+Kunde 120;Süd;Möbelindustrie;Standard;2026-12;7403;187,24;1;7;0;0,27;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2027-01;7007;181,88;2;16;0;0,19;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2027-02;7638;187,23;2;49;12;0,61;1;1
+Kunde 120;Süd;Möbelindustrie;Standard;2027-03;7777;199,21;3;67;65;1,68;2;2
+Kunde 120;Süd;Möbelindustrie;Standard;2027-04;7411;206,83;2;13;5;0,83;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2027-05;7432;196,53;1;23;23;0,44;0;0
+Kunde 120;Süd;Möbelindustrie;Standard;2027-06;7817;216,77;1;16;16;0,31;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-01;12256;163,85;1;76;76;0,51;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-02;13463;186,2;1;1;1;0,18;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-03;16049;198,71;1;48;0;0,09;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-04;13051;178,91;1;247;0;0,43;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-05;13172;180,07;1;5;5;0,37;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-06;14699;211,91;1;39;0;0,26;1;0
+Kunde 121;West;Möbelindustrie;Standard;2026-07;13680;188,6;1;3;3;0,54;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-08;10916;159,41;0;0;0;0,0;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-09;14086;188,06;1;3;3;0,22;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-10;13845;192,16;1;0;0;0,05;0;1
+Kunde 121;West;Möbelindustrie;Standard;2026-11;14345;195,04;0;0;0;0,0;0;0
+Kunde 121;West;Möbelindustrie;Standard;2026-12;13287;174,63;1;165;0;1,1;1;1
+Kunde 121;West;Möbelindustrie;Standard;2027-01;11892;163,12;2;91;91;0,81;0;0
+Kunde 121;West;Möbelindustrie;Standard;2027-02;12531;172,75;1;80;0;0,2;0;0
+Kunde 121;West;Möbelindustrie;Standard;2027-03;13698;196,4;2;7;7;1,19;0;0
+Kunde 121;West;Möbelindustrie;Standard;2027-04;12558;198,1;3;61;11;2,0;1;1
+Kunde 121;West;Möbelindustrie;Standard;2027-05;14515;200,79;0;0;0;0,0;0;0
+Kunde 121;West;Möbelindustrie;Standard;2027-06;15646;223,71;1;7;7;0,54;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-01;8467;137,89;1;0;0;1,08;0;1
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-02;8644;149,89;0;0;0;0,0;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-03;9946;162,69;0;0;0;0,0;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-04;8128;143,03;1;59;0;0,24;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-05;9916;151,58;0;0;0;0,0;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-06;9932;165,32;1;0;0;0,67;0;1
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-07;7924;131,95;1;3;0;0,17;1;1
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-08;7306;119,36;2;118;0;2,28;1;2
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-09;9130;158,32;3;152;152;2,44;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-10;8820;156,39;1;90;90;0,62;1;1
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-11;9310;156,04;2;45;45;0,9;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2026-12;8492;132,48;1;3;3;0,5;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2027-01;7603;133,29;0;0;0;0,0;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2027-02;7801;128,41;0;0;0;0,0;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2027-03;10108;167,76;3;6;0;2,41;1;3
+Kunde 122;Schweiz;Möbelindustrie;Standard;2027-04;8672;154,5;3;96;7;1,39;0;0
+Kunde 122;Schweiz;Möbelindustrie;Standard;2027-05;7467;130,59;2;61;61;0,53;1;1
+Kunde 122;Schweiz;Möbelindustrie;Standard;2027-06;9486;161,09;1;70;0;0,2;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-01;4866;276,05;1;3;3;0,1;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-02;5268;305,55;2;17;7;0,47;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-03;5983;325,06;3;17;6;0,35;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-04;5629;321,42;3;24;15;0,89;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-05;5808;334,39;4;24;15;1,74;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-06;5970;329,35;4;23;17;1,84;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-07;5339;305,94;3;15;11;0,42;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-08;4473;257,19;0;0;0;0,0;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-09;5894;330,17;4;22;7;0,55;1;1
+Kunde 123;Nord;Fachhandel;Standard;2026-10;5467;316,75;3;10;10;0,72;1;1
+Kunde 123;Nord;Fachhandel;Standard;2026-11;5325;299,37;3;14;8;0,55;0;0
+Kunde 123;Nord;Fachhandel;Standard;2026-12;5469;306,65;2;9;9;0,42;1;0
+Kunde 123;Nord;Fachhandel;Standard;2027-01;4783;282,54;3;14;1;0,43;1;1
+Kunde 123;Nord;Fachhandel;Standard;2027-02;5525;328,23;1;29;29;1,16;0;0
+Kunde 123;Nord;Fachhandel;Standard;2027-03;5850;333,36;3;15;11;1,27;0;0
+Kunde 123;Nord;Fachhandel;Standard;2027-04;5097;303,8;4;12;2;0,32;0;0
+Kunde 123;Nord;Fachhandel;Standard;2027-05;5508;325,27;3;12;8;0,38;1;0
+Kunde 123;Nord;Fachhandel;Standard;2027-06;5578;343,48;5;26;16;1,03;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-01;28410;149,27;2;1;1;0,5;0;1
+Kunde 124;Süd;Fachhandel;Standard;2026-02;29996;158,47;1;1;1;0,19;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-03;32826;177,13;2;3;2;0,61;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-04;27599;165,57;2;1;1;0,69;0;1
+Kunde 124;Süd;Fachhandel;Standard;2026-05;26749;171,0;2;6;0;0,29;0;1
+Kunde 124;Süd;Fachhandel;Standard;2026-06;29265;172,52;0;0;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-07;29790;159,14;0;0;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-08;26564;144,81;0;0;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-09;30593;174,8;3;52;51;0,58;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-10;28979;174,39;0;0;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2026-11;28500;175,43;2;2;2;0,64;0;1
+Kunde 124;Süd;Fachhandel;Standard;2026-12;25838;156,03;0;0;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2027-01;27442;151,59;3;600;600;1,53;1;1
+Kunde 124;Süd;Fachhandel;Standard;2027-02;26579;172,23;3;380;379;1,21;0;0
+Kunde 124;Süd;Fachhandel;Standard;2027-03;28914;190,94;1;2;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2027-04;28454;174,22;0;0;0;0,0;0;0
+Kunde 124;Süd;Fachhandel;Standard;2027-05;26449;171,1;3;36;32;0,97;0;0
+Kunde 124;Süd;Fachhandel;Standard;2027-06;30740;192,38;1;2;2;0,33;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-01;13699;161,72;1;1;1;0,22;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-02;14150;157,97;1;3;0;0,18;1;1
+Kunde 125;Süd;Möbelindustrie;Standard;2026-03;17263;176,3;0;0;0;0,0;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-04;14817;167,86;1;1;0;0,36;1;1
+Kunde 125;Süd;Möbelindustrie;Standard;2026-05;15146;180,19;1;6;0;0,0;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-06;15579;183,93;2;15;15;0,56;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-07;15397;166,44;1;21;21;0,51;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-08;13039;148,34;2;119;7;0,17;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-09;14838;169,27;1;5;5;0,12;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2026-10;16325;184,04;1;5;0;0,12;1;1
+Kunde 125;Süd;Möbelindustrie;Standard;2026-11;13739;165,76;1;8;0;0,24;1;1
+Kunde 125;Süd;Möbelindustrie;Standard;2026-12;13201;156,48;0;0;0;0,0;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2027-01;12013;147,96;3;69;69;0,82;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2027-02;13457;167,83;1;6;0;0,07;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2027-03;18401;191,37;0;0;0;0,0;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2027-04;13420;160,58;0;0;0;0,0;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2027-05;13136;173,29;2;14;14;0,74;0;0
+Kunde 125;Süd;Möbelindustrie;Standard;2027-06;14987;183,18;2;8;0;0,26;1;1
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-01;16992;137,48;0;0;0;0,0;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-02;17922;153,26;1;5;0;0,44;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-03;19848;167,65;2;128;5;0,5;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-04;18644;164,75;2;105;105;0,45;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-05;18867;163,73;2;258;255;0,77;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-06;20069;162,8;1;7;7;0,58;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-07;18865;148,89;1;5;5;0,32;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-08;14122;135,56;0;0;0;0,0;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-09;20610;166,63;2;99;45;0,24;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-10;18780;167,43;0;0;0;0,0;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-11;18323;156,12;1;4;4;0,33;1;1
+Kunde 126;Mitte;Möbelindustrie;Standard;2026-12;18803;150,12;3;208;200;0,96;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2027-01;15142;141,61;2;9;0;0,1;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2027-02;17532;150,9;4;13;4;0,94;0;2
+Kunde 126;Mitte;Möbelindustrie;Standard;2027-03;17214;178,88;2;260;260;0,83;1;1
+Kunde 126;Mitte;Möbelindustrie;Standard;2027-04;16631;170,82;3;13;10;0,69;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2027-05;20309;171,97;1;5;5;0,96;0;0
+Kunde 126;Mitte;Möbelindustrie;Standard;2027-06;17523;171,06;0;0;0;0,0;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-01;9694;176,14;4;11;3;0,18;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-02;9667;183,19;2;7;7;0,17;1;1
+Kunde 127;Mitte;Fachhandel;Standard;2026-03;11031;188,28;4;208;25;2,08;2;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-04;10840;189,41;1;2;0;0,02;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-05;10095;179,6;1;3;3;0,08;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-06;9674;190,75;1;2;0;0,01;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-07;9399;180,8;2;4;3;0,54;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-08;8678;154,86;2;8;1;0,06;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-09;12150;198,66;4;14;14;0,9;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-10;9774;181,59;3;74;70;0,42;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2026-11;9688;182,79;4;584;1;3,34;1;2
+Kunde 127;Mitte;Fachhandel;Standard;2026-12;10161;190,34;2;13;0;0,14;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2027-01;8505;158,96;1;1;0;0,01;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2027-02;8683;173,4;3;7;0;0,29;1;1
+Kunde 127;Mitte;Fachhandel;Standard;2027-03;10130;194,83;2;97;4;0,67;1;0
+Kunde 127;Mitte;Fachhandel;Standard;2027-04;10753;205,3;2;2;1;0,09;0;0
+Kunde 127;Mitte;Fachhandel;Standard;2027-05;10863;201,01;2;11;11;0,28;1;1
+Kunde 127;Mitte;Fachhandel;Standard;2027-06;10109;197,27;2;5;5;0,29;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-01;8343;154,49;1;1;1;0,08;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-02;8260;141,58;1;2;0;0,16;1;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-03;8994;159,67;3;52;8;0,8;1;1
+Kunde 128;Österreich;Fachhandel;Standard;2026-04;9208;168,43;2;6;6;0,38;1;1
+Kunde 128;Österreich;Fachhandel;Standard;2026-05;9539;175,22;3;14;5;0,56;2;2
+Kunde 128;Österreich;Fachhandel;Standard;2026-06;10883;186,76;0;0;0;0,0;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-07;8436;157,9;1;3;3;0,24;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-08;8794;148,08;2;16;0;0,33;1;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-09;9129;159,83;2;30;26;1,72;1;1
+Kunde 128;Österreich;Fachhandel;Standard;2026-10;10695;204,16;2;8;8;0,47;1;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-11;9426;167,12;3;16;4;0,48;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2026-12;9009;163,2;0;0;0;0,0;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2027-01;8467;167,35;1;1;0;0,02;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2027-02;7433;149,1;1;2;0;0,04;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2027-03;9278;179,6;2;15;15;1,01;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2027-04;9302;165,94;1;2;2;0,17;1;1
+Kunde 128;Österreich;Fachhandel;Standard;2027-05;8849;171,48;1;2;2;0,17;0;0
+Kunde 128;Österreich;Fachhandel;Standard;2027-06;9311;181,09;0;0;0;0,0;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-01;15559;144,93;1;7;0;0,13;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-02;15408;159,39;2;30;0;0,19;0;1
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-03;17618;186,19;1;2;0;0,17;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-04;16325;177,41;1;3;3;0,34;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-05;16811;171,02;3;23;23;1,84;1;1
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-06;15611;179,65;1;1;1;0,11;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-07;13970;160,31;4;16;16;1,45;1;2
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-08;12930;130,39;1;2;2;0,23;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-09;16500;163,33;3;96;95;0,82;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-10;15533;171,0;1;62;62;0,46;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-11;16245;167,91;3;166;18;1,47;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2026-12;14916;151,36;1;2;0;0,07;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2027-01;12103;148,0;1;2;0;0,0;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2027-02;14394;152,98;3;8;8;1,26;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2027-03;16336;179,54;1;2;0;0,0;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2027-04;15481;168,45;1;0;0;0,36;0;1
+Kunde 129;Österreich;Küchenindustrie;Standard;2027-05;14991;168,06;2;126;125;0,53;0;0
+Kunde 129;Österreich;Küchenindustrie;Standard;2027-06;18187;186,03;2;428;428;1,25;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-01;2132;164,98;2;7;7;0,6;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-02;2348;182,33;2;16;16;1,3;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-03;2917;223,22;2;14;14;1,7;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-04;2515;203,66;2;10;0;0,34;1;0
+Kunde 130;Ost;Fachhandel;Standard;2026-05;2275;172,61;0;0;0;0,0;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-06;2544;200,12;2;16;11;0,62;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-07;2198;175,22;0;0;0;0,0;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-08;1992;157,43;1;2;2;0,35;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-09;2737;208,35;1;2;0;0,35;1;1
+Kunde 130;Ost;Fachhandel;Standard;2026-10;2761;216,65;2;13;8;0,99;0;0
+Kunde 130;Ost;Fachhandel;Standard;2026-11;2497;194,95;2;13;9;0,68;1;1
+Kunde 130;Ost;Fachhandel;Standard;2026-12;2472;194,07;0;0;0;0,0;0;0
+Kunde 130;Ost;Fachhandel;Standard;2027-01;2059;166,77;2;25;0;0,74;0;0
+Kunde 130;Ost;Fachhandel;Standard;2027-02;2323;198,02;1;11;11;0,58;0;0
+Kunde 130;Ost;Fachhandel;Standard;2027-03;2758;220,03;3;19;1;0,52;1;1
+Kunde 130;Ost;Fachhandel;Standard;2027-04;2634;206,33;2;12;8;0,42;0;0
+Kunde 130;Ost;Fachhandel;Standard;2027-05;2558;204,53;3;16;16;1,35;0;0
+Kunde 130;Ost;Fachhandel;Standard;2027-06;2647;213,0;3;8;0;1,35;0;1
+Kunde 131;West;Fachhandel;Standard;2026-01;6603;140,97;1;3;3;0,57;0;0
+Kunde 131;West;Fachhandel;Standard;2026-02;7470;147,65;1;2;2;0,06;0;0
+Kunde 131;West;Fachhandel;Standard;2026-03;8614;167,14;0;0;0;0,0;0;0
+Kunde 131;West;Fachhandel;Standard;2026-04;8101;162,74;1;7;0;0,0;0;0
+Kunde 131;West;Fachhandel;Standard;2026-05;8455;173,79;0;0;0;0,0;0;0
+Kunde 131;West;Fachhandel;Standard;2026-06;8415;179,81;1;0;0;0,35;0;1
+Kunde 131;West;Fachhandel;Standard;2026-07;7632;151,61;3;8;2;0,66;2;3
+Kunde 131;West;Fachhandel;Standard;2026-08;6076;120,43;3;70;63;1,25;0;0
+Kunde 131;West;Fachhandel;Standard;2026-09;8321;158,52;3;58;0;0,77;1;2
+Kunde 131;West;Fachhandel;Standard;2026-10;8028;170,52;3;95;8;0,56;0;1
+Kunde 131;West;Fachhandel;Standard;2026-11;7574;171,69;2;15;0;0,13;0;0
+Kunde 131;West;Fachhandel;Standard;2026-12;7547;143,88;0;0;0;0,0;0;0
+Kunde 131;West;Fachhandel;Standard;2027-01;6985;147,42;3;58;55;1,06;2;2
+Kunde 131;West;Fachhandel;Standard;2027-02;6458;149,86;1;7;0;0,05;0;0
+Kunde 131;West;Fachhandel;Standard;2027-03;8044;186,0;2;15;15;2,32;1;1
+Kunde 131;West;Fachhandel;Standard;2027-04;7826;156,72;1;8;0;0,06;0;0
+Kunde 131;West;Fachhandel;Standard;2027-05;8032;164,49;3;50;50;1,77;0;0
+Kunde 131;West;Fachhandel;Standard;2027-06;7379;164,67;2;65;58;0,42;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-01;13325;101,12;0;0;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-02;13629;108,79;1;190;190;1,47;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-03;15529;120,66;2;2;0;0,45;0;1
+Kunde 132;Mitte;Fachhandel;Standard;2026-04;14867;110,96;1;115;115;0,31;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-05;15273;113,15;1;0;0;0,37;0;1
+Kunde 132;Mitte;Fachhandel;Standard;2026-06;15919;124,33;0;0;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-07;14112;111,29;0;0;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-08;11779;88,34;1;0;0;0,12;0;1
+Kunde 132;Mitte;Fachhandel;Standard;2026-09;15676;119,87;0;0;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-10;16270;121,29;1;2;2;0,36;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-11;15685;127,79;2;54;54;0,47;1;0
+Kunde 132;Mitte;Fachhandel;Standard;2026-12;15078;113,14;0;0;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2027-01;12871;102,31;1;3;3;0,57;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2027-02;13544;109,05;2;59;0;0,2;0;1
+Kunde 132;Mitte;Fachhandel;Standard;2027-03;16552;132,79;1;2;2;0,38;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2027-04;13703;109,92;1;83;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2027-05;14817;118,22;0;0;0;0,0;0;0
+Kunde 132;Mitte;Fachhandel;Standard;2027-06;14192;116,79;1;4;0;0,22;0;0
+Kunde 133;West;Fachhandel;Standard;2026-01;9969;156,51;2;5;0;0,21;0;0
+Kunde 133;West;Fachhandel;Standard;2026-02;9887;152,48;2;4;4;0,34;0;0
+Kunde 133;West;Fachhandel;Standard;2026-03;10184;167,54;3;37;32;1,2;0;0
+Kunde 133;West;Fachhandel;Standard;2026-04;9432;152,96;1;3;0;0,0;0;0
+Kunde 133;West;Fachhandel;Standard;2026-05;11970;172,63;4;28;0;0,37;0;0
+Kunde 133;West;Fachhandel;Standard;2026-06;11821;174,8;2;95;95;1,38;0;0
+Kunde 133;West;Fachhandel;Standard;2026-07;9757;150,82;0;0;0;0,0;0;0
+Kunde 133;West;Fachhandel;Standard;2026-08;8405;130,88;3;21;21;1,67;0;1
+Kunde 134;Süd;Fachhandel;Standard;2026-01;6289;118,31;1;3;3;0,09;1;1
+Kunde 134;Süd;Fachhandel;Standard;2026-02;6711;126,65;1;1;1;0,26;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-03;7673;135,43;2;10;1;0,26;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-04;7620;141,53;2;90;84;0,43;1;0
+Kunde 134;Süd;Fachhandel;Standard;2026-05;7448;142,81;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-06;7197;142,06;1;7;7;0,25;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-07;8211;146,16;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-08;6007;123,41;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-09;7314;135,76;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-10;7438;144,88;3;20;14;1,2;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-11;7762;144,18;1;7;0;0,05;0;0
+Kunde 134;Süd;Fachhandel;Standard;2026-12;7159;136,3;4;17;16;0,93;1;2
+Kunde 134;Süd;Fachhandel;Standard;2027-01;5577;120,74;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2027-02;6576;126,12;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2027-03;7693;148,24;2;10;9;0,42;0;0
+Kunde 134;Süd;Fachhandel;Standard;2027-04;7468;131,78;1;1;1;0,2;1;0
+Kunde 134;Süd;Fachhandel;Standard;2027-05;7339;147,87;0;0;0;0,0;0;0
+Kunde 134;Süd;Fachhandel;Standard;2027-06;8202;161,17;4;33;21;1,04;1;2
+Kunde 135;Österreich;Fachhandel;Standard;2026-01;18858;138,48;2;16;5;0,84;1;1
+Kunde 135;Österreich;Fachhandel;Standard;2026-02;23588;149,36;2;15;15;0,4;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-03;24157;182,98;0;0;0;0,0;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-04;23623;167,74;1;6;6;0,05;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-05;23519;157,85;2;15;9;0,4;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-06;23186;164,15;4;294;6;0,1;1;1
+Kunde 135;Österreich;Fachhandel;Standard;2026-07;19596;140,05;1;12;12;0,73;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-08;19563;133,56;1;15;15;0,13;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-09;20297;159,38;2;6;0;0,48;1;1
+Kunde 135;Österreich;Fachhandel;Standard;2026-10;22931;163,89;1;7;0;0,0;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-11;23733;162,93;2;22;22;0,31;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2026-12;20351;143,27;3;38;29;1,14;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2027-01;20265;144,12;3;15;11;0,4;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2027-02;19864;154,48;2;10;10;0,27;0;1
+Kunde 135;Österreich;Fachhandel;Standard;2027-03;24692;172,93;0;0;0;0,0;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2027-04;22170;170,8;1;10;0;0,02;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2027-05;22530;166,25;1;9;9;0,15;0;0
+Kunde 135;Österreich;Fachhandel;Standard;2027-06;24352;170,73;1;3;0;0,11;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-01;5712;105,09;1;2;0;0,1;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-02;5266;105,63;1;4;0;0,22;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-03;6641;125,0;0;0;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-04;5625;107,1;0;0;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-05;6486;111,02;0;0;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-06;5509;114,73;1;146;0;1,51;1;1
+Kunde 136;Mitte;Fachhandel;Standard;2026-07;5760;103,29;0;0;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-08;5583;95,07;2;7;2;0,67;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-09;6552;126,82;1;55;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-10;5764;108,55;1;2;0;0,11;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-11;6121;116,12;0;0;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2026-12;6018;107,79;1;3;3;0,59;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2027-01;4509;91,1;1;7;7;1,44;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2027-02;6361;115,94;0;0;0;0,0;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2027-03;6410;117,31;1;2;2;0,23;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2027-04;6503;113,62;2;5;0;0,62;1;1
+Kunde 136;Mitte;Fachhandel;Standard;2027-05;6157;108,47;1;119;119;0,95;0;0
+Kunde 136;Mitte;Fachhandel;Standard;2027-06;6252;123,71;1;2;0;0,0;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-01;6932;116,03;1;9;9;0,28;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-02;7311;124,27;4;45;31;0,67;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-03;8168;132,19;3;37;4;0,19;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-04;8058;129,21;1;4;0;0,1;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-05;8520;134,67;2;57;3;0,76;1;1
+Kunde 137;Schweiz;Fachhandel;Standard;2026-06;8909;134,89;1;44;44;0,3;1;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-07;7702;134,67;1;4;4;0,63;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-08;6370;104,78;0;0;0;0,0;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-09;8064;129,95;0;0;0;0,0;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-10;8781;136,86;3;199;0;0,66;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2026-11;8476;141,03;1;4;4;0,3;1;1
+Kunde 137;Schweiz;Fachhandel;Standard;2026-12;7413;131,22;1;5;0;0,11;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2027-01;6338;116,7;1;4;0;0,0;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2027-02;6998;127,62;1;4;0;0,08;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2027-03;7526;144,18;0;0;0;0,0;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2027-04;7569;129,69;1;8;0;0,63;1;1
+Kunde 137;Schweiz;Fachhandel;Standard;2027-05;7375;133,78;0;0;0;0,0;0;0
+Kunde 137;Schweiz;Fachhandel;Standard;2027-06;7599;135,51;2;10;6;0,97;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-01;15668;88,4;1;221;221;1,23;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-02;18771;96,82;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-03;19434;99,27;1;38;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-04;19729;98,23;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-05;19775;105,87;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-06;19135;98,67;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-07;20719;96,27;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-08;14715;75,91;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-09;20636;102,66;1;9;9;0,27;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-10;21949;105,55;1;15;15;0,88;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-11;21367;103,04;1;164;0;0,39;0;0
+Kunde 138;West;Möbelindustrie;Standard;2026-12;17706;91,53;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2027-01;17338;87,54;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2027-02;16085;86,33;3;27;27;1,61;0;1
+Kunde 138;West;Möbelindustrie;Standard;2027-03;20723;107,67;2;225;0;0,49;0;0
+Kunde 138;West;Möbelindustrie;Standard;2027-04;18417;102,88;0;0;0;0,0;0;0
+Kunde 138;West;Möbelindustrie;Standard;2027-05;17016;98,55;2;22;22;0,52;1;1
+Kunde 138;West;Möbelindustrie;Standard;2027-06;17491;101,6;1;57;57;0,33;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-01;14051;93,39;1;12;12;0,43;1;1
+Kunde 139;Mitte;Fachhandel;Standard;2026-02;17457;106,72;1;6;6;0,21;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-03;21393;112,0;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-04;17806;109,94;1;383;383;0,56;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-05;18561;104,7;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-06;18748;119,77;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-07;17610;108,61;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-08;13738;88,35;1;6;6;0,21;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-09;17495;98,64;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-10;20017;111,4;1;5;5;0,18;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-11;18230;114,95;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2026-12;17544;100,32;1;6;0;0,09;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2027-01;14809;96,46;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2027-02;16037;103,83;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2027-03;21027;123,5;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2027-04;18198;112,89;0;0;0;0,0;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2027-05;14534;112,67;1;5;5;0,19;0;0
+Kunde 139;Mitte;Fachhandel;Standard;2027-06;18953;119,7;1;531;0;0,81;1;0
+Kunde 140;Ost;Fachhandel;Standard;2026-01;4032;108,25;0;0;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-02;4481;117,74;2;4;2;0,23;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-03;5029;141,39;0;0;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-04;4097;108,25;2;17;0;0,36;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-05;4352;119,0;1;6;0;0,16;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-06;4976;137,74;0;0;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-07;4603;123,6;2;6;3;0,36;1;1
+Kunde 140;Ost;Fachhandel;Standard;2026-08;3966;106,41;1;1;0;0,03;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-09;4165;116,59;0;0;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-10;4334;129,67;1;5;0;0,16;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-11;4476;121,57;2;16;2;0,17;0;0
+Kunde 140;Ost;Fachhandel;Standard;2026-12;4121;108,19;0;0;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2027-01;3366;96,28;1;1;0;0,03;0;0
+Kunde 140;Ost;Fachhandel;Standard;2027-02;4187;128,28;1;11;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2027-03;4637;137,02;1;2;0;0,0;0;0
+Kunde 140;Ost;Fachhandel;Standard;2027-04;4398;125,27;1;4;0;0,12;0;0
+Kunde 140;Ost;Fachhandel;Standard;2027-05;4785;133,3;1;1;1;0,09;1;1
+Kunde 140;Ost;Fachhandel;Standard;2027-06;4683;130,38;2;28;28;0,56;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-01;9360;113,55;3;518;0;0,88;0;1
+Kunde 141;Nord;Küchenindustrie;Standard;2026-02;9020;135,02;0;0;0;0,0;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-03;10421;130,2;1;4;4;0,16;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-04;9423;131,17;2;18;18;0,49;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-05;10097;125,99;2;21;14;0,57;2;2
+Kunde 141;Nord;Küchenindustrie;Standard;2026-06;10881;137,73;1;8;0;0,0;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-07;9342;122,58;0;0;0;0,0;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-08;7837;106,87;2;22;4;0,31;1;1
+Kunde 141;Nord;Küchenindustrie;Standard;2026-09;8882;118,48;1;43;0;0,4;1;1
+Kunde 141;Nord;Küchenindustrie;Standard;2026-10;10737;131,22;2;17;0;0,29;1;1
+Kunde 141;Nord;Küchenindustrie;Standard;2026-11;9464;126,17;2;13;6;0,3;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2026-12;9301;129,96;3;14;3;0,16;1;0
+Kunde 141;Nord;Küchenindustrie;Standard;2027-01;8764;120,75;0;0;0;0,0;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2027-02;9101;120,69;2;49;0;0,23;1;0
+Kunde 141;Nord;Küchenindustrie;Standard;2027-03;9654;130,38;1;3;3;0,11;0;0
+Kunde 141;Nord;Küchenindustrie;Standard;2027-04;9376;126,34;2;4;4;0,65;0;1
+Kunde 141;Nord;Küchenindustrie;Standard;2027-05;9591;134,53;1;0;0;0,25;0;1
+Kunde 141;Nord;Küchenindustrie;Standard;2027-06;9542;143,13;1;9;0;0,07;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-01;6322;101,86;1;1;1;0,11;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-02;6869;99,83;2;82;82;0,8;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-03;7898;120,19;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-04;7807;109,49;1;9;9;0,98;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-05;8680;118,56;1;1;1;0,11;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-06;7259;118,73;1;2;2;0,22;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-07;7077;113,68;2;87;0;0,53;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-08;5986;89,97;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-09;7808;112,35;1;6;6;0,65;1;0
+Kunde 142;Ost;Fachhandel;Standard;2026-10;8274;130,29;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-11;8541;123,2;1;82;82;1,08;0;0
+Kunde 142;Ost;Fachhandel;Standard;2026-12;7212;112,61;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2027-01;6700;98,85;1;3;0;0,34;1;1
+Kunde 142;Ost;Fachhandel;Standard;2027-02;6998;113,92;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2027-03;7024;121,92;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2027-04;7724;120,94;0;0;0;0,0;0;0
+Kunde 142;Ost;Fachhandel;Standard;2027-05;7524;114,54;3;323;322;2,63;0;0
+Kunde 142;Ost;Fachhandel;Standard;2027-06;7510;121,16;1;3;3;0,34;0;0
+Kunde 143;West;Fachhandel;Standard;2026-01;11620;104,27;2;191;150;0,96;0;0
+Kunde 143;West;Fachhandel;Standard;2026-02;11792;116,04;1;2;0;0,06;0;0
+Kunde 143;West;Fachhandel;Standard;2026-03;11924;130,03;1;3;0;0,56;1;1
+Kunde 143;West;Fachhandel;Standard;2026-04;11642;110,66;1;1;1;0,19;0;0
+Kunde 143;West;Fachhandel;Standard;2026-05;11381;121,39;1;3;3;0,09;1;1
+Kunde 143;West;Fachhandel;Standard;2026-06;12750;128,22;3;156;156;1,08;0;0
+Kunde 143;West;Fachhandel;Standard;2026-07;12869;116,61;0;0;0;0,0;0;0
+Kunde 143;West;Fachhandel;Standard;2026-08;10103;103,28;1;145;145;0,49;0;0
+Kunde 143;West;Fachhandel;Standard;2026-09;11947;123,7;2;19;1;1,28;0;0
+Kunde 143;West;Fachhandel;Standard;2026-10;11913;126,63;3;144;134;0,95;0;0
+Kunde 143;West;Fachhandel;Standard;2026-11;12237;122,37;3;76;76;0,81;0;0
+Kunde 143;West;Fachhandel;Standard;2026-12;10632;108,92;2;169;169;0,75;1;1
+Kunde 143;West;Fachhandel;Standard;2027-01;10904;104,91;2;0;0;0,39;0;2
+Kunde 143;West;Fachhandel;Standard;2027-02;12126;114,42;1;26;0;0,09;1;1
+Kunde 143;West;Fachhandel;Standard;2027-03;13170;148,16;2;138;6;0,19;0;0
+Kunde 143;West;Fachhandel;Standard;2027-04;11896;119,02;1;2;0;0,18;0;0
+Kunde 143;West;Fachhandel;Standard;2027-05;12563;129,07;4;274;269;1,36;0;0
+Kunde 143;West;Fachhandel;Standard;2027-06;14037;139,91;2;238;230;1,07;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-01;15787;174,23;3;42;42;0,68;1;1
+Kunde 144;Mitte;Fachhandel;Standard;2026-02;16251;169,66;1;7;0;0,0;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-03;20062;230,61;4;59;38;0,99;1;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-04;17795;197,3;3;41;0;0,23;1;1
+Kunde 144;Mitte;Fachhandel;Standard;2026-05;17871;198,84;1;9;0;0,0;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-06;19349;204,97;2;21;21;0,27;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-07;18217;204,77;2;27;14;0,57;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-08;14831;155,17;2;16;16;0,19;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-09;17945;177,6;1;12;0;0,06;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-10;17745;185,17;3;21;14;0,24;1;1
+Kunde 144;Mitte;Fachhandel;Standard;2026-11;19172;206,28;2;43;20;0,98;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2026-12;17510;180,02;3;26;22;0,28;1;1
+Kunde 144;Mitte;Fachhandel;Standard;2027-01;16691;183,89;2;23;17;0,21;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2027-02;16462;171,74;3;582;569;1,04;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2027-03;18227;207,16;1;8;8;0,09;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2027-04;18168;204,59;3;35;35;0,56;1;0
+Kunde 144;Mitte;Fachhandel;Standard;2027-05;18905;214,25;3;50;34;0,6;0;0
+Kunde 144;Mitte;Fachhandel;Standard;2027-06;18959;216,31;2;47;31;0,44;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-01;5232;81,3;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-02;5493;79,73;1;2;0;0,13;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-03;6745;92,55;1;3;3;0,1;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-04;6128;88,7;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-05;7018;95,64;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-06;6907;105,59;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-07;6134;86,18;1;2;2;0,3;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-08;4809;72,99;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-09;6168;90,39;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-10;6803;97,49;1;2;2;0,3;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-11;6214;88,29;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2026-12;5897;87,0;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2027-01;5368;80,62;2;3;0;0,18;0;1
+Kunde 145;Schweiz;Fachhandel;Standard;2027-02;5325;82,06;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2027-03;6348;99,05;1;6;0;0,1;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2027-04;6027;91,18;1;5;0;0,04;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2027-05;5502;89,53;0;0;0;0,0;0;0
+Kunde 145;Schweiz;Fachhandel;Standard;2027-06;6300;96,18;1;5;0;0,0;0;0
+Kunde 146;Süd;Küchenindustrie;Standard;2027-01;3588;31,83;0;0;0;0,0;0;0
+Kunde 146;Süd;Küchenindustrie;Standard;2027-02;5147;46,53;0;0;0;0,0;0;0
+Kunde 146;Süd;Küchenindustrie;Standard;2027-03;7114;67,72;1;59;59;0,44;0;0
+Kunde 146;Süd;Küchenindustrie;Standard;2027-04;7317;69,68;1;2;0;0,0;0;0
+Kunde 146;Süd;Küchenindustrie;Standard;2027-05;9779;92,52;0;0;0;0,0;0;0
+Kunde 146;Süd;Küchenindustrie;Standard;2027-06;10389;94,98;1;397;397;2,41;1;0
+Kunde 147;West;Objektkunden;Standard;2026-01;10537;143,73;1;1;0;0,02;0;0
+Kunde 147;West;Objektkunden;Standard;2026-02;9695;144,88;2;62;2;0,2;0;0
+Kunde 147;West;Objektkunden;Standard;2026-03;14747;178,88;2;4;2;0,16;0;0
+Kunde 147;West;Objektkunden;Standard;2026-04;10624;147,34;3;25;23;0,35;1;1
+Kunde 147;West;Objektkunden;Standard;2026-05;11213;152,37;1;4;4;0,21;0;0
+Kunde 147;West;Objektkunden;Standard;2026-06;14473;179,26;2;9;0;0,43;1;1
+Kunde 147;West;Objektkunden;Standard;2026-07;11782;142,16;3;103;96;1,03;0;0
+Kunde 147;West;Objektkunden;Standard;2026-08;10132;125,51;1;1;1;0,06;0;0
+Kunde 147;West;Objektkunden;Standard;2026-09;12894;165,81;2;18;0;0,31;0;0
+Kunde 147;West;Objektkunden;Standard;2026-10;13694;168,47;2;12;7;0,54;0;0
+Kunde 147;West;Objektkunden;Standard;2026-11;12031;158,99;2;5;4;0,25;0;0
+Kunde 147;West;Objektkunden;Standard;2026-12;10934;138,09;1;22;0;0,34;0;0
+Kunde 147;West;Objektkunden;Standard;2027-01;10286;136,1;2;41;36;0,23;0;0
+Kunde 147;West;Objektkunden;Standard;2027-02;10903;134,17;3;46;2;0,52;1;2
+Kunde 147;West;Objektkunden;Standard;2027-03;15066;183,47;1;5;0;0,11;0;0
+Kunde 147;West;Objektkunden;Standard;2027-04;10387;160,6;1;27;0;0,04;0;0
+Kunde 147;West;Objektkunden;Standard;2027-05;12729;183,81;4;60;13;3,23;0;2
+Kunde 147;West;Objektkunden;Standard;2027-06;13805;170,21;1;1;1;0,06;1;1
+Kunde 148;Schweiz;Fachhandel;Standard;2026-01;4341;114,08;2;67;2;0,2;1;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-02;4013;114,08;2;8;5;0,58;1;1
+Kunde 148;Schweiz;Fachhandel;Standard;2026-03;4724;131,9;1;5;0;0,13;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-04;4744;127,83;0;0;0;0,0;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-05;4379;133,38;2;17;14;1,79;1;1
+Kunde 148;Schweiz;Fachhandel;Standard;2026-06;5214;127,98;1;4;4;0,51;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-07;4982;140,97;1;1;1;0,05;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-08;3776;110,87;1;2;2;0,1;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-09;4902;142,19;2;6;6;0,41;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-10;4449;133,95;2;8;6;0,36;1;1
+Kunde 148;Schweiz;Fachhandel;Standard;2026-11;4958;137,93;4;17;12;0,83;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2026-12;3852;113,59;1;1;1;0,05;1;0
+Kunde 148;Schweiz;Fachhandel;Standard;2027-01;4015;109,91;2;3;0;0,01;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2027-02;4505;131,51;1;3;3;0,26;1;1
+Kunde 148;Schweiz;Fachhandel;Standard;2027-03;4749;127,77;1;7;7;0,93;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2027-04;4413;138,13;1;2;0;0,04;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2027-05;4836;138,15;1;2;0;0,0;0;0
+Kunde 148;Schweiz;Fachhandel;Standard;2027-06;4648;138,56;2;69;69;0,99;0;0
+Kunde 149;West;Fachhandel;Standard;2026-01;3529;74,47;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2026-02;3899;80,19;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2026-03;4836;98,13;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2026-04;4251;85,84;1;8;8;0,31;0;0
+Kunde 149;West;Fachhandel;Standard;2026-05;4338;89,63;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2026-06;5202;102,96;1;9;9;0,55;0;0
+Kunde 149;West;Fachhandel;Standard;2026-07;4170;84,86;3;136;44;0,45;2;2
+Kunde 149;West;Fachhandel;Standard;2026-08;3842;77,03;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2026-09;4494;92,16;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2026-10;4703;95,14;1;56;0;0,14;0;0
+Kunde 149;West;Fachhandel;Standard;2026-11;4384;89,59;1;10;10;0,61;0;0
+Kunde 149;West;Fachhandel;Standard;2026-12;3841;78,82;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2027-01;3751;79,94;1;5;5;0,31;0;0
+Kunde 149;West;Fachhandel;Standard;2027-02;4312;90,25;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2027-03;4151;91,67;1;4;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2027-04;4470;94,47;0;0;0;0,0;0;0
+Kunde 149;West;Fachhandel;Standard;2027-05;4372;95,47;1;7;0;0,23;0;0
+Kunde 149;West;Fachhandel;Standard;2027-06;4200;90,35;0;0;0;0,0;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-01;2507;140,14;1;2;2;0,22;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-02;2792;150,03;2;15;15;1,1;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-03;3154;176,52;2;11;11;0,74;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-04;3085;166,2;3;21;6;1,39;2;1
+Kunde 150;Süd;Objektkunden;Standard;2026-05;3084;165,66;2;12;12;0,74;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-06;3001;164,29;2;14;11;0,42;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-07;2810;156,78;2;13;4;0,66;1;1
+Kunde 150;Süd;Objektkunden;Standard;2026-08;2529;132,96;1;4;0;0,04;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-09;2967;165,6;2;5;3;0,23;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-10;3015;162,53;2;32;32;1,31;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-11;3008;160,02;0;0;0;0,0;0;0
+Kunde 150;Süd;Objektkunden;Standard;2026-12;3099;162,48;0;0;0;0,0;0;0
+Kunde 150;Süd;Objektkunden;Standard;2027-01;2440;138,4;0;0;0;0,0;0;0
+Kunde 150;Süd;Objektkunden;Standard;2027-02;2553;143,35;2;17;0;0,11;0;0
+Kunde 150;Süd;Objektkunden;Standard;2027-03;3064;170,98;3;18;0;0,53;1;1
+Kunde 150;Süd;Objektkunden;Standard;2027-04;3020;164,02;2;12;12;0,7;0;0
+Kunde 150;Süd;Objektkunden;Standard;2027-05;3184;172,53;2;11;0;0,36;0;0
+Kunde 150;Süd;Objektkunden;Standard;2027-06;3466;195,2;2;19;14;0,48;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-01;11863;68,6;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-02;13160;75,59;1;31;0;0,17;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-03;16312;93,86;1;2;2;0,08;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-04;14596;83,82;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-05;13645;75,01;1;191;191;0,71;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-06;14481;83,69;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-07;13159;81,32;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-08;12109;67,93;2;254;254;0,75;1;1
+Kunde 151;Ost;Küchenindustrie;Standard;2026-09;13463;79,19;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-10;13915;80,55;1;401;401;1,37;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-11;14845;85,85;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2026-12;13042;71,34;1;0;0;0,13;0;1
+Kunde 151;Ost;Küchenindustrie;Standard;2027-01;11456;72,0;4;406;2;0,48;1;0
+Kunde 151;Ost;Küchenindustrie;Standard;2027-02;12669;74,27;0;0;0;0,0;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2027-03;14280;84,44;1;7;7;0,29;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2027-04;12934;77,5;1;11;11;0,17;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2027-05;13480;81,13;2;30;30;0,4;0;0
+Kunde 151;Ost;Küchenindustrie;Standard;2027-06;13798;84,93;1;0;0;0,13;0;1
+Kunde 152;Süd;Objektkunden;Standard;2026-01;1944;115,62;0;0;0;0,0;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-02;2024;117,05;3;10;3;0,55;2;1
+Kunde 152;Süd;Objektkunden;Standard;2026-03;2260;131,16;2;10;10;0,63;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-04;2267;129,76;1;3;3;0,1;1;1
+Kunde 152;Süd;Objektkunden;Standard;2026-05;2183;125,08;1;1;1;0,19;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-06;2390;138,53;1;5;5;0,33;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-07;2236;128,52;3;17;5;0,65;1;1
+Kunde 152;Süd;Objektkunden;Standard;2026-08;1897;114,33;1;4;4;0,23;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-09;2252;133,97;0;0;0;0,0;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-10;2434;143,19;1;3;3;0,1;1;1
+Kunde 152;Süd;Objektkunden;Standard;2026-11;2416;142,35;0;0;0;0,0;0;0
+Kunde 152;Süd;Objektkunden;Standard;2026-12;2215;129,04;0;0;0;0,0;0;0
+Kunde 152;Süd;Objektkunden;Standard;2027-01;1792;110,85;2;9;5;0,4;0;0
+Kunde 152;Süd;Objektkunden;Standard;2027-02;2133;126,81;2;18;1;0,47;0;0
+Kunde 152;Süd;Objektkunden;Standard;2027-03;2617;156,22;2;5;5;0,34;0;0
+Kunde 152;Süd;Objektkunden;Standard;2027-04;2073;127,56;0;0;0;0,0;0;0
+Kunde 152;Süd;Objektkunden;Standard;2027-05;2399;143,06;1;10;0;0,57;0;0
+Kunde 152;Süd;Objektkunden;Standard;2027-06;2159;131,62;1;3;3;0,33;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2026-06;1359;46,58;2;2;2;0,56;0;1
+Kunde 153;Mitte;Objektkunden;Standard;2026-07;1563;54,86;0;0;0;0,0;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2026-08;1579;53,65;0;0;0;0,0;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2026-09;2578;89,44;0;0;0;0,0;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2026-10;3257;105,78;2;23;15;1,22;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2026-11;3332;117,55;0;0;0;0,0;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2026-12;3109;102,45;0;0;0;0,0;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2027-01;2875;103,28;1;3;3;0,21;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2027-02;3324;110,77;1;20;20;1,31;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2027-03;3571;127,97;1;3;3;0,41;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2027-04;3301;117,13;3;11;3;0,34;0;0
+Kunde 153;Mitte;Objektkunden;Standard;2027-05;3090;121,19;2;8;8;1,29;1;0
+Kunde 153;Mitte;Objektkunden;Standard;2027-06;3486;127,82;1;4;4;0,28;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-01;1364;98,3;1;1;1;0,03;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-02;1391;100,1;2;6;6;0,42;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-03;1929;130,08;2;6;4;0,3;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-04;1562;113,83;2;9;7;0,55;1;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-05;1576;108,21;1;2;2;0,05;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-06;1705;121,59;2;3;3;0,24;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-07;1584;113,68;2;13;0;0,5;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-08;1422;98,21;4;22;22;1,77;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-09;1645;118,87;2;3;3;0,24;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-10;1819;122,75;2;5;5;0,81;1;1
+Kunde 154;Österreich;Objektkunden;Standard;2026-11;1668;121,13;1;3;0;0,0;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2026-12;1449;109,81;2;2;2;0,13;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2027-01;1334;98,95;3;25;3;1,31;1;1
+Kunde 154;Österreich;Objektkunden;Standard;2027-02;1518;110,02;1;2;2;0,06;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2027-03;1779;124,2;0;0;0;0,0;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2027-04;1783;120,81;1;2;0;0,02;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2027-05;1737;125,18;1;1;0;0,01;0;0
+Kunde 154;Österreich;Objektkunden;Standard;2027-06;1862;134,8;1;2;2;0,06;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-01;14160;84,7;2;70;67;0,54;1;1
+Kunde 155;Süd;Fachhandel;Standard;2026-02;13901;90,49;1;0;0;0,05;0;1
+Kunde 155;Süd;Fachhandel;Standard;2026-03;17165;99,1;1;6;6;0,47;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-04;14943;97,12;0;0;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-05;16458;97,58;0;0;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-06;17150;99,69;1;3;3;0,33;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-07;13487;82,86;1;1;1;0,24;1;0
+Kunde 155;Süd;Fachhandel;Standard;2026-08;13022;82,22;1;115;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-09;16628;100,47;0;0;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-10;15147;106,43;2;7;0;0,36;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-11;15237;99,18;0;0;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2026-12;14290;86,2;3;106;101;0,73;0;1
+Kunde 155;Süd;Fachhandel;Standard;2027-01;12429;75,62;1;0;0;0,5;0;1
+Kunde 155;Süd;Fachhandel;Standard;2027-02;15070;89,05;0;0;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2027-03;15230;108,89;2;150;148;0,64;2;1
+Kunde 155;Süd;Fachhandel;Standard;2027-04;13610;99,79;0;0;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2027-05;15448;93,19;1;2;0;0,0;0;0
+Kunde 155;Süd;Fachhandel;Standard;2027-06;15915;100,06;1;364;0;0,12;0;0
+Kunde 156;Nord;Küchenindustrie;Standard;2027-05;2057;33,38;0;0;0;0,0;0;0
+Kunde 156;Nord;Küchenindustrie;Standard;2027-06;3065;48,19;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-01;3385;68,31;1;29;0;0,14;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-02;3580;76,7;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-03;3987;83,86;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-04;3944;81,31;1;6;0;0,11;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-05;4556;88,34;1;123;0;0,41;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-06;4029;86,17;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-07;3742;76,11;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-08;3311;72,68;1;1;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-09;4756;90,54;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-10;4542;92,08;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-11;3991;79,75;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2026-12;3436;72,22;1;7;7;0,45;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2027-01;3915;79,97;1;53;0;0,41;1;1
+Kunde 157;Schweiz;Fachhandel;Standard;2027-02;3705;78,87;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2027-03;4424;93,44;2;14;9;0,46;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2027-04;3696;74,17;0;0;0;0,0;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2027-05;4108;86,96;1;3;0;0,05;0;0
+Kunde 157;Schweiz;Fachhandel;Standard;2027-06;3873;87,23;1;55;0;0,0;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-01;1863;121,0;1;19;19;0,85;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-02;1941;129,76;4;11;3;0,51;0;1
+Kunde 159;Ost;Objektkunden;Standard;2026-03;2191;145,81;1;1;0;0,02;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-04;1994;131,72;1;1;0;0,04;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-05;2035;134,74;1;3;3;0,16;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-06;2330;151,49;1;5;5;0,27;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-07;1934;127,67;4;9;1;0,46;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-08;1665;109,78;2;4;0;0,04;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-09;2265;149,4;3;7;6;0,26;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-10;2210;146,73;1;5;5;0,4;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-11;2080;137,65;0;0;0;0,0;0;0
+Kunde 159;Ost;Objektkunden;Standard;2026-12;1966;133,62;1;5;5;0,23;0;0
+Kunde 159;Ost;Objektkunden;Standard;2027-01;1718;117,9;1;27;27;0,84;0;0
+Kunde 159;Ost;Objektkunden;Standard;2027-02;2080;142,34;1;1;1;0,09;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-01;1345;86,9;3;22;0;0,52;2;2
+Kunde 160;Österreich;Objektkunden;Standard;2026-02;1367;89,72;1;6;0;0,04;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-03;1592;111,85;1;8;0;0,0;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-04;1633;106,31;0;0;0;0,0;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-05;1524;102,72;1;1;1;0,26;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-06;1681;113,84;1;9;0;0,1;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-07;1444;99,81;0;0;0;0,0;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-08;1273;85,12;2;7;7;0,42;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-09;1751;112,23;1;6;6;0,15;1;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-10;1530;112,93;1;4;4;0,1;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-11;1664;109,89;0;0;0;0,0;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2026-12;1613;104,85;1;7;7;0,44;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2027-01;1542;101,32;0;0;0;0,0;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2027-02;1550;106,61;0;0;0;0,0;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2027-03;1706;114,4;1;2;2;0,54;1;0
+Kunde 160;Österreich;Objektkunden;Standard;2027-04;1655;109,05;1;4;0;0,11;0;0
+Kunde 160;Österreich;Objektkunden;Standard;2027-05;1663;107,44;2;14;0;0,91;1;1
+Kunde 160;Österreich;Objektkunden;Standard;2027-06;1611;108,59;2;7;5;0,16;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-01;2327;64,79;1;3;3;0,2;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-02;2613;68,26;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-03;2810;79,76;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-04;2838;75,28;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-05;2454;70,13;3;24;24;1,3;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-06;2812;74,68;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-07;2719;77,66;1;6;0;0,12;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-08;2383;63,51;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-09;2824;75,81;1;3;3;0,2;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-10;2832;79,84;2;11;0;0,3;1;0
+Kunde 161;Süd;Fachhandel;Standard;2026-11;2732;75,88;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2026-12;2636;68,62;1;0;0;0,12;0;1
+Kunde 161;Süd;Fachhandel;Standard;2027-01;2150;60,62;1;4;4;0,18;0;0
+Kunde 161;Süd;Fachhandel;Standard;2027-02;2517;70,88;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2027-03;2830;79,0;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2027-04;2711;75,99;1;4;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2027-05;2523;72,21;0;0;0;0,0;0;0
+Kunde 161;Süd;Fachhandel;Standard;2027-06;2575;74,98;1;29;29;0,38;0;0
+Kunde 162;Nord;Objektkunden;Standard;2026-01;1379;87,3;0;0;0;0,0;0;0
+Kunde 162;Nord;Objektkunden;Standard;2026-02;1632;101,05;0;0;0;0,0;0;0
+Kunde 162;Nord;Objektkunden;Standard;2026-03;1708;106,48;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-01;4178;96,89;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-02;4427;100,98;2;14;14;0,43;2;2
+Kunde 163;Süd;Fachhandel;Standard;2026-03;5491;129,81;1;5;5;0,21;1;1
+Kunde 163;Süd;Fachhandel;Standard;2026-04;6051;130,82;1;5;5;0,21;1;1
+Kunde 163;Süd;Fachhandel;Standard;2026-05;5745;120,33;1;0;0;0,59;0;1
+Kunde 163;Süd;Fachhandel;Standard;2026-06;5365;126,74;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-07;4647;98,08;1;3;3;0,13;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-08;4295;94,7;1;4;4;0,17;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-09;6148;126,61;1;96;96;0,55;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-10;4885;113,76;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2026-11;5749;122,46;1;5;0;0,12;1;1
+Kunde 163;Süd;Fachhandel;Standard;2026-12;4182;109,28;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2027-01;4015;98,86;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2027-02;4829;118,81;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2027-03;5502;129,51;2;21;21;0,69;0;0
+Kunde 163;Süd;Fachhandel;Standard;2027-04;5007;124,43;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2027-05;5272;117,82;0;0;0;0,0;0;0
+Kunde 163;Süd;Fachhandel;Standard;2027-06;5342;121,31;1;6;0;0,0;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-01;5252;144,45;2;10;0;0,08;1;1
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-02;5656;150,21;3;16;2;0,1;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-03;5838;166,77;4;9;2;0,53;2;2
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-04;5506;150,22;4;6;0;0,33;2;1
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-05;5518;152,88;3;11;2;0,33;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-06;6063;172,71;4;9;9;0,67;1;1
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-07;5569;143,98;4;26;15;0,31;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-08;4624;126,99;3;23;1;0,27;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-09;6118;162,19;2;50;23;0,47;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-10;6196;168,27;1;6;6;0,05;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-11;5837;163,92;3;7;6;0,18;1;1
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2026-12;5122;141,87;4;10;10;0,42;1;1
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2027-01;5200;146,27;3;16;9;0,32;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2027-02;5747;163,84;6;29;29;1,21;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2027-03;6248;180,7;2;3;2;0,19;2;2
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2027-04;5320;151,75;3;10;8;0,13;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2027-05;5794;172,24;2;17;1;0,12;0;0
+Kunde 164;Schweiz;Öffentliche Auftraggeber;Standard;2027-06;6169;176,43;4;15;9;0,43;1;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-01;10754;119,16;2;39;39;0,31;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-02;9923;130,78;3;46;6;0,52;2;1
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-03;11692;140,92;4;137;8;0,3;1;1
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-04;11433;140,71;2;8;1;0,45;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-05;12016;143,0;1;2;0;0,01;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-06;12063;145,34;1;2;0;0,02;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-07;11838;126,74;2;52;0;0,17;1;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-08;8472;103,66;2;2;0;0,1;0;1
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-09;11659;137,65;4;45;35;0,5;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-10;12832;144,83;1;4;0;0,0;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-11;12032;138,42;3;7;6;0,58;0;1
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2026-12;11098;132,52;1;4;4;0,14;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2027-01;8956;123,58;3;13;2;0,44;1;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2027-02;10549;136,75;2;53;9;0,38;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2027-03;13432;154,39;1;112;0;0,17;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2027-04;11204;141,59;2;53;53;0,29;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2027-05;11656;139,84;2;29;0;0,03;0;0
+Kunde 165;Mitte;Öffentliche Auftraggeber;Standard;2027-06;12608;154,33;1;1;1;0,36;0;0
+Kunde 166;West;Objektkunden;Standard;2026-01;1717;89,46;2;5;5;0,34;0;0
+Kunde 166;West;Objektkunden;Standard;2026-02;1977;94,91;2;7;1;0,46;0;0
+Kunde 166;West;Objektkunden;Standard;2026-03;2030;105,71;2;11;0;0,15;0;0
+Kunde 166;West;Objektkunden;Standard;2026-04;1965;99,99;0;0;0;0,0;0;0
+Kunde 166;West;Objektkunden;Standard;2026-05;1904;98,77;2;20;20;1,26;0;0
+Kunde 166;West;Objektkunden;Standard;2026-06;2192;117,12;2;6;2;0,32;0;0
+Kunde 166;West;Objektkunden;Standard;2026-07;1739;91,98;1;11;11;0,38;1;0
+Kunde 166;West;Objektkunden;Standard;2026-08;1480;79,39;1;6;6;0,4;0;0
+Kunde 166;West;Objektkunden;Standard;2026-09;1874;97,51;1;1;1;0,07;0;0
+Kunde 166;West;Objektkunden;Standard;2026-10;2071;107,42;3;14;1;0,43;0;0
+Kunde 166;West;Objektkunden;Standard;2026-11;1846;98,2;0;0;0;0,0;0;0
+Kunde 166;West;Objektkunden;Standard;2026-12;1897;96,07;0;0;0;0,0;0;0
+Kunde 166;West;Objektkunden;Standard;2027-01;1552;87,67;1;0;0;0,41;0;1
+Kunde 166;West;Objektkunden;Standard;2027-02;1886;104,67;0;0;0;0,0;0;0
+Kunde 166;West;Objektkunden;Standard;2027-03;2071;110,2;3;37;37;1,92;1;1
+Kunde 166;West;Objektkunden;Standard;2027-04;1907;99,6;1;6;0;0,06;0;0
+Kunde 166;West;Objektkunden;Standard;2027-05;1771;99,96;2;2;0;0,44;1;0
+Kunde 166;West;Objektkunden;Standard;2027-06;2114;112,29;1;27;27;1,72;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-01;3025;112,44;2;10;6;0,18;1;1
+Kunde 167;Ost;Objektkunden;Standard;2026-02;2867;112,19;1;2;2;0,35;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-03;3026;116,59;2;8;8;0,67;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-04;3074;119,37;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-05;3314;123,82;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-06;2950;110,55;3;31;12;0,38;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-07;2771;104,7;1;3;0;0,1;1;1
+Kunde 167;Ost;Objektkunden;Standard;2026-08;2706;103,67;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-09;3055;116,91;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-10;3022;116,32;1;4;4;0,69;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-11;3475;130,53;2;27;27;0,86;0;0
+Kunde 167;Ost;Objektkunden;Standard;2026-12;2848;108,53;2;8;8;0,98;0;1
+Kunde 167;Ost;Objektkunden;Standard;2027-01;2520;100,48;2;31;31;1,09;0;0
+Kunde 167;Ost;Objektkunden;Standard;2027-02;2739;106,91;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2027-03;3507;136,59;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2027-04;3056;122,41;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2027-05;3311;131,16;0;0;0;0,0;0;0
+Kunde 167;Ost;Objektkunden;Standard;2027-06;3095;123,5;0;0;0;0,0;0;0
+Kunde 168;West;Fachhandel;Standard;2027-04;1301;30,23;0;0;0;0,0;0;0
+Kunde 168;West;Fachhandel;Standard;2027-05;1811;41,99;0;0;0;0,0;0;0
+Kunde 168;West;Fachhandel;Standard;2027-06;2785;57,93;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-01;2132;80,48;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-02;2283;92,46;2;4;0;0,04;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-03;2692;106,99;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-04;2907;108,92;2;9;5;0,39;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-05;2508;101,18;1;2;2;0,1;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-06;2503;96,7;2;8;8;1,15;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-07;2314;94,01;1;1;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-08;2190;87,68;2;9;4;0,31;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-09;2831;105,84;1;5;0;0,22;1;1
+Kunde 169;Österreich;Fachhandel;Standard;2026-10;2657;107,7;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-11;2536;99,4;2;17;14;1,07;1;0
+Kunde 169;Österreich;Fachhandel;Standard;2026-12;2368;96,43;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2027-01;2104;87,1;2;9;0;0,08;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2027-02;2301;92,94;1;9;0;0,09;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2027-03;2668;109,41;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2027-04;2301;98,88;1;0;0;0,17;0;1
+Kunde 169;Österreich;Fachhandel;Standard;2027-05;2630;107,12;0;0;0;0,0;0;0
+Kunde 169;Österreich;Fachhandel;Standard;2027-06;2650;112,87;0;0;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-01;10724;54,39;0;0;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-02;13022;64,23;1;219;219;0,83;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-03;14329;71,95;1;1;1;0,13;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-04;11139;62,3;1;39;39;0,13;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-05;13357;68,07;0;0;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-06;13909;73,62;0;0;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-07;12955;67,63;1;92;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-08;11427;57,37;1;1;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-09;13838;68,75;2;55;20;0,33;1;1
+Kunde 170;Mitte;Fachhandel;Standard;2026-10;12979;69,13;0;0;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-11;14196;71,26;0;0;0;0,0;0;0
+Kunde 170;Mitte;Fachhandel;Standard;2026-12;11804;63,98;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-01;597;75,35;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-02;614;77,63;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-03;759;98,27;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-04;681;91,16;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-05;648;78,59;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-06;657;86,78;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-07;630;88,84;2;2;1;0,49;2;1
+Kunde 171;Schweiz;Objektkunden;Standard;2026-08;532;68,08;1;1;1;0,18;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-09;721;92,35;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-10;688;89,79;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-11;638;90,36;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2026-12;589;82,82;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2027-01;550;72,61;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2027-02;620;85,45;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2027-03;713;92,37;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2027-04;698;94,93;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2027-05;683;93,85;0;0;0;0,0;0;0
+Kunde 171;Schweiz;Objektkunden;Standard;2027-06;784;105,41;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-01;3444;76,27;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-02;3598;75,39;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-03;3562;90,4;1;3;3;0,11;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-04;3816;85,28;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-05;3565;89,12;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-06;4118;90,6;1;4;4;0,7;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-07;3147;79,74;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-08;2829;66,41;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-09;3722;91,54;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-10;3698;87,03;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-11;3471;91,02;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2026-12;3273;80,77;2;3;0;0,09;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2027-01;3023;72,95;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2027-02;3302;79,85;1;7;7;1,19;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2027-03;3786;90,89;1;2;0;0,09;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2027-04;3562;81,17;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2027-05;3088;83,57;0;0;0;0,0;0;0
+Kunde 172;Österreich;Fachhandel;Standard;2027-06;3233;83,05;1;127;127;0,56;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-01;1041;113,32;0;0;0;0,0;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-02;1363;145,36;1;3;0;0,12;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-03;1352;145,8;2;1;1;0,53;1;1
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-04;1310;142,87;1;2;2;0,54;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-05;1277;140,87;2;11;11;0,99;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-06;1639;175,44;0;0;0;0,0;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-07;1199;129,91;0;0;0;0,0;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-08;1142;125,38;3;6;1;0,28;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-09;1251;136,1;3;7;2;0,34;1;1
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-10;1258;138,12;1;1;0;0,0;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-11;1360;149,09;3;7;4;1,23;0;1
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2026-12;1297;141,43;3;7;7;0,81;1;1
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2027-01;1210;140,07;2;3;1;0,32;1;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2027-02;1211;136,47;2;4;4;0,63;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2027-03;1367;158,2;1;1;1;0,28;1;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2027-04;1311;148,65;3;4;4;0,6;1;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2027-05;1363;155,2;0;0;0;0,0;0;0
+Kunde 174;West;Öffentliche Auftraggeber;Standard;2027-06;1475;168,69;1;11;11;1,03;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-01;1076;77,01;2;5;1;0,51;1;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-02;1079;81,1;1;5;0;0,06;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-03;1256;91,16;2;13;0;0,39;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-04;1096;88,25;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-05;1033;84,19;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-06;1302;94,71;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-07;1184;85,27;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-08;924;65,06;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-09;1177;85,07;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-10;1362;95,94;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-11;1421;101,87;1;19;19;0,57;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2026-12;1299;83,5;1;1;1;0,32;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2027-01;1075;81,98;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2027-02;1191;84,39;1;1;1;0,33;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2027-03;1453;110,75;0;0;0;0,0;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2027-04;1146;88,44;3;29;29;1,8;0;1
+Kunde 175;Mitte;Objektkunden;Standard;2027-05;1365;96,4;3;38;0;0,53;0;0
+Kunde 175;Mitte;Objektkunden;Standard;2027-06;1588;101,89;1;6;6;0,18;0;0
+Kunde 176;West;Objektkunden;Standard;2026-01;690;70,44;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-02;704;69,52;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-03;827;87,97;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-04;828;85,47;2;3;0;0,64;0;1
+Kunde 176;West;Objektkunden;Standard;2026-05;780;82,42;1;6;6;0,21;0;0
+Kunde 176;West;Objektkunden;Standard;2026-06;802;85,93;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-07;735;78,5;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-08;698;72,13;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-09;859;88,67;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-10;920;94,68;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-11;792;81,72;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2026-12;743;79,41;2;7;1;0,19;0;0
+Kunde 176;West;Objektkunden;Standard;2027-01;654;73,46;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2027-02;715;79,45;0;0;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2027-03;796;89,25;1;5;5;0,18;1;1
+Kunde 176;West;Objektkunden;Standard;2027-04;794;87,12;1;1;0;0,06;0;0
+Kunde 176;West;Objektkunden;Standard;2027-05;777;84,61;1;1;0;0,0;0;0
+Kunde 176;West;Objektkunden;Standard;2027-06;817;84,92;0;0;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-01;2787;95,36;1;1;1;0,32;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-02;3036;101,4;3;14;14;0,42;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-03;2601;104,67;2;17;17;0,57;1;1
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-04;3146;105,92;1;9;0;0,12;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-05;2814;109,19;1;3;3;0,96;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-06;2779;111,03;1;1;1;0,36;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-07;2686;100,45;0;0;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-08;2251;85,4;3;16;0;0,2;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-09;3077;114,27;1;25;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-10;2919;111,85;1;12;12;0,14;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-11;2955;113,98;3;26;22;0,77;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2026-12;2657;102,69;0;0;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2027-01;2643;98,65;2;15;15;0,39;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2027-02;2707;100,7;0;0;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2027-03;3144;122,1;1;4;4;0,14;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2027-04;2703;112,25;0;0;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2027-05;2902;113,24;0;0;0;0,0;0;0
+Kunde 177;Schweiz;Öffentliche Auftraggeber;Standard;2027-06;3358;125,69;1;1;0;0,09;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-01;1119;79,31;1;2;2;0,11;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-02;1218;86,38;1;0;0;0,3;0;1
+Kunde 178;Schweiz;Objektkunden;Standard;2026-03;1238;87,4;1;1;1;0,06;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-04;1262;90,83;2;9;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-05;1286;87,65;2;11;10;0,64;1;1
+Kunde 178;Schweiz;Objektkunden;Standard;2026-06;1208;86,78;1;7;7;0,55;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-07;1178;82,72;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-08;1056;73,38;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-09;1246;88,66;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-10;1216;86,87;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-11;1231;85,22;2;2;2;0,37;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2026-12;1317;87,17;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2027-01;1093;84,51;1;3;0;0,34;1;1
+Kunde 178;Schweiz;Objektkunden;Standard;2027-02;1123;79,32;1;4;4;0,33;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2027-03;1300;97,04;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2027-04;1230;86,16;0;0;0;0,0;0;0
+Kunde 178;Schweiz;Objektkunden;Standard;2027-05;1326;95,96;1;1;1;0,06;1;1
+Kunde 178;Schweiz;Objektkunden;Standard;2027-06;1261;92,92;1;1;1;0,11;1;1
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-01;3379;109,67;2;3;3;0,15;1;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-02;3593;114,5;2;8;8;0,34;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-03;4038;132,5;0;0;0;0,0;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-04;4329;130,2;2;20;1;0,08;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-05;3385;113,01;4;38;0;0,29;1;1
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-06;4472;137,4;0;0;0;0,0;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-07;3757;118,07;1;4;0;0,0;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-08;3430;104,83;0;0;0;0,0;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-09;3955;136,88;1;2;0;0,08;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-10;4211;131,08;3;13;7;0,71;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-11;4328;128,82;2;41;7;1,75;1;1
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2026-12;3078;109,63;1;7;0;0,0;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2027-01;3293;111,83;2;18;7;0,24;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2027-02;3614;116,62;0;0;0;0,0;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2027-03;4273;140,29;2;15;8;0,36;1;1
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2027-04;4326;133,77;2;32;11;0,55;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2027-05;3881;129,39;1;1;1;0,09;0;0
+Kunde 179;West;Öffentliche Auftraggeber;Standard;2027-06;4489;141,51;3;10;3;0,38;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-01;3947;13,51;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-02;4754;18,47;1;26;26;0,53;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-03;8254;29,79;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-04;10007;34,23;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-05;11537;38,31;1;238;0;0,34;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-06;12614;43,82;1;249;0;0,51;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-07;12918;44,47;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-08;8896;31,47;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-09;11933;41,15;1;83;83;0,57;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-10;12550;45,51;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-11;12164;43,91;2;90;0;0,05;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2026-12;11190;38,93;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2027-01;9500;39,87;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2027-02;11417;42,3;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2027-03;13302;47,26;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2027-04;10633;42,37;1;60;60;0,33;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2027-05;12217;44,09;0;0;0;0,0;0;0
+Kunde 180;Süd;Küchenindustrie;Standard;2027-06;12566;47,31;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-01;1000;87,72;2;7;2;0,46;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-02;1016;91,19;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-03;1206;109,28;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-04;1182;102,75;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-05;1132;100,02;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-06;1267;111,84;2;13;13;1,29;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-07;1182;101,87;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-08;970;83,31;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-09;1297;112,58;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-10;1268;108,75;1;0;0;0,44;0;1
+Kunde 181;Mitte;Objektkunden;Standard;2026-11;1075;94,17;2;17;11;0,39;1;0
+Kunde 181;Mitte;Objektkunden;Standard;2026-12;1119;99,56;1;0;0;0,21;0;1
+Kunde 181;Mitte;Objektkunden;Standard;2027-01;976;90,53;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2027-02;1046;95,78;4;21;12;0,95;1;1
+Kunde 181;Mitte;Objektkunden;Standard;2027-03;1347;122,57;0;0;0;0,0;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2027-04;1189;113,65;2;18;18;0,89;0;0
+Kunde 181;Mitte;Objektkunden;Standard;2027-05;1109;103,71;2;4;4;0,75;1;2
+Kunde 181;Mitte;Objektkunden;Standard;2027-06;1225;116,28;2;15;15;0,86;1;1
+Kunde 182;Schweiz;Fachhandel;Standard;2026-01;5884;59,39;2;14;14;0,85;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-02;6127;60,29;1;10;10;0,09;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-03;6521;68,34;2;33;33;0,44;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-04;7494;75,46;3;24;24;1,37;1;1
+Kunde 182;Schweiz;Fachhandel;Standard;2026-05;6668;68,64;1;6;6;0,05;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-06;7409;72,33;2;215;10;0,33;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-07;6837;65,15;0;0;0;0,0;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-08;5258;53,48;1;26;0;0,0;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-09;6511;68,37;0;0;0;0,0;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-10;7656;77,36;3;209;74;1,12;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2026-11;7296;71,76;1;5;5;0,04;1;1
+Kunde 182;Schweiz;Fachhandel;Standard;2026-12;6080;65,21;0;0;0;0,0;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2027-01;5516;57,28;1;8;0;0,0;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2027-02;6383;66,17;1;4;4;0,04;1;0
+Kunde 182;Schweiz;Fachhandel;Standard;2027-03;7778;82,62;0;0;0;0,0;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2027-04;6789;71,93;1;10;10;0,09;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2027-05;7434;76,31;1;7;7;0,06;0;0
+Kunde 182;Schweiz;Fachhandel;Standard;2027-06;6596;69,37;0;0;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-01;10395;102,9;1;30;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-02;11863;117,31;3;35;1;0,49;1;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-03;11853;126,36;0;0;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-04;12608;120,57;3;18;17;0,54;1;1
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-05;12184;115,23;4;55;11;0,67;0;1
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-06;10855;113,8;0;0;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-07;12154;114,84;1;1;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-08;8561;90,13;0;0;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-09;11515;117,65;1;1;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-10;10732;119,7;2;29;0;0,4;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-11;9113;105,45;3;58;1;0,46;0;1
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2026-12;8908;106,33;1;1;0;0,09;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2027-01;8903;97,78;3;2;2;0,6;1;2
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2027-02;9928;111,56;0;0;0;0,0;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2027-03;12748;130,93;2;61;1;0,37;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2027-04;10794;123,65;1;1;0;0,14;1;1
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2027-05;10293;125,39;2;33;11;0,53;0;0
+Kunde 183;Süd;Öffentliche Auftraggeber;Standard;2027-06;11667;123,96;1;72;72;0,26;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-01;2613;121,83;0;0;0;0,0;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-02;2869;131,24;2;29;0;0,34;1;1
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-03;2768;131,53;0;0;0;0,0;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-04;2699;126,53;2;3;1;0,25;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-05;2743;127,62;0;0;0;0,0;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-06;2863;131,1;2;26;0;0,27;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-07;2511;114,98;1;7;0;0,09;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-08;2190;103,76;1;6;6;0,27;1;1
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-09;3162;146,8;2;12;12;0,46;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-10;2648;123,76;3;13;9;0,48;0;1
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-11;2972;137,88;1;2;2;0,09;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2026-12;2187;102,61;3;13;5;0,7;0;1
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2027-01;2459;118,4;0;0;0;0,0;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2027-02;2379;115,13;0;0;0;0,0;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2027-03;2655;129,8;0;0;0;0,0;0;0
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2027-04;2650;128,12;3;16;16;1,18;1;2
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2027-05;2415;121,81;1;7;7;0,32;1;1
+Kunde 184;Mitte;Öffentliche Auftraggeber;Standard;2027-06;3060;145,69;1;5;0;0,09;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-01;4443;63,7;1;7;7;0,24;1;1
+Kunde 185;Ost;Fachhandel;Standard;2026-02;5014;66,89;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-03;5672;78,65;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-04;5075;69,12;1;3;0;0,16;1;1
+Kunde 185;Ost;Fachhandel;Standard;2026-05;4204;62,82;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-06;5039;73,98;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-07;5051;74,28;1;5;0;0,04;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-08;4240;62,96;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-09;5656;86,8;2;36;3;0,25;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-10;5304;77,06;1;4;4;0,14;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-11;5496;79,26;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2026-12;4487;64,44;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2027-01;4248;67,12;1;34;0;0,36;1;1
+Kunde 185;Ost;Fachhandel;Standard;2027-02;4588;71,52;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2027-03;4822;73,88;1;17;0;0,25;0;0
+Kunde 185;Ost;Fachhandel;Standard;2027-04;4718;73,35;0;0;0;0,0;0;0
+Kunde 185;Ost;Fachhandel;Standard;2027-05;4739;74,81;2;54;54;1,13;0;0
+Kunde 185;Ost;Fachhandel;Standard;2027-06;5197;75,35;0;0;0;0,0;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2026-11;1756;48,53;0;0;0;0,0;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2026-12;2241;60,64;0;0;0;0,0;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2027-01;2777;76,92;0;0;0;0,0;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2027-02;3473;100,02;2;50;49;2,36;1;1
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2027-03;4386;126,0;2;19;0;0,13;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2027-04;4772;130,43;3;17;1;0,15;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2027-05;5153;140,96;0;0;0;0,0;0;0
+Kunde 186;West;Öffentliche Auftraggeber;Standard;2027-06;5683;153,32;3;32;3;0,43;2;2
+Kunde 187;Süd;Fachhandel;Standard;2026-01;3495;81,43;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-02;3573;82,74;2;3;0;0,25;1;0
+Kunde 187;Süd;Fachhandel;Standard;2026-03;3840;86,94;1;1;1;0,13;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-04;3588;78,8;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-05;3739;78,51;3;68;68;0,7;2;0
+Kunde 187;Süd;Fachhandel;Standard;2026-06;4583;98,69;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-07;3847;87,24;2;2;1;0,28;1;1
+Kunde 187;Süd;Fachhandel;Standard;2026-08;3855;81,45;1;5;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-09;4135;86,99;1;3;3;0,45;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-10;3991;92,68;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-11;3593;81,22;2;10;10;0,5;0;0
+Kunde 187;Süd;Fachhandel;Standard;2026-12;3407;78,26;1;2;2;0,26;1;0
+Kunde 187;Süd;Fachhandel;Standard;2027-01;3558;79,39;1;11;11;0,46;1;1
+Kunde 187;Süd;Fachhandel;Standard;2027-02;3497;78,67;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2027-03;4549;95,45;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2027-04;3152;73,75;0;0;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2027-05;3846;90,11;1;5;0;0,0;0;0
+Kunde 187;Süd;Fachhandel;Standard;2027-06;3758;91,86;0;0;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-01;5363;75,13;1;4;0;0,09;1;1
+Kunde 188;Schweiz;Fachhandel;Standard;2026-02;4771;68,97;2;14;3;0,22;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-03;5416;73,95;1;2;0;0,04;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-04;5450;81,53;0;0;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-05;4788;71,45;2;15;14;0,36;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-06;5347;75,12;3;366;96;0,96;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-07;4745;69,09;0;0;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-08;4308;53,8;1;1;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-09;5331;73,86;1;1;1;0,05;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-10;5508;74,05;0;0;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-11;5227;74,9;2;4;3;0,24;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2026-12;4256;63,22;2;7;7;0,44;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2027-01;4348;62,07;1;2;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2027-02;4966;64,7;1;1;1;0,06;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2027-03;4965;77,2;0;0;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2027-04;4700;73,35;0;0;0;0,0;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2027-05;5026;76,3;1;2;2;0,11;0;0
+Kunde 188;Schweiz;Fachhandel;Standard;2027-06;5558;81,0;2;6;6;0,21;0;0
+Kunde 189;Österreich;Fachhandel;Standard;2027-02;1177;26,04;0;0;0;0,0;0;0
+Kunde 189;Österreich;Fachhandel;Standard;2027-03;1816;41,06;0;0;0;0,0;0;0
+Kunde 189;Österreich;Fachhandel;Standard;2027-04;2359;48,9;0;0;0;0,0;0;0
+Kunde 189;Österreich;Fachhandel;Standard;2027-05;2659;56,09;2;11;10;0,54;0;0
+Kunde 189;Österreich;Fachhandel;Standard;2027-06;3670;74,33;3;11;11;1,97;0;1
+Kunde 190;Süd;Objektkunden;Standard;2026-04;421;28,3;1;3;3;0,11;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-05;603;40,56;0;0;0;0,0;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-06;837;52,79;0;0;0;0,0;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-07;855;57,44;0;0;0;0,0;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-08;1082;67,81;1;5;5;0,18;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-09;1273;84,39;1;3;3;0,11;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-10;1391;89,31;2;2;2;0,72;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-11;1366;91,37;1;5;0;0,12;0;0
+Kunde 190;Süd;Objektkunden;Standard;2026-12;1284;83,49;2;6;6;0,17;0;0
+Kunde 190;Süd;Objektkunden;Standard;2027-01;1106;73,57;0;0;0;0,0;0;0
+Kunde 190;Süd;Objektkunden;Standard;2027-02;1223;81,43;1;1;0;0,12;0;0
+Kunde 190;Süd;Objektkunden;Standard;2027-03;1387;91,79;1;1;1;0,24;0;0
+Kunde 190;Süd;Objektkunden;Standard;2027-04;1215;85,25;0;0;0;0,0;0;0
+Kunde 190;Süd;Objektkunden;Standard;2027-05;1148;84,83;0;0;0;0,0;0;0
+Kunde 190;Süd;Objektkunden;Standard;2027-06;1273;89,49;1;1;1;0,27;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-01;1184;68,29;2;8;8;0,96;1;0
+Kunde 191;Süd;Objektkunden;Standard;2026-02;1255;74,47;1;6;6;0,38;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-03;1579;91,06;1;5;0;0,0;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-04;1464;84,51;0;0;0;0,0;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-05;1404;79,14;1;4;4;0,14;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-06;1403;83,36;1;2;2;0,07;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-07;1417;84,39;2;5;2;0,37;1;1
+Kunde 191;Süd;Objektkunden;Standard;2026-08;1121;65,59;0;0;0;0,0;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-09;1429;85,26;1;4;0;0,11;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-10;1613;93,27;0;0;0;0,0;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-11;1504;84,58;1;3;3;0,11;0;0
+Kunde 191;Süd;Objektkunden;Standard;2026-12;1266;74,0;3;21;4;0,14;1;0
+Kunde 191;Süd;Objektkunden;Standard;2027-01;1188;72,92;1;2;2;0,07;0;0
+Kunde 191;Süd;Objektkunden;Standard;2027-02;1359;80,88;1;8;8;0,65;1;1
+Kunde 191;Süd;Objektkunden;Standard;2027-03;1407;84,28;1;9;9;0,33;0;0
+Kunde 191;Süd;Objektkunden;Standard;2027-04;1350;81,85;0;0;0;0,0;0;0
+Kunde 191;Süd;Objektkunden;Standard;2027-05;1459;86,45;1;23;23;1,86;1;1
+Kunde 191;Süd;Objektkunden;Standard;2027-06;1457;86,68;0;0;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-01;1632;44,03;0;0;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-02;1925;50,01;1;1;1;0,2;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-03;2378;63,38;1;3;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-04;2063;59,33;1;2;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-05;2310;61,79;2;110;110;1,06;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-06;2447;65,06;0;0;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-07;1901;56,2;1;3;3;0,24;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-08;1804;52,1;0;0;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-09;2528;68,85;1;8;0;0,48;1;1
+Kunde 192;Nord;Küchenindustrie;Standard;2026-10;2295;65,55;1;52;0;0,16;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2026-11;2056;57,97;1;1;0;0,2;1;1
+Kunde 192;Nord;Küchenindustrie;Standard;2026-12;1883;55,24;1;2;2;0,4;1;0
+Kunde 192;Nord;Küchenindustrie;Standard;2027-01;1964;56,38;3;11;10;0,68;1;0
+Kunde 192;Nord;Küchenindustrie;Standard;2027-02;1958;55,85;0;0;0;0,0;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2027-03;2515;67,6;2;4;0;0,45;2;1
+Kunde 192;Nord;Küchenindustrie;Standard;2027-04;2074;56,2;1;2;2;0,16;0;0
+Kunde 192;Nord;Küchenindustrie;Standard;2027-05;2207;66,14;1;4;0;0,25;1;1
+Kunde 192;Nord;Küchenindustrie;Standard;2027-06;2330;64,3;0;0;0;0,0;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2026-09;1026;38,91;0;0;0;0,0;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2026-10;1471;52,75;1;3;0;0,07;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2026-11;1993;70,37;4;14;8;0,71;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2026-12;2109;76,8;1;18;18;0,2;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2027-01;2392;92,05;2;7;0;0,1;1;1
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2027-02;3232;112,35;3;26;5;0,42;1;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2027-03;3105;120,28;4;45;15;0,62;1;1
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2027-04;2994;115,24;4;32;22;0,52;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2027-05;3031;121,0;2;11;1;0,1;0;0
+Kunde 193;Schweiz;Öffentliche Auftraggeber;Standard;2027-06;3568;122,71;2;21;21;0,46;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-01;11787;119,77;1;25;25;0,09;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-02;10744;112,17;1;35;35;0,12;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-03;10753;120,31;0;0;0;0,0;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-04;12012;129,56;4;52;43;0,57;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-05;11102;122,34;3;58;58;0,63;0;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-06;9678;128,26;1;2;0;0,22;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-07;10179;116,27;1;61;0;0,05;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-08;7308;97,42;1;3;3;0,34;1;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-09;9875;126,56;1;34;34;0,12;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-10;13338;137,94;1;11;11;0,66;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-11;10869;121,27;0;0;0;0,0;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2026-12;12472;125,12;2;10;8;0,93;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2027-01;9807;104,27;3;78;75;0,31;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2027-02;8944;110,54;0;0;0;0,0;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2027-03;14534;141,48;3;9;7;0,69;2;2
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2027-04;11455;135,4;2;29;0;0,05;0;0
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2027-05;11011;129,97;2;27;24;0,27;1;1
+Kunde 194;Schweiz;Öffentliche Auftraggeber;Standard;2027-06;10803;131,3;3;75;75;0,59;3;2
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-01;3751;155,17;3;7;4;0,25;0;0
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-02;4273;177,79;3;31;31;1,13;1;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-03;4903;200,56;3;16;6;0,65;1;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-04;4340;182,32;3;7;0;0,03;0;0
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-05;3866;160,03;2;12;0;0,61;0;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-06;4998;204,85;3;19;1;0,51;1;0
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-07;3795;155,48;4;17;17;2,15;1;2
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-08;3306;136,02;3;8;3;0,47;0;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-09;4575;191,09;4;6;3;1,25;0;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-10;5034;207,45;2;13;0;0,28;1;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-11;4239;172,57;0;0;0;0,0;0;0
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2026-12;3949;162,2;3;29;25;0,94;1;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2027-01;3571;152,77;2;17;4;0,45;1;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2027-02;4164;177,44;3;20;2;0,72;1;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2027-03;4090;175,01;3;31;17;1,05;0;0
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2027-04;4092;176,72;2;13;0;0,01;0;0
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2027-05;4179;181,34;3;9;9;0,43;2;1
+Kunde 195;Nord;Öffentliche Auftraggeber;Standard;2027-06;4465;190,68;3;19;6;0,85;1;0
+Kunde 196;Nord;Fachhandel;Standard;2026-01;5575;58,18;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-02;5053;57,83;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-03;5303;67,09;1;2;0;0,06;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-04;5041;59,65;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-05;4999;62,04;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-06;5185;65,73;1;2;2;0,21;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-07;5037;61,43;1;1;0;0,05;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-08;4190;54,2;2;20;20;2,27;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-09;4442;58,2;1;1;1;0,23;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-10;6264;72,76;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-11;5036;66,2;1;1;0;0,03;0;0
+Kunde 196;Nord;Fachhandel;Standard;2026-12;4652;60,69;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2027-01;4580;56,61;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2027-02;3943;57,0;1;1;0;0,05;0;0
+Kunde 196;Nord;Fachhandel;Standard;2027-03;5329;65,14;1;6;0;0,79;1;0
+Kunde 196;Nord;Fachhandel;Standard;2027-04;5080;62,85;1;0;0;0,11;0;1
+Kunde 196;Nord;Fachhandel;Standard;2027-05;4362;62,0;0;0;0;0,0;0;0
+Kunde 196;Nord;Fachhandel;Standard;2027-06;4720;65,89;2;1;1;0,2;0;1
+Kunde 197;West;Küchenindustrie;Standard;2026-01;8906;44,81;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-02;8820;44,97;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-03;9744;55,4;1;4;4;0,23;1;1
+Kunde 197;West;Küchenindustrie;Standard;2026-04;11019;52,32;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-05;10416;50,42;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-06;9745;52,1;1;3;0;0,4;1;1
+Kunde 197;West;Küchenindustrie;Standard;2026-07;8333;44,09;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-08;8357;41,37;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-09;9370;47,06;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-10;9589;51,87;1;10;10;0,58;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-11;9207;46,8;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2026-12;10587;47,95;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2027-01;8159;41,19;1;6;6;0,83;1;0
+Kunde 197;West;Küchenindustrie;Standard;2027-02;9106;47,89;1;3;0;0,04;0;0
+Kunde 197;West;Küchenindustrie;Standard;2027-03;9336;49,97;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2027-04;9843;47,97;2;4;0;0,15;0;0
+Kunde 197;West;Küchenindustrie;Standard;2027-05;8740;48,41;0;0;0;0,0;0;0
+Kunde 197;West;Küchenindustrie;Standard;2027-06;11054;52,79;0;0;0;0,0;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-01;2474;85,6;3;17;16;0,59;0;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-02;2526;89,78;2;25;25;0,33;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-03;3037;107,88;0;0;0;0,0;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-04;2576;94,53;1;2;2;0,1;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-05;2334;89,17;1;1;0;0,17;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-06;3011;107,82;3;40;40;0,88;0;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-07;2876;96,3;3;35;1;0,35;1;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-08;2245;79,12;1;2;2;0,1;1;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-09;2650;97,21;2;6;4;0,45;1;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-10;2880;108,88;2;16;15;0,26;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-11;3089;101,25;1;13;0;0,0;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2026-12;2647;95,23;4;25;15;0,34;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2027-01;2579;91,26;2;22;0;0,1;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2027-02;2834;92,91;4;35;35;1,02;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2027-03;2835;106,37;1;2;2;0,1;1;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2027-04;2743;102,1;3;23;20;0,97;1;1
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2027-05;3091;110,06;1;4;4;0,21;0;0
+Kunde 198;Nord;Öffentliche Auftraggeber;Standard;2027-06;2879;105,93;3;31;27;0,46;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-01;4781;44,77;0;0;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-02;4957;44,79;1;2;2;0,16;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-03;6053;56,16;2;74;74;0,72;1;1
+Kunde 199;Schweiz;Fachhandel;Standard;2026-04;5560;49,41;0;0;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-05;5485;50,61;0;0;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-06;5571;50,16;1;99;0;0,1;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-07;5746;49,08;1;103;103;0,44;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-08;4428;41,81;0;0;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-09;6162;54,88;1;19;19;0,07;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-10;6351;58,61;0;0;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-11;6197;54,5;1;54;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2026-12;4942;48,12;1;6;6;0,48;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2027-01;4900;45,18;1;158;0;1,34;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2027-02;5055;48,54;1;38;38;0,14;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2027-03;5878;55,19;2;191;104;1,44;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2027-04;5587;51,53;1;27;27;0,1;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2027-05;6065;52,44;0;0;0;0,0;0;0
+Kunde 199;Schweiz;Fachhandel;Standard;2027-06;5471;55,52;1;0;0;0,19;0;1
+Kunde 200;West;Möbelindustrie;Standard;2026-01;5451;50,88;2;18;0;0,52;1;1
+Kunde 200;West;Möbelindustrie;Standard;2026-02;5955;55,89;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-03;7934;63,13;1;4;0;0,1;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-04;6435;59,35;1;4;4;0,41;1;1
+Kunde 200;West;Möbelindustrie;Standard;2026-05;6386;55,52;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-06;7434;62,46;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-07;7590;59,04;1;439;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-08;6592;51,73;1;3;3;0,25;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-09;6714;58,15;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-10;7876;61,73;2;16;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-11;6364;61,53;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2026-12;6852;64,84;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2027-01;5241;53,98;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2027-02;4941;54,43;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2027-03;6164;68,88;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2027-04;6264;64,3;3;21;2;0,93;1;0
+Kunde 200;West;Möbelindustrie;Standard;2027-05;6297;60,48;0;0;0;0,0;0;0
+Kunde 200;West;Möbelindustrie;Standard;2027-06;6380;70,09;1;797;797;1,15;0;0

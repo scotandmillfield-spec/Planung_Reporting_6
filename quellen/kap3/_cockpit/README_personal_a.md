@@ -36,6 +36,8 @@ daten = PA["seiten_basis"](M, STEM)                         # rahmen + kst + ber
 | `seiten_basis(M, stem)` | {rahmen, kst: [{id, name, b, fert}], bereiche} – Grundlage für personal_bausteine.js |
 | `rahmen_daten(stem)` | wie im Basismodell, Navigationstitel gekürzt („Betriebszugehörigkeit“, „Berufe und Tätigkeiten“), damit die Navigationsspalte des Start-Cockpits passt |
 | `gewinnung_daten(M, X)` | kompakter Auszug der Personalgewinnung für die Seiten (Stellen, Bewerbungen, Perioden) |
+| `urlaub_a(M)` (ab 1.1) | Urlaubskonten 2027 der am 30.06.2027 Beschäftigten in Vollzeittagen: id, kst, gruppe, beruf, fte, rest (2026), anspruch (30 × FTE, anteilig bei Eintritt 2027), genommen (Jan–Jun = Urlaubsstunden des Basismodells / 7,6 je Kostenstelle), beantragt (Jul–Dez = 40 % des erwarteten Urlaubs). Verplanungsquote = (genommen + beantragt) / (rest + anspruch) = 49,7 % (Ziel 50 %). |
+| `zeiten_a(M)` (ab 1.1) | Zeiterfassung je Kostenstelle × Monat (Index m − 24, Januar 2026 – Dezember 2027), Stunden: erfasst (Anwesenheit × Erfassungsquote, mind. produktiv + indirekt + Weiterbildung), weiterbildung, nebenzeiten (= erfasst − produktiv − indirekt − weiterbildung). Fertigung Jan–Jun 2027: Erfassung 95,7 %, Weiterbildung 2,4 %. |
 
 ## 3 Inhalt von X
 
@@ -106,3 +108,7 @@ Erwartet DK, RAHMEN, DATA.kst, DATA.bereiche (aus `seiten_basis`). Block nach de
 - Berufe in Verwaltungskostenstellen kommen zufällig aus der kaufmännischen Liste des Basismodells (z. B. Einkäufer/-in
   in 1200) – Wunsch an das Basismodell.
 - Stellenplan-Abweichungen sind klein (Plan-FTE = Ist-Pfad / 0,998 im Basismodell).
+- Im Basismodell sind Fremdeinsatzquote (je Halbjahr), Mehrarbeitsquote und Chargeable ratio in allen Monaten bzw.
+  allen Kostenstellen einer Gruppe gleich; Analyseseiten zeigen deshalb flache Profile – Wunsch an das Basismodell.
+- Seiten dieses Pakets (Abb. 3.159–3.172) nutzen `seiten_basis`, `personal_bausteine.js` und die Datenteile oben;
+  Abb. 3.173–3.177 baut ein anderes Paket auf demselben Modul (nur lesend).

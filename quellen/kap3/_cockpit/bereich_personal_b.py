@@ -215,8 +215,8 @@ def _nach(m, von, bis, dauer):
 # Personalkostenarten (Summe = Personalkosten des Basismodells)
 # =====================================================================================================
 ARTEN = [  # Name, Gruppe
-    ("Grundlohn", "Löhne"), ("Schicht- und Nachtzuschläge", "Löhne"), ("Lohn Mehrarbeit", "Löhne"),
-    ("Lohn Urlaub", "Löhne"), ("Lohn Krankheit", "Löhne"), ("Lohn sonstige Fehlzeiten", "Löhne"),
+    ("Grundlohn", "Löhne"), ("Schicht-, Nachtzuschläge", "Löhne"), ("Lohn Mehrarbeit", "Löhne"),
+    ("Lohn Urlaub", "Löhne"), ("Lohn Krankheit", "Löhne"), ("Lohn übrige Fehlzeiten", "Löhne"),
     ("Gehalt Anwesenheit", "Gehälter"), ("Gehalt Mehrarbeit", "Gehälter"), ("Gehalt Fehlzeiten", "Gehälter"),
     ("Gesetzliche Sozialabgaben", "Sozialabgaben"), ("Freiwillige Sozialleistungen", "Sozialabgaben"),
 ]

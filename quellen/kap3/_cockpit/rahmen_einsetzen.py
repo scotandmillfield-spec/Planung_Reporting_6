@@ -38,14 +38,14 @@ KURZ = {
     1012: "Finanz-Kennzahlen", 1014: "Working-Capital-Management", 1015: "Cash-to-Cash-Cycle",
     1017: "Gewinn- und Verlustrechnung", 1018: "Einzel-Kennzahlen", 1019: "Start-Cockpit",
     1020: "Sustainable Development Goals", 1022: "Umweltanalyse (PEST)", 1024: "Strategisches Management nach Wertketten",
-    1028: "BCG-Matrix", 1029: "McKinsey-Matrix", 1032: "Start-Cockpit", 1047: "Start-Cockpit",
-    1049: "Produktionsprogramm 3-Monats-Forecast", 1050: "Abweichungen Plankostenrechnung",
-    1051: "Werksergebnis/Fertigungskostenstellen", 1053: "Gesamtanlageneffektivität",
-    1054: "Anlagen: Nutzzeiten", 1055: "Anlagen: Leerzeiten und Instandhaltung", 1056: "Anlagen: Kosten zur Auslastung",
-    1060: "Qualität: Ausschuss, 2. Wahl, Reklamation", 1061: "Qualität: Fehlerart/Fehlergrund",
-    1062: "Start-Cockpit", 1074: "Start-Cockpit", 1076: "Projektübersicht mit Kontextmenü",
+    1028: "BCG-Matrix", 1030: "Lebenszyklus, Erfahrungskurve", 1029: "McKinsey-Matrix", 1032: "Start-Cockpit", 1037: "Neu- und Bestandskunden", 1047: "Start-Cockpit",
+    1048: "Produktionsprogramm", 1049: "3-Monats-Forecast", 1050: "Abweichungen Plankostenrechnung",
+    1051: "Fertigungskostenstellen", 1053: "Gesamtanlageneffektivität",
+    1054: "Anlagen: Nutzzeiten", 1055: "Anlagen: Leerzeiten", 1056: "Anlagen: Kosten",
+    1060: "Qualität: Fehlerquoten", 1061: "Qualität: Fehlerursachen",
+    1062: "Start-Cockpit", 1074: "Start-Cockpit", 1076: "Übersicht mit Kontextmenü",
     1077: "Projektinformationen", 1082: "Projektressourcen", 1083: "Start-Cockpit",
-    1101: "Personalkostenanalyse",
+    1099: "Betriebszugehörigkeit", 1101: "Personalkostenanalyse",
 }
 
 

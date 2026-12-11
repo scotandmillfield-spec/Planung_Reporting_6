@@ -767,6 +767,17 @@ def _kontrolle():
     print(f"  Schichten Jan–Jun 2027: {sum(z['schichten'] for z in sc)} Schichten, Unterschreitungen "
           f"{sum(z['unter'] for z in sc)}, Überschreitungen {sum(z['ueber'] for z in sc)}, Ist/Soll "
           f"{sum(z['ist'] for z in sc) / sum(z['soll'] for z in sc) * 100 - 100:+.1f} %")
+    U = urlaub_a(M)
+    su = lambda f: sum(p[f] for p in U)
+    ok("Urlaub genommen = Urlaubsstunden Jan–Jun / 7,6", su("genommen"),
+       sum(H["ist"]["urlaub"][ki][m] for ki in range(nK) for m in H1_2027) / STUNDEN_TAG, 10)
+    print(f"  Urlaubskonten {len(U)}: Rest {su('rest')}, Anspruch {su('anspruch')}, genommen {su('genommen')}, beantragt "
+          f"{su('beantragt')}, Verplanungsquote {(su('genommen') + su('beantragt')) / (su('rest') + su('anspruch')) * 100:.1f} %")
+    Z = zeiten_a(M)
+    ist = sum(H["ist"]["ist"][ki][m] for ki in fert for m in H1_2027)
+    print(f"  Zeiterfassung Fertigung Jan–Jun 2027: Erfassung {sum(Z['erfasst'][ki][m - 24] for ki in fert for m in H1_2027) / ist * 100:.1f} %, "
+          f"Weiterbildung {sum(Z['weiterbildung'][ki][m - 24] for ki in fert for m in H1_2027) / ist * 100:.1f} %, "
+          f"Nebenzeiten ≥ 0: {min(min(r) for r in Z['nebenzeiten']) >= 0}")
 
 
 if __name__ == "__main__":

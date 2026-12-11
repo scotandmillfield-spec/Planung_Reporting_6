@@ -371,11 +371,11 @@
    "nr": "3.106",
    "schluessel": "3.106",
    "folie": 1030,
-   "stem": "Produktlebenzyklus_und_Erfahrungskurve",
+   "stem": "Produktlebenszyklus_und_Erfahrungskurve",
    "art": "V",
    "bereich": "strategie",
-   "titel": "Produktlebenzyklus und Erfahrungskurve",
-   "caption": "Produktlebenzyklus und Erfahrungskurve",
+   "titel": "Lebenszyklus, Erfahrungskurve",
+   "caption": "Produktlebenszyklus und Erfahrungskurve",
    "start": false
   },
   {
@@ -451,7 +451,7 @@
    "stem": "Vertrieb_Neu-_und_Bestandskundenanalyse",
    "art": "V",
    "bereich": "vertrieb",
-   "titel": "Neu- und Bestandskundenanalyse",
+   "titel": "Neu- und Bestandskunden",
    "caption": "Vertrieb: Neu- und Bestandskundenanalyse",
    "start": false
   },
@@ -572,7 +572,7 @@
    "stem": "Produktionsprogrammanalyse",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Produktionsprogrammanalyse",
+   "titel": "Produktionsprogramm",
    "caption": "Produktionsprogrammanalyse",
    "start": false
   },
@@ -583,7 +583,7 @@
    "stem": "Produktionsprogrammplanung_-_3-Monats-Forecast",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Produktionsprogramm 3-Monats-Forecast",
+   "titel": "3-Monats-Forecast",
    "caption": "Produktionsprogrammplanung – 3-Monats-Forecast",
    "start": false
   },
@@ -605,7 +605,7 @@
    "stem": "Werksergebnis-Fertigungskostenstellenanalyse",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Werksergebnis/Fertigungskostenstellen",
+   "titel": "Fertigungskostenstellen",
    "caption": "Werksergebnis/Fertigungskostenstellenanalyse",
    "start": false
   },
@@ -649,7 +649,7 @@
    "stem": "Anlagenauslastung_-_Leerzeiten_und_Instandhaltung",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Anlagen: Leerzeiten und Instandhaltung",
+   "titel": "Anlagen: Leerzeiten",
    "caption": "Anlagenauslastung – Leerzeiten und Instandhaltung",
    "start": false
   },
@@ -660,7 +660,7 @@
    "stem": "Anlagenauslastung_-_Anlagekosten_zur_Auslastung",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Anlagen: Kosten zur Auslastung",
+   "titel": "Anlagen: Kosten",
    "caption": "Anlagenauslastung – Anlagekosten zur Auslastung",
    "start": false
   },
@@ -704,7 +704,7 @@
    "stem": "Qualitaets-Cockpit_-_PFQ_Ausschuss_2_Wahl_und_Reklamation",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Qualität: Ausschuss, 2. Wahl, Reklamation",
+   "titel": "Qualität: Fehlerquoten",
    "caption": "Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation",
    "start": false
   },
@@ -715,7 +715,7 @@
    "stem": "Qualitaets-Cockpit_-_Fehlerart-Fehlergrund",
    "art": "V",
    "bereich": "produktion",
-   "titel": "Qualität: Fehlerart/Fehlergrund",
+   "titel": "Qualität: Fehlerursachen",
    "caption": "Qualitäts-Cockpit – Fehlerart/Fehlergrund",
    "start": false
   },
@@ -880,7 +880,7 @@
    "stem": "Projektuebersicht_mit_Kontextmenue",
    "art": "V",
    "bereich": "projekte",
-   "titel": "Projektübersicht mit Kontextmenü",
+   "titel": "Übersicht mit Kontextmenü",
    "caption": "Projektübersicht mit Kontextmenü",
    "start": false
   },
@@ -1133,7 +1133,7 @@
    "stem": "Personal_Betriebszugehoerigkeitsstrukturanalyse",
    "art": "V",
    "bereich": "personal",
-   "titel": "Betriebszugehörigkeitsstrukturanalyse",
+   "titel": "Betriebszugehörigkeit",
    "caption": "Personal: Betriebszugehörigkeitsstrukturanalyse",
    "start": false
   },

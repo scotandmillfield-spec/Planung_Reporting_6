@@ -13,7 +13,7 @@ import os
 import runpy
 
 HIER = os.path.dirname(os.path.abspath(__file__))
-STEM = "Produktlebenzyklus_und_Erfahrungskurve"
+STEM = "Produktlebenszyklus_und_Erfahrungskurve"
 SG = runpy.run_path(os.path.join(HIER, "..", "_cockpit", "bereich_strategie_a.py"))
 SA, SB = SG["strategie_a"](), SG["strategie_b"]()
 P = SB["plz"]

@@ -49,7 +49,7 @@ instrumente = [["BCR-Card", "Exemplarische_Balanced_Chance_and_Risk_Card"],
                ["Projektportfolio", "Strategisches_Projektportfolio"]]
 R = G["rahmen_daten"](STEM)
 for s in R["seiten"]:            # Kurztitel aus seiten.json ist für die Navigationsspalte (200 px) zu lang
-    if s["stem"] == "Produktlebenzyklus_und_Erfahrungskurve":
+    if s["stem"] == "Produktlebenszyklus_und_Erfahrungskurve":
         s["titel"] = "Lebenszyklus, Erfahrungskurve"
 daten = {"rahmen": R, "kennzahlen": kz, "ziele": ziele, "instrumente": instrumente}
 json.dump(daten, open(os.path.join(HIER, "start_strategie.json"), "w", encoding="utf-8"), ensure_ascii=False,

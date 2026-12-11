@@ -1,12 +1,13 @@
 # Bereichsmodul „Leitung strategisch“, Teil A (`bereich_strategie_a.py`)
 
 Strategische Bewertungen, Szenarien und Ziele für die Abb. 3.97–3.102 (Start-Cockpit, Strategische Planung,
-Umweltanalyse, Marktanalyse, Unternehmensanalyse). Teil B (3.103–3.107: SWOT, BCG, McKinsey, Lebenszyklus,
-Kommentare) baut auf denselben Faktoren auf. Das Modul lädt `cockpit_modell.py`, leitet ab und überschreibt nichts.
+Umweltanalyse, Marktanalyse, Unternehmensanalyse) und – über `strategie_b()` – für Teil B (3.103–3.107: SWOT, BCG,
+McKinsey, Lebenszyklus, Kommentare). Das Modul lädt `cockpit_modell.py`, leitet ab und überschreibt nichts.
 
 ```python
 SG = runpy.run_path(os.path.join(HIER, "..", "_cockpit", "bereich_strategie_a.py"))
 SA = SG["strategie_a"]()          # dict, deterministisch, gecacht (≈ 2 s inkl. Basismodell)
+SB = SG["strategie_b"]()          # Teil B, baut auf SA auf
 G, M = SG["_G"], SG["_G"]["modell"]()     # Basismodell, falls zusätzlich gebraucht (z. B. rahmen_daten)
 ```
 
@@ -32,7 +33,7 @@ G, M = SG["_G"], SG["_G"]["modell"]()     # Basismodell, falls zusätzlich gebra
 | `pest` | Umweltanalyse: `bereiche` (P, W, S, T mit Gewicht), `faktoren` (24: key, bereich, name, lage, ot = „O“ Chance / „T“ Risiko / None, gewicht, ist, vj, szenarien {pess, real, opt}), `summe` (ist 5,87 · vj 6,02 · pess 4,87 · real 5,80 · opt 6,80). Gilt für das Unternehmen, nicht je Business Unit. |
 | `markt` | Marktanalyse: `gruppen` (Marktpotenzial, Marktstruktur, Produktpotenzial), `untergruppen` (Wettbewerber, Lieferanten, Abnehmer), `kriterien` (13: key, gruppe, untergruppe, name, gewicht, quelle, und je Business Unit als Liste [6]: lage, ot, ist, vj, szenarien{…}; dazu `unternehmen` {ist, vj, pess, real, opt}), `summe.bu[b]` und `summe.unternehmen` = **Marktattraktivität** (Unternehmen Ist 6,12, Vorjahr 6,27). |
 | `unternehmen` | Unternehmensanalyse: `kriterien` (21: key, bereich, unterkriterium (True = Teil von „Absatz“), name, gewicht, quelle, lage[6], ist[6], vj[6], ziel[6] (2030), wettbewerber [A, B, C], sw[6] und sw_unternehmen = „S“/„W“/None, `unternehmen` {ist, vj, ziel}), `summe.bu[b]`, `summe.unternehmen` = **Wettbewerbsstärke** (Ist 6,56, Vorjahr 6,95, Ziel 2030 7,92), `summe.wettbewerber` (A 6,56 · B 6,76 · C 5,76), `summe.wettbewerber_mittel` 6,36. Wettbewerber sind für alle Business Units gleich bewertet. |
-| `portfolio` | je Business Unit für BCG und McKinsey: umsatz_2026/2027, umsatz_ziel_2030, wachstum_ziel, marktwachstum_2026/2027, marktanteil_2027, relativer_marktanteil_2026/2027, marktanteil_ziel_2030, relativer_marktanteil_ziel_2030, marktvolumen_2030, `marktattraktivitaet` {ist, vj, 2030 (realistisch), 2030_pess, 2030_opt}, `wettbewerbsstaerke` {ist, vj, 2030 (Ziel)}, umsatzrendite_ist/plan (DB III / Umsatz, Jan–Jun 2027). ROI gibt es im Basismodell nur für das Unternehmen. |
+| `portfolio` | je Business Unit für BCG und McKinsey: umsatz_2026/2027, umsatz_ziel_2030, wachstum_ziel, marktwachstum_2026/2027, marktanteil_2027, relativer_marktanteil_2026/2027, marktanteil_ziel_2030 (= Zielumsatz / Marktvolumen 2030), relativer_marktanteil_ziel_2030, marktvolumen_2030, `marktattraktivitaet` {ist, vj, 2030 (realistisch), 2030_pess, 2030_opt}, `wettbewerbsstaerke` {ist, vj, 2030 (Ziel)}, umsatzrendite_ist/plan (DB III / Umsatz, Jan–Jun 2027). ROI gibt es im Basismodell nur für das Unternehmen. |
 | `nachhaltige_ziele` | 3 Dimensionen (wirtschaftlich, ökologisch, sozial): status (2027), vision (2030), ist, ziel_2030 (Bewertung 1–10, Werte des Originals 7→8, 5→7, 2→5), zugehörige Kennzahlen |
 | `kennzahlen` | Start-Cockpit: roi, wachstum (Umsatz Jan–Jun zum Vorjahr), energie (Energieintensität zum Vorjahr), co2 (CO₂ zum Vorjahr), sozial (T€ im Jahr), zufriedenheit – je {ist, plan, vj, art: „Plan“/„Ziel“}; alles aus dem Basismodell (`kennzahlen(...)`, `M["strategie"]["esg"]`, `ziele_2027`) |
 | `zielpfad` | Zielwerte 2027–2030: umsatz_mio, umsatzwachstum, roi, energieintensitaet_mwh_je_mio, co2_t, soziales_engagement_te, mitarbeiterzufriedenheit, liefertreue |
@@ -77,3 +78,20 @@ G, M = SG["_G"], SG["_G"]["modell"]()     # Basismodell, falls zusätzlich gebra
 - SWOT: `swot_basis` liefert die Kandidaten; Strategien (SO, WO, ST, WT) lassen sich über `planung.ziele` und
   `planung.projekte` belegen (Projektnamen wie in Abb. 3.3–3.5).
 - Seiten von Teil A nutzen den Datenschnitt „Business Unit“ mit „Alle (Unternehmen)“ als Standard.
+
+## 6 Teil B: `strategie_b()` (Abb. 3.103–3.107)
+
+| Schlüssel | Inhalt |
+|---|---|
+| `swot` | `faktoren` (29: key, typ S/W/O/T, text, bewertung 1–10 der Quelle, quelle, beleg) aus Unternehmensanalyse, Planung, Umwelt- und Marktanalyse; `strategien` (21: key, typ SO/WO/ST/WT, text, faktoren, projekt, status, fertigstellung, verantwortung, ziel). Jedes der 19 Roadmap-Projekte gehört zu genau einer Strategie (Abbruch sonst); zwei Strategien ohne Projekt. |
+| `portfolio` | wie `SA["portfolio"]`, zusätzlich marktwachstum_2030 (`MARKTWACHSTUM_2030`), umsatz_h1_ist/plan, anteil_staerkster_wettbewerber |
+| `marktwachstum_mittel` | umsatzgewichtetes Ø Marktwachstum 2027 (3,1 %) und 2030 (2,9 %) – Trennlinie der BCG-Matrix |
+| `plz` | `artikel` (60): id, name, bu, markteinfuehrung, alter, phase (Einführung, Wachstum, Reife, Sättigung, Rückgang), umsatz_2027, umsatz_jahre 2024–2027, db_2027, entwicklungskosten, ergebnis_kum_2027 (= Δ BEP), break_even_jahr, `jahre` (seit Markteinführung bis 2030: umsatz, db, menge, menge_kum, ergebnis_kum, stueckkosten, lernkurve, art ist/hr/plan) |
+| `kommentare` | 4 Felder (fin, mkp, pro, org): Leitkennzahl (ist, plan, vj, richtung), Kommentartext aus Modellwerten, Maßnahmen (text, wer = Kostenstellenleitung, termin, status, ticket T-2027-031 …) |
+
+Herleitung: Artikelumsatz, DB I (Umsatz − Skonti − Boni − Fracht − variable Kosten), Mengen und variable Stückkosten
+2024–2027 aus dem Basismodell (2027 = Ist Januar–Juni + Forecast; Summe je Business Unit = Modellumsatz). Alter aus dem
+Umsatzwachstum 2024–2027 (LT20 fest 5,5 Jahre), Entwicklungskosten 18–40 % des Umsatzes 2027 (Linear-/Steuerungsmodule
+× 1,5), Jahre vor 2024 als Anlaufkurve, Stückkosten vor 2024 nach Erfahrungskurve (Lernrate 85 %), Plan 2028–2030 mit
+Phasenwachstum (`PLAN_WACHSTUM`) und DB-Quote des Plans 2027. Kommentare: verlorener Kunde = größter Kunde mit Ende
+2026/2027 (Kunde 159), Störungen = zwei Anlagen mit der höchsten Störzeit Januar–Juni 2027.

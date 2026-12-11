@@ -30,7 +30,7 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 _G = runpy.run_path(os.path.join(HIER, "cockpit_modell.py"))
 SEED = _G["SEED"]
 N, IST = _G["N"], _G["IST"]
-VERSION = "1.0"
+VERSION = "1.1"
 
 # Organisation der Personalseiten: Bereich › Kostenstelle (Feld "bereich" der Kostenstellen im Basismodell)
 BEREICHE = ["Produktion", "Lager", "Einkauf", "Vertrieb", "Verwaltung", "Sonstige"]
@@ -555,6 +555,76 @@ def seiten_basis(M, stem):
             "kst": [{"id": k["id"], "name": k["name"], "b": BEREICHE.index(k["bereich"]),
                      "fert": k["db_gruppe"] == "FERT"} for k in K],
             "bereiche": BEREICHE}
+
+
+# =====================================================================================================
+# Ergänzung 1.1 (für Abb. 3.170 und 3.172): Urlaubskonten und Zeiterfassung – nur additiv
+# =====================================================================================================
+URLAUB_TAGE = 30                 # Jahresanspruch in Vollzeittagen (× FTE)
+URLAUB_BEANTRAGT = 0.40          # Anteil des erwarteten Urlaubs Juli–Dezember, der am 30.06. beantragt ist
+_CACHE_U = {}
+
+
+def urlaub_a(M):
+    """Urlaubskonten 2027 der am 30.06.2027 Beschäftigten in Vollzeittagen (Tage = Stunden / 7,6):
+    [{id, kst, gruppe, beruf, fte, rest (aus 2026), anspruch (2027, anteilig bei Eintritt 2027), genommen (Jan–Jun),
+    beantragt (Jul–Dez)}]. Genommen je Kostenstelle = Urlaubsstunden Januar–Juni des Basismodells / 7,6 (gerundet),
+    beantragt = 40 % des erwarteten Urlaubs Juli–Dezember (Forecast des Basismodells). Verplant = genommen + beantragt."""
+    if "U" in _CACHE_U:
+        return _CACHE_U["U"]
+    K, MA, H = M["stamm"]["kostenstellen"], M["personal"]["mitarbeitende"], M["personal"]["monate"]
+    r = rng("urlaub")
+    t1, t0 = M["zeit"]["stichtag_tag"], _G["tag"](_G["dt"].date(2027, 1, 1))
+    out = []
+    for ki in range(len(K)):
+        leute = [x for x in MA if x["kst"] == ki and aktiv(x, t1)]
+        if not leute:
+            continue
+        z = []
+        for x in leute:
+            anteil = 1.0 if x["eintritt"] < t0 else (12 - _G["monat_von_tag"](x["eintritt"]) % 12) / 12
+            anspruch = int(round(URLAUB_TAGE * x["fte"] * anteil))
+            rest = 0 if x["eintritt"] >= t0 else max(0, min(10, int(round(r.gauss(2.5, 2.5) * x["fte"]))))
+            z.append({"id": x["id"], "kst": ki, "gruppe": x["typ"], "beruf": x["beruf"], "fte": x["fte"], "rest": rest,
+                      "anspruch": anspruch, "genommen": 0, "beantragt": 0})
+        ziel_g = int(round(sum(H["ist"]["urlaub"][ki][m] for m in H1_2027) / STUNDEN_TAG))
+        gew = [(p["rest"] + p["anspruch"]) * r.uniform(0.6, 1.4) for p in z]
+        for p, g in zip(z, _ganz(gew, ziel_g)):
+            p["genommen"] = min(g, p["rest"] + p["anspruch"])
+        ziel_b = int(round(sum(H["ist"]["urlaub"][ki][m] for m in range(42, 48)) / STUNDEN_TAG * URLAUB_BEANTRAGT))
+        frei = [p["rest"] + p["anspruch"] - p["genommen"] for p in z]
+        for p, b, f in zip(z, _ganz([f * r.uniform(0.3, 1.7) for f in frei], ziel_b), frei):
+            p["beantragt"] = max(0, min(b, f))
+        out += z
+    _CACHE_U["U"] = out
+    return out
+
+
+_CACHE_Z = {}
+
+
+def zeiten_a(M):
+    """Zeiterfassung je Kostenstelle × Monat (Januar 2026 – Dezember 2027, Ist/Forecast des Basismodells), Stunden:
+    {erfasst, weiterbildung, nebenzeiten}[kst][m − 24]. erfasst = Anwesenheit × Erfassungsquote der Kostenstelle
+    (mindestens produktive + indirekt abrechenbare Stunden), weiterbildung = Anwesenheit × Weiterbildungsquote,
+    nebenzeiten = erfasst − produktiv − indirekt − weiterbildung (Besprechung, Warte- und Störzeiten)."""
+    if "Z" in _CACHE_Z:
+        return _CACHE_Z["Z"]
+    K, H = M["stamm"]["kostenstellen"], M["personal"]["monate"]["ist"]
+    r = rng("zeiten")
+    out = {"erfasst": [], "weiterbildung": [], "nebenzeiten": []}
+    for ki, k in enumerate(K):
+        q_erf = r.uniform(0.93, 0.97) if k["db_gruppe"] in ("FERT", "PROJ") else r.uniform(0.86, 0.94)
+        q_wb = r.uniform(0.021, 0.027) if k["db_gruppe"] == "FERT" else r.uniform(0.018, 0.035)
+        e, w, n = [], [], []
+        for m in range(24, N):
+            ist, pi = H["ist"][ki][m], H["produktiv"][ki][m] + H["indirekt"][ki][m]
+            wb = ist * q_wb * r.uniform(0.7, 1.3)
+            erf = max(pi + wb, ist * q_erf * r.uniform(0.99, 1.01))
+            e.append(round(erf, 1)); w.append(round(wb, 1)); n.append(round(erf - pi - wb, 1))
+        out["erfasst"].append(e); out["weiterbildung"].append(w); out["nebenzeiten"].append(n)
+    _CACHE_Z["Z"] = out
+    return out
 
 
 def gewinnung_daten(M, X):

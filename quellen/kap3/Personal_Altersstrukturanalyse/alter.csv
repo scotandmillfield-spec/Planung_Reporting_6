@@ -1,0 +1,1511 @@
+﻿Personalnummer;Kostenstelle;Bereich;Geschlecht;Geburtsjahr;Eintritt;Austritt;Mitarbeitergruppe;FTE;Beruf;Taetigkeit;Qualifikation
+M10001;1100 Geschäftsleitung;Verwaltung;w;1996;01.08.2019;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M10002;1100 Geschäftsleitung;Verwaltung;m;1979;01.08.2017;26.02.2025;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10003;1100 Geschäftsleitung;Verwaltung;w;1999;01.05.2020;04.02.2027;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M10004;1200 Finanzen und Controlling;Verwaltung;w;1974;01.06.2015;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M10005;1200 Finanzen und Controlling;Verwaltung;w;1989;01.05.2010;03.10.2024;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10007;1200 Finanzen und Controlling;Verwaltung;m;1964;01.07.2014;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M10008;1200 Finanzen und Controlling;Verwaltung;w;1973;01.03.2015;18.06.2026;angestellt;0,6;Betriebswirt/-in;Verwaltung;Akademiker
+M10009;1200 Finanzen und Controlling;Verwaltung;w;1988;01.04.2014;01.01.2027;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M10010;1200 Finanzen und Controlling;Verwaltung;w;1991;01.01.2023;;angestellt;0,6;Informatiker/-in;Verwaltung;Akademiker
+M10011;1200 Finanzen und Controlling;Verwaltung;w;1984;01.02.2020;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10012;1300 Personal;Verwaltung;m;2001;01.01.2017;14.04.2025;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M10013;1300 Personal;Verwaltung;m;1966;01.05.2022;23.05.2025;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M10014;1300 Personal;Verwaltung;m;1987;01.11.2010;01.06.2027;angestellt;0,5;Einkäufer/-in;Einkauf;Meister/Techniker
+M10015;1300 Personal;Verwaltung;w;1981;01.11.2011;;angestellt;0,5;Betriebswirt/-in;Verwaltung;Akademiker
+M10016;1300 Personal;Verwaltung;w;1983;01.07.2008;;angestellt;0,75;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10017;1300 Personal;Verwaltung;m;1974;01.07.2013;;angestellt;0,75;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M10018;1400 IT;Verwaltung;w;1975;01.06.2015;;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M10019;1400 IT;Verwaltung;m;1982;01.10.2023;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M10020;1400 IT;Verwaltung;w;1983;01.04.2021;26.01.2027;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10021;1400 IT;Verwaltung;w;1992;01.02.2008;05.06.2026;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M10022;1400 IT;Verwaltung;m;1985;01.11.2001;;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M10023;1400 IT;Verwaltung;m;1983;01.01.2017;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10024;2100 Einkauf;Einkauf;m;1994;01.09.2010;;angestellt;0,5;Informatiker/-in;Verwaltung;Akademiker
+M10025;2100 Einkauf;Einkauf;w;1991;01.09.2007;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M10026;2100 Einkauf;Einkauf;w;1992;01.08.2021;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M10027;2100 Einkauf;Einkauf;w;1976;01.06.2022;06.05.2026;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M10028;2100 Einkauf;Einkauf;w;1984;01.06.2014;23.05.2025;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10029;2100 Einkauf;Einkauf;m;1984;01.01.2020;13.04.2025;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M10030;2100 Einkauf;Einkauf;w;1969;01.05.2020;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M10032;2100 Einkauf;Einkauf;w;1982;01.12.2015;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M10033;2100 Einkauf;Einkauf;w;1971;01.04.2012;;angestellt;0,75;Einkäufer/-in;Einkauf;Meister/Techniker
+M10034;2100 Einkauf;Einkauf;w;1973;01.07.1994;;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M10035;2200 Lager und Versand Werk Nord;Lager;m;1975;01.09.2002;;gewerblich;0,5;Lagerhelfer;Logistik;angelernt
+M10036;2200 Lager und Versand Werk Nord;Lager;w;1995;01.03.2011;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10037;2200 Lager und Versand Werk Nord;Lager;m;1967;01.09.1999;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10038;2200 Lager und Versand Werk Nord;Lager;m;1997;01.08.2022;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10040;2200 Lager und Versand Werk Nord;Lager;m;1981;01.01.2020;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10041;2200 Lager und Versand Werk Nord;Lager;m;1991;01.11.2023;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10042;2200 Lager und Versand Werk Nord;Lager;m;1992;01.09.2022;;angestellt;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10043;2200 Lager und Versand Werk Nord;Lager;m;1976;01.04.2022;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10044;2200 Lager und Versand Werk Nord;Lager;m;1971;01.06.2021;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10045;2200 Lager und Versand Werk Nord;Lager;w;1980;01.10.2023;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10046;2200 Lager und Versand Werk Nord;Lager;w;1987;01.05.2003;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10047;2200 Lager und Versand Werk Nord;Lager;m;2000;01.09.2023;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10048;2200 Lager und Versand Werk Nord;Lager;m;1986;01.01.2016;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10049;2200 Lager und Versand Werk Nord;Lager;m;1998;01.10.2014;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10050;2200 Lager und Versand Werk Nord;Lager;m;1962;01.06.2023;21.10.2025;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10051;2200 Lager und Versand Werk Nord;Lager;m;1984;01.02.2018;;angestellt;0,5;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10052;2200 Lager und Versand Werk Nord;Lager;w;2005;01.03.2021;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10053;2200 Lager und Versand Werk Nord;Lager;m;1989;01.04.2005;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10054;2200 Lager und Versand Werk Nord;Lager;m;1980;01.01.2016;28.05.2027;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10055;2200 Lager und Versand Werk Nord;Lager;m;1971;01.02.2016;20.10.2026;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10056;2200 Lager und Versand Werk Nord;Lager;m;1980;01.10.2022;;gewerblich;0,5;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10057;2200 Lager und Versand Werk Nord;Lager;m;1994;01.09.2012;27.10.2024;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10058;2200 Lager und Versand Werk Nord;Lager;m;1970;01.04.2002;01.06.2026;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10059;2200 Lager und Versand Werk Nord;Lager;m;1976;01.03.2011;;angestellt;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10060;2200 Lager und Versand Werk Nord;Lager;m;1986;01.10.2013;;angestellt;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10061;2200 Lager und Versand Werk Nord;Lager;m;1997;01.11.2013;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10062;2200 Lager und Versand Werk Nord;Lager;m;1985;01.08.2023;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10064;2200 Lager und Versand Werk Nord;Lager;m;1972;01.03.2007;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10065;2200 Lager und Versand Werk Nord;Lager;m;1981;01.03.2012;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10066;2200 Lager und Versand Werk Nord;Lager;m;1974;01.05.2018;;gewerblich;1,0;Lagerhelfer;Logistik;Fachkraft
+M10067;2200 Lager und Versand Werk Nord;Lager;m;1989;01.07.2023;31.01.2025;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10068;2200 Lager und Versand Werk Nord;Lager;m;1982;01.06.2016;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10069;2200 Lager und Versand Werk Nord;Lager;w;1989;01.05.2005;19.05.2026;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10070;2200 Lager und Versand Werk Nord;Lager;m;1964;01.12.2017;;gewerblich;0,6;Berufskraftfahrer;Logistik;Fachkraft
+M10071;2200 Lager und Versand Werk Nord;Lager;m;1960;01.05.2022;03.11.2024;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10072;2200 Lager und Versand Werk Nord;Lager;m;1974;01.01.2015;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10073;2200 Lager und Versand Werk Nord;Lager;m;1999;01.07.2019;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10074;2200 Lager und Versand Werk Nord;Lager;w;1963;01.10.2019;01.06.2026;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10075;2200 Lager und Versand Werk Nord;Lager;w;1987;01.08.2003;;gewerblich;0,75;Berufskraftfahrer;Logistik;Fachkraft
+M10076;2200 Lager und Versand Werk Nord;Lager;w;1994;01.03.2016;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10077;2200 Lager und Versand Werk Nord;Lager;w;1966;01.03.2020;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10078;2200 Lager und Versand Werk Nord;Lager;m;1985;01.04.2022;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10079;2200 Lager und Versand Werk Nord;Lager;m;1994;01.03.2015;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10080;2200 Lager und Versand Werk Nord;Lager;m;1976;01.12.2023;;gewerblich;0,8;Berufskraftfahrer;Logistik;Fachkraft
+M10081;2200 Lager und Versand Werk Nord;Lager;m;1973;01.05.2023;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10082;2200 Lager und Versand Werk Nord;Lager;m;1984;01.06.2018;;angestellt;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10083;2200 Lager und Versand Werk Nord;Lager;m;2003;01.05.2020;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10084;2200 Lager und Versand Werk Nord;Lager;m;1992;01.10.2017;;gewerblich;0,6;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10085;2200 Lager und Versand Werk Nord;Lager;m;1990;01.12.2018;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10086;2200 Lager und Versand Werk Nord;Lager;m;1983;01.08.2016;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10087;2300 Lager und Versand Werk Süd;Lager;w;1998;01.11.2015;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10088;2300 Lager und Versand Werk Süd;Lager;w;1972;01.11.2015;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10089;2300 Lager und Versand Werk Süd;Lager;m;1980;01.07.2015;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10090;2300 Lager und Versand Werk Süd;Lager;m;1987;01.02.2012;;angestellt;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10091;2300 Lager und Versand Werk Süd;Lager;m;1991;01.11.2009;;gewerblich;0,6;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10092;2300 Lager und Versand Werk Süd;Lager;w;2005;01.03.2021;;gewerblich;1,0;Lagerhelfer;Logistik;Fachkraft
+M10093;2300 Lager und Versand Werk Süd;Lager;m;1994;01.03.2010;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10094;2300 Lager und Versand Werk Süd;Lager;m;1983;01.10.2023;23.01.2025;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10095;2300 Lager und Versand Werk Süd;Lager;m;1982;01.09.2008;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10096;2300 Lager und Versand Werk Süd;Lager;m;1980;01.11.1996;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10097;2300 Lager und Versand Werk Süd;Lager;m;1969;01.08.2013;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10098;2300 Lager und Versand Werk Süd;Lager;m;1975;01.10.2023;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10099;2300 Lager und Versand Werk Süd;Lager;m;2003;01.11.2019;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10100;2300 Lager und Versand Werk Süd;Lager;w;1988;01.03.2004;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10101;2300 Lager und Versand Werk Süd;Lager;m;1976;01.02.2021;17.05.2025;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10103;2300 Lager und Versand Werk Süd;Lager;m;1987;01.04.2018;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10104;2300 Lager und Versand Werk Süd;Lager;m;1992;01.03.2022;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10105;2300 Lager und Versand Werk Süd;Lager;m;1985;01.04.2022;25.01.2027;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10106;2300 Lager und Versand Werk Süd;Lager;w;1970;01.02.2021;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10107;2300 Lager und Versand Werk Süd;Lager;m;1967;01.11.1994;;gewerblich;0,8;Lagerhelfer;Logistik;angelernt
+M10108;2300 Lager und Versand Werk Süd;Lager;m;1983;01.12.2019;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10109;2300 Lager und Versand Werk Süd;Lager;m;1983;01.01.2022;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10110;2300 Lager und Versand Werk Süd;Lager;m;1985;01.12.2014;11.03.2026;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10111;2300 Lager und Versand Werk Süd;Lager;w;1990;01.01.2007;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10112;2300 Lager und Versand Werk Süd;Lager;m;1984;01.11.2023;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10113;2300 Lager und Versand Werk Süd;Lager;m;1996;01.11.2017;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10114;2300 Lager und Versand Werk Süd;Lager;w;1984;01.04.2000;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10115;2300 Lager und Versand Werk Süd;Lager;m;1985;01.08.2018;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10116;2300 Lager und Versand Werk Süd;Lager;m;1993;01.06.2015;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10117;2300 Lager und Versand Werk Süd;Lager;m;1974;01.04.2012;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10118;2300 Lager und Versand Werk Süd;Lager;m;1969;01.08.2013;29.05.2026;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M10119;2300 Lager und Versand Werk Süd;Lager;m;1978;01.02.2013;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M10120;2300 Lager und Versand Werk Süd;Lager;m;1972;01.05.2008;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10121;2300 Lager und Versand Werk Süd;Lager;m;1992;01.08.2008;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M10122;3100 Druckguss;Produktion;m;1969;01.10.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10123;3100 Druckguss;Produktion;m;1983;01.11.2016;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10124;3100 Druckguss;Produktion;m;1960;01.01.2023;16.07.2024;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10125;3100 Druckguss;Produktion;w;1974;01.09.2015;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10126;3100 Druckguss;Produktion;m;1965;01.12.2021;;gewerblich;0,75;Gießereimechaniker;Produktion;Fachkraft
+M10127;3100 Druckguss;Produktion;m;1974;01.02.2023;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10128;3100 Druckguss;Produktion;m;1971;01.04.2011;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10129;3100 Druckguss;Produktion;w;1964;01.04.2019;;gewerblich;1,0;Industriemeister;Planung;Fachkraft
+M10131;3100 Druckguss;Produktion;w;1963;01.09.1990;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10132;3100 Druckguss;Produktion;m;1984;01.03.2013;26.11.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10133;3100 Druckguss;Produktion;w;1986;01.06.2019;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10134;3100 Druckguss;Produktion;m;1989;01.07.2016;;gewerblich;0,75;Schichtführer;Produktion;Meister/Techniker
+M10135;3100 Druckguss;Produktion;m;1964;01.02.2008;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10136;3100 Druckguss;Produktion;m;1979;01.02.2018;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10137;3100 Druckguss;Produktion;m;1981;01.12.2017;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10138;3100 Druckguss;Produktion;m;1968;01.07.1984;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10139;3100 Druckguss;Produktion;w;1988;01.07.2019;07.09.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10140;3100 Druckguss;Produktion;m;1992;01.05.2021;05.10.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10141;3100 Druckguss;Produktion;m;1996;01.04.2023;12.08.2024;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10142;3100 Druckguss;Produktion;m;1971;01.10.2005;14.01.2027;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10143;3100 Druckguss;Produktion;m;1978;01.11.2003;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10144;3100 Druckguss;Produktion;m;1960;01.09.2020;09.01.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10146;3100 Druckguss;Produktion;w;1979;01.03.2015;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10147;3100 Druckguss;Produktion;w;1998;01.08.2022;25.12.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10148;3100 Druckguss;Produktion;m;1990;01.08.2008;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10149;3100 Druckguss;Produktion;m;1984;01.04.2004;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10151;3100 Druckguss;Produktion;w;1999;01.07.2015;;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10152;3100 Druckguss;Produktion;m;1986;01.08.2019;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10153;3100 Druckguss;Produktion;w;1995;01.12.2013;29.05.2026;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10154;3100 Druckguss;Produktion;m;1989;01.04.2019;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10155;3100 Druckguss;Produktion;m;1979;01.12.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10156;3100 Druckguss;Produktion;w;1991;01.08.2023;30.08.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10157;3100 Druckguss;Produktion;m;1974;01.11.2018;16.01.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10158;3100 Druckguss;Produktion;w;1978;01.03.2022;03.05.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10159;3100 Druckguss;Produktion;m;1983;01.01.2015;10.05.2027;gewerblich;0,5;Mechatroniker;Produktion;Fachkraft
+M10160;3100 Druckguss;Produktion;m;2000;01.08.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10161;3100 Druckguss;Produktion;m;2005;01.07.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10162;3100 Druckguss;Produktion;w;1978;01.04.2022;30.08.2025;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10163;3100 Druckguss;Produktion;m;1987;01.06.2017;28.01.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10164;3100 Druckguss;Produktion;m;1995;01.04.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10165;3100 Druckguss;Produktion;m;1983;01.02.2011;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10166;3100 Druckguss;Produktion;m;1975;01.02.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10167;3100 Druckguss;Produktion;m;1979;01.02.2009;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10168;3100 Druckguss;Produktion;m;1991;01.09.2012;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10169;3100 Druckguss;Produktion;w;1972;01.11.2020;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10170;3100 Druckguss;Produktion;w;1974;01.02.2018;03.07.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10171;3100 Druckguss;Produktion;m;1978;01.12.1994;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10172;3100 Druckguss;Produktion;w;1977;01.01.2010;25.02.2025;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M10173;3100 Druckguss;Produktion;m;2005;01.07.2021;04.08.2024;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10175;3100 Druckguss;Produktion;m;1992;01.06.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10176;3100 Druckguss;Produktion;w;1968;01.03.2017;26.02.2025;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10177;3100 Druckguss;Produktion;m;1979;01.07.2012;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10178;3100 Druckguss;Produktion;m;1993;01.02.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10179;3100 Druckguss;Produktion;m;1985;01.09.2014;;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M10180;3100 Druckguss;Produktion;m;1988;01.11.2004;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10181;3100 Druckguss;Produktion;w;1981;01.09.2019;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10183;3100 Druckguss;Produktion;m;1971;01.12.2011;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10184;3100 Druckguss;Produktion;m;1994;01.07.2021;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10185;3100 Druckguss;Produktion;m;1984;01.03.2001;21.11.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10186;3100 Druckguss;Produktion;m;1972;01.12.2023;09.12.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10187;3100 Druckguss;Produktion;w;1978;01.03.2006;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10188;3100 Druckguss;Produktion;m;1979;01.11.2003;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10189;3100 Druckguss;Produktion;m;1974;01.08.2015;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10190;3100 Druckguss;Produktion;w;1995;01.12.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10192;3100 Druckguss;Produktion;m;1982;01.08.2017;01.05.2026;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10193;3100 Druckguss;Produktion;m;1982;01.01.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10194;3100 Druckguss;Produktion;m;1996;01.10.2023;06.05.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10196;3100 Druckguss;Produktion;m;1978;01.11.1994;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10197;3100 Druckguss;Produktion;m;1988;01.04.2005;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10198;3100 Druckguss;Produktion;m;2005;01.08.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10199;3100 Druckguss;Produktion;w;1994;01.03.2019;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10200;3100 Druckguss;Produktion;m;1976;01.07.2016;;gewerblich;0,75;Schichtführer;Produktion;Meister/Techniker
+M10201;3100 Druckguss;Produktion;w;1997;01.05.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10202;3100 Druckguss;Produktion;m;1976;01.04.2019;;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M10203;3100 Druckguss;Produktion;w;1977;01.03.2013;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10204;3100 Druckguss;Produktion;m;1979;01.12.1995;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10205;3100 Druckguss;Produktion;m;1983;01.04.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10206;3100 Druckguss;Produktion;m;1966;01.11.2014;27.02.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10207;3100 Druckguss;Produktion;w;1987;01.05.2003;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10208;3100 Druckguss;Produktion;m;1979;01.04.1995;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10209;3100 Druckguss;Produktion;m;2000;01.01.2016;;angestellt;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10210;3100 Druckguss;Produktion;m;1993;01.01.2014;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10211;3100 Druckguss;Produktion;m;1982;01.03.2012;;gewerblich;0,8;Montagehelfer;Produktion;angelernt
+M10212;3100 Druckguss;Produktion;m;1966;01.02.2007;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;Fachkraft
+M10213;3100 Druckguss;Produktion;m;2005;01.11.2021;06.09.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10214;3100 Druckguss;Produktion;m;1980;01.05.1998;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10215;3100 Druckguss;Produktion;m;1980;01.06.1996;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10216;3100 Druckguss;Produktion;m;1979;01.12.1998;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10217;3100 Druckguss;Produktion;m;2005;01.09.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10218;3100 Druckguss;Produktion;m;1963;01.10.2012;30.04.2026;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10219;3100 Druckguss;Produktion;m;1983;01.09.2023;03.12.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10221;3100 Druckguss;Produktion;m;1986;01.02.2019;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10222;3100 Druckguss;Produktion;m;1995;01.03.2016;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10223;3100 Druckguss;Produktion;m;2004;01.06.2020;23.04.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10224;3100 Druckguss;Produktion;m;1998;01.08.2014;23.10.2026;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10225;3100 Druckguss;Produktion;w;1989;01.05.2013;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10226;3100 Druckguss;Produktion;w;2005;01.08.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10227;3100 Druckguss;Produktion;m;1965;01.10.2016;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10228;3100 Druckguss;Produktion;w;1984;01.11.2011;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10229;3100 Druckguss;Produktion;w;1985;01.08.2017;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10230;3100 Druckguss;Produktion;m;1998;01.09.2022;08.02.2027;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10231;3100 Druckguss;Produktion;m;1976;01.07.1992;19.02.2027;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10232;3100 Druckguss;Produktion;w;1961;01.03.2021;10.01.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10233;3100 Druckguss;Produktion;m;1992;01.04.2017;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10234;3100 Druckguss;Produktion;m;1986;01.11.2002;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10235;3100 Druckguss;Produktion;w;2003;01.08.2020;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10236;3100 Druckguss;Produktion;w;1979;01.06.2023;;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M10237;3100 Druckguss;Produktion;m;1987;01.06.2003;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10238;3100 Druckguss;Produktion;m;2005;01.11.2021;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10240;3100 Druckguss;Produktion;m;1978;01.12.2021;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10241;3100 Druckguss;Produktion;w;1977;01.03.2009;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10242;3200 Mechanische Bearbeitung;Produktion;m;1988;01.01.2017;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10243;3200 Mechanische Bearbeitung;Produktion;m;1963;01.06.2007;16.05.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10244;3200 Mechanische Bearbeitung;Produktion;m;2002;01.08.2023;02.02.2025;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10245;3200 Mechanische Bearbeitung;Produktion;w;1973;01.01.2009;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10246;3200 Mechanische Bearbeitung;Produktion;m;2001;01.09.2022;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;Fachkraft
+M10247;3200 Mechanische Bearbeitung;Produktion;w;1993;01.11.2010;11.06.2026;gewerblich;0,5;Gießereimechaniker;Produktion;Fachkraft
+M10248;3200 Mechanische Bearbeitung;Produktion;m;1986;01.07.2016;26.08.2025;gewerblich;0,8;Schichtführer;Produktion;Meister/Techniker
+M10249;3200 Mechanische Bearbeitung;Produktion;m;2002;01.11.2019;21.08.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10250;3200 Mechanische Bearbeitung;Produktion;m;1969;01.10.2012;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10251;3200 Mechanische Bearbeitung;Produktion;m;1989;01.02.2019;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10252;3200 Mechanische Bearbeitung;Produktion;m;1988;01.04.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10253;3200 Mechanische Bearbeitung;Produktion;m;1978;01.03.2021;;gewerblich;0,75;Gießereimechaniker;Produktion;Fachkraft
+M10254;3200 Mechanische Bearbeitung;Produktion;m;1970;01.06.2010;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10255;3200 Mechanische Bearbeitung;Produktion;w;1966;01.06.2004;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10256;3200 Mechanische Bearbeitung;Produktion;m;2005;01.05.2021;25.02.2025;gewerblich;0,6;Zerspanungsmechaniker;Produktion;Fachkraft
+M10257;3200 Mechanische Bearbeitung;Produktion;m;1978;01.04.2008;31.01.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10258;3200 Mechanische Bearbeitung;Produktion;m;1980;01.08.1996;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10259;3200 Mechanische Bearbeitung;Produktion;m;1979;01.03.2017;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10260;3200 Mechanische Bearbeitung;Produktion;m;1988;01.11.2017;01.03.2027;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10261;3200 Mechanische Bearbeitung;Produktion;m;1988;01.08.2020;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10262;3200 Mechanische Bearbeitung;Produktion;m;1985;01.12.2013;01.01.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10263;3200 Mechanische Bearbeitung;Produktion;m;1982;01.12.2015;12.07.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10264;3200 Mechanische Bearbeitung;Produktion;m;1968;01.01.2012;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10266;3200 Mechanische Bearbeitung;Produktion;m;1980;01.12.2012;;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10267;3200 Mechanische Bearbeitung;Produktion;m;1976;01.07.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10268;3200 Mechanische Bearbeitung;Produktion;m;1987;01.07.2008;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10269;3200 Mechanische Bearbeitung;Produktion;m;1981;01.10.2012;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10270;3200 Mechanische Bearbeitung;Produktion;w;1994;01.08.2017;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10271;3200 Mechanische Bearbeitung;Produktion;m;1993;01.11.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10272;3200 Mechanische Bearbeitung;Produktion;m;2004;01.09.2020;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10273;3200 Mechanische Bearbeitung;Produktion;m;1979;01.07.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10274;3200 Mechanische Bearbeitung;Produktion;m;1983;01.02.2011;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10275;3200 Mechanische Bearbeitung;Produktion;m;1989;01.07.2022;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10276;3200 Mechanische Bearbeitung;Produktion;m;1965;01.10.2001;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10277;3200 Mechanische Bearbeitung;Produktion;m;1968;01.05.2017;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10278;3200 Mechanische Bearbeitung;Produktion;m;1995;01.08.2011;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10279;3200 Mechanische Bearbeitung;Produktion;w;1979;01.12.2014;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10280;3200 Mechanische Bearbeitung;Produktion;w;1975;01.11.2016;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10281;3200 Mechanische Bearbeitung;Produktion;m;1971;01.03.2009;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10282;3200 Mechanische Bearbeitung;Produktion;w;2005;01.04.2023;18.11.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10283;3200 Mechanische Bearbeitung;Produktion;w;1979;01.01.2011;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10284;3200 Mechanische Bearbeitung;Produktion;m;1976;01.04.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10285;3200 Mechanische Bearbeitung;Produktion;m;1977;01.04.2020;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10286;3200 Mechanische Bearbeitung;Produktion;m;1998;01.08.2018;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10287;3200 Mechanische Bearbeitung;Produktion;w;1980;01.11.2022;14.09.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10288;3200 Mechanische Bearbeitung;Produktion;m;1983;01.02.2002;08.11.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10289;3200 Mechanische Bearbeitung;Produktion;m;2005;01.06.2021;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10290;3200 Mechanische Bearbeitung;Produktion;m;1973;01.02.2023;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10291;3200 Mechanische Bearbeitung;Produktion;m;1978;01.05.2008;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10292;3200 Mechanische Bearbeitung;Produktion;m;2001;01.01.2022;08.10.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10293;3200 Mechanische Bearbeitung;Produktion;m;1960;01.01.2011;16.05.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10294;3200 Mechanische Bearbeitung;Produktion;w;1974;01.11.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10295;3200 Mechanische Bearbeitung;Produktion;w;1987;01.04.2008;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10296;3200 Mechanische Bearbeitung;Produktion;w;1963;01.12.2015;15.01.2026;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10297;3200 Mechanische Bearbeitung;Produktion;m;1960;01.10.2016;16.09.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10299;3200 Mechanische Bearbeitung;Produktion;w;1999;01.07.2019;13.11.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10300;3200 Mechanische Bearbeitung;Produktion;m;1977;01.01.2022;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10301;3200 Mechanische Bearbeitung;Produktion;m;1983;01.11.2003;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10302;3200 Mechanische Bearbeitung;Produktion;m;1980;01.05.2002;18.09.2026;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10304;3200 Mechanische Bearbeitung;Produktion;m;1991;01.01.2015;06.04.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10305;3200 Mechanische Bearbeitung;Produktion;w;1970;01.12.2018;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10306;3200 Mechanische Bearbeitung;Produktion;m;1974;01.01.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10307;3200 Mechanische Bearbeitung;Produktion;w;1969;01.05.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10308;3200 Mechanische Bearbeitung;Produktion;m;1977;01.06.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10309;3200 Mechanische Bearbeitung;Produktion;m;1979;01.01.2006;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10310;3200 Mechanische Bearbeitung;Produktion;m;1972;01.07.2019;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10311;3200 Mechanische Bearbeitung;Produktion;m;2004;01.07.2020;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10312;3200 Mechanische Bearbeitung;Produktion;m;1980;01.01.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10313;3200 Mechanische Bearbeitung;Produktion;w;1987;01.12.2019;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10314;3200 Mechanische Bearbeitung;Produktion;m;1964;01.02.2005;21.02.2027;gewerblich;0,5;Gießereimechaniker;Produktion;Fachkraft
+M10315;3200 Mechanische Bearbeitung;Produktion;m;1978;01.07.2011;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10316;3200 Mechanische Bearbeitung;Produktion;m;2005;01.11.2021;;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M10317;3200 Mechanische Bearbeitung;Produktion;m;1984;01.04.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10319;3200 Mechanische Bearbeitung;Produktion;m;1984;01.09.2013;19.10.2024;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10320;3200 Mechanische Bearbeitung;Produktion;m;1970;01.08.2020;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10321;3200 Mechanische Bearbeitung;Produktion;m;1968;01.06.2021;20.08.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10322;3200 Mechanische Bearbeitung;Produktion;w;1994;01.06.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10323;3200 Mechanische Bearbeitung;Produktion;m;1981;01.02.2022;06.08.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10324;3200 Mechanische Bearbeitung;Produktion;w;1974;01.05.2022;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10325;3200 Mechanische Bearbeitung;Produktion;m;1969;01.01.2014;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10326;3200 Mechanische Bearbeitung;Produktion;m;1974;01.01.2011;;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10327;3200 Mechanische Bearbeitung;Produktion;w;1987;01.04.2018;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10328;3200 Mechanische Bearbeitung;Produktion;m;1970;01.06.1994;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10329;3200 Mechanische Bearbeitung;Produktion;m;1982;01.09.2009;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10330;3200 Mechanische Bearbeitung;Produktion;w;1984;01.09.2000;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10331;3200 Mechanische Bearbeitung;Produktion;m;1979;01.02.1995;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10332;3200 Mechanische Bearbeitung;Produktion;m;1993;01.10.2021;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10334;3200 Mechanische Bearbeitung;Produktion;m;1992;01.10.2021;30.06.2026;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10335;3200 Mechanische Bearbeitung;Produktion;m;1993;01.08.2010;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10336;3200 Mechanische Bearbeitung;Produktion;m;1977;01.09.1993;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10337;3200 Mechanische Bearbeitung;Produktion;w;1969;01.02.2003;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10338;3200 Mechanische Bearbeitung;Produktion;m;1968;01.03.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10339;3200 Mechanische Bearbeitung;Produktion;m;1978;01.06.2023;;gewerblich;0,75;Gießereimechaniker;Produktion;Fachkraft
+M10340;3200 Mechanische Bearbeitung;Produktion;m;1973;01.09.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10341;3200 Mechanische Bearbeitung;Produktion;m;1973;01.09.2017;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10343;3200 Mechanische Bearbeitung;Produktion;m;1984;01.05.2017;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10344;3200 Mechanische Bearbeitung;Produktion;m;1988;01.07.2007;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10345;3200 Mechanische Bearbeitung;Produktion;m;1971;01.03.2015;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10346;3200 Mechanische Bearbeitung;Produktion;m;1979;01.05.2022;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10347;3200 Mechanische Bearbeitung;Produktion;w;1981;01.06.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10348;3200 Mechanische Bearbeitung;Produktion;m;1996;01.05.2017;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10349;3200 Mechanische Bearbeitung;Produktion;m;1969;01.10.2010;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10350;3200 Mechanische Bearbeitung;Produktion;w;1980;01.09.1996;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10351;3200 Mechanische Bearbeitung;Produktion;m;1986;01.10.2008;;gewerblich;0,5;Montagehelfer;Produktion;angelernt
+M10352;3200 Mechanische Bearbeitung;Produktion;m;1988;01.03.2014;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10353;3200 Mechanische Bearbeitung;Produktion;m;1975;01.06.2013;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10354;3200 Mechanische Bearbeitung;Produktion;m;1988;01.05.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10355;3200 Mechanische Bearbeitung;Produktion;m;1996;01.10.2012;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10356;3200 Mechanische Bearbeitung;Produktion;w;1986;01.02.2022;25.05.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10357;3200 Mechanische Bearbeitung;Produktion;w;1991;01.04.2007;24.11.2026;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10358;3200 Mechanische Bearbeitung;Produktion;m;1971;01.11.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10359;3200 Mechanische Bearbeitung;Produktion;m;1984;01.02.2019;28.12.2024;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10360;3200 Mechanische Bearbeitung;Produktion;w;1983;01.10.2013;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10361;3200 Mechanische Bearbeitung;Produktion;m;1973;01.10.1997;;gewerblich;0,5;Verfahrensmechaniker;Produktion;Fachkraft
+M10362;3200 Mechanische Bearbeitung;Produktion;w;1987;01.05.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10363;3200 Mechanische Bearbeitung;Produktion;m;1995;01.10.2019;28.09.2024;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10364;3200 Mechanische Bearbeitung;Produktion;m;1981;01.02.2019;;gewerblich;0,8;Montagehelfer;Produktion;angelernt
+M10365;3200 Mechanische Bearbeitung;Produktion;m;1982;01.05.2003;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10366;3200 Mechanische Bearbeitung;Produktion;m;1987;01.05.2013;;gewerblich;0,75;Zerspanungsmechaniker;Produktion;Fachkraft
+M10367;3200 Mechanische Bearbeitung;Produktion;w;2001;01.06.2023;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10368;3200 Mechanische Bearbeitung;Produktion;w;1974;01.04.1998;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10369;3200 Mechanische Bearbeitung;Produktion;m;1983;01.01.2010;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10370;3200 Mechanische Bearbeitung;Produktion;m;1960;01.02.2021;05.10.2024;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10371;3200 Mechanische Bearbeitung;Produktion;m;1997;01.09.2022;24.10.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10372;3200 Mechanische Bearbeitung;Produktion;m;1978;01.01.2010;25.08.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10373;3200 Mechanische Bearbeitung;Produktion;m;1983;01.01.2015;05.07.2024;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10374;3200 Mechanische Bearbeitung;Produktion;m;1970;01.07.2005;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10375;3200 Mechanische Bearbeitung;Produktion;m;1975;01.06.2007;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10376;3200 Mechanische Bearbeitung;Produktion;w;1991;01.10.2019;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10377;3200 Mechanische Bearbeitung;Produktion;m;1989;01.05.2008;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10378;3200 Mechanische Bearbeitung;Produktion;m;1995;01.07.2019;;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10380;3200 Mechanische Bearbeitung;Produktion;m;1988;01.03.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10381;3200 Mechanische Bearbeitung;Produktion;m;1999;01.04.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10382;3200 Mechanische Bearbeitung;Produktion;m;1969;01.02.2020;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10383;3200 Mechanische Bearbeitung;Produktion;m;1980;01.11.2012;05.10.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10384;3200 Mechanische Bearbeitung;Produktion;m;1979;01.05.2008;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10385;3200 Mechanische Bearbeitung;Produktion;m;1989;01.10.2017;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10386;3200 Mechanische Bearbeitung;Produktion;m;1975;01.12.2019;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10387;3200 Mechanische Bearbeitung;Produktion;m;1999;01.10.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10388;3200 Mechanische Bearbeitung;Produktion;m;1977;01.05.2021;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10389;3200 Mechanische Bearbeitung;Produktion;w;1996;01.08.2023;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10390;3200 Mechanische Bearbeitung;Produktion;m;1975;01.10.2021;11.08.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10391;3200 Mechanische Bearbeitung;Produktion;m;1993;01.04.2009;04.04.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10392;3200 Mechanische Bearbeitung;Produktion;m;1991;01.04.2007;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10393;3200 Mechanische Bearbeitung;Produktion;m;1992;01.02.2008;;gewerblich;0,8;Montagehelfer;Produktion;angelernt
+M10394;3200 Mechanische Bearbeitung;Produktion;w;1990;01.10.2018;;gewerblich;0,75;Zerspanungsmechaniker;Produktion;Fachkraft
+M10395;3200 Mechanische Bearbeitung;Produktion;m;1984;01.02.2006;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10396;3200 Mechanische Bearbeitung;Produktion;m;1988;01.02.2022;02.10.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10397;3200 Mechanische Bearbeitung;Produktion;w;1981;01.09.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10398;3200 Mechanische Bearbeitung;Produktion;w;1979;01.10.2010;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10399;3200 Mechanische Bearbeitung;Produktion;m;1983;01.11.2011;28.11.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10400;3200 Mechanische Bearbeitung;Produktion;m;1973;01.12.2014;04.07.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10401;3200 Mechanische Bearbeitung;Produktion;m;1983;01.04.2023;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10402;3200 Mechanische Bearbeitung;Produktion;m;1981;01.05.2010;14.04.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10403;3200 Mechanische Bearbeitung;Produktion;m;1985;01.10.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10404;3200 Mechanische Bearbeitung;Produktion;m;2005;01.03.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10405;3200 Mechanische Bearbeitung;Produktion;w;1976;01.10.2017;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10406;3200 Mechanische Bearbeitung;Produktion;m;1967;01.09.2006;10.04.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10407;3200 Mechanische Bearbeitung;Produktion;m;1973;01.03.2019;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10408;3200 Mechanische Bearbeitung;Produktion;m;1985;01.04.2003;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10409;3200 Mechanische Bearbeitung;Produktion;m;1976;01.07.2016;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10410;3200 Mechanische Bearbeitung;Produktion;m;1999;01.07.2015;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10411;3200 Mechanische Bearbeitung;Produktion;m;1978;01.09.2021;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10413;3300 Oberflächentechnik;Produktion;m;1992;01.07.2021;13.02.2026;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10414;3300 Oberflächentechnik;Produktion;m;1969;01.11.2008;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10415;3300 Oberflächentechnik;Produktion;m;1986;01.02.2022;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10416;3300 Oberflächentechnik;Produktion;m;1960;01.05.2023;22.12.2024;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10418;3300 Oberflächentechnik;Produktion;w;1983;01.09.1999;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10419;3300 Oberflächentechnik;Produktion;m;1967;01.02.2023;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10420;3300 Oberflächentechnik;Produktion;m;1987;01.04.2013;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10421;3300 Oberflächentechnik;Produktion;w;1983;01.09.2014;14.01.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10422;3300 Oberflächentechnik;Produktion;m;1974;01.06.2021;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10423;3300 Oberflächentechnik;Produktion;w;1994;01.02.2010;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10424;3300 Oberflächentechnik;Produktion;m;1985;01.03.2013;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10425;3300 Oberflächentechnik;Produktion;w;1983;01.11.2011;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10426;3300 Oberflächentechnik;Produktion;m;1984;01.01.2017;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10427;3300 Oberflächentechnik;Produktion;m;1985;01.12.2017;;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10428;3300 Oberflächentechnik;Produktion;m;1999;01.08.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10429;3300 Oberflächentechnik;Produktion;m;1984;01.10.2000;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10430;3300 Oberflächentechnik;Produktion;m;1966;01.02.2018;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10431;3300 Oberflächentechnik;Produktion;m;1994;01.12.2017;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10432;3300 Oberflächentechnik;Produktion;m;1973;01.06.2017;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10433;3300 Oberflächentechnik;Produktion;m;1988;01.10.2022;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10434;3300 Oberflächentechnik;Produktion;w;1979;01.02.2020;17.10.2024;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10435;3300 Oberflächentechnik;Produktion;m;1974;01.01.2020;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10436;3300 Oberflächentechnik;Produktion;m;1978;01.02.2011;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10437;3300 Oberflächentechnik;Produktion;w;1980;01.06.2013;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10438;3300 Oberflächentechnik;Produktion;m;1960;01.10.2023;22.08.2024;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10439;3300 Oberflächentechnik;Produktion;w;1985;01.11.2023;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10440;3300 Oberflächentechnik;Produktion;m;2003;01.10.2019;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10441;3300 Oberflächentechnik;Produktion;m;1960;01.10.2018;04.02.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10442;3300 Oberflächentechnik;Produktion;m;1977;01.04.2021;07.10.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10443;3300 Oberflächentechnik;Produktion;w;1974;01.07.2017;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10444;3300 Oberflächentechnik;Produktion;m;1976;01.08.2023;24.03.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10446;3300 Oberflächentechnik;Produktion;m;1975;01.08.2018;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10447;3300 Oberflächentechnik;Produktion;m;1978;01.09.2017;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10448;3300 Oberflächentechnik;Produktion;m;1982;01.03.2013;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10449;3300 Oberflächentechnik;Produktion;m;1963;01.08.2009;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10450;3300 Oberflächentechnik;Produktion;m;1985;01.09.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10451;3300 Oberflächentechnik;Produktion;m;1992;01.11.2022;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10452;3300 Oberflächentechnik;Produktion;m;1986;01.12.2002;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10453;3300 Oberflächentechnik;Produktion;m;1971;01.01.2017;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10454;3300 Oberflächentechnik;Produktion;m;1989;01.08.2015;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10455;3300 Oberflächentechnik;Produktion;w;1986;01.03.2002;;gewerblich;0,75;Verfahrensmechaniker;Produktion;Fachkraft
+M10456;3300 Oberflächentechnik;Produktion;w;1992;01.09.2015;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10457;3300 Oberflächentechnik;Produktion;w;1982;01.08.2019;;gewerblich;0,6;Gießereimechaniker;Produktion;Fachkraft
+M10458;3300 Oberflächentechnik;Produktion;m;1971;01.01.2018;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10459;3300 Oberflächentechnik;Produktion;m;1980;01.08.2013;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10460;3300 Oberflächentechnik;Produktion;m;1977;01.02.2008;28.03.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10461;3300 Oberflächentechnik;Produktion;m;1992;01.02.2008;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10462;3300 Oberflächentechnik;Produktion;m;1982;01.03.2017;29.06.2025;angestellt;1,0;Schichtführer;Produktion;Meister/Techniker
+M10463;3300 Oberflächentechnik;Produktion;m;1977;01.01.2021;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10464;3300 Oberflächentechnik;Produktion;m;1971;01.06.1993;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10465;3300 Oberflächentechnik;Produktion;m;1986;01.04.2006;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10466;3300 Oberflächentechnik;Produktion;m;1984;01.05.2000;04.03.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10467;3300 Oberflächentechnik;Produktion;m;1996;01.01.2012;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10468;3300 Oberflächentechnik;Produktion;m;1977;01.08.2015;28.01.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10469;3300 Oberflächentechnik;Produktion;m;1991;01.02.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10470;3300 Oberflächentechnik;Produktion;m;1989;01.10.2005;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10471;3300 Oberflächentechnik;Produktion;m;2004;01.02.2020;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10472;3300 Oberflächentechnik;Produktion;m;1984;01.02.2004;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10473;3300 Oberflächentechnik;Produktion;m;1978;01.06.2021;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10474;3300 Oberflächentechnik;Produktion;m;1977;01.04.2020;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10475;3300 Oberflächentechnik;Produktion;w;1979;01.03.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10476;3300 Oberflächentechnik;Produktion;m;1999;01.10.2015;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10477;3300 Oberflächentechnik;Produktion;m;1983;01.07.2017;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;Fachkraft
+M10478;3300 Oberflächentechnik;Produktion;w;1984;01.11.2017;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10479;3300 Oberflächentechnik;Produktion;m;1979;01.03.2006;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10480;3300 Oberflächentechnik;Produktion;m;1974;01.03.2023;;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10481;3400 Montage Lineartechnik;Produktion;w;1973;01.08.2011;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10482;3400 Montage Lineartechnik;Produktion;w;1965;01.02.2022;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10483;3400 Montage Lineartechnik;Produktion;m;1984;01.05.2006;03.10.2024;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10484;3400 Montage Lineartechnik;Produktion;m;1983;01.08.2020;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M10485;3400 Montage Lineartechnik;Produktion;m;1965;01.08.2010;;gewerblich;0,75;Maschinen- und Anlagenführer;Produktion;angelernt
+M10486;3400 Montage Lineartechnik;Produktion;w;1989;01.01.2006;14.03.2027;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10487;3400 Montage Lineartechnik;Produktion;m;1987;01.09.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10488;3400 Montage Lineartechnik;Produktion;m;1967;01.12.2012;27.09.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10489;3400 Montage Lineartechnik;Produktion;w;1982;01.11.2009;27.12.2026;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10490;3400 Montage Lineartechnik;Produktion;w;1969;01.06.2013;29.06.2027;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10491;3400 Montage Lineartechnik;Produktion;w;1977;01.01.2013;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10492;3400 Montage Lineartechnik;Produktion;m;1973;01.07.2019;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10493;3400 Montage Lineartechnik;Produktion;m;1980;01.01.2020;08.07.2024;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10494;3400 Montage Lineartechnik;Produktion;w;1990;01.07.2006;11.08.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10495;3400 Montage Lineartechnik;Produktion;w;1978;01.11.2018;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10496;3400 Montage Lineartechnik;Produktion;m;1977;01.09.2020;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10497;3400 Montage Lineartechnik;Produktion;m;2005;01.11.2021;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10498;3400 Montage Lineartechnik;Produktion;w;1963;01.03.2009;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10499;3400 Montage Lineartechnik;Produktion;m;1996;01.10.2017;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10500;3400 Montage Lineartechnik;Produktion;w;1988;01.10.2014;14.03.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10501;3400 Montage Lineartechnik;Produktion;m;1981;01.06.2020;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10502;3400 Montage Lineartechnik;Produktion;w;1971;01.10.2003;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10503;3400 Montage Lineartechnik;Produktion;m;1980;01.12.2013;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10504;3400 Montage Lineartechnik;Produktion;w;1984;01.01.2015;20.07.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10505;3400 Montage Lineartechnik;Produktion;m;1968;01.01.2019;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10506;3400 Montage Lineartechnik;Produktion;m;1988;01.05.2013;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10507;3400 Montage Lineartechnik;Produktion;m;1998;01.11.2017;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10508;3400 Montage Lineartechnik;Produktion;m;1973;01.11.2018;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10509;3400 Montage Lineartechnik;Produktion;m;2005;01.04.2023;16.11.2024;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10510;3400 Montage Lineartechnik;Produktion;w;1985;01.04.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10511;3400 Montage Lineartechnik;Produktion;w;1963;01.05.2016;11.02.2027;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10512;3400 Montage Lineartechnik;Produktion;w;1985;01.07.2020;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10513;3400 Montage Lineartechnik;Produktion;w;1988;01.01.2006;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10514;3400 Montage Lineartechnik;Produktion;m;1973;01.08.2020;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10515;3400 Montage Lineartechnik;Produktion;m;1967;01.02.2020;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10516;3400 Montage Lineartechnik;Produktion;w;1978;01.05.2020;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10517;3400 Montage Lineartechnik;Produktion;m;1973;01.04.2009;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10518;3400 Montage Lineartechnik;Produktion;m;1985;01.07.2019;;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10519;3400 Montage Lineartechnik;Produktion;m;1989;01.01.2020;27.05.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10520;3400 Montage Lineartechnik;Produktion;w;1970;01.04.2016;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10522;3400 Montage Lineartechnik;Produktion;w;1977;01.05.2023;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10523;3400 Montage Lineartechnik;Produktion;w;1988;01.06.2021;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10524;3400 Montage Lineartechnik;Produktion;w;1974;01.06.2005;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10525;3400 Montage Lineartechnik;Produktion;m;1981;01.05.2007;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10526;3400 Montage Lineartechnik;Produktion;m;1978;01.05.1994;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10527;3400 Montage Lineartechnik;Produktion;w;1966;01.01.2015;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10528;3400 Montage Lineartechnik;Produktion;m;2005;01.08.2021;;gewerblich;1,0;Industriemeister;Planung;Fachkraft
+M10529;3400 Montage Lineartechnik;Produktion;m;1987;01.10.2017;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10530;3400 Montage Lineartechnik;Produktion;m;1988;01.12.2019;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10531;3400 Montage Lineartechnik;Produktion;w;1988;01.01.2005;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10532;3400 Montage Lineartechnik;Produktion;m;1977;01.01.2010;23.06.2027;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10533;3400 Montage Lineartechnik;Produktion;m;1979;01.01.2016;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10534;3400 Montage Lineartechnik;Produktion;w;1962;01.04.2022;25.11.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10535;3400 Montage Lineartechnik;Produktion;w;1979;01.03.2018;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10536;3400 Montage Lineartechnik;Produktion;m;2003;01.04.2019;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10537;3400 Montage Lineartechnik;Produktion;m;1977;01.08.2023;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10538;3400 Montage Lineartechnik;Produktion;m;1988;01.11.2021;;gewerblich;0,75;Schichtführer;Produktion;Meister/Techniker
+M10539;3400 Montage Lineartechnik;Produktion;w;1969;01.09.2020;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10540;3400 Montage Lineartechnik;Produktion;m;1996;01.06.2020;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10541;3400 Montage Lineartechnik;Produktion;m;1976;01.04.2023;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10542;3400 Montage Lineartechnik;Produktion;w;1972;01.12.1988;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10543;3400 Montage Lineartechnik;Produktion;m;1995;01.05.2011;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10544;3400 Montage Lineartechnik;Produktion;m;1979;01.04.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10545;3400 Montage Lineartechnik;Produktion;w;1987;01.09.2004;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10546;3400 Montage Lineartechnik;Produktion;m;1989;01.03.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10547;3400 Montage Lineartechnik;Produktion;m;1990;01.07.2021;25.04.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10548;3400 Montage Lineartechnik;Produktion;m;1970;01.01.1989;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10549;3400 Montage Lineartechnik;Produktion;w;1963;01.06.2023;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10550;3400 Montage Lineartechnik;Produktion;m;2000;01.05.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10551;3400 Montage Lineartechnik;Produktion;w;1990;01.02.2018;03.12.2024;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10552;3400 Montage Lineartechnik;Produktion;m;1981;01.08.2011;;gewerblich;0,6;Maschinen- und Anlagenführer;Produktion;angelernt
+M10554;3400 Montage Lineartechnik;Produktion;m;1974;01.08.2021;06.10.2026;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10555;3400 Montage Lineartechnik;Produktion;m;1996;01.10.2021;;angestellt;1,0;Schichtführer;Produktion;Meister/Techniker
+M10556;3400 Montage Lineartechnik;Produktion;m;1989;01.09.2018;01.12.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10557;3400 Montage Lineartechnik;Produktion;m;1995;01.11.2022;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10558;3400 Montage Lineartechnik;Produktion;w;1999;01.06.2015;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10559;3400 Montage Lineartechnik;Produktion;m;1965;01.03.2009;;gewerblich;0,8;Schichtführer;Produktion;Meister/Techniker
+M10560;3400 Montage Lineartechnik;Produktion;m;1988;01.10.2009;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10562;3400 Montage Lineartechnik;Produktion;w;1972;01.02.1990;11.06.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10563;3400 Montage Lineartechnik;Produktion;m;1962;01.10.2020;05.03.2027;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10564;3400 Montage Lineartechnik;Produktion;m;1978;01.02.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10565;3400 Montage Lineartechnik;Produktion;m;1970;01.04.2013;;gewerblich;0,6;Maschinen- und Anlagenführer;Produktion;angelernt
+M10566;3400 Montage Lineartechnik;Produktion;w;1966;01.01.2020;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10567;3400 Montage Lineartechnik;Produktion;m;1997;01.09.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10568;3400 Montage Lineartechnik;Produktion;w;1983;01.06.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10569;3400 Montage Lineartechnik;Produktion;w;1974;01.08.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10570;3400 Montage Lineartechnik;Produktion;m;1964;01.03.2010;27.05.2027;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10571;3400 Montage Lineartechnik;Produktion;w;1993;01.04.2018;28.03.2026;gewerblich;0,6;Industriemeister;Planung;Meister/Techniker
+M10572;3400 Montage Lineartechnik;Produktion;w;1992;01.07.2022;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10573;3400 Montage Lineartechnik;Produktion;m;1984;01.07.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10574;3400 Montage Lineartechnik;Produktion;w;1996;01.12.2012;21.08.2025;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10575;3400 Montage Lineartechnik;Produktion;m;1988;01.03.2021;02.07.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10576;3400 Montage Lineartechnik;Produktion;m;1981;01.03.2016;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10577;3400 Montage Lineartechnik;Produktion;m;1974;01.09.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10578;3400 Montage Lineartechnik;Produktion;w;2000;01.08.2018;01.02.2027;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10579;3400 Montage Lineartechnik;Produktion;m;1982;01.11.2009;28.10.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10580;3400 Montage Lineartechnik;Produktion;m;1989;01.03.2022;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10581;3400 Montage Lineartechnik;Produktion;m;1966;01.11.2018;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10582;3400 Montage Lineartechnik;Produktion;w;1982;01.09.2018;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10583;3400 Montage Lineartechnik;Produktion;w;1991;01.01.2022;;gewerblich;0,5;Mechatroniker;Produktion;Fachkraft
+M10584;3400 Montage Lineartechnik;Produktion;w;1960;01.07.2008;13.10.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10585;3400 Montage Lineartechnik;Produktion;m;1972;01.09.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10587;3400 Montage Lineartechnik;Produktion;m;1973;01.06.2023;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10588;3400 Montage Lineartechnik;Produktion;m;1980;01.01.2018;27.11.2025;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10590;3400 Montage Lineartechnik;Produktion;w;1975;01.10.1996;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10591;3400 Montage Lineartechnik;Produktion;m;1972;01.12.2017;;gewerblich;0,8;Schichtführer;Produktion;Meister/Techniker
+M10592;3400 Montage Lineartechnik;Produktion;w;1983;01.12.2018;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10593;3400 Montage Lineartechnik;Produktion;w;1982;01.04.2019;02.06.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10594;3400 Montage Lineartechnik;Produktion;w;1978;01.06.2017;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10595;3400 Montage Lineartechnik;Produktion;w;1960;01.09.2016;12.01.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10596;3400 Montage Lineartechnik;Produktion;m;2005;01.07.2021;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10597;3400 Montage Lineartechnik;Produktion;m;1976;01.02.1992;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10598;3400 Montage Lineartechnik;Produktion;w;1972;01.09.2022;;gewerblich;1,0;Industriemeister;Planung;Fachkraft
+M10599;3400 Montage Lineartechnik;Produktion;m;1960;01.08.2017;05.01.2025;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10600;3400 Montage Lineartechnik;Produktion;w;1980;01.11.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10601;3400 Montage Lineartechnik;Produktion;m;1990;01.04.2016;;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10602;3400 Montage Lineartechnik;Produktion;m;1989;01.08.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10603;3400 Montage Lineartechnik;Produktion;m;1971;01.06.2002;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10604;3400 Montage Lineartechnik;Produktion;w;1998;01.09.2017;30.10.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10605;3400 Montage Lineartechnik;Produktion;m;1974;01.03.2013;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10606;3400 Montage Lineartechnik;Produktion;w;1996;01.03.2017;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10607;3400 Montage Lineartechnik;Produktion;m;1997;01.08.2018;15.01.2026;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10608;3400 Montage Lineartechnik;Produktion;m;1982;01.07.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10609;3400 Montage Lineartechnik;Produktion;w;1971;01.03.2012;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10610;3400 Montage Lineartechnik;Produktion;w;1969;01.04.2009;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10611;3400 Montage Lineartechnik;Produktion;m;1976;01.08.2015;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10612;3400 Montage Lineartechnik;Produktion;m;1962;01.03.2021;05.01.2027;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10613;3400 Montage Lineartechnik;Produktion;m;2005;01.05.2023;26.07.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10614;3400 Montage Lineartechnik;Produktion;w;1995;01.06.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10615;3400 Montage Lineartechnik;Produktion;m;1977;01.12.2021;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10616;3400 Montage Lineartechnik;Produktion;w;1976;01.04.2016;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10617;3400 Montage Lineartechnik;Produktion;m;1981;01.07.2016;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10618;3400 Montage Lineartechnik;Produktion;m;1990;01.11.2014;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10619;3400 Montage Lineartechnik;Produktion;w;1989;01.10.2006;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10620;3400 Montage Lineartechnik;Produktion;m;2003;01.06.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10621;3400 Montage Lineartechnik;Produktion;m;1988;01.10.2017;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10622;3400 Montage Lineartechnik;Produktion;m;2003;01.11.2019;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10623;3400 Montage Lineartechnik;Produktion;m;1965;01.10.1998;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10624;3400 Montage Lineartechnik;Produktion;w;1961;01.02.2005;26.08.2024;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10625;3400 Montage Lineartechnik;Produktion;w;1974;01.07.2014;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10626;3400 Montage Lineartechnik;Produktion;m;1991;01.05.2016;16.01.2027;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10627;3400 Montage Lineartechnik;Produktion;w;1997;01.12.2013;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10628;3400 Montage Lineartechnik;Produktion;m;1978;01.01.2017;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10629;3400 Montage Lineartechnik;Produktion;w;1982;01.10.2016;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10630;3400 Montage Lineartechnik;Produktion;m;1976;01.04.2021;21.12.2025;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10631;3400 Montage Lineartechnik;Produktion;w;1994;01.06.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10632;3400 Montage Lineartechnik;Produktion;m;1983;01.01.2013;;gewerblich;0,75;Gießereimechaniker;Produktion;Fachkraft
+M10633;3400 Montage Lineartechnik;Produktion;m;1982;01.01.2016;;gewerblich;0,75;Industriemeister;Planung;Meister/Techniker
+M10634;3400 Montage Lineartechnik;Produktion;m;1976;01.10.2011;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10635;3400 Montage Lineartechnik;Produktion;m;1990;01.07.2015;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10636;3400 Montage Lineartechnik;Produktion;m;1984;01.10.2019;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10637;3400 Montage Lineartechnik;Produktion;m;1983;01.01.2003;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10638;3400 Montage Lineartechnik;Produktion;m;1994;01.11.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10640;3400 Montage Lineartechnik;Produktion;w;1967;01.04.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10641;3400 Montage Lineartechnik;Produktion;m;1984;01.08.2016;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10642;3400 Montage Lineartechnik;Produktion;m;1975;01.08.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10643;3400 Montage Lineartechnik;Produktion;m;1986;01.03.2020;13.01.2027;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10644;3400 Montage Lineartechnik;Produktion;m;2004;01.02.2022;18.05.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10645;3400 Montage Lineartechnik;Produktion;w;1965;01.10.2012;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10646;3400 Montage Lineartechnik;Produktion;w;1993;01.09.2021;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10647;3400 Montage Lineartechnik;Produktion;m;1984;01.10.2018;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10648;3400 Montage Lineartechnik;Produktion;m;1974;01.04.2008;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10649;3400 Montage Lineartechnik;Produktion;m;1988;01.03.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10650;3400 Montage Lineartechnik;Produktion;w;1973;01.03.1989;05.10.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10651;3400 Montage Lineartechnik;Produktion;w;1976;01.10.2012;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10652;3400 Montage Lineartechnik;Produktion;w;1976;01.10.2020;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10653;3400 Montage Lineartechnik;Produktion;m;1981;01.07.2004;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10654;3400 Montage Lineartechnik;Produktion;w;1966;01.06.2022;;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10655;3400 Montage Lineartechnik;Produktion;m;1977;01.08.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10656;3400 Montage Lineartechnik;Produktion;w;1962;01.11.2014;15.07.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10657;3400 Montage Lineartechnik;Produktion;m;1983;01.03.2020;;gewerblich;0,75;Maschinen- und Anlagenführer;Produktion;angelernt
+M10658;3400 Montage Lineartechnik;Produktion;m;2005;01.04.2022;20.06.2026;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10659;3400 Montage Lineartechnik;Produktion;w;1980;01.03.2018;30.09.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10660;3400 Montage Lineartechnik;Produktion;w;1968;01.01.2013;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10661;3400 Montage Lineartechnik;Produktion;m;1987;01.11.2015;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10662;3400 Montage Lineartechnik;Produktion;m;1969;01.08.2015;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10663;3400 Montage Lineartechnik;Produktion;m;1978;01.05.2022;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10665;3400 Montage Lineartechnik;Produktion;w;2002;01.11.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10666;3400 Montage Lineartechnik;Produktion;m;1974;01.04.2004;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10667;3400 Montage Lineartechnik;Produktion;w;1993;01.03.2009;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10668;3400 Montage Lineartechnik;Produktion;w;1976;01.05.2015;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10669;3400 Montage Lineartechnik;Produktion;m;1995;01.08.2011;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10670;3400 Montage Lineartechnik;Produktion;w;2001;01.03.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10671;3400 Montage Lineartechnik;Produktion;m;1995;01.06.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10673;3400 Montage Lineartechnik;Produktion;w;2001;01.06.2017;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10674;3400 Montage Lineartechnik;Produktion;m;1960;01.04.2017;19.12.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10675;3400 Montage Lineartechnik;Produktion;m;1975;01.12.2000;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10676;3400 Montage Lineartechnik;Produktion;w;1985;01.02.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10677;3400 Montage Lineartechnik;Produktion;m;2005;01.11.2021;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10678;3400 Montage Lineartechnik;Produktion;w;1983;01.01.2011;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10679;3400 Montage Lineartechnik;Produktion;m;1980;01.12.2003;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10680;3400 Montage Lineartechnik;Produktion;w;1987;01.07.2021;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10681;3400 Montage Lineartechnik;Produktion;m;1975;01.11.2010;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10683;3400 Montage Lineartechnik;Produktion;m;1979;01.09.2017;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10684;3400 Montage Lineartechnik;Produktion;w;1972;01.11.2007;27.12.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10685;3400 Montage Lineartechnik;Produktion;m;1979;01.06.2004;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10687;3400 Montage Lineartechnik;Produktion;w;1976;01.09.2007;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10688;3400 Montage Lineartechnik;Produktion;m;1973;01.10.2007;;gewerblich;0,6;Zerspanungsmechaniker;Produktion;Fachkraft
+M10689;3400 Montage Lineartechnik;Produktion;m;1982;01.08.2019;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10690;3500 Montage Antriebstechnik;Produktion;w;1996;01.10.2021;10.11.2024;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10691;3500 Montage Antriebstechnik;Produktion;m;1996;01.09.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10692;3500 Montage Antriebstechnik;Produktion;w;1980;01.11.1996;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10693;3500 Montage Antriebstechnik;Produktion;m;1965;01.12.2003;26.04.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10694;3500 Montage Antriebstechnik;Produktion;m;1994;01.01.2023;;gewerblich;0,8;Maschinen- und Anlagenführer;Produktion;angelernt
+M10695;3500 Montage Antriebstechnik;Produktion;w;1968;01.07.2005;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10696;3500 Montage Antriebstechnik;Produktion;m;1986;01.11.2021;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10697;3500 Montage Antriebstechnik;Produktion;m;1980;01.01.2013;31.10.2024;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10698;3500 Montage Antriebstechnik;Produktion;w;2005;01.02.2021;;gewerblich;0,5;Verfahrensmechaniker;Produktion;Fachkraft
+M10699;3500 Montage Antriebstechnik;Produktion;m;1983;01.02.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10700;3500 Montage Antriebstechnik;Produktion;m;1970;01.10.2021;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10701;3500 Montage Antriebstechnik;Produktion;w;1981;01.01.2020;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10702;3500 Montage Antriebstechnik;Produktion;w;1980;01.10.2008;30.08.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10703;3500 Montage Antriebstechnik;Produktion;w;1972;01.08.2010;;gewerblich;0,6;Zerspanungsmechaniker;Produktion;Fachkraft
+M10704;3500 Montage Antriebstechnik;Produktion;m;1995;01.05.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10705;3500 Montage Antriebstechnik;Produktion;m;1979;01.08.2021;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10706;3500 Montage Antriebstechnik;Produktion;w;1980;01.08.2018;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10707;3500 Montage Antriebstechnik;Produktion;w;1987;01.02.2016;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10708;3500 Montage Antriebstechnik;Produktion;m;1963;01.04.1995;27.06.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10709;3500 Montage Antriebstechnik;Produktion;w;1976;01.03.2016;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10710;3500 Montage Antriebstechnik;Produktion;m;1988;01.05.2019;;gewerblich;0,5;Industriemeister;Planung;Meister/Techniker
+M10711;3500 Montage Antriebstechnik;Produktion;m;1989;01.12.2009;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10712;3500 Montage Antriebstechnik;Produktion;m;1987;01.01.2017;24.06.2026;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10713;3500 Montage Antriebstechnik;Produktion;m;1976;01.02.2018;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10714;3500 Montage Antriebstechnik;Produktion;w;1975;01.07.2015;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10715;3500 Montage Antriebstechnik;Produktion;m;1989;01.08.2006;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10716;3500 Montage Antriebstechnik;Produktion;m;1993;01.02.2019;;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M10717;3500 Montage Antriebstechnik;Produktion;w;1993;01.03.2009;26.06.2027;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10718;3500 Montage Antriebstechnik;Produktion;m;1971;01.05.2020;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10719;3500 Montage Antriebstechnik;Produktion;m;1978;01.05.2001;29.07.2026;gewerblich;1,0;Montagehelfer;Produktion;Fachkraft
+M10720;3500 Montage Antriebstechnik;Produktion;w;1983;01.03.2016;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10721;3500 Montage Antriebstechnik;Produktion;m;1993;01.03.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10722;3500 Montage Antriebstechnik;Produktion;w;1989;01.01.2006;09.10.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10723;3500 Montage Antriebstechnik;Produktion;w;1984;01.11.2013;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10724;3500 Montage Antriebstechnik;Produktion;m;1992;01.11.2014;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10725;3500 Montage Antriebstechnik;Produktion;m;1982;01.08.2019;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10726;3500 Montage Antriebstechnik;Produktion;w;1963;01.01.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10727;3500 Montage Antriebstechnik;Produktion;m;1970;01.04.2018;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10728;3500 Montage Antriebstechnik;Produktion;m;1989;01.12.2013;26.11.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10729;3500 Montage Antriebstechnik;Produktion;m;1977;01.06.2017;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10730;3500 Montage Antriebstechnik;Produktion;w;1971;01.09.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10731;3500 Montage Antriebstechnik;Produktion;m;2003;01.09.2019;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10732;3500 Montage Antriebstechnik;Produktion;m;1979;01.05.2019;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10733;3500 Montage Antriebstechnik;Produktion;m;1977;01.01.2020;;angestellt;0,5;Mechatroniker;Produktion;Fachkraft
+M10734;3500 Montage Antriebstechnik;Produktion;w;1986;01.07.2004;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10735;3500 Montage Antriebstechnik;Produktion;w;1994;01.07.2010;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10736;3500 Montage Antriebstechnik;Produktion;m;1987;01.09.2022;;angestellt;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10737;3500 Montage Antriebstechnik;Produktion;m;1993;01.07.2020;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10738;3500 Montage Antriebstechnik;Produktion;m;1993;01.11.2016;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10739;3500 Montage Antriebstechnik;Produktion;m;2005;01.05.2023;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10740;3500 Montage Antriebstechnik;Produktion;w;1987;01.12.2007;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10741;3500 Montage Antriebstechnik;Produktion;m;1995;01.07.2011;;gewerblich;0,6;Montagehelfer;Produktion;angelernt
+M10742;3500 Montage Antriebstechnik;Produktion;m;1987;01.03.2020;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10743;3500 Montage Antriebstechnik;Produktion;m;1986;01.08.2017;;gewerblich;0,5;Industriemeister;Planung;Meister/Techniker
+M10744;3500 Montage Antriebstechnik;Produktion;w;1991;01.04.2015;;gewerblich;0,75;Mechatroniker;Produktion;Fachkraft
+M10745;3500 Montage Antriebstechnik;Produktion;w;2005;01.08.2021;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10746;3500 Montage Antriebstechnik;Produktion;w;1993;01.04.2009;15.04.2027;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10747;3500 Montage Antriebstechnik;Produktion;m;1989;01.06.2005;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10748;3500 Montage Antriebstechnik;Produktion;w;1972;01.03.2016;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10749;3500 Montage Antriebstechnik;Produktion;m;1960;01.10.2004;29.01.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10750;3500 Montage Antriebstechnik;Produktion;w;1983;01.06.2022;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10751;3500 Montage Antriebstechnik;Produktion;m;1977;01.03.2016;15.06.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10752;3500 Montage Antriebstechnik;Produktion;m;1987;01.01.2023;10.02.2025;Auszubildende;1,0;Auszubildende/-r Schichtführer;Produktion;angelernt
+M10753;3500 Montage Antriebstechnik;Produktion;m;1987;01.12.2023;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10754;3500 Montage Antriebstechnik;Produktion;m;1987;01.10.2016;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10755;3500 Montage Antriebstechnik;Produktion;m;1987;01.11.2012;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10756;3500 Montage Antriebstechnik;Produktion;m;1975;01.07.1994;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10758;3500 Montage Antriebstechnik;Produktion;w;1983;01.01.2013;;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10759;3500 Montage Antriebstechnik;Produktion;w;1974;01.02.2020;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10760;3500 Montage Antriebstechnik;Produktion;m;1960;01.08.2022;21.07.2024;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10761;3500 Montage Antriebstechnik;Produktion;m;1990;01.04.2006;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10762;3500 Montage Antriebstechnik;Produktion;w;1988;01.04.2020;04.12.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10763;3500 Montage Antriebstechnik;Produktion;m;1993;01.10.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10765;3500 Montage Antriebstechnik;Produktion;m;1982;01.01.2020;13.02.2027;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10766;3500 Montage Antriebstechnik;Produktion;m;1976;01.07.2011;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10767;3500 Montage Antriebstechnik;Produktion;w;1981;01.08.2004;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10768;3500 Montage Antriebstechnik;Produktion;w;1965;01.06.2018;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;Fachkraft
+M10769;3500 Montage Antriebstechnik;Produktion;w;1963;01.11.2000;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10770;3500 Montage Antriebstechnik;Produktion;w;1994;01.07.2010;14.03.2026;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10771;3500 Montage Antriebstechnik;Produktion;w;1969;01.02.2023;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10772;3500 Montage Antriebstechnik;Produktion;m;1975;01.05.2011;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10773;3500 Montage Antriebstechnik;Produktion;m;1963;01.07.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10774;3500 Montage Antriebstechnik;Produktion;m;1975;01.04.2019;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10775;3500 Montage Antriebstechnik;Produktion;m;1999;01.01.2015;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10776;3500 Montage Antriebstechnik;Produktion;m;1979;01.04.2006;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10777;3500 Montage Antriebstechnik;Produktion;m;1987;01.04.2016;18.07.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10778;3500 Montage Antriebstechnik;Produktion;w;1993;01.11.2018;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10779;3500 Montage Antriebstechnik;Produktion;w;1981;01.06.2004;20.11.2025;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10781;3500 Montage Antriebstechnik;Produktion;w;1995;01.06.2011;29.01.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10782;3500 Montage Antriebstechnik;Produktion;m;1997;01.11.2021;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10783;3500 Montage Antriebstechnik;Produktion;m;1980;01.05.2022;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10784;3500 Montage Antriebstechnik;Produktion;m;1972;01.11.2008;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10785;3500 Montage Antriebstechnik;Produktion;m;1981;01.10.2023;18.01.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10786;3500 Montage Antriebstechnik;Produktion;m;1960;01.06.2013;21.01.2025;gewerblich;0,75;Mechatroniker;Produktion;Fachkraft
+M10787;3500 Montage Antriebstechnik;Produktion;m;1978;01.12.2006;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10788;3500 Montage Antriebstechnik;Produktion;m;1991;01.07.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10789;3500 Montage Antriebstechnik;Produktion;w;1994;01.10.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10790;3500 Montage Antriebstechnik;Produktion;w;1979;01.12.2022;08.01.2027;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10791;3500 Montage Antriebstechnik;Produktion;m;2000;01.01.2016;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10792;3500 Montage Antriebstechnik;Produktion;m;1980;01.07.2017;11.08.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10793;3500 Montage Antriebstechnik;Produktion;w;1986;01.08.2022;04.04.2025;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10794;3500 Montage Antriebstechnik;Produktion;m;1970;01.09.2019;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10795;3500 Montage Antriebstechnik;Produktion;w;1979;01.07.2009;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10796;3500 Montage Antriebstechnik;Produktion;w;1985;01.02.2016;;gewerblich;0,75;Verfahrensmechaniker;Produktion;Fachkraft
+M10797;3500 Montage Antriebstechnik;Produktion;m;1992;01.08.2018;02.02.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10798;3500 Montage Antriebstechnik;Produktion;m;1970;01.12.2014;15.07.2024;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10799;3500 Montage Antriebstechnik;Produktion;w;1983;01.07.2015;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10800;3500 Montage Antriebstechnik;Produktion;w;2005;01.02.2021;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10801;3500 Montage Antriebstechnik;Produktion;w;1960;01.04.1986;18.08.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10802;3500 Montage Antriebstechnik;Produktion;m;1990;01.10.2021;;gewerblich;0,5;Industriemeister;Planung;Meister/Techniker
+M10804;3500 Montage Antriebstechnik;Produktion;w;1982;01.11.2019;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10805;3500 Montage Antriebstechnik;Produktion;m;1985;01.11.2001;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10806;3500 Montage Antriebstechnik;Produktion;m;1985;01.07.2020;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10807;3500 Montage Antriebstechnik;Produktion;m;1976;01.08.2014;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10808;3500 Montage Antriebstechnik;Produktion;w;1985;01.04.2008;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10809;3500 Montage Antriebstechnik;Produktion;m;1984;01.07.2011;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10810;3500 Montage Antriebstechnik;Produktion;w;2005;01.04.2021;26.09.2025;gewerblich;0,8;Industriemeister;Planung;Meister/Techniker
+M10811;3500 Montage Antriebstechnik;Produktion;w;2003;01.11.2019;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10812;3500 Montage Antriebstechnik;Produktion;m;1991;01.09.2009;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10813;3500 Montage Antriebstechnik;Produktion;m;2002;01.04.2022;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10814;3500 Montage Antriebstechnik;Produktion;m;1972;01.01.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10815;3500 Montage Antriebstechnik;Produktion;m;1986;01.06.2021;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10816;3500 Montage Antriebstechnik;Produktion;w;1974;01.12.2005;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10817;3500 Montage Antriebstechnik;Produktion;m;1974;01.08.2011;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10818;3500 Montage Antriebstechnik;Produktion;w;1994;01.02.2010;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10819;3500 Montage Antriebstechnik;Produktion;m;1971;01.10.2009;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10820;3500 Montage Antriebstechnik;Produktion;w;1985;01.03.2015;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10821;3500 Montage Antriebstechnik;Produktion;w;1980;01.04.2023;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10822;3500 Montage Antriebstechnik;Produktion;m;1989;01.05.2019;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10824;3500 Montage Antriebstechnik;Produktion;m;1973;01.05.2011;;gewerblich;0,5;Gießereimechaniker;Produktion;Fachkraft
+M10825;3500 Montage Antriebstechnik;Produktion;m;1983;01.10.2012;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10826;3500 Montage Antriebstechnik;Produktion;m;1975;01.07.2019;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10827;3500 Montage Antriebstechnik;Produktion;m;1995;01.02.2018;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10828;3500 Montage Antriebstechnik;Produktion;m;1984;01.08.2016;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10829;3500 Montage Antriebstechnik;Produktion;w;1973;01.02.2018;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10830;3500 Montage Antriebstechnik;Produktion;m;1980;01.07.2010;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10831;3500 Montage Antriebstechnik;Produktion;m;1977;01.05.2021;26.05.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10832;3500 Montage Antriebstechnik;Produktion;w;1967;01.06.2011;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10833;3500 Montage Antriebstechnik;Produktion;m;2003;01.05.2019;;gewerblich;0,75;Gießereimechaniker;Produktion;Fachkraft
+M10834;3500 Montage Antriebstechnik;Produktion;w;1972;01.10.2012;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10835;3500 Montage Antriebstechnik;Produktion;m;1969;01.06.2013;;gewerblich;0,8;Schichtführer;Produktion;Meister/Techniker
+M10836;3500 Montage Antriebstechnik;Produktion;m;1988;01.01.2013;;gewerblich;1,0;Industriemeister;Planung;Fachkraft
+M10837;3500 Montage Antriebstechnik;Produktion;w;2003;01.05.2020;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10838;3500 Montage Antriebstechnik;Produktion;w;1994;01.01.2013;22.06.2025;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10840;3500 Montage Antriebstechnik;Produktion;m;1964;01.07.2005;;angestellt;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10841;3500 Montage Antriebstechnik;Produktion;w;1987;01.10.2005;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10842;3500 Montage Antriebstechnik;Produktion;w;1985;01.07.2019;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10843;3500 Montage Antriebstechnik;Produktion;m;1972;01.12.2016;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10844;3500 Montage Antriebstechnik;Produktion;w;2005;01.12.2022;;gewerblich;0,75;Industriemeister;Planung;Meister/Techniker
+M10845;3500 Montage Antriebstechnik;Produktion;w;1986;01.06.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10846;3500 Montage Antriebstechnik;Produktion;m;1991;01.01.2007;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10847;3500 Montage Antriebstechnik;Produktion;m;1984;01.02.2013;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10848;3500 Montage Antriebstechnik;Produktion;m;1990;01.02.2006;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10849;3500 Montage Antriebstechnik;Produktion;w;1982;01.08.2014;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10850;3500 Montage Antriebstechnik;Produktion;w;1994;01.07.2023;13.08.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10851;3500 Montage Antriebstechnik;Produktion;w;1973;01.10.2008;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10852;3500 Montage Antriebstechnik;Produktion;m;1981;01.04.2020;09.03.2026;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M10853;3500 Montage Antriebstechnik;Produktion;m;1981;01.12.2008;;gewerblich;1,0;Industriemeister;Planung;Fachkraft
+M10854;3500 Montage Antriebstechnik;Produktion;m;1984;01.12.2008;21.02.2026;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10855;3500 Montage Antriebstechnik;Produktion;m;1980;01.05.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10856;3500 Montage Antriebstechnik;Produktion;m;1969;01.05.2018;;gewerblich;0,75;Verfahrensmechaniker;Produktion;Fachkraft
+M10857;3500 Montage Antriebstechnik;Produktion;m;1977;01.07.2023;;gewerblich;0,75;Industriemeister;Planung;Meister/Techniker
+M10858;3500 Montage Antriebstechnik;Produktion;m;1991;01.11.2007;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10859;3500 Montage Antriebstechnik;Produktion;w;1987;01.09.2014;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10860;3500 Montage Antriebstechnik;Produktion;m;2003;01.02.2019;;gewerblich;0,75;Schichtführer;Produktion;Meister/Techniker
+M10861;3500 Montage Antriebstechnik;Produktion;m;1996;01.06.2023;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10862;3500 Montage Antriebstechnik;Produktion;m;1968;01.07.2021;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10863;3500 Montage Antriebstechnik;Produktion;m;1983;01.05.2019;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10864;3500 Montage Antriebstechnik;Produktion;w;1981;01.12.2009;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10865;3500 Montage Antriebstechnik;Produktion;m;1988;01.11.2014;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10866;3500 Montage Antriebstechnik;Produktion;m;1974;01.02.2023;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10867;3500 Montage Antriebstechnik;Produktion;m;1972;01.04.2019;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10868;3500 Montage Antriebstechnik;Produktion;m;1974;01.10.1995;;gewerblich;0,6;Mechatroniker;Produktion;Fachkraft
+M10869;3500 Montage Antriebstechnik;Produktion;m;1965;01.02.2021;12.11.2026;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10870;3500 Montage Antriebstechnik;Produktion;w;1979;01.12.1996;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10871;3500 Montage Antriebstechnik;Produktion;m;1995;01.05.2011;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10872;3500 Montage Antriebstechnik;Produktion;m;1994;01.11.2018;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10873;3500 Montage Antriebstechnik;Produktion;m;1993;01.01.2018;22.09.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10874;3500 Montage Antriebstechnik;Produktion;m;1982;01.04.2017;24.02.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10875;3500 Montage Antriebstechnik;Produktion;m;1994;01.04.2010;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10876;3500 Montage Antriebstechnik;Produktion;m;1971;01.08.2007;;gewerblich;0,5;Schichtführer;Produktion;Meister/Techniker
+M10877;3500 Montage Antriebstechnik;Produktion;m;2003;01.09.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10879;3500 Montage Antriebstechnik;Produktion;w;1975;01.02.1991;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10881;3500 Montage Antriebstechnik;Produktion;m;1987;01.07.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10882;3500 Montage Antriebstechnik;Produktion;m;1993;01.05.2012;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10883;3500 Montage Antriebstechnik;Produktion;m;1988;01.04.2022;;gewerblich;0,5;Schichtführer;Produktion;Meister/Techniker
+M10884;3500 Montage Antriebstechnik;Produktion;w;1985;01.01.2017;02.02.2027;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10885;3500 Montage Antriebstechnik;Produktion;m;1969;01.05.2021;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10886;3500 Montage Antriebstechnik;Produktion;m;1976;01.04.2009;10.11.2024;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10887;3500 Montage Antriebstechnik;Produktion;m;1968;01.06.1996;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10888;3500 Montage Antriebstechnik;Produktion;w;1960;01.07.2022;24.07.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10890;3500 Montage Antriebstechnik;Produktion;w;1998;01.09.2017;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10891;3500 Montage Antriebstechnik;Produktion;w;1979;01.07.2014;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10892;3500 Montage Antriebstechnik;Produktion;w;1992;01.11.2019;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10893;3500 Montage Antriebstechnik;Produktion;m;1977;01.03.2016;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10894;3500 Montage Antriebstechnik;Produktion;w;1991;01.05.2020;12.01.2025;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10896;3500 Montage Antriebstechnik;Produktion;m;1968;01.05.2022;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10897;3500 Montage Antriebstechnik;Produktion;w;1994;01.09.2015;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10898;3500 Montage Antriebstechnik;Produktion;w;1984;01.06.2017;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10899;3500 Montage Antriebstechnik;Produktion;m;1995;01.08.2012;;gewerblich;0,5;Gießereimechaniker;Produktion;Fachkraft
+M10900;3500 Montage Antriebstechnik;Produktion;m;1998;01.06.2014;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10901;3500 Montage Antriebstechnik;Produktion;w;1976;01.02.2013;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10902;3500 Montage Antriebstechnik;Produktion;w;1970;01.02.2023;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10903;3500 Montage Antriebstechnik;Produktion;m;1994;01.04.2010;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10904;3500 Montage Antriebstechnik;Produktion;m;2005;01.05.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10905;3500 Montage Antriebstechnik;Produktion;m;1982;01.07.2023;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10906;3500 Montage Antriebstechnik;Produktion;w;1997;01.03.2016;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10908;3500 Montage Antriebstechnik;Produktion;w;2003;01.07.2019;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10909;3500 Montage Antriebstechnik;Produktion;w;1975;01.11.2005;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10910;3500 Montage Antriebstechnik;Produktion;m;1968;01.04.2017;;gewerblich;0,5;Mechatroniker;Produktion;Fachkraft
+M10911;3500 Montage Antriebstechnik;Produktion;m;1967;01.05.2005;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10912;3500 Montage Antriebstechnik;Produktion;m;1965;01.04.2018;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10913;3500 Montage Antriebstechnik;Produktion;m;1975;01.11.2011;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10914;3500 Montage Antriebstechnik;Produktion;w;1984;01.02.2022;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;Fachkraft
+M10915;3500 Montage Antriebstechnik;Produktion;w;1981;01.12.2011;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10916;3500 Montage Antriebstechnik;Produktion;m;1976;01.01.1994;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10917;3500 Montage Antriebstechnik;Produktion;w;1970;01.04.2022;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10918;3500 Montage Antriebstechnik;Produktion;m;1976;01.08.2018;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10919;3500 Montage Antriebstechnik;Produktion;m;1980;01.11.2005;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10920;3500 Montage Antriebstechnik;Produktion;m;1981;01.07.2020;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10921;3500 Montage Antriebstechnik;Produktion;m;1977;01.08.2014;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10922;3500 Montage Antriebstechnik;Produktion;m;1980;01.03.2020;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10923;3500 Montage Antriebstechnik;Produktion;m;1968;01.10.2022;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10924;3500 Montage Antriebstechnik;Produktion;w;1974;01.05.2008;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10925;3500 Montage Antriebstechnik;Produktion;m;1977;01.04.2018;03.07.2026;gewerblich;0,8;Verfahrensmechaniker;Produktion;Fachkraft
+M10926;3500 Montage Antriebstechnik;Produktion;m;1999;01.07.2015;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10927;3500 Montage Antriebstechnik;Produktion;w;1995;01.11.2011;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M10928;3500 Montage Antriebstechnik;Produktion;m;1971;01.09.2001;10.01.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10929;3500 Montage Antriebstechnik;Produktion;m;1960;01.03.2020;12.09.2024;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10930;3500 Montage Antriebstechnik;Produktion;w;1985;01.01.2022;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10931;3500 Montage Antriebstechnik;Produktion;m;1962;01.08.2017;09.11.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10932;3500 Montage Antriebstechnik;Produktion;m;1995;01.10.2016;27.12.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10933;3500 Montage Antriebstechnik;Produktion;w;1977;01.04.1998;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M10934;3500 Montage Antriebstechnik;Produktion;w;1964;01.11.2003;24.06.2027;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10935;3500 Montage Antriebstechnik;Produktion;w;1980;01.06.2017;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10936;3500 Montage Antriebstechnik;Produktion;m;1994;01.10.2016;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10937;3500 Montage Antriebstechnik;Produktion;m;1986;01.07.2022;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10938;3500 Montage Antriebstechnik;Produktion;m;1989;01.08.2020;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10939;3500 Montage Antriebstechnik;Produktion;m;1977;01.05.2001;;gewerblich;0,5;Schichtführer;Produktion;Meister/Techniker
+M10940;3500 Montage Antriebstechnik;Produktion;m;1983;01.10.2023;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10941;3500 Montage Antriebstechnik;Produktion;m;1969;01.05.2018;05.12.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10942;3500 Montage Antriebstechnik;Produktion;w;1995;01.11.2011;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10943;3500 Montage Antriebstechnik;Produktion;w;1973;01.11.2011;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10944;3500 Montage Antriebstechnik;Produktion;w;1988;01.08.2021;12.09.2025;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M10945;3500 Montage Antriebstechnik;Produktion;m;1983;01.02.2011;;gewerblich;0,75;Mechatroniker;Produktion;Fachkraft
+M10946;3500 Montage Antriebstechnik;Produktion;m;1994;01.12.2012;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M10947;3500 Montage Antriebstechnik;Produktion;m;2002;01.10.2023;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M10948;3500 Montage Antriebstechnik;Produktion;m;1984;01.11.2003;21.12.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10949;3500 Montage Antriebstechnik;Produktion;w;1982;01.03.2008;;gewerblich;0,75;Industriemeister;Planung;Meister/Techniker
+M10950;3500 Montage Antriebstechnik;Produktion;m;1983;01.03.2012;;gewerblich;1,0;Schichtführer;Produktion;Fachkraft
+M10951;3500 Montage Antriebstechnik;Produktion;m;1982;01.03.2021;;angestellt;0,8;Verfahrensmechaniker;Produktion;Fachkraft
+M10952;3500 Montage Antriebstechnik;Produktion;m;1963;01.03.2023;01.06.2027;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M10953;3500 Montage Antriebstechnik;Produktion;m;1978;01.12.2022;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10954;3500 Montage Antriebstechnik;Produktion;m;1963;01.10.2019;30.08.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M10955;3500 Montage Antriebstechnik;Produktion;m;1974;01.04.2017;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M10956;3600 Arbeitsvorbereitung;Produktion;w;1974;01.05.2020;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M10957;3600 Arbeitsvorbereitung;Produktion;w;1971;01.11.2021;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M10958;3600 Arbeitsvorbereitung;Produktion;w;1975;01.12.2022;26.06.2025;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10959;3600 Arbeitsvorbereitung;Produktion;w;1986;01.10.2023;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10960;3600 Arbeitsvorbereitung;Produktion;w;1983;01.03.2021;21.07.2024;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M10961;3600 Arbeitsvorbereitung;Produktion;m;1967;01.07.2017;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10962;3600 Arbeitsvorbereitung;Produktion;m;1990;01.08.2006;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10963;3600 Arbeitsvorbereitung;Produktion;w;1979;01.08.2014;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M10964;3600 Arbeitsvorbereitung;Produktion;w;2001;01.09.2017;26.08.2025;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10965;3600 Arbeitsvorbereitung;Produktion;w;1978;01.05.2015;;angestellt;0,8;Techniker;Planung;Meister/Techniker
+M10967;3600 Arbeitsvorbereitung;Produktion;w;1997;01.12.2014;22.06.2025;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10968;3600 Arbeitsvorbereitung;Produktion;w;1966;01.05.2003;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M10969;3600 Arbeitsvorbereitung;Produktion;w;1983;01.06.2009;19.12.2026;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10970;3600 Arbeitsvorbereitung;Produktion;m;1985;01.12.2022;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10971;3600 Arbeitsvorbereitung;Produktion;m;1983;01.10.2021;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M10972;3600 Arbeitsvorbereitung;Produktion;w;1992;01.12.2008;05.01.2026;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10973;3600 Arbeitsvorbereitung;Produktion;m;1974;01.11.2021;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10974;3600 Arbeitsvorbereitung;Produktion;w;1971;01.02.2009;;angestellt;0,75;Techniker;Planung;Meister/Techniker
+M10975;3600 Arbeitsvorbereitung;Produktion;w;1981;01.06.1997;04.03.2025;angestellt;0,6;Qualitätsprüfer;Qualität;Fachkraft
+M10976;3600 Arbeitsvorbereitung;Produktion;m;1987;01.05.2020;;angestellt;0,75;Ingenieur;Entwicklung;Akademiker
+M10977;3600 Arbeitsvorbereitung;Produktion;w;1989;01.11.2005;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M10978;3600 Arbeitsvorbereitung;Produktion;m;1978;01.12.2021;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10979;3700 Qualitätssicherung;Produktion;m;1989;01.05.2010;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10980;3700 Qualitätssicherung;Produktion;m;1982;01.07.2016;17.11.2025;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M10981;3700 Qualitätssicherung;Produktion;m;2005;01.01.2022;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10982;3700 Qualitätssicherung;Produktion;w;1960;01.03.2020;21.09.2024;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10983;3700 Qualitätssicherung;Produktion;w;1984;01.05.2017;15.05.2026;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10984;3700 Qualitätssicherung;Produktion;w;1978;01.06.2021;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10985;3700 Qualitätssicherung;Produktion;m;2001;01.04.2017;31.05.2027;gewerblich;0,5;Qualitätsprüfer;Qualität;Fachkraft
+M10986;3700 Qualitätssicherung;Produktion;m;1983;01.11.2021;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M10987;3700 Qualitätssicherung;Produktion;m;1980;01.06.2023;12.12.2026;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10988;3700 Qualitätssicherung;Produktion;w;2005;01.09.2021;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10989;3700 Qualitätssicherung;Produktion;m;1987;01.12.2012;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M10990;3700 Qualitätssicherung;Produktion;m;1978;01.11.2012;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M10991;3700 Qualitätssicherung;Produktion;w;1986;01.11.2017;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10992;3700 Qualitätssicherung;Produktion;w;1986;01.06.2019;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M10993;3700 Qualitätssicherung;Produktion;w;1960;01.07.2014;17.01.2025;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10994;3700 Qualitätssicherung;Produktion;w;1978;01.08.2017;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M10995;3700 Qualitätssicherung;Produktion;m;1978;01.04.2017;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10996;3700 Qualitätssicherung;Produktion;m;1993;01.03.2009;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M10997;3700 Qualitätssicherung;Produktion;m;1960;01.12.1996;05.01.2025;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M10998;3700 Qualitätssicherung;Produktion;m;1986;01.02.2002;08.07.2024;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M10999;3700 Qualitätssicherung;Produktion;m;1991;01.01.2022;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11000;3700 Qualitätssicherung;Produktion;m;1988;01.02.2023;;angestellt;0,75;Ingenieur;Entwicklung;Akademiker
+M11001;3700 Qualitätssicherung;Produktion;w;1985;01.05.2010;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11002;3700 Qualitätssicherung;Produktion;w;1997;01.07.2013;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11004;3700 Qualitätssicherung;Produktion;w;1985;01.02.2018;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11005;3700 Qualitätssicherung;Produktion;m;2001;01.08.2017;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11006;3700 Qualitätssicherung;Produktion;w;1976;01.09.2019;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11007;3700 Qualitätssicherung;Produktion;w;1976;01.06.2001;;angestellt;0,8;Ingenieur;Entwicklung;Akademiker
+M11008;3700 Qualitätssicherung;Produktion;w;1965;01.09.2023;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11009;3700 Qualitätssicherung;Produktion;w;1984;01.04.2000;;gewerblich;0,8;Qualitätsprüfer;Qualität;Fachkraft
+M11010;3800 Instandhaltung;Produktion;w;1976;01.04.2023;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11011;3800 Instandhaltung;Produktion;w;1976;01.10.2000;28.10.2025;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11012;3800 Instandhaltung;Produktion;m;1995;01.06.2011;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11013;3800 Instandhaltung;Produktion;m;2005;01.01.2021;10.06.2025;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11014;3800 Instandhaltung;Produktion;w;1979;01.02.2015;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11015;3800 Instandhaltung;Produktion;w;1982;01.05.2012;11.09.2026;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11016;3800 Instandhaltung;Produktion;w;1969;01.10.1995;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11017;3800 Instandhaltung;Produktion;w;1976;01.03.2021;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11018;3800 Instandhaltung;Produktion;m;1989;01.12.2008;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11019;3800 Instandhaltung;Produktion;w;1960;01.02.2005;22.01.2025;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11020;3800 Instandhaltung;Produktion;m;1995;01.09.2020;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11021;3800 Instandhaltung;Produktion;m;1968;01.05.2011;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11022;3800 Instandhaltung;Produktion;w;1990;01.06.2008;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11023;3800 Instandhaltung;Produktion;m;1975;01.04.2004;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11024;3800 Instandhaltung;Produktion;m;2000;01.04.2016;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11025;3800 Instandhaltung;Produktion;m;1985;01.07.2019;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11026;3800 Instandhaltung;Produktion;m;1988;01.11.2019;17.11.2026;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11027;3800 Instandhaltung;Produktion;w;1999;01.08.2015;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11028;3800 Instandhaltung;Produktion;m;1990;01.09.2006;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11029;3800 Instandhaltung;Produktion;m;1975;01.03.2014;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11030;3800 Instandhaltung;Produktion;m;1974;01.03.2023;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11031;3800 Instandhaltung;Produktion;m;1984;01.06.2008;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11032;3800 Instandhaltung;Produktion;m;1983;01.09.2020;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11033;3800 Instandhaltung;Produktion;w;1988;01.09.2023;21.01.2025;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11034;3800 Instandhaltung;Produktion;m;1979;01.11.2020;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11035;3800 Instandhaltung;Produktion;m;1971;01.05.2023;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11036;3800 Instandhaltung;Produktion;w;1997;01.08.2021;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11037;3800 Instandhaltung;Produktion;m;1973;01.11.2018;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11038;3800 Instandhaltung;Produktion;w;1982;01.12.2014;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11039;3800 Instandhaltung;Produktion;w;1971;01.12.2011;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11040;3800 Instandhaltung;Produktion;w;1974;01.06.2021;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11041;3800 Instandhaltung;Produktion;m;1994;01.11.2022;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11042;3800 Instandhaltung;Produktion;m;1976;01.02.2019;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11043;3800 Instandhaltung;Produktion;m;1985;01.06.2015;12.02.2025;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11044;4100 Vertriebsinnendienst;Vertrieb;w;1990;01.08.2017;;angestellt;0,5;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11045;4100 Vertriebsinnendienst;Vertrieb;w;1979;01.08.2022;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11046;4100 Vertriebsinnendienst;Vertrieb;w;1979;01.06.2020;;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M11047;4100 Vertriebsinnendienst;Vertrieb;m;1981;01.04.2017;22.09.2024;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11048;4100 Vertriebsinnendienst;Vertrieb;m;1983;01.08.2021;20.11.2024;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11049;4100 Vertriebsinnendienst;Vertrieb;w;1984;01.12.2020;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11050;4100 Vertriebsinnendienst;Vertrieb;w;1977;01.10.2013;;angestellt;0,6;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11051;4200 Außendienst;Vertrieb;w;1990;01.12.2012;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11052;4200 Außendienst;Vertrieb;m;1976;01.12.2020;31.05.2027;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11053;4200 Außendienst;Vertrieb;m;1996;01.06.2023;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11054;4200 Außendienst;Vertrieb;m;1984;01.02.2023;;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M11055;4200 Außendienst;Vertrieb;w;1973;01.04.2022;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11056;4200 Außendienst;Vertrieb;w;1984;01.10.2015;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11057;4200 Außendienst;Vertrieb;m;1988;01.04.2016;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11059;4200 Außendienst;Vertrieb;m;1982;01.04.2021;22.03.2027;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11060;4200 Außendienst;Vertrieb;w;1965;01.11.2023;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11061;4200 Außendienst;Vertrieb;m;1972;01.11.2012;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11062;4200 Außendienst;Vertrieb;m;1976;01.08.2022;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11063;4200 Außendienst;Vertrieb;m;1973;01.01.2016;04.12.2026;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11064;4200 Außendienst;Vertrieb;m;1989;01.01.2022;11.12.2025;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11065;4300 Marketing;Vertrieb;w;1992;01.01.2023;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11066;4300 Marketing;Vertrieb;m;1980;01.11.2021;23.08.2024;angestellt;0,8;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11067;4300 Marketing;Vertrieb;w;1977;01.08.2014;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11068;4300 Marketing;Vertrieb;m;2005;01.02.2021;;angestellt;0,5;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11069;4300 Marketing;Vertrieb;w;2001;01.01.2017;;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M11070;5100 Montageservice Objektprojekte;Produktion;m;1979;01.04.1996;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11071;5100 Montageservice Objektprojekte;Produktion;m;1989;01.01.2017;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11072;5100 Montageservice Objektprojekte;Produktion;m;1987;01.04.2023;28.11.2025;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11073;5100 Montageservice Objektprojekte;Produktion;m;1998;01.12.2014;23.04.2025;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11074;5100 Montageservice Objektprojekte;Produktion;w;1988;01.09.2004;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11076;5100 Montageservice Objektprojekte;Produktion;m;2003;01.01.2019;19.05.2025;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11077;5100 Montageservice Objektprojekte;Produktion;m;1980;01.11.2021;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11078;5100 Montageservice Objektprojekte;Produktion;m;1962;01.10.2023;28.05.2026;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11079;5100 Montageservice Objektprojekte;Produktion;m;1980;01.11.1996;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11080;5100 Montageservice Objektprojekte;Produktion;m;1976;01.06.2021;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11081;5100 Montageservice Objektprojekte;Produktion;m;1977;01.03.2007;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11082;5100 Montageservice Objektprojekte;Produktion;m;1990;01.12.2017;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11083;5100 Montageservice Objektprojekte;Produktion;m;1985;01.12.2019;;angestellt;1,0;Bauleiter;Planung;Meister/Techniker
+M11084;5100 Montageservice Objektprojekte;Produktion;m;1990;01.04.2021;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11086;5100 Montageservice Objektprojekte;Produktion;m;1975;01.04.2008;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11087;5100 Montageservice Objektprojekte;Produktion;m;1969;01.12.2022;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11088;5100 Montageservice Objektprojekte;Produktion;m;2001;01.12.2017;09.02.2027;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11089;5100 Montageservice Objektprojekte;Produktion;m;1969;01.04.2008;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11090;5100 Montageservice Objektprojekte;Produktion;m;1990;01.08.2007;08.12.2024;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11091;5100 Montageservice Objektprojekte;Produktion;m;1980;01.09.2000;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11092;5100 Montageservice Objektprojekte;Produktion;m;2000;01.04.2016;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11093;5100 Montageservice Objektprojekte;Produktion;m;1968;01.09.2022;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11094;5100 Montageservice Objektprojekte;Produktion;m;1976;01.08.2012;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11095;5100 Montageservice Objektprojekte;Produktion;m;1987;01.08.2005;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11096;5100 Montageservice Objektprojekte;Produktion;m;1986;01.10.2018;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11097;5100 Montageservice Objektprojekte;Produktion;m;1995;01.03.2011;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11098;5100 Montageservice Objektprojekte;Produktion;m;1972;01.09.2017;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11099;5100 Montageservice Objektprojekte;Produktion;m;1990;01.02.2012;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11101;5100 Montageservice Objektprojekte;Produktion;m;1980;01.07.2014;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11102;5100 Montageservice Objektprojekte;Produktion;m;1966;01.07.2015;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11103;5100 Montageservice Objektprojekte;Produktion;m;1981;01.03.2020;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11104;5100 Montageservice Objektprojekte;Produktion;m;1989;01.05.2023;;angestellt;1,0;Bauleiter;Planung;Meister/Techniker
+M11105;5100 Montageservice Objektprojekte;Produktion;m;1989;01.10.2021;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11106;5100 Montageservice Objektprojekte;Produktion;m;1982;01.07.2023;16.11.2025;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11107;5100 Montageservice Objektprojekte;Produktion;m;1990;01.06.2018;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11108;5100 Montageservice Objektprojekte;Produktion;m;1973;01.08.2008;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11109;5100 Montageservice Objektprojekte;Produktion;m;1979;01.07.2016;08.12.2025;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11110;5100 Montageservice Objektprojekte;Produktion;w;1976;01.05.2015;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11111;5100 Montageservice Objektprojekte;Produktion;m;1982;01.02.2015;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11114;5100 Montageservice Objektprojekte;Produktion;m;1981;01.03.2010;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11115;5100 Montageservice Objektprojekte;Produktion;m;1975;01.07.2023;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11116;5100 Montageservice Objektprojekte;Produktion;m;1976;01.12.2023;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11117;5100 Montageservice Objektprojekte;Produktion;m;1970;01.07.2021;09.12.2026;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11118;5100 Montageservice Objektprojekte;Produktion;m;1976;01.08.2019;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11119;5100 Montageservice Objektprojekte;Produktion;m;1969;01.12.2019;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11120;5100 Montageservice Objektprojekte;Produktion;m;1977;01.09.2017;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11121;5100 Montageservice Objektprojekte;Produktion;m;1968;01.03.2002;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11122;5100 Montageservice Objektprojekte;Produktion;m;1986;01.09.2010;03.02.2026;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11123;5100 Montageservice Objektprojekte;Produktion;m;1982;01.04.2016;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11124;5100 Montageservice Objektprojekte;Produktion;m;1974;01.06.2021;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11125;5100 Montageservice Objektprojekte;Produktion;m;1980;01.09.2014;15.09.2026;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11126;5100 Montageservice Objektprojekte;Produktion;m;1981;01.09.2006;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11127;5100 Montageservice Objektprojekte;Produktion;m;1978;01.09.2019;07.05.2025;angestellt;1,0;Bauleiter;Planung;Meister/Techniker
+M11128;5100 Montageservice Objektprojekte;Produktion;m;1989;01.03.2015;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11129;5100 Montageservice Objektprojekte;Produktion;m;1981;01.03.2003;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11130;5100 Montageservice Objektprojekte;Produktion;w;1989;01.07.2021;25.09.2025;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11131;5100 Montageservice Objektprojekte;Produktion;w;1976;01.11.2023;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11132;5100 Montageservice Objektprojekte;Produktion;m;1972;01.09.2016;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11133;5100 Montageservice Objektprojekte;Produktion;m;1991;01.08.2020;01.02.2026;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11134;5100 Montageservice Objektprojekte;Produktion;m;1989;01.08.2019;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11135;5100 Montageservice Objektprojekte;Produktion;m;1981;01.05.2011;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11136;5100 Montageservice Objektprojekte;Produktion;m;1963;01.07.2016;29.04.2026;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11137;5100 Montageservice Objektprojekte;Produktion;m;1997;01.03.2013;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11138;5100 Montageservice Objektprojekte;Produktion;m;1996;01.05.2012;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11139;5100 Montageservice Objektprojekte;Produktion;m;1980;01.12.2010;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11140;5100 Montageservice Objektprojekte;Produktion;m;1983;01.04.2008;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11141;5100 Montageservice Objektprojekte;Produktion;m;1995;01.10.2019;07.06.2027;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11143;5100 Montageservice Objektprojekte;Produktion;m;1984;01.05.2000;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11144;5100 Montageservice Objektprojekte;Produktion;m;1987;01.04.2017;11.09.2024;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11145;5100 Montageservice Objektprojekte;Produktion;m;1972;01.02.2016;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11146;5100 Montageservice Objektprojekte;Produktion;m;1975;01.07.2011;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11147;5100 Montageservice Objektprojekte;Produktion;m;1979;01.06.2014;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11148;6100 Entwicklung;Sonstige;m;1975;01.12.2017;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11149;6100 Entwicklung;Sonstige;w;1987;01.09.2017;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11150;6100 Entwicklung;Sonstige;m;1961;01.12.2019;29.11.2024;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11151;6100 Entwicklung;Sonstige;w;1997;01.12.2014;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11152;6100 Entwicklung;Sonstige;w;1996;01.08.2021;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11153;6100 Entwicklung;Sonstige;m;1975;01.04.2018;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11154;6100 Entwicklung;Sonstige;m;1985;01.11.2019;23.06.2026;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11155;6100 Entwicklung;Sonstige;m;1972;01.06.2017;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11156;6100 Entwicklung;Sonstige;w;1978;01.04.2002;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11157;6100 Entwicklung;Sonstige;w;1984;01.12.2022;18.02.2027;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11158;6100 Entwicklung;Sonstige;m;1989;01.08.2021;;angestellt;0,5;Techniker;Planung;Meister/Techniker
+M11159;6100 Entwicklung;Sonstige;m;1978;01.01.2020;05.09.2025;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11160;6100 Entwicklung;Sonstige;m;1989;01.10.2016;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11161;6100 Entwicklung;Sonstige;w;1982;01.12.2007;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11162;6100 Entwicklung;Sonstige;m;1992;01.11.2016;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11163;6100 Entwicklung;Sonstige;m;1982;01.05.2004;07.10.2024;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11164;6100 Entwicklung;Sonstige;w;1980;01.06.2023;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11165;1200 Finanzen und Controlling;Verwaltung;m;1992;04.01.2024;14.05.2025;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11166;3100 Druckguss;Produktion;m;1978;08.01.2024;08.06.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11167;3200 Mechanische Bearbeitung;Produktion;m;2008;19.01.2024;18.02.2026;Auszubildende;1,0;Auszubildende/-r Gießereimechaniker;Produktion;angelernt
+M11168;3400 Montage Lineartechnik;Produktion;m;1978;25.01.2024;06.05.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11169;3400 Montage Lineartechnik;Produktion;m;1995;05.01.2024;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11170;3500 Montage Antriebstechnik;Produktion;m;1984;22.01.2024;;gewerblich;0,5;Industriemeister;Planung;Meister/Techniker
+M11171;3500 Montage Antriebstechnik;Produktion;w;1994;25.01.2024;14.03.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11172;2100 Einkauf;Einkauf;w;1985;26.02.2024;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11173;3100 Druckguss;Produktion;m;2003;15.02.2024;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M11174;3100 Druckguss;Produktion;m;1992;08.02.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11176;3100 Druckguss;Produktion;m;1984;27.02.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11177;3100 Druckguss;Produktion;m;1998;27.02.2024;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11178;3200 Mechanische Bearbeitung;Produktion;m;1977;15.02.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11179;3200 Mechanische Bearbeitung;Produktion;m;2001;14.02.2024;;gewerblich;0,5;Maschinen- und Anlagenführer;Produktion;angelernt
+M11180;3200 Mechanische Bearbeitung;Produktion;m;1985;19.02.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11181;3400 Montage Lineartechnik;Produktion;m;2006;01.02.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11182;3400 Montage Lineartechnik;Produktion;m;1981;14.02.2024;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11183;3400 Montage Lineartechnik;Produktion;w;1994;01.02.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11184;3500 Montage Antriebstechnik;Produktion;m;1988;08.02.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11185;3500 Montage Antriebstechnik;Produktion;m;1975;02.02.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11186;3500 Montage Antriebstechnik;Produktion;m;2006;15.02.2024;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11187;3500 Montage Antriebstechnik;Produktion;m;1979;12.02.2024;21.07.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11188;3500 Montage Antriebstechnik;Produktion;m;2000;09.02.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11189;5100 Montageservice Objektprojekte;Produktion;w;1985;28.02.2024;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11190;5100 Montageservice Objektprojekte;Produktion;w;1974;12.02.2024;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11191;2200 Lager und Versand Werk Nord;Lager;m;1972;14.03.2024;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11192;3200 Mechanische Bearbeitung;Produktion;m;1982;15.03.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11193;3300 Oberflächentechnik;Produktion;m;1970;22.03.2024;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11194;3400 Montage Lineartechnik;Produktion;m;2006;19.03.2024;29.03.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11195;3400 Montage Lineartechnik;Produktion;m;1974;05.03.2024;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11196;3500 Montage Antriebstechnik;Produktion;w;1992;12.03.2024;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11197;3500 Montage Antriebstechnik;Produktion;m;2001;20.03.2024;23.12.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11198;3700 Qualitätssicherung;Produktion;w;1992;06.03.2024;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11199;3100 Druckguss;Produktion;m;1978;26.04.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11200;3100 Druckguss;Produktion;m;1984;10.04.2024;22.09.2024;gewerblich;0,6;Mechatroniker;Produktion;Fachkraft
+M11201;3300 Oberflächentechnik;Produktion;m;1998;24.04.2024;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11202;4200 Außendienst;Vertrieb;w;1992;03.04.2024;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11203;5100 Montageservice Objektprojekte;Produktion;m;1982;19.04.2024;;angestellt;1,0;Monteur;Montage;Fachkraft
+M11204;5100 Montageservice Objektprojekte;Produktion;m;1982;02.04.2024;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11205;2200 Lager und Versand Werk Nord;Lager;m;1998;28.05.2024;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11206;2300 Lager und Versand Werk Süd;Lager;m;1973;28.05.2024;;gewerblich;0,5;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11207;2300 Lager und Versand Werk Süd;Lager;m;2006;30.05.2024;05.08.2026;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11208;3100 Druckguss;Produktion;m;1989;03.05.2024;;angestellt;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11209;3100 Druckguss;Produktion;m;1984;03.05.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11210;3200 Mechanische Bearbeitung;Produktion;w;1979;15.05.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11211;3400 Montage Lineartechnik;Produktion;m;2006;08.05.2024;05.05.2027;gewerblich;1,0;Industriemeister;Planung;Fachkraft
+M11212;3500 Montage Antriebstechnik;Produktion;m;2001;30.05.2024;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11213;3500 Montage Antriebstechnik;Produktion;w;1972;17.05.2024;21.11.2024;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11214;3600 Arbeitsvorbereitung;Produktion;m;1979;14.05.2024;01.08.2025;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11215;5100 Montageservice Objektprojekte;Produktion;w;2006;07.05.2024;14.06.2026;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11216;3200 Mechanische Bearbeitung;Produktion;m;1998;19.06.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11217;3200 Mechanische Bearbeitung;Produktion;m;1987;28.06.2024;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11218;3300 Oberflächentechnik;Produktion;m;1992;17.06.2024;;gewerblich;0,75;Industriemeister;Planung;Meister/Techniker
+M11219;3300 Oberflächentechnik;Produktion;m;1992;13.06.2024;15.11.2025;angestellt;1,0;Schichtführer;Produktion;Meister/Techniker
+M11220;3400 Montage Lineartechnik;Produktion;m;2006;27.06.2024;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11221;3400 Montage Lineartechnik;Produktion;w;1990;28.06.2024;04.01.2025;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11222;3500 Montage Antriebstechnik;Produktion;m;1995;11.06.2024;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11223;5100 Montageservice Objektprojekte;Produktion;m;1987;19.06.2024;25.03.2025;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11224;3100 Druckguss;Produktion;m;2001;15.07.2024;08.11.2025;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11225;3100 Druckguss;Produktion;m;1981;31.07.2024;21.09.2025;angestellt;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11226;3200 Mechanische Bearbeitung;Produktion;m;1989;30.07.2024;17.08.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11227;3200 Mechanische Bearbeitung;Produktion;m;2004;25.07.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11228;3400 Montage Lineartechnik;Produktion;m;2004;31.07.2024;04.01.2027;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11229;3400 Montage Lineartechnik;Produktion;w;1989;17.07.2024;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11230;3500 Montage Antriebstechnik;Produktion;w;1968;11.07.2024;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11232;3500 Montage Antriebstechnik;Produktion;m;1983;25.07.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11233;3500 Montage Antriebstechnik;Produktion;m;1990;01.07.2024;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11234;3600 Arbeitsvorbereitung;Produktion;w;1995;16.07.2024;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11235;3700 Qualitätssicherung;Produktion;m;1993;30.07.2024;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11236;5100 Montageservice Objektprojekte;Produktion;m;1985;03.07.2024;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11237;3100 Druckguss;Produktion;m;1979;09.08.2024;30.06.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11238;3100 Druckguss;Produktion;w;1998;22.08.2024;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11239;3100 Druckguss;Produktion;m;2008;20.08.2024;;Auszubildende;1,0;Auszubildende/-r Montagehelfer;Produktion;angelernt
+M11240;3200 Mechanische Bearbeitung;Produktion;m;1983;21.08.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11241;3200 Mechanische Bearbeitung;Produktion;w;1985;27.08.2024;29.07.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11242;3200 Mechanische Bearbeitung;Produktion;m;1982;06.08.2024;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11244;3400 Montage Lineartechnik;Produktion;m;1993;01.08.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11245;3500 Montage Antriebstechnik;Produktion;m;1986;07.08.2024;30.11.2025;gewerblich;0,6;Gießereimechaniker;Produktion;Fachkraft
+M11246;3500 Montage Antriebstechnik;Produktion;m;1982;09.08.2024;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11247;3500 Montage Antriebstechnik;Produktion;m;1994;13.08.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11248;4300 Marketing;Vertrieb;w;1998;29.08.2024;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11249;3200 Mechanische Bearbeitung;Produktion;m;1985;30.09.2024;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11250;3200 Mechanische Bearbeitung;Produktion;m;1995;16.09.2024;11.05.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11251;3200 Mechanische Bearbeitung;Produktion;m;1982;19.09.2024;17.01.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11252;3400 Montage Lineartechnik;Produktion;m;2005;27.09.2024;;Auszubildende;1,0;Auszubildende/-r Mechatroniker;Produktion;angelernt
+M11253;3500 Montage Antriebstechnik;Produktion;w;1990;23.09.2024;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11254;3500 Montage Antriebstechnik;Produktion;m;1980;24.09.2024;20.02.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11255;3700 Qualitätssicherung;Produktion;m;1989;13.09.2024;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11256;4100 Vertriebsinnendienst;Vertrieb;m;2004;04.09.2024;;angestellt;0,6;Einkäufer/-in;Einkauf;Meister/Techniker
+M11257;4100 Vertriebsinnendienst;Vertrieb;m;1998;04.09.2024;25.04.2026;angestellt;1,0;Informatiker/-in;Verwaltung;Akademiker
+M11258;5100 Montageservice Objektprojekte;Produktion;w;1988;20.09.2024;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11259;1200 Finanzen und Controlling;Verwaltung;m;2001;25.10.2024;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11260;2200 Lager und Versand Werk Nord;Lager;w;1986;02.10.2024;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11261;3200 Mechanische Bearbeitung;Produktion;m;1988;23.10.2024;13.09.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11262;3200 Mechanische Bearbeitung;Produktion;m;1997;01.10.2024;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11263;3300 Oberflächentechnik;Produktion;m;1992;31.10.2024;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11264;3300 Oberflächentechnik;Produktion;m;1988;04.10.2024;19.01.2027;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11265;3400 Montage Lineartechnik;Produktion;m;1980;04.10.2024;20.05.2026;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11266;3400 Montage Lineartechnik;Produktion;w;1993;10.10.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11267;3400 Montage Lineartechnik;Produktion;m;1994;17.10.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11268;3400 Montage Lineartechnik;Produktion;m;1986;29.10.2024;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11269;3500 Montage Antriebstechnik;Produktion;m;1984;07.10.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11270;6100 Entwicklung;Sonstige;m;1997;10.10.2024;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11271;2200 Lager und Versand Werk Nord;Lager;m;2006;19.11.2024;25.04.2026;angestellt;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11272;3200 Mechanische Bearbeitung;Produktion;w;1996;04.11.2024;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11273;3200 Mechanische Bearbeitung;Produktion;m;1974;07.11.2024;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11274;3400 Montage Lineartechnik;Produktion;w;1991;14.11.2024;28.06.2027;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11275;3500 Montage Antriebstechnik;Produktion;w;2006;11.11.2024;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11276;3500 Montage Antriebstechnik;Produktion;w;1977;05.11.2024;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11278;4100 Vertriebsinnendienst;Vertrieb;m;1997;26.11.2024;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11279;6100 Entwicklung;Sonstige;w;2006;18.11.2024;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11280;3200 Mechanische Bearbeitung;Produktion;w;1982;31.12.2024;14.07.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11281;3300 Oberflächentechnik;Produktion;m;2006;20.12.2024;08.10.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11282;3400 Montage Lineartechnik;Produktion;m;2005;05.12.2024;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11283;3400 Montage Lineartechnik;Produktion;m;1988;27.12.2024;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11284;3400 Montage Lineartechnik;Produktion;m;1975;13.12.2024;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11285;3500 Montage Antriebstechnik;Produktion;m;1991;02.12.2024;14.12.2026;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11286;3500 Montage Antriebstechnik;Produktion;m;2006;04.12.2024;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11287;5100 Montageservice Objektprojekte;Produktion;m;1974;04.12.2024;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11288;2200 Lager und Versand Werk Nord;Lager;m;2000;30.01.2025;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M11289;2300 Lager und Versand Werk Süd;Lager;m;2007;17.01.2025;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11290;3100 Druckguss;Produktion;m;1994;14.01.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11291;3100 Druckguss;Produktion;m;1976;21.01.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11292;3100 Druckguss;Produktion;m;1985;15.01.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11293;3100 Druckguss;Produktion;m;1990;22.01.2025;18.04.2027;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11295;3300 Oberflächentechnik;Produktion;m;2007;06.01.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11296;3300 Oberflächentechnik;Produktion;w;1986;21.01.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11297;3400 Montage Lineartechnik;Produktion;w;1992;28.01.2025;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11298;3400 Montage Lineartechnik;Produktion;w;1980;30.01.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11299;3400 Montage Lineartechnik;Produktion;m;1992;06.01.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11300;3500 Montage Antriebstechnik;Produktion;m;1995;06.01.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11301;3500 Montage Antriebstechnik;Produktion;m;1982;27.01.2025;21.05.2026;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11302;3500 Montage Antriebstechnik;Produktion;m;1982;06.01.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11303;3700 Qualitätssicherung;Produktion;w;1977;09.01.2025;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11304;3700 Qualitätssicherung;Produktion;m;2003;16.01.2025;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11305;3800 Instandhaltung;Produktion;w;1980;15.01.2025;14.02.2026;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11306;3800 Instandhaltung;Produktion;w;1989;28.01.2025;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11307;1100 Geschäftsleitung;Verwaltung;w;1977;06.02.2025;;angestellt;1,0;Betriebswirt/-in;Verwaltung;Akademiker
+M11308;3100 Druckguss;Produktion;w;1992;20.02.2025;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11309;3200 Mechanische Bearbeitung;Produktion;m;1990;25.02.2025;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11310;3200 Mechanische Bearbeitung;Produktion;w;1979;11.02.2025;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11311;3300 Oberflächentechnik;Produktion;m;1993;24.02.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11312;3500 Montage Antriebstechnik;Produktion;w;1987;27.02.2025;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11313;3500 Montage Antriebstechnik;Produktion;w;1988;04.02.2025;;gewerblich;0,5;Mechatroniker;Produktion;Fachkraft
+M11314;3500 Montage Antriebstechnik;Produktion;w;1993;04.02.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11316;3200 Mechanische Bearbeitung;Produktion;m;1996;07.03.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11317;3300 Oberflächentechnik;Produktion;m;1989;12.03.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11318;3400 Montage Lineartechnik;Produktion;m;2009;11.03.2025;05.12.2026;Auszubildende;1,0;Auszubildende/-r Maschinen- und Anlagenführer;Produktion;angelernt
+M11319;3500 Montage Antriebstechnik;Produktion;w;2000;04.03.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11320;3500 Montage Antriebstechnik;Produktion;m;1978;25.03.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11321;3600 Arbeitsvorbereitung;Produktion;w;1994;28.03.2025;;angestellt;0,5;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11322;5100 Montageservice Objektprojekte;Produktion;m;1988;12.03.2025;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11323;1300 Personal;Verwaltung;m;1996;14.04.2025;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11324;2100 Einkauf;Einkauf;m;1984;30.04.2025;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11325;3200 Mechanische Bearbeitung;Produktion;m;1978;29.04.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11326;3200 Mechanische Bearbeitung;Produktion;w;1993;17.04.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11327;3200 Mechanische Bearbeitung;Produktion;w;1989;22.04.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11328;3200 Mechanische Bearbeitung;Produktion;m;1982;24.04.2025;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11329;3400 Montage Lineartechnik;Produktion;w;1991;15.04.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11330;3400 Montage Lineartechnik;Produktion;m;1988;22.04.2025;06.06.2026;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11331;3500 Montage Antriebstechnik;Produktion;m;1982;29.04.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11332;3500 Montage Antriebstechnik;Produktion;w;1975;04.04.2025;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11333;3800 Instandhaltung;Produktion;w;1988;02.04.2025;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11334;5100 Montageservice Objektprojekte;Produktion;m;1988;11.04.2025;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11335;1200 Finanzen und Controlling;Verwaltung;w;1989;14.05.2025;17.11.2025;angestellt;0,8;Informatiker/-in;Verwaltung;Akademiker
+M11336;1300 Personal;Verwaltung;w;1991;26.05.2025;;angestellt;0,5;Betriebswirt/-in;Verwaltung;Akademiker
+M11337;2100 Einkauf;Einkauf;w;1990;26.05.2025;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11338;2300 Lager und Versand Werk Süd;Lager;m;1988;14.05.2025;29.04.2027;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11339;3100 Druckguss;Produktion;m;1979;30.05.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11340;3100 Druckguss;Produktion;w;2007;20.05.2025;09.03.2027;Auszubildende;1,0;Auszubildende/-r Verfahrensmechaniker;Produktion;angelernt
+M11341;3100 Druckguss;Produktion;m;1990;07.05.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11342;3200 Mechanische Bearbeitung;Produktion;m;1969;14.05.2025;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11343;3400 Montage Lineartechnik;Produktion;w;1984;08.05.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11344;3400 Montage Lineartechnik;Produktion;m;1994;23.05.2025;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11345;3500 Montage Antriebstechnik;Produktion;m;1980;23.05.2025;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11346;3500 Montage Antriebstechnik;Produktion;m;1993;12.05.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11347;5100 Montageservice Objektprojekte;Produktion;m;2007;12.05.2025;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11348;5100 Montageservice Objektprojekte;Produktion;w;1998;28.05.2025;11.04.2026;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11349;3100 Druckguss;Produktion;m;1974;10.06.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11350;3300 Oberflächentechnik;Produktion;m;1994;18.06.2025;19.12.2025;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11351;3400 Montage Lineartechnik;Produktion;m;1999;27.06.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11352;3500 Montage Antriebstechnik;Produktion;w;1988;24.06.2025;16.12.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11353;3600 Arbeitsvorbereitung;Produktion;m;1998;26.06.2025;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11354;3600 Arbeitsvorbereitung;Produktion;m;1996;20.06.2025;13.11.2026;gewerblich;0,5;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11355;3600 Arbeitsvorbereitung;Produktion;w;1989;20.06.2025;;angestellt;1,0;Ingenieur;Entwicklung;Akademiker
+M11356;3800 Instandhaltung;Produktion;w;1986;17.06.2025;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11357;3100 Druckguss;Produktion;m;1978;29.07.2025;;gewerblich;0,6;Schichtführer;Produktion;Meister/Techniker
+M11358;3400 Montage Lineartechnik;Produktion;w;1997;01.07.2025;;gewerblich;0,6;Zerspanungsmechaniker;Produktion;Fachkraft
+M11359;3400 Montage Lineartechnik;Produktion;w;1992;07.07.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11360;3100 Druckguss;Produktion;m;1989;18.08.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11361;3200 Mechanische Bearbeitung;Produktion;w;1977;12.08.2025;;angestellt;1,0;Mechatroniker;Produktion;Fachkraft
+M11362;3200 Mechanische Bearbeitung;Produktion;m;1982;13.08.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11363;3400 Montage Lineartechnik;Produktion;m;1987;15.08.2025;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11364;3400 Montage Lineartechnik;Produktion;w;1992;18.08.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11365;3500 Montage Antriebstechnik;Produktion;w;1991;22.08.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11366;3600 Arbeitsvorbereitung;Produktion;w;1975;28.08.2025;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11367;3600 Arbeitsvorbereitung;Produktion;w;1989;29.08.2025;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11368;3100 Druckguss;Produktion;m;2009;16.09.2025;;Auszubildende;1,0;Auszubildende/-r Maschinen- und Anlagenführer;Produktion;angelernt
+M11369;3100 Druckguss;Produktion;m;2003;23.09.2025;19.08.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11370;3200 Mechanische Bearbeitung;Produktion;m;1992;15.09.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11371;3500 Montage Antriebstechnik;Produktion;m;1981;03.09.2025;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11372;3500 Montage Antriebstechnik;Produktion;m;1991;10.09.2025;;gewerblich;0,75;Verfahrensmechaniker;Produktion;Fachkraft
+M11374;6100 Entwicklung;Sonstige;w;2004;03.09.2025;;angestellt;1,0;Techniker;Planung;Meister/Techniker
+M11375;2200 Lager und Versand Werk Nord;Lager;m;1985;28.10.2025;;angestellt;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11376;3100 Druckguss;Produktion;m;1988;27.10.2025;;angestellt;1,0;Schichtführer;Produktion;Meister/Techniker
+M11378;3300 Oberflächentechnik;Produktion;m;1987;27.10.2025;07.04.2027;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11379;3400 Montage Lineartechnik;Produktion;m;1990;29.10.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11380;3800 Instandhaltung;Produktion;w;1988;10.10.2025;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11381;1200 Finanzen und Controlling;Verwaltung;m;2008;12.11.2025;;Auszubildende;1,0;Auszubildende/-r Einkäufer/-in;Einkauf;angelernt
+M11382;3100 Druckguss;Produktion;w;1988;07.11.2025;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11383;3100 Druckguss;Produktion;m;2004;20.11.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11384;3200 Mechanische Bearbeitung;Produktion;m;2008;25.11.2025;;Auszubildende;1,0;Auszubildende/-r Zerspanungsmechaniker;Produktion;angelernt
+M11385;3300 Oberflächentechnik;Produktion;m;2007;04.11.2025;;Auszubildende;1,0;Auszubildende/-r Gießereimechaniker;Produktion;angelernt
+M11386;3400 Montage Lineartechnik;Produktion;w;1991;12.11.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11387;3400 Montage Lineartechnik;Produktion;m;1999;18.11.2025;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11388;3500 Montage Antriebstechnik;Produktion;m;1983;24.11.2025;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11389;3500 Montage Antriebstechnik;Produktion;m;2005;18.11.2025;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11390;3500 Montage Antriebstechnik;Produktion;w;1974;10.11.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11391;3700 Qualitätssicherung;Produktion;w;1987;18.11.2025;;angestellt;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11392;5100 Montageservice Objektprojekte;Produktion;m;1994;06.11.2025;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11393;5100 Montageservice Objektprojekte;Produktion;m;2007;28.11.2025;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11394;3100 Druckguss;Produktion;m;1997;12.12.2025;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11395;3100 Druckguss;Produktion;m;1983;19.12.2025;16.12.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11396;3300 Oberflächentechnik;Produktion;m;1986;03.12.2025;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11397;3400 Montage Lineartechnik;Produktion;m;1985;04.12.2025;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M11398;3400 Montage Lineartechnik;Produktion;w;1992;02.12.2025;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11399;4200 Außendienst;Vertrieb;m;1976;16.12.2025;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11400;5100 Montageservice Objektprojekte;Produktion;m;1984;17.12.2025;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11401;3100 Druckguss;Produktion;m;1990;27.01.2026;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11403;3200 Mechanische Bearbeitung;Produktion;m;1991;06.01.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11404;3200 Mechanische Bearbeitung;Produktion;m;1992;16.01.2026;28.06.2027;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11405;3200 Mechanische Bearbeitung;Produktion;m;1993;16.01.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11406;3400 Montage Lineartechnik;Produktion;m;1998;16.01.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11407;3500 Montage Antriebstechnik;Produktion;m;1981;13.01.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11408;3500 Montage Antriebstechnik;Produktion;w;1993;07.01.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11409;3500 Montage Antriebstechnik;Produktion;m;1992;13.01.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11410;3600 Arbeitsvorbereitung;Produktion;w;1983;23.01.2026;;gewerblich;1,0;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11411;5100 Montageservice Objektprojekte;Produktion;m;2004;19.01.2026;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11412;3100 Druckguss;Produktion;m;1991;10.02.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11413;3200 Mechanische Bearbeitung;Produktion;w;1995;05.02.2026;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11414;3200 Mechanische Bearbeitung;Produktion;m;1988;18.02.2026;;gewerblich;0,6;Mechatroniker;Produktion;Fachkraft
+M11415;3200 Mechanische Bearbeitung;Produktion;m;2003;17.02.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11416;3300 Oberflächentechnik;Produktion;m;1979;18.02.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11417;3500 Montage Antriebstechnik;Produktion;w;1992;13.02.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11418;3500 Montage Antriebstechnik;Produktion;w;1981;04.02.2026;;gewerblich;0,5;Zerspanungsmechaniker;Produktion;Fachkraft
+M11419;3500 Montage Antriebstechnik;Produktion;m;1994;09.02.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11420;3500 Montage Antriebstechnik;Produktion;m;2007;13.02.2026;20.04.2027;Auszubildende;1,0;Auszubildende/-r Verfahrensmechaniker;Produktion;angelernt
+M11421;3800 Instandhaltung;Produktion;w;1991;02.02.2026;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11422;5100 Montageservice Objektprojekte;Produktion;m;2006;04.02.2026;;gewerblich;1,0;Bauleiter;Planung;Meister/Techniker
+M11423;5100 Montageservice Objektprojekte;Produktion;m;1992;24.02.2026;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11424;2300 Lager und Versand Werk Süd;Lager;m;1996;04.03.2026;;angestellt;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11425;3300 Oberflächentechnik;Produktion;w;1991;09.03.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11426;3300 Oberflächentechnik;Produktion;m;1995;12.03.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11427;3400 Montage Lineartechnik;Produktion;m;2006;16.03.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11428;3400 Montage Lineartechnik;Produktion;m;1991;20.03.2026;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11429;3500 Montage Antriebstechnik;Produktion;m;1976;24.03.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11431;2200 Lager und Versand Werk Nord;Lager;m;1997;21.04.2026;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M11432;3100 Druckguss;Produktion;m;1989;23.04.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11433;3100 Druckguss;Produktion;w;1987;07.04.2026;;gewerblich;0,8;Zerspanungsmechaniker;Produktion;Fachkraft
+M11434;3100 Druckguss;Produktion;m;2002;14.04.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11435;3500 Montage Antriebstechnik;Produktion;w;1993;16.04.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11436;4100 Vertriebsinnendienst;Vertrieb;w;1993;07.04.2026;;angestellt;0,5;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11437;5100 Montageservice Objektprojekte;Produktion;w;1996;27.04.2026;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11438;5100 Montageservice Objektprojekte;Produktion;m;2002;02.04.2026;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11439;2100 Einkauf;Einkauf;w;1984;18.05.2026;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11440;2200 Lager und Versand Werk Nord;Lager;m;2008;13.05.2026;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11441;2300 Lager und Versand Werk Süd;Lager;m;1995;05.05.2026;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11442;3100 Druckguss;Produktion;w;1991;18.05.2026;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M11443;3100 Druckguss;Produktion;m;2010;19.05.2026;;Auszubildende;1,0;Auszubildende/-r Verfahrensmechaniker;Produktion;angelernt
+M11444;3200 Mechanische Bearbeitung;Produktion;m;2000;04.05.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11445;3200 Mechanische Bearbeitung;Produktion;m;1988;29.05.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11446;3200 Mechanische Bearbeitung;Produktion;m;1997;07.05.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11447;3400 Montage Lineartechnik;Produktion;w;1990;18.05.2026;03.07.2026;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11448;3400 Montage Lineartechnik;Produktion;m;1994;04.05.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11449;3500 Montage Antriebstechnik;Produktion;w;2009;19.05.2026;;Auszubildende;1,0;Auszubildende/-r Montagehelfer;Produktion;angelernt
+M11450;3700 Qualitätssicherung;Produktion;m;1980;06.05.2026;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11451;5100 Montageservice Objektprojekte;Produktion;m;1986;27.05.2026;13.10.2026;angestellt;1,0;Elektriker;Montage;Fachkraft
+M11452;1200 Finanzen und Controlling;Verwaltung;w;1985;17.06.2026;;angestellt;0,6;Informatiker/-in;Verwaltung;Akademiker
+M11453;1400 IT;Verwaltung;w;2002;17.06.2026;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11454;2200 Lager und Versand Werk Nord;Lager;m;1976;22.06.2026;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11455;2200 Lager und Versand Werk Nord;Lager;m;1983;19.06.2026;;angestellt;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11456;3100 Druckguss;Produktion;w;2008;29.06.2026;;Auszubildende;1,0;Auszubildende/-r Zerspanungsmechaniker;Produktion;angelernt
+M11457;3200 Mechanische Bearbeitung;Produktion;m;1995;29.06.2026;;angestellt;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11458;3200 Mechanische Bearbeitung;Produktion;w;1997;23.06.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11459;3400 Montage Lineartechnik;Produktion;m;1998;16.06.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11460;3400 Montage Lineartechnik;Produktion;w;1995;04.06.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11461;3400 Montage Lineartechnik;Produktion;m;1996;17.06.2026;;gewerblich;0,6;Verfahrensmechaniker;Produktion;Fachkraft
+M11462;3500 Montage Antriebstechnik;Produktion;m;2002;22.06.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11463;3500 Montage Antriebstechnik;Produktion;m;1999;01.06.2026;09.09.2026;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11464;3500 Montage Antriebstechnik;Produktion;m;2008;09.06.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11465;5100 Montageservice Objektprojekte;Produktion;m;1987;16.06.2026;;angestellt;1,0;Bauleiter;Planung;Meister/Techniker
+M11466;6100 Entwicklung;Sonstige;m;2001;22.06.2026;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11467;3200 Mechanische Bearbeitung;Produktion;w;1984;01.07.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11468;3200 Mechanische Bearbeitung;Produktion;w;2003;27.07.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11469;3200 Mechanische Bearbeitung;Produktion;m;2008;31.07.2026;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11470;3400 Montage Lineartechnik;Produktion;w;1985;21.07.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11471;3400 Montage Lineartechnik;Produktion;w;2009;02.07.2026;;Auszubildende;1,0;Auszubildende/-r Maschinen- und Anlagenführer;Produktion;angelernt
+M11472;3400 Montage Lineartechnik;Produktion;w;1991;09.07.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11473;3500 Montage Antriebstechnik;Produktion;w;2009;16.07.2026;;Auszubildende;1,0;Auszubildende/-r Mechatroniker;Produktion;angelernt
+M11474;3500 Montage Antriebstechnik;Produktion;w;1988;13.07.2026;;gewerblich;0,5;Mechatroniker;Produktion;Fachkraft
+M11475;3500 Montage Antriebstechnik;Produktion;m;1990;27.07.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11477;3500 Montage Antriebstechnik;Produktion;w;2008;23.07.2026;;gewerblich;0,8;Zerspanungsmechaniker;Produktion;Fachkraft
+M11478;2200 Lager und Versand Werk Nord;Lager;m;1998;05.08.2026;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11479;2300 Lager und Versand Werk Süd;Lager;m;2007;18.08.2026;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11480;3100 Druckguss;Produktion;m;1988;13.08.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11481;3200 Mechanische Bearbeitung;Produktion;m;1997;17.08.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11482;3200 Mechanische Bearbeitung;Produktion;w;2006;19.08.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11484;3400 Montage Lineartechnik;Produktion;m;2008;14.08.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11485;3500 Montage Antriebstechnik;Produktion;m;1988;05.08.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11487;3100 Druckguss;Produktion;m;1969;07.09.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11488;3200 Mechanische Bearbeitung;Produktion;m;1993;18.09.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11489;3200 Mechanische Bearbeitung;Produktion;m;1998;28.09.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11490;3400 Montage Lineartechnik;Produktion;w;1992;15.09.2026;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11491;3500 Montage Antriebstechnik;Produktion;w;2005;17.09.2026;;gewerblich;0,6;Maschinen- und Anlagenführer;Produktion;angelernt
+M11492;3500 Montage Antriebstechnik;Produktion;m;1980;01.09.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11493;3500 Montage Antriebstechnik;Produktion;w;1980;09.09.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11494;3800 Instandhaltung;Produktion;w;1980;23.09.2026;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11495;5100 Montageservice Objektprojekte;Produktion;m;1994;23.09.2026;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11496;2200 Lager und Versand Werk Nord;Lager;m;2008;12.10.2026;;gewerblich;1,0;Berufskraftfahrer;Logistik;Fachkraft
+M11497;3100 Druckguss;Produktion;m;1970;15.10.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11499;3200 Mechanische Bearbeitung;Produktion;m;1967;15.10.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11500;3200 Mechanische Bearbeitung;Produktion;m;1989;02.10.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11501;3300 Oberflächentechnik;Produktion;m;1990;16.10.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11502;3400 Montage Lineartechnik;Produktion;m;2003;08.10.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11503;3400 Montage Lineartechnik;Produktion;m;1991;13.10.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11504;3500 Montage Antriebstechnik;Produktion;w;1989;14.10.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11505;5100 Montageservice Objektprojekte;Produktion;m;1986;23.10.2026;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11507;3200 Mechanische Bearbeitung;Produktion;m;2000;10.11.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11508;3200 Mechanische Bearbeitung;Produktion;w;1984;30.11.2026;;gewerblich;0,75;Montagehelfer;Produktion;angelernt
+M11509;3200 Mechanische Bearbeitung;Produktion;w;2008;25.11.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11510;3500 Montage Antriebstechnik;Produktion;m;2010;19.11.2026;;Auszubildende;1,0;Auszubildende/-r Maschinen- und Anlagenführer;Produktion;angelernt
+M11511;3500 Montage Antriebstechnik;Produktion;m;2004;16.11.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11512;3800 Instandhaltung;Produktion;w;1988;23.11.2026;;gewerblich;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11513;3100 Druckguss;Produktion;m;2000;08.12.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11514;3100 Druckguss;Produktion;m;1990;22.12.2026;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11515;3300 Oberflächentechnik;Produktion;m;1994;15.12.2026;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11516;3400 Montage Lineartechnik;Produktion;w;1977;16.12.2026;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11517;3400 Montage Lineartechnik;Produktion;m;1996;03.12.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11518;3500 Montage Antriebstechnik;Produktion;w;1982;09.12.2026;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11519;3500 Montage Antriebstechnik;Produktion;m;1981;21.12.2026;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11520;3500 Montage Antriebstechnik;Produktion;w;1989;23.12.2026;;gewerblich;0,5;Verfahrensmechaniker;Produktion;Fachkraft
+M11521;3500 Montage Antriebstechnik;Produktion;w;1971;23.12.2026;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11522;3500 Montage Antriebstechnik;Produktion;w;1989;17.12.2026;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11523;3500 Montage Antriebstechnik;Produktion;m;1991;30.12.2026;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11524;3600 Arbeitsvorbereitung;Produktion;w;1972;08.12.2026;;gewerblich;1,0;Techniker;Planung;Meister/Techniker
+M11525;3700 Qualitätssicherung;Produktion;m;1978;03.12.2026;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11526;4200 Außendienst;Vertrieb;m;1981;02.12.2026;;angestellt;1,0;Einkäufer/-in;Einkauf;Meister/Techniker
+M11527;5100 Montageservice Objektprojekte;Produktion;w;2006;30.12.2026;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11528;1200 Finanzen und Controlling;Verwaltung;m;2002;27.01.2027;;angestellt;0,5;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11530;2300 Lager und Versand Werk Süd;Lager;m;1999;12.01.2027;;gewerblich;1,0;Lagerhelfer;Logistik;angelernt
+M11531;3100 Druckguss;Produktion;m;1983;05.01.2027;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11532;3300 Oberflächentechnik;Produktion;m;1979;20.01.2027;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11533;3400 Montage Lineartechnik;Produktion;m;1983;06.01.2027;;angestellt;1,0;Industriemeister;Planung;Meister/Techniker
+M11534;3400 Montage Lineartechnik;Produktion;w;1994;21.01.2027;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11535;3400 Montage Lineartechnik;Produktion;w;1974;19.01.2027;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11536;3400 Montage Lineartechnik;Produktion;m;1973;29.01.2027;;gewerblich;0,6;Industriemeister;Planung;Meister/Techniker
+M11537;3400 Montage Lineartechnik;Produktion;w;2003;05.01.2027;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11538;3500 Montage Antriebstechnik;Produktion;m;1988;20.01.2027;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11539;1100 Geschäftsleitung;Verwaltung;w;1988;24.02.2027;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11540;3100 Druckguss;Produktion;m;2001;08.02.2027;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11542;3100 Druckguss;Produktion;m;1982;04.02.2027;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11543;3400 Montage Lineartechnik;Produktion;w;1991;12.02.2027;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11544;3400 Montage Lineartechnik;Produktion;m;1996;16.02.2027;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11545;3500 Montage Antriebstechnik;Produktion;m;2004;22.02.2027;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11546;3500 Montage Antriebstechnik;Produktion;m;2004;08.02.2027;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11547;5100 Montageservice Objektprojekte;Produktion;m;2001;24.02.2027;;gewerblich;1,0;Elektriker;Montage;Fachkraft
+M11548;6100 Entwicklung;Sonstige;m;2005;25.02.2027;;angestellt;0,8;Instandhaltungsmechaniker;Instandhaltung;Fachkraft
+M11549;1400 IT;Verwaltung;w;1992;05.03.2027;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11550;3100 Druckguss;Produktion;m;2007;24.03.2027;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11551;3200 Mechanische Bearbeitung;Produktion;w;1999;18.03.2027;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11552;3200 Mechanische Bearbeitung;Produktion;m;1980;12.03.2027;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11553;3200 Mechanische Bearbeitung;Produktion;w;1987;17.03.2027;;gewerblich;0,75;Verfahrensmechaniker;Produktion;Fachkraft
+M11554;3400 Montage Lineartechnik;Produktion;w;2002;19.03.2027;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11555;3400 Montage Lineartechnik;Produktion;m;1992;18.03.2027;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11556;3500 Montage Antriebstechnik;Produktion;m;1995;22.03.2027;;gewerblich;1,0;Mechatroniker;Produktion;Fachkraft
+M11557;4200 Außendienst;Vertrieb;m;1990;11.03.2027;;angestellt;1,0;Industriekaufmann/-frau;Verwaltung;Fachkraft
+M11558;2300 Lager und Versand Werk Süd;Lager;m;1998;20.04.2027;;gewerblich;1,0;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11559;3100 Druckguss;Produktion;m;1964;15.04.2027;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11560;3100 Druckguss;Produktion;m;1987;05.04.2027;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11561;3300 Oberflächentechnik;Produktion;w;2011;12.04.2027;;Auszubildende;1,0;Auszubildende/-r Industriemeister;Planung;angelernt
+M11562;3500 Montage Antriebstechnik;Produktion;m;2008;16.04.2027;;Auszubildende;1,0;Auszubildende/-r Schichtführer;Produktion;angelernt
+M11563;3500 Montage Antriebstechnik;Produktion;w;2009;12.04.2027;;Auszubildende;1,0;Auszubildende/-r Mechatroniker;Produktion;angelernt
+M11564;2200 Lager und Versand Werk Nord;Lager;m;1984;18.05.2027;;gewerblich;0,6;Fachkraft für Lagerlogistik;Logistik;Fachkraft
+M11565;3100 Druckguss;Produktion;m;1998;31.05.2027;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11566;3400 Montage Lineartechnik;Produktion;m;1976;19.05.2027;;gewerblich;1,0;Industriemeister;Planung;Meister/Techniker
+M11567;3400 Montage Lineartechnik;Produktion;m;1993;28.05.2027;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11568;3400 Montage Lineartechnik;Produktion;w;2009;14.05.2027;;Auszubildende;1,0;Auszubildende/-r Gießereimechaniker;Produktion;angelernt
+M11569;3700 Qualitätssicherung;Produktion;m;1989;04.05.2027;;angestellt;1,0;Qualitätsprüfer;Qualität;Fachkraft
+M11570;4200 Außendienst;Vertrieb;m;1997;14.05.2027;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11571;5100 Montageservice Objektprojekte;Produktion;m;2007;24.05.2027;;gewerblich;1,0;Monteur;Montage;Fachkraft
+M11572;1300 Personal;Verwaltung;w;1978;10.06.2027;;angestellt;1,0;Vertriebsingenieur/-in;Vertrieb;Akademiker
+M11573;3200 Mechanische Bearbeitung;Produktion;m;1981;09.06.2027;;angestellt;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11574;3400 Montage Lineartechnik;Produktion;w;1993;18.06.2027;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11575;3400 Montage Lineartechnik;Produktion;w;1983;29.06.2027;;gewerblich;1,0;Gießereimechaniker;Produktion;Fachkraft
+M11576;3400 Montage Lineartechnik;Produktion;m;1997;21.06.2027;;gewerblich;1,0;Zerspanungsmechaniker;Produktion;Fachkraft
+M11577;3500 Montage Antriebstechnik;Produktion;m;1983;01.06.2027;;gewerblich;1,0;Verfahrensmechaniker;Produktion;Fachkraft
+M11578;3500 Montage Antriebstechnik;Produktion;m;1978;01.06.2027;;gewerblich;1,0;Montagehelfer;Produktion;angelernt
+M11579;3500 Montage Antriebstechnik;Produktion;m;1999;17.06.2027;;gewerblich;1,0;Maschinen- und Anlagenführer;Produktion;angelernt
+M11580;3500 Montage Antriebstechnik;Produktion;m;2009;30.06.2027;;gewerblich;1,0;Schichtführer;Produktion;Meister/Techniker
+M11581;5100 Montageservice Objektprojekte;Produktion;w;1982;11.06.2027;;angestellt;1,0;Elektriker;Montage;Fachkraft

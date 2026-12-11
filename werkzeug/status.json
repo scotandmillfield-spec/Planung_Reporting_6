@@ -2606,6 +2606,18 @@
    ],
    "alt": "McKinsey-Matrix der sechs Business Units zum 30.06.2027. Links die Ist-Positionen nach Wettbewerbsstärke und Marktattraktivität mit dem Umsatz als Kreisfläche – vier Einheiten im Feld Investieren, Auszugssysteme und Objektprojekte im Feld Selektiv; rechts die Positionen 2030 mit dem Ziel der Wettbewerbsstärke, alle im Feld Investieren. Unten eine Tabelle mit Umsatz und Rendite gegenüber Plan sowie den Portfoliowerten und der Normstrategie je Business Unit."
   },
+  "3.107": {
+   "status": "pruefung",
+   "datei": "Kommentare_und_Massnahmen",
+   "kommentare": [
+    "Vier Felder wie im Original (Finanzen; Markt/Kunde/Produkt; Prozesse; Organisation/Mitarbeiter), je ergänzt um eine Leitkennzahl als Bullet-Chart (liquide Mittel, Umsatzwachstum, Liefertreue, Fremdeinsatzquote) und eine berechnete Botschaft.",
+    "Kommentare an das Cockpit-Modell angepasst: statt „starke Umsatzeinbrüche in Q I“ (Umsatz wächst um 8,5 %) DB-I-Quote 15,9 % statt 19,8 %, operativer Cashflow −17,1 Mio. €, liquide Mittel 1,9 Mio. €; „Großkunde 11“ → Kunde 159 (im Modell im Februar 2027 verloren, Umsatz 2026 1,62 Mio. €); „TH200/Linie V/Werk USA“ → Zinkdruckguss, Druckgießzelle 2 und Bearbeitungszentrum 1 (meiste Störzeit im Modell), Werk Süd; „Starprodukt T43“ → LT20.",
+    "„Osteuropa“ gibt es als Region im Modell nicht – als verzögerter Markteintritt formuliert (Projekt „Markteintritt Osteuropa“ der Roadmap). Bitte prüfen.",
+    "Maßnahmen als Tabelle (Maßnahme, Verantwortung, Termin, Status) statt „Wer: GF/VL, Wann: Jul.“; Verantwortliche = Kostenstellenleitungen der Stammdaten (z. B. Herr Albers, Geschäftsleitung); Tickets T-2027-031 bis -041 im Tooltip und in der CSV.",
+    "Neue Datenschnitte Status und Verantwortung; Lautsprecher-/Abspielsymbole, Bearbeitungssymbole und Ankreuzfelder entfallen."
+   ],
+   "alt": "Kommentare und Maßnahmen der strategischen Leitung zum 30.06.2027 in vier Feldern. Jedes Feld zeigt eine Leitkennzahl als Bullet-Chart – liquide Mittel 1,9 Mio. € weit unter Plan, Umsatzwachstum 8,5 % unter Plan, Liefertreue 85,1 % unter Ziel, Fremdeinsatzquote 16,5 % über Plan –, darunter einen Kommentar zu den Ursachen und eine Tabelle der Maßnahmen mit Verantwortung, Termin und Status."
+  },
   "3.108": {
    "status": "pruefung",
    "datei": "Vertrieb_Start-Cockpit",
@@ -2885,6 +2897,18 @@
    ],
    "alt": "Fertigungsmitarbeiter Januar–Juni 2027: oben links Bullet-Charts für Produktivquote (72,1 %, über Plan), Leistungsgrad (92,7 %, unter Plan), Arbeitsproduktivität (228 € je produktive Stunde) und Mehrarbeitsquote (9,3 %), oben rechts Soll-, Ist-, produktive und indirekte Stunden je Monat 2027 mit Forecast. Unten eine Matrix der fünf Fertigungskostenstellen mit Soll-, Ist-, produktiven und indirekten Stunden, Plan- und Ist-Produktivquote samt Abweichung, Mehrarbeit, Fehlzeiten und Leiharbeit."
   },
+  "3.134": {
+   "status": "pruefung",
+   "datei": "Bestandsmanagement",
+   "kommentare": [
+    "Diagramm mit Zugang, Abgang (negativ), Endbestand, Wareneinsatz und Reichweite auf zwei Achsen → Bestandswert je Monatsende (Ist, Forecast, Plan als Rahmen, Vorjahr als Strich) und Reichweite in Tagen als eigene Linie darunter; Zugang/Abgang im Tooltip.",
+    "Balken „Kapitalbindungskosten“ ohne Wert → kompakte Bullet-Charts Kapitalbindungskosten (547 T€, 8 % p. a. auf Ø Bestandswert – Zinssatz angenommen, bitte bestätigen), Lagerdauer, Bestandswert 30.06.",
+    "Lagerdauer wertbasiert (Ø Bestandswert / HK des Absatzes × Tage) = 27,9 Tage für Fertigwaren; die Erzeugnisumschlagszeit im Working-Capital (21,1 Tage) enthält zusätzlich die Objektprojekte in den Herstellkosten.",
+    "Matrix: Bestand, Wert, Lagerdauer, Reserviert (offene Kundenaufträge bis 14.07.), Verfügbar, Mindest-/Höchstbestand, Verfügbar − Mindest als Abweichungsbalken, Fertigungsaufträge und Ø Durchlaufzeit; Ø Lagerbestand, Lagerumschlag, Ø Stückzahl je FA, Ø Verbrauch je Tag entfallen bzw. im Tooltip; Lagerorttabelle → Datenschnitt Lager (Fertigwarenlager Nord/Süd).",
+    "Filter Firma, Region, Artikelart, Lagerort entfallen; Lagerplätze werden im Modell nicht geführt."
+   ],
+   "alt": "Bestandsmanagement der Fertigwaren, Stand 30.06.2027: oben links der Bestandswert je Monatsende 2027 als Säulen gegen Plan und Vorjahr (Juni 15,5 Mio. €, 25 % über Plan) mit der Reichweite in Tagen darunter, oben rechts Kapitalbindungskosten, Lagerdauer und Bestandswert gegen Plan und Vorjahr. Unten eine Matrix je Produktgruppe mit Bestand, Wert, Lagerdauer, reserviertem und verfügbarem Bestand, Mindest- und Höchstbestand, der Lücke zum Mindestbestand als Balken sowie Fertigungsaufträgen und Durchlaufzeit; 18 von 60 Artikeln liegen verfügbar unter dem Mindestbestand."
+  },
   "3.138": {
    "status": "pruefung",
    "datei": "Einkauf_Start-Cockpit",
@@ -3012,6 +3036,30 @@
     "Original widersprüchlich (Reichweite 78,9 Tage neben Lagerdauer 27,9 Tage, Tonnen über alle Artikel summiert) – nicht übernommen."
    ],
    "alt": "Lageranalyse der Roh-, Hilfs- und Betriebsstoffe 2027: Säulen zeigen den Bestand zum Monatsende gegen Plan und Vorjahr mit der Reichweite in Tagen darunter; der Bestand erreicht im April 10,5 Mio. € und sinkt bis Juni auf 7,8 Mio. €. Rechts eine Tabelle der Lagerkennzahlen für Januar bis Juni: Ø Bestand 9,14 Mio. € (+4,7 % zum Plan), Umschlagshäufigkeit 9,4, Lagerdauer 38,7 Tage, Kapitalbindungskosten 366 T€. Unten die Warengruppen mit den Artikeln der Metalle: Bestand, Umschlag, Reichweite und ihre Abweichung vom Plan, Bestellungen, Lieferzeit und Zinskosten."
+  },
+  "3.148": {
+   "status": "pruefung",
+   "datei": "Einkauf_Liefertreue",
+   "kommentare": [
+    "Neu auf den Bestell-Einzelsätzen des Cockpit-Modells: 894 Lieferungen Januar–Juni 2027, Liefertreue 73,5 % (Original 72,2 %), Lieferzeit 20,1 Tage (wie Original), 237 verspätet mit Ø 7,6 Tagen Verzug (Vorjahr 82,6 %, 18,5 Tage, 5,3 Tage) – dieselben Werte wie im Start-Cockpit.",
+    "Die zwei Bullet-Charts bleiben (Ist, Ziel 90 % bzw. 18 Tage als Strich, Vorjahr grau), ergänzt um den Ø Verzug der verspäteten Lieferungen; die rote Linie ohne Bedeutung und die grüne Lieferzeit trotz Verschlechterung entfallen.",
+    "Neu: Liefertreue je Monat mit Vorjahresstrich und Ziellinie (kein Monat im Ziel, Tiefpunkt Januar 69 %).",
+    "Bestelltabelle wie im Original (Bedarfseingang, Bestelltermin, bestätigter Termin, Lieferdatum, Lieferzeit, Verzug), aber Verzug = Lieferdatum − bestätigter Termin mit positivem Vorzeichen für Verspätungen (rot); im Druck die zwölf größten Verzüge, sortierbar. Die Zeilen „open“ entfallen – im Modell ist zum Stichtag keine Lieferung offen (Wunsch an das Basismodell, falls offene Bestellungen gezeigt werden sollen).",
+    "Filter Warengruppe, Einkäufer, Lieferant, Monat; Bestelltyp, Produktgruppe, Region und Datumsfelder entfallen. Bestellnummern „B05180“ frei gebildet aus der laufenden Nummer des Modells."
+   ],
+   "alt": "Liefertreue der Lieferanten Januar bis Juni 2027: Drei Bullet-Charts zeigen Liefertreue (73,5 % bei 90 % Ziel), Lieferzeit (20,1 Tage bei 18 Tagen Ziel) und den mittleren Verzug verspäteter Lieferungen (7,6 Tage) gegenüber Ziel und Vorjahr. Daneben die Liefertreue je Monat, die in keinem Monat das Ziel erreicht. Unten die Bestellungen mit Bedarfs-, Bestell-, Bestätigungs- und Lieferdatum, Lieferzeit und Verzug, sortiert nach dem größten Verzug; 237 von 894 Lieferungen kamen zu spät."
+  },
+  "3.149": {
+   "status": "pruefung",
+   "datei": "Einkauf_Lieferqualitaet",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: Reklamationsquote 17,9 % (160 von 894 Lieferungen), Rücklaufquote 3,3 % (Gutschriften für Rücklieferungen 2,3 Mio. € / EK-Volumen), Gutschriftenquote 18,9 % (Gutschriften / Wert der reklamierten Lieferungen 12,4 Mio. €); Vorjahr 15,6 / 2,5 / 15,5 %. Originalwerte 6,2 / 13,3 / 28,8 % nicht übernommen.",
+    "Definitionen geändert, bitte prüfen: Rücklaufquote wertmäßig statt in Mengen (Mengen verschiedener Einheiten sind nicht summierbar); Gutschriftenquote bezogen auf den reklamierten Wert, weil Gutschrift und Rücklieferwert im Modell gleich sind. Ziele als Annahme im Bereichsmodul: Reklamationsquote 10 %, Rücklaufquote 2 %; Gutschriftenquote ohne Ziel und ohne Wertung.",
+    "Je Kennzahl ein Monats-Säulendiagramm mit Vorjahresstrich und Ziellinie, der Halbjahreswert in der Botschaft – statt drei Bullet-Charts und drei getrennter Säulendiagramme in Blau, Dunkelrot und Apricot.",
+    "Lieferantentabelle: Lieferungen, reklamiert, Reklamationsquote (Balken mit Ziellinie), EK-Volumen, Rücklieferung, Rücklauf- und Gutschriftenquote; sortiert nach Reklamationsquote, elf Lieferanten einzeln, übrige zusammengefasst. Spalten „Storno Wareneingang“ und „Storno Eingangsrechnung“ entfallen (im Modell nicht geführt).",
+    "Filter Warengruppe, Einkäufer, Lieferantenland; Klick auf Monat filtert die Tabelle, Klick auf Lieferant die Diagramme."
+   ],
+   "alt": "Lieferqualität der Lieferanten Januar bis Juni 2027: Drei Säulendiagramme zeigen je Monat die Reklamationsquote (Halbjahr 17,9 % bei 10 % Ziel), die Rücklaufquote (3,3 % bei 2 % Ziel) und die Gutschriftenquote (18,9 %), jeweils mit Vorjahr. Darunter eine Tabelle der Lieferanten mit Lieferungen, Reklamationen, Reklamationsquote als Balken mit Ziellinie, EK-Volumen, Rücklieferungen und Quoten; 19 von 29 Lieferanten liegen über dem Reklamationsziel, die meisten Reklamationen hat Lieferant 203."
   },
   "3.150": {
    "status": "pruefung",

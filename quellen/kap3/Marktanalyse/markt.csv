@@ -1,0 +1,92 @@
+﻿Business_Unit;Gruppe;Untergruppe;Kriterium;Lage_2027;Chance_Risiko;Gewicht;Bewertung_Ist_2027;Bewertung_Vorjahr_2026;Bewertung_2030_pessimistisch;Bewertung_2030_realistisch;Bewertung_2030_optimistisch;Punkte_Ist_2027
+Möbelantriebe;Marktpotenzial;;Marktgröße;Volumen 345 Mio. €;Chance;0,20;7,2;7,3;7,2;7,2;8,2;1,440
+Möbelantriebe;Marktpotenzial;;Marktwachstum;+4,3 % p. a.;Chance;0,15;6,5;6,9;5,5;6,5;7,5;0,975
+Möbelantriebe;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;5,0;5,0;4,0;4,0;5,0;0,500
+Möbelantriebe;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;6,0;6,0;5,0;5,0;6,0;0,600
+Möbelantriebe;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;7,0;7,0;7,0;7,0;7,0;0,350
+Möbelantriebe;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;6,0;6,0;6,0;6,0;6,0;0,300
+Möbelantriebe;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;5,0;6,0;4,0;5,0;6,0;0,250
+Möbelantriebe;Marktstruktur;Lieferanten;Faktorpreise;Materialquote +1,3 %-Pkt.;Risiko;0,02;3,9;5,9;2,9;4,9;5,9;0,078
+Möbelantriebe;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;4,0;5,0;3,0;4,0;4,0;0,200
+Möbelantriebe;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;7,0;7,0;7,0;7,0;8,0;0,700
+Möbelantriebe;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;8,0;8,0;8,0;8,0;8,0;0,240
+Möbelantriebe;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;7,0;7,0;6,0;6,0;7,0;0,350
+Möbelantriebe;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;8,0;8,0;8,0;9,0;9,0;0,400
+Klappen- und Öffnungsantriebe;Marktpotenzial;;Marktgröße;Volumen 270 Mio. €;Chance;0,20;6,8;6,9;6,8;6,8;7,8;1,360
+Klappen- und Öffnungsantriebe;Marktpotenzial;;Marktwachstum;+2,5 % p. a.;;0,15;5,5;5,8;4,5;5,5;6,5;0,825
+Klappen- und Öffnungsantriebe;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;4,0;4,0;3,0;3,0;4,0;0,400
+Klappen- und Öffnungsantriebe;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;6,0;6,0;5,0;5,0;6,0;0,600
+Klappen- und Öffnungsantriebe;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;6,0;6,0;6,0;6,0;6,0;0,300
+Klappen- und Öffnungsantriebe;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;6,0;6,0;6,0;6,0;6,0;0,300
+Klappen- und Öffnungsantriebe;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;5,0;6,0;4,0;5,0;6,0;0,250
+Klappen- und Öffnungsantriebe;Marktstruktur;Lieferanten;Faktorpreise;Materialquote +1,7 %-Pkt.;Risiko;0,02;3,7;5,7;2,7;4,7;5,7;0,074
+Klappen- und Öffnungsantriebe;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;5,0;6,0;4,0;5,0;5,0;0,250
+Klappen- und Öffnungsantriebe;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;7,0;7,0;7,0;7,0;8,0;0,700
+Klappen- und Öffnungsantriebe;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;8,0;8,0;8,0;8,0;8,0;0,240
+Klappen- und Öffnungsantriebe;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;7,0;7,0;6,0;6,0;7,0;0,350
+Klappen- und Öffnungsantriebe;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;7,0;7,0;7,0;8,0;8,0;0,350
+Auszugssysteme;Marktpotenzial;;Marktgröße;Volumen 358 Mio. €;Chance;0,20;7,3;7,3;7,3;7,3;8,3;1,460
+Auszugssysteme;Marktpotenzial;;Marktwachstum;−1,4 % p. a.;Risiko;0,15;3,3;3,3;2,3;3,3;4,3;0,495
+Auszugssysteme;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;4,0;4,0;3,0;3,0;4,0;0,400
+Auszugssysteme;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;5,0;5,0;4,0;4,0;5,0;0,500
+Auszugssysteme;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;6,0;6,0;6,0;6,0;6,0;0,300
+Auszugssysteme;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;5,0;5,0;5,0;5,0;5,0;0,250
+Auszugssysteme;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;4,0;5,0;3,0;4,0;5,0;0,200
+Auszugssysteme;Marktstruktur;Lieferanten;Faktorpreise;Zinkpreis +35 %;Risiko;0,02;2,6;4,6;1,6;3,6;4,6;0,052
+Auszugssysteme;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;3,0;4,0;2,0;3,0;3,0;0,150
+Auszugssysteme;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;8,0;8,0;8,0;8,0;9,0;0,800
+Auszugssysteme;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;6,0;6,0;6,0;6,0;6,0;0,180
+Auszugssysteme;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;6,0;6,0;5,0;5,0;6,0;0,300
+Auszugssysteme;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;5,0;5,0;5,0;6,0;6,0;0,250
+Hub- und Steuerungsmodule;Marktpotenzial;;Marktgröße;Volumen 345 Mio. €;Chance;0,20;7,2;7,2;7,2;7,2;8,2;1,440
+Hub- und Steuerungsmodule;Marktpotenzial;;Marktwachstum;+9,2 % p. a.;Chance;0,15;9,2;9,2;8,2;9,2;10,0;1,380
+Hub- und Steuerungsmodule;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;6,0;6,0;5,0;5,0;6,0;0,600
+Hub- und Steuerungsmodule;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;7,0;7,0;6,0;6,0;7,0;0,700
+Hub- und Steuerungsmodule;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;9,0;9,0;9,0;9,0;9,0;0,450
+Hub- und Steuerungsmodule;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;6,0;6,0;6,0;6,0;6,0;0,300
+Hub- und Steuerungsmodule;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;4,0;5,0;3,0;4,0;5,0;0,200
+Hub- und Steuerungsmodule;Marktstruktur;Lieferanten;Faktorpreise;Materialquote +0,7 %-Pkt.;Risiko;0,02;4,2;6,2;3,2;5,2;6,2;0,084
+Hub- und Steuerungsmodule;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;6,0;7,0;5,0;6,0;6,0;0,300
+Hub- und Steuerungsmodule;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;8,0;8,0;8,0;8,0;9,0;0,800
+Hub- und Steuerungsmodule;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;9,0;9,0;9,0;9,0;9,0;0,270
+Hub- und Steuerungsmodule;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;8,0;8,0;7,0;7,0;8,0;0,400
+Hub- und Steuerungsmodule;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;9,0;9,0;9,0;10,0;10,0;0,450
+Ersatzteile und Nachrüstung;Marktpotenzial;;Marktgröße;Volumen 58 Mio. €;Chance;0,20;4,3;4,5;4,3;4,3;5,3;0,860
+Ersatzteile und Nachrüstung;Marktpotenzial;;Marktwachstum;+4,5 % p. a.;Chance;0,15;6,5;5,7;5,5;6,5;7,5;0,975
+Ersatzteile und Nachrüstung;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;7,0;7,0;6,0;6,0;7,0;0,700
+Ersatzteile und Nachrüstung;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;8,0;8,0;7,0;7,0;8,0;0,800
+Ersatzteile und Nachrüstung;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;9,0;9,0;9,0;9,0;9,0;0,450
+Ersatzteile und Nachrüstung;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;7,0;7,0;7,0;7,0;7,0;0,350
+Ersatzteile und Nachrüstung;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;6,0;7,0;5,0;6,0;7,0;0,300
+Ersatzteile und Nachrüstung;Marktstruktur;Lieferanten;Faktorpreise;Materialquote +1,1 %-Pkt.;Risiko;0,02;4,0;6,0;3,0;5,0;6,0;0,080
+Ersatzteile und Nachrüstung;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;7,0;8,0;6,0;7,0;7,0;0,350
+Ersatzteile und Nachrüstung;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;9,0;9,0;9,0;9,0;10,0;0,900
+Ersatzteile und Nachrüstung;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;9,0;9,0;9,0;9,0;9,0;0,270
+Ersatzteile und Nachrüstung;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;8,0;8,0;7,0;7,0;8,0;0,400
+Ersatzteile und Nachrüstung;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;7,0;7,0;7,0;8,0;8,0;0,350
+Objektprojekte;Marktpotenzial;;Marktgröße;Volumen 512 Mio. €;Chance;0,20;7,8;7,1;7,8;7,8;8,8;1,560
+Objektprojekte;Marktpotenzial;;Marktwachstum;+5,1 % p. a.;Chance;0,15;6,9;7,5;5,9;6,9;7,9;1,035
+Objektprojekte;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;3,0;3,0;2,0;2,0;3,0;0,300
+Objektprojekte;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;5,0;5,0;4,0;4,0;5,0;0,500
+Objektprojekte;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;5,0;5,0;5,0;5,0;5,0;0,250
+Objektprojekte;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;6,0;6,0;6,0;6,0;6,0;0,300
+Objektprojekte;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;5,0;6,0;4,0;5,0;6,0;0,250
+Objektprojekte;Marktstruktur;Lieferanten;Faktorpreise;Materialquote +7,2 %-Pkt.;Risiko;0,02;1,2;3,2;1,0;2,2;3,2;0,024
+Objektprojekte;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;4,0;5,0;3,0;4,0;4,0;0,200
+Objektprojekte;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;5,0;5,0;5,0;5,0;6,0;0,500
+Objektprojekte;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;7,0;7,0;7,0;7,0;7,0;0,210
+Objektprojekte;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;7,0;7,0;6,0;6,0;7,0;0,350
+Objektprojekte;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;7,0;7,0;7,0;8,0;8,0;0,350
+Unternehmen;Marktpotenzial;;Marktgröße;Volumen 1,89 Mrd. €;Chance;0,20;7,00;6,99;7,00;7,00;8,00;1,400
+Unternehmen;Marktpotenzial;;Marktwachstum;+3,1 % p. a.;;0,15;5,78;5,77;4,78;5,78;6,76;0,867
+Unternehmen;Marktstruktur;Wettbewerber;Zahl der Wettbewerber;3 große, 10 kleine;Risiko;0,10;4,66;4,70;3,66;3,66;4,66;0,466
+Unternehmen;Marktstruktur;Wettbewerber;Größe der Wettbewerber;100–10.000 Beschäftigte;Risiko;0,10;5,89;5,91;4,89;4,89;5,89;0,589
+Unternehmen;Marktstruktur;Wettbewerber;Eintrittsbarrieren;hoch (Produkttechnik);Chance;0,05;6,80;6,84;6,80;6,80;6,80;0,340
+Unternehmen;Marktstruktur;Lieferanten;Verhandlungsstärke;eher schwach;Chance;0,05;5,77;5,75;5,77;5,77;5,77;0,288
+Unternehmen;Marktstruktur;Lieferanten;Störanfälligkeit;Qualitätsmängel nehmen zu;Risiko;0,05;4,63;5,61;3,63;4,63;5,63;0,232
+Unternehmen;Marktstruktur;Lieferanten;Faktorpreise;Zinkpreis +35 %;Risiko;0,02;3,28;5,34;2,35;4,28;5,28;0,066
+Unternehmen;Marktstruktur;Abnehmer;Verhandlungsstärke;nimmt zu (Boni);Risiko;0,05;4,34;5,32;3,34;4,34;4,34;0,217
+Unternehmen;Marktstruktur;Abnehmer;Produktbindung;dauerhafte Beziehungen;Chance;0,10;7,42;7,52;7,42;7,42;8,42;0,742
+Unternehmen;Marktstruktur;Abnehmer;Preissensitivität;kaum ausgeprägt;Chance;0,03;7,51;7,49;7,51;7,51;7,51;0,225
+Unternehmen;Produktpotenzial;;Substitutionsgefahr;wenige Ersatzprodukte;Chance;0,05;6,91;6,88;5,91;5,91;6,91;0,346
+Unternehmen;Produktpotenzial;;Entwicklungsfähigkeit;Sensorik, Vernetzung;Chance;0,05;6,91;6,85;6,91;7,91;7,91;0,346

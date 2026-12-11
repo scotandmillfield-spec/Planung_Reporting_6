@@ -2354,6 +2354,32 @@
    ],
    "alt": "Strategische Planung zum 30.06.2027 in zwei verknüpften Tabellen. Links zwanzig Kriterien des Status quo, gegliedert nach fünf BCR-Feldern, jeweils als Stärke oder Schwäche mit einer Bewertung von 1 bis 10; es überwiegen die Schwächen, am schwächsten ist das Feld Prozesse. Rechts siebzehn strategische Ziele mit Priorität und die neunzehn zugeordneten Projekte mit Fertigstellungsgrad; im Mittel sind die begonnenen Projekte zu 43 % fertig, zwei Ziele haben noch kein Projekt."
   },
+  "3.99": {
+   "status": "pruefung",
+   "datei": "Umweltanalyse_in_Form_der_Pest-Analyse",
+   "kommentare": [
+    "Aufbau: oben Umweltattraktivität nach den vier Bereichen (Matrix mit Abweichungsbalken) und Zeitvergleich mit drei Szenarien 2030 (Balken: Vorjahr grau, Ist anthrazit, Szenarien wie Plan mit Kontur); unten alle 24 Faktoren in zwei Blöcken mit Lage, Chance/Risiko, Profil 1–10, Gewicht und Punkten – statt Punktraster, Zahlenkolonnen und Bullet-Chart mit roter Linie.",
+    "Gewichte und Bewertungen des Originals übernommen; drei Faktoren an das Cockpit-Modell angepasst: Arbeitsmarkt „sehr gut“ (9) → „Fachkräfte knapp“ (4, Risiko), Zinsentwicklung „sehr niedrig“ → „steigend“, Kapitalregulierung „gering“ (als Chance mit Bewertung 3) → „Kredite strenger“ (Risiko). Umweltattraktivität deshalb 5,87 statt 6,12.",
+    "Szenarien „worst, middle, best“ heißen „2030 pessimistisch, realistisch, optimistisch“ und sind als ganzzahlige Bewertungen je Faktor hinterlegt (Summen 4,87 / 5,80 / 6,80; Original 5,51 / 5,81 / 6,73). Neu: Bewertung des Vorjahres 2026 (6,02).",
+    "Die Spalten „Ø Szenario“ und „Δ Ø Szen.“ (Mittel dreier Szenarien) entfallen; verglichen wird mit einem gewählten Stand (Datenschnitt „Vergleich“ statt Auswahlfeld „Bewertung“), die Abweichung ist nach Wirkung gefärbt.",
+    "„O/T“ des Originals als „C/R“ (Chance/Risiko) wie in der BCR-Card; „gew. PZ 2021“ auf 2027 fortgeschrieben; Filter Firma, BU/SGE und Jahr entfallen (die Umweltanalyse gilt für das Unternehmen).",
+    "Klick auf einen Bereich oder Faktor zeigt dessen Entwicklung im Zeitvergleich; die Faktoren sind Grundlage der Chancen und Risiken in der SWOT-Analyse (Abb. 3.103)."
+   ],
+   "alt": "Umweltanalyse nach dem PEST-Schema zum 30.06.2027. Oben links die Umweltattraktivität nach den Bereichen politisch, wirtschaftlich, sozio-kulturell und technologisch mit Gewicht, Punkten und Abweichung zum gewählten Vergleich, rechts der Zeitvergleich: 6,02 Punkte im Vorjahr, 5,87 heute und zwischen 4,87 und 6,80 in den Szenarien für 2030. Unten 24 Umweltfaktoren mit Lage, Kennzeichnung als Chance oder Risiko, Bewertung auf einer Skala von 1 bis 10, Gewicht und Punktwert."
+  },
+  "3.100": {
+   "status": "pruefung",
+   "datei": "Marktanalyse",
+   "kommentare": [
+    "Aufbau: links die 13 Kriterien in der Gliederung des Originals (Marktpotenzial; Marktstruktur mit Wettbewerbern, Lieferanten, Abnehmern; Produktpotenzial) mit Lage, Chance/Risiko, Profil 1–10, Gewicht und Punkten; rechts neu die Marktattraktivität aller sechs Business Units und der Zeitvergleich mit drei Szenarien 2030 – statt Punktraster, Zahlenkolonnen und Bullet-Chart.",
+    "Gewichte und Bewertungen des Originals als Basis; Bewertung jetzt je Business Unit, Unternehmen = umsatzgewichteter Durchschnitt. Marktgröße, Marktwachstum und Faktorpreise sind aus dem Cockpit-Modell abgeleitet (Marktvolumen 1,89 Mrd. €, Marktwachstum +3,1 % p. a., Zinkpreis +35 %).",
+    "Marktattraktivität des Unternehmens 6,12 statt 6,34: Faktorpreise 3 statt 5 und Verhandlungsstärke der Abnehmer 5 statt 6 (Zinkpreis und höhere Boni im Modell). Widerspruch im Original behoben: beim Produktpotenzial standen die Punkte bei 3 und 5, die Punktwerte entsprachen 7 – hier 7.",
+    "Szenarien „worst, mittle, best“ → „2030 pessimistisch, realistisch, optimistisch“ (5,60 / 5,94 / 6,71); neu das Vorjahr 2026 (6,27). Die Spalten „Ø Szenario“ und „Δ Ø Szen.“ entfallen zugunsten des wählbaren Vergleichs.",
+    "Die Werte je Business Unit sind die Achsenwerte der McKinsey-Matrix (Abb. 3.105, Paket strategie_b).",
+    "„O/T“ als „C/R“ (Chance/Risiko); Klick auf eine Business Unit filtert, Klick auf ein Kriterium zeigt es je Business Unit und im Zeitvergleich."
+   ],
+   "alt": "Marktanalyse zum 30.06.2027. Links dreizehn Kriterien in den Gruppen Marktpotenzial, Marktstruktur und Produktpotenzial mit Lage, Kennzeichnung als Chance oder Risiko, Bewertung von 1 bis 10, Gewicht und Punktwert; die Marktattraktivität des Unternehmens beträgt 6,12 von 10 Punkten. Rechts oben der Vergleich der sechs Business Units von 5,34 (Auszugssysteme) bis 7,37 (Hub- und Steuerungsmodule), darunter Vorjahr, Ist und drei Szenarien für 2030 zwischen 5,60 und 6,71 Punkten."
+  },
   "3.101": {
    "status": "pruefung",
    "datei": "Ansatz_des_strategischen_Managements_nach_Wertketten",
@@ -2512,6 +2538,19 @@
    ],
    "alt": "Kostendiagramm der flexiblen Plankostenrechnung mit der Beschäftigung auf der waagerechten und den Kosten auf der senkrechten Achse: Die verrechneten Plankosten steigen vom Ursprung, die Sollkosten von den Fixkosten aus bis zu den Plankosten bei Planbeschäftigung; dazu kommen Fixkosten- und Nutzkostenlinie. Bei Istbeschäftigung zerlegen gestapelte Flächen den Abstand zwischen Istkosten zu Istpreisen und verrechneten Plankosten in Preis-, Verbrauchs- und Beschäftigungsabweichung (Verbrauchs- und Beschäftigungsabweichung bilden die Mengenabweichung, die Beschäftigungsabweichung entspricht den Leerkosten); eine Symbolliste erklärt alle Größen und Formeln."
   },
+  "3.127": {
+   "status": "pruefung",
+   "datei": "Werksergebnis-Fertigungskostenstellenanalyse",
+   "kommentare": [
+    "Kostenstellenbericht als Matrix mit Abweichungsbalken in Tsd. € (nach Wirkung) statt roter Prozentbalken; Zeilen nach Kostenstellenbogen: Personal, Sachkosten, Primärkosten, ILV, Gesamtkosten, verrechnete Plankosten, Über-/Unterdeckung, Belegungszeit, Kostensatz.",
+    "Drei Ampel-Balken → Bullet-Charts Deckungsgrad und Beschäftigungsgrad (Plan 100 %, Vorjahr) sowie Abweichungsbalken Verbrauchsabweichung; zwei Diagramme „Personalkosten periodisch/kumuliert“ → ein Verlauf mit Umschalter, per Klick für jede Kostenart.",
+    "Auswahl erweitert: alle Fertigungskostenstellen, Werk Nord, Werk Süd oder einzelne Kostenstelle 3100–3500 (Original: nur „20100 Fertigungskostenstelle A“) – damit ist das „Werksergebnis“ der Caption als Summe der Über-/Unterdeckungen sichtbar.",
+    "Werte aus dem Cockpit-Modell; Anker des Originals nicht übernommen: Beschäftigungsgrad 108,5 % (Original 80,3 %), Verbrauchsabweichung +0,2 % (18,3 %), Deckungsgrad 101,3 % (92,1 %) – das Modell hat 2027 hohe Auslastung (91,6 %), ein Beschäftigungsgrad von 80 % widerspräche dem. Im Original zudem Soll 12.000 bei Plan 70.000 für Fertigungslöhne und Leerkosten −133,8 %.",
+    "Annahmen: eine Bezugsgröße (Belegungszeit der Anlagen) statt Fertigungs- und Rüstzeit getrennt; Kostenarten des Modells (Löhne, Gehälter, Sozialabgaben, Leiharbeit statt Rüst-/Fertigungslöhne); Energie und Miete sind Primärkosten, ILV = Instandhaltung, Qualitätssicherung, Arbeitsvorbereitung (als fix geplant); Leer-/Nutzkosten als Beschäftigungsabweichung im Tooltip.",
+    "Frage: Sollen Leer- und Nutzkosten als eigene Zeilen in den Bericht (Bezug zu Abb. 3.126)?"
+   ],
+   "alt": "Kostenstellenbericht der flexiblen Plankostenrechnung für die Fertigungskostenstellen Januar–Juni 2027: links eine Matrix je Kostenart mit Plankosten variabel und fix, Soll, Ist und Verbrauchsabweichung als Balken (Gesamtkosten nach ILV 39,3 Mio. € bei Soll 39,2 Mio. €; Leiharbeit deutlich über, Löhne unter Soll), darunter verrechnete Plankosten, Überdeckung 510 Tsd. €, Belegungszeit und Kostensatz. Rechts Deckungsgrad 101,3 %, Verbrauchsabweichung +0,2 % und Beschäftigungsgrad 108,5 % als Bullet-Charts sowie die Personalkosten je Monat 2027 als Säulen gegen Soll bzw. Plan und Vorjahr."
+  },
   "3.138": {
    "status": "pruefung",
    "datei": "Einkauf_Start-Cockpit",
@@ -2550,6 +2589,133 @@
     "Ergebnis: 12 von 28 Artikeln und 14 von 29 Lieferanten bilden Klasse A – die Konzentration ist im Modell schwächer als im Original (5 von 14). Bei Bedarf müsste das Basismodell stärker konzentrieren."
    ],
    "alt": "ABC-Analyse des Einkaufs nach EK-Volumen Januar bis Juni 2027 in vier Ranglisten: Einkaufsartikel, Lieferanten, Warengruppen und Einkäufer, jeweils mit Klasse, Wert in T€, Anteil als Balken, kumuliertem Anteil und Monatstrend. 12 von 28 Artikeln und 14 von 29 Lieferanten gehören zur Klasse A und bringen gut 80 % des EK-Volumens; größter Artikel ist die Zinklegierung mit 13,1 %, größte Warengruppe sind Fremdleistungen mit 30,5 %. Die ersten neun Ränge stehen einzeln, die übrigen sind je Klasse zusammengefasst."
+  },
+  "3.141": {
+   "status": "pruefung",
+   "datei": "Einkauf_XYZ-Analyse",
+   "kommentare": [
+    "Neu gegliedert in drei Spalten X | Y | Z: oben je Klasse der Monatsverbrauch eines Artikels (Säulen Juli 2026 – Juni 2027, Vorjahresmonat als Strich, Mittelwert und Band ± eine Standardabweichung), darunter die Artikel der Klasse nach Verbrauchswert mit Anteil und Variationskoeffizient (VK). Das große Liniendiagramm des Originals („letzte 01–12 M / 13–24 M“) ist darin aufgegangen; Klick auf einen Artikel zeigt dessen Verlauf.",
+    "Klassen berechnet aus zwölf Monatsverbräuchen: X bis 25 %, Y bis 50 %, Z über 50 % (Grenzen stehen in der Filterzeile; im Original fehlten sie, und die Werte waren widersprüchlich – „Variantenkoeffizient“ bis 891 %). Ergebnis: 10 X-Artikel (48,5 % des Verbrauchswerts), 10 Y (30,5 %), 8 Z (21,0 %) – nahe am Original (43,4 / 37,7 / 18,9 %).",
+    "Wichtige Annahme, bitte prüfen: Der Verbrauch des Basismodells ist der geglättete Bedarf laut Stückliste (VK aller Artikel 6–17 %, es gäbe nur X-Artikel). Das Bereichsmodul leitet deshalb Lagerentnahmen ab, die dem XYZ-Verhalten der Stammdaten folgen (gleichmäßig, in Losen, sporadisch) und je Kalenderhalbjahr exakt dem Modellverbrauch entsprechen. Besser wäre, diese Schwankung ins Basismodell zu übernehmen.",
+    "Summe und Anteil beruhen auf dem Verbrauchswert in T€ (Menge × Einstandspreis), weil sich Tonnen, Meter und Stück nicht addieren lassen; der VK wird aus den Mengen berechnet. Die Spalte „Mittelwert des WV“ steht je Artikel im Diagramm (Ø ± Standardabweichung) und im Tooltip.",
+    "Filter Warengruppe und Lager bleiben; „Kennzahl“ und „Monat/Jahr“ entfallen (ein Wert). Polyamid-Granulat hat im Modell keinen Bedarf und erscheint nicht.",
+    "Klassensumme steht unten; ihr VK ist der Variationskoeffizient des gesamten Verbrauchswerts der Klasse (Ausgleichseffekt)."
+   ],
+   "alt": "XYZ-Analyse des Einkaufs in drei Spalten für X-, Y- und Z-Artikel. Oben zeigt je Klasse ein Säulendiagramm den Monatsverbrauch eines Artikels von Juli 2026 bis Juni 2027 mit Mittelwert und Streuband: Zinklegierung gleichmäßig (Variationskoeffizient 9,2 %), Lohnbeschichtung schwankend (34,0 %), Objektausstattung sporadisch (79,3 %). Darunter listet je Klasse eine Tabelle die Artikel mit Verbrauchswert, Anteil und Variationskoeffizient; 10 X-Artikel stehen für 48,5 %, 10 Y-Artikel für 30,5 % und 8 Z-Artikel für 21,0 % des Verbrauchswerts."
+  },
+  "3.142": {
+   "status": "pruefung",
+   "datei": "Einkauf_Geo-_und_Strukturanalysen",
+   "kommentare": [
+    "Gleiche Bildsprache wie Abb. 3.112 (Vertrieb): Kachelkarte der sieben Regionen (Deutschland Nord, West, Mitte, Ost, Süd; Österreich; Schweiz) ohne Kartenhintergrund, Helligkeit = Anteil; in der Kachel EK-Volumen, Anteil, Zahl der Lieferanten und ΔVJ. Ersetzt die DACH-Landkarte mit zwei Säulen je Land.",
+    "Die beiden Kreisdiagramme sind Tabellen mit Anteilsbalken und ΔVJ: Warengruppen des Modells (sieben statt „Kunststoffe, Metall, Holz, Baustoffe, Sonstige“) und Lieferantenklassen A/B/C nach EK-Volumen (A bis 80 %, B bis 95 %, wie in 3.140).",
+    "„EK-Menge in t“ entfällt (Einkaufsartikel haben verschiedene Einheiten); zweite Kennzahl ist stattdessen die Zahl der Bestellungen, dazu je Region die Zahl der Lieferanten.",
+    "Zahlenbasis: jede Sicht summiert auf 71,5 Mio. € (Januar–Juni 2027, Vorjahr 58,9). Im Original 204 / 180 / 270 Mio. €. Österreich und Schweiz liefern 27,2 %, Region Süd nur 3,5 % (ein Lieferant).",
+    "ΔVJ nach Wirkung: steigendes EK-Volumen rot (Kosten) – deshalb durchgehend rot bei +21,4 %. Bitte bestätigen (siehe 3.139).",
+    "Die zwölf Filterfelder des Originals entfallen; gefiltert wird per Klick auf Region, Warengruppe oder Klasse (Kreuzfilter), Schalter Kennzahl."
+   ],
+   "alt": "Geo- und Strukturanalyse des Einkaufs für Januar bis Juni 2027. Links eine Kachelkarte der sieben Lieferantenregionen mit EK-Volumen, Anteil, Zahl der Lieferanten und Veränderung zum Vorjahr; West und Ost liegen mit je 13,5 Mio. € vorn, Österreich und Schweiz liefern zusammen 27,2 %, Süd nur 3,5 %. Rechts zwei Tabellen mit Anteilsbalken: nach Warengruppen (Fremdleistungen 30,5 %, Metalle 24,7 %) und nach Lieferantenklassen (14 A-Lieferanten liefern 80,5 % des EK-Volumens von 71,5 Mio. €)."
+  },
+  "3.143": {
+   "status": "pruefung",
+   "datei": "Einkauf_Einkaeuferanalyse",
+   "kommentare": [
+    "Aufbau wie im Original: EK-Volumen je Monat und kumuliert, darunter Einkäufergruppe › Einkäufer – jetzt auf dem Cockpit-Modell: drei Gruppen (Produktionsmaterial, Zukaufteile, Dienstleistungen) mit sechs Einkäufern aus den Stammdaten statt „Einkäufergr. A/B“; Gesamt 71,5 Mio. € wie auf allen Einkaufsseiten (Original: Tabelle 5,96 Mio. €, Diagramme bis 1,4 Mio. €).",
+    "Tabelle: Trend als schlichte Säulen, Ist, Plan, Vorjahr, ΔPL als Abweichungsbalken, ΔPL % und ΔVJ % nach Wirkung (Mehrvolumen rot), Bestellungen, Ø Bestellwert, Saving, Saving-Quote gegen das Ziel 3 %. ΔVJ absolut entfällt, Rot-Gelb-Grün-Skala und schwarze Trendkästen entfallen.",
+    "Saving = Verhandlungsbasis − EK-Volumen; Summe 2.290 T€ = 3,1 % wie im Start-Cockpit. Negative Savings wie im Original (−29, −17) kommen im Modell nicht vor; Spanne 2,5 % (Frau Sippel) bis 3,5 % (Herr Maier).",
+    "Diagramme mit Forecast Juli–Dezember; Klick auf Gruppe oder Einkäufer filtert sie. Datenschnitte Warengruppe, Lieferantenland, Monat (kumuliert bis); Produktgruppe, Organisation, Bestelltyp, Region und Jahr des Originals entfallen.",
+    "Hinweis Basismodell: „Frau Dorn“ ist zugleich Einkäuferin (Zukaufteile) und Verantwortliche der Kostenstelle 1200 Finanzen und Controlling – Namensdopplung, ggf. im Basismodell umbenennen."
+   ],
+   "alt": "Einkäuferanalyse für 2027: zwei Säulendiagramme zeigen das EK-Volumen je Monat und kumuliert neben Plan und Vorjahr (71,5 Mio. € bis Juni, 2,3 % über Plan). Darunter eine Tabelle der drei Einkäufergruppen mit ihren sechs Einkäufern: Trend, Ist, Plan, Vorjahr, Planabweichung als Balken, Bestellungen, durchschnittlicher Bestellwert, Saving und Saving-Quote. Die größte Planabweichung hat Herr Maier mit +1.280 T€; die Saving-Quoten reichen von 2,5 % bis 3,5 % bei einem Ziel von 3,0 %."
+  },
+  "3.150": {
+   "status": "pruefung",
+   "datei": "Projekte_Start-Cockpit",
+   "kommentare": [
+    "Als Dashboard 1024 × 646 auf dem Cockpit-Modell neu gebaut; Anker erhalten: DB-I-Quote 4,7 % (Plan 12,0 %, Vorjahr 7,0 %), Produktivität Montage 70,7 %, Fakturierungsgrad 53,1 % (Original 53,9 %), Ø Terminverzug 32 Tage (Original 31).",
+    "Fünf Einzeldiagramme mit roter Linie unklarer Bedeutung ersetzt durch Bullet-Charts in einem Visual (Ist, Plan bzw. Ziel als Strich, Vorjahr grau) mit ΔPL und ΔVJ nach Wirkung; Datenschnitt Niederlassung wirkt auf alle Kennzahlen.",
+    "Risikoindex: Ø je laufendes Projekt netto 31,4 (brutto 43,7) = Mittel der Projektwerte aus Abb. 3.157. Der Originalwert 214,3 passte nicht zu den Projektwerten (max. 98); Plan- und Vorjahreswert gibt es nicht („–“).",
+    "DB-Diagramm: DB I der Business Unit Objektprojekte kumuliert in T€ (Ist/Forecast vor Plan, Vorjahr als Strich) statt Säulen-Linien-Mix ohne Einheit; Werte = DB-Rechnung der Leitung.",
+    "Navigation als Linkliste zu Abb. 3.151–3.158; „Leistung & Qualität“ und „Cash-Pooling“ haben keine eigene Abbildung und entfallen, Reiter „Operativ/Strategisch/Planung“ ebenso.",
+    "Navigationstitel von Abb. 3.152 für die 200-px-Spalte auf „Übersicht mit Kontextmenü“ gekürzt (nur in den Projektseiten; Wunsch: in seiten.json übernehmen)."
+   ],
+   "alt": "Start-Cockpit des Projekt-Controllings für Januar bis Juni 2027: fünf Bullet-Charts für DB-I-Quote (4,7 % statt 12,0 % im Plan), Produktivität der Montage (70,7 %), durchschnittlichen Terminverzug (31,8 Tage), Fakturierungsgrad (53,1 %) und Risikoindex netto (31,4) mit Abweichungen zu Plan und Vorjahr. Darunter der kumulierte DB I der Objektprojekte 2027 als Säulen gegen Plan und Vorjahr: 524 T€ bis Juni statt 1.296 T€, Forecast Dezember 1.167 T€ gegenüber 2.417 T€ im Plan. Rechts eine Linkliste zu den Analyseseiten und den übrigen Bereichen."
+  },
+  "3.151": {
+   "status": "pruefung",
+   "datei": "Projektuebersicht",
+   "kommentare": [
+    "Tabelle der 20 Objektprojekte des Cockpit-Modells (Original: 21 Hochbauprojekte einer „BI-Consult“); Spaltengruppen des Originals erhalten: Auftrag, Erfolg (DB II FC, CPI), Leistung (SPI, Fertigstellung), Termin, Finanzen (Fakturierung, Cashflow), Risiko.",
+    "Rot-Gelb-Grün-Zellen ersetzt: CPI/SPI als Zahl mit Farbe nach Wirkung (< 1 rot), DB II und Terminverzug als Abweichungsbalken an der Nulllinie, Fertigstellung und Fakturierung als Balken ab Null; Verzug positiv = später (Original negativ).",
+    "Status in den Begriffen der Abb. 3.3–3.5: „Umsetzung“ (Modell: in Arbeit) und „erledigt“ (abgeschlossen); Projektnummern, Kunde, Verantwortliche und Termine im Tooltip.",
+    "„CF FC“ des Originals ist hier der kumulierte Projekt-Cashflow bis zum Stichtag (Zahlungen inkl. Anzahlung − Einzelkosten); Risikoindex = Summe Ausmaß × Eintritt netto.",
+    "Modellbefund: 16 von 20 Projekten haben einen negativen DB II laut Forecast, weil die Business Unit Objektprojekte ihre Gemeinkosten nicht deckt (DB III Jan–Jun 2027: −831 T€). Bitte prüfen, ob das so gewollt ist.",
+    "Filter Kunde, Branche, Sparte, Monat, Jahr ersetzt durch Datenschnitte Niederlassung, Projektleiter, Gebäudetyp, Auftraggeber, Status; Summenzeile ergänzt, Spalten sortierbar."
+   ],
+   "alt": "Tabelle der 20 Objektprojekte zum 30.06.2027, gruppiert nach Status (sieben in Umsetzung, 13 erledigt), mit Gesamtwert, DB II laut Forecast, CPI, SPI, Fertigstellung, Terminverzug in Tagen, Fakturierung, kumuliertem Cashflow und Risikoindex. Abweichungsbalken zeigen, dass 16 Projekte ihre Gemeinkosten nicht decken; den größten Verzug in Umsetzung hat der Schulcampus Nord mit 60 Tagen bei CPI 0,90 und SPI 0,85. Die Summenzeile nennt 68,9 Mio. € Gesamtwert, DB II −3,2 Mio. €, CPI 0,95 und SPI 0,98."
+  },
+  "3.152": {
+   "status": "pruefung",
+   "datei": "Projektuebersicht_mit_Kontextmenue",
+   "kommentare": [
+    "Gleiche Tabelle und gleicher Code wie Abb. 3.151; zusätzlich das Kontextmenü als Inhalt der Abbildung: im Druck geöffnet am Projekt Schulcampus Nord (Zeile grau markiert), in der HTML-Fassung per Klick oder Rechtsklick auf jede Zeile, Esc schließt.",
+    "Zwei Ebenen schattierter Schaltflächen ersetzt durch eine neutrale, gegliederte Liste (weiß, dünner Rahmen, ohne Schatten): Einzelprojekt-Controlling (Abb. 3.153–3.157, das Projekt wird per ?projekt= mitgegeben), Multiprojekt-Controlling (Abb. 3.158, Start-Cockpit), Strategisches Controlling (Abb. 3.4 und 3.5).",
+    "„Leistung/Qualität“ und „Projektplanung“ haben keine eigene Abbildung und entfallen.",
+    "Frage an den Autor: Sollen die Absprünge ins strategische Controlling (Abb. 3.4/3.5, anderer Datensatz) im Menü bleiben?"
+   ],
+   "alt": "Die Projektübersicht aus Abb. 3.151 mit geöffnetem Kontextmenü am Projekt Schulcampus Nord, dessen Zeile grau markiert ist. Das Menü nennt Projekt und Status und bietet als gegliederte Liste die Absprünge zum Einzelprojekt-Controlling (Projektinformationen, Erfolg, Termine, Finanzen, Risiken), zum Multiprojekt-Controlling (Ressourcen, Start-Cockpit) und zum strategischen Controlling (Projektportfolio, Roadmap)."
+  },
+  "3.153": {
+   "status": "pruefung",
+   "datei": "Projektinformationen-Kommentare-Massnahmen",
+   "kommentare": [
+    "Steckbrief eines Objektprojekts aus dem Cockpit-Modell, Standard P2605 Schulcampus Nord (Original: P13 Gebäude P1); Datenschnitt Projekt, auch per Absprung aus Abb. 3.152 (?projekt=).",
+    "Kennzahlenzeile mit denselben Spalten und Farben wie Abb. 3.151 statt gefärbter Zellen; Botschaft nennt Fertigstellung, Kostenabweichung und Terminverzug.",
+    "Projektinformationen in vier Blöcken (Auftrag, Kunde und Objekt, Verantwortliche, Termine Plan/Forecast/Ist mit Laufzeit in Tagen). Firma „BI-Consult“, Sparte, Telefonnummern und E-Mail-Adressen entfallen; Namen frei erfunden.",
+    "Kommentar und Maßnahmen getrennt: Kommentar in Sätzen mit Verfasserin und Datum, Maßnahmen als Tabelle mit Ticket, verantwortlicher Stelle, Termin und Status (im Original „Wer/Wann“ im Fließtext, Tickets als lose Liste). Texte werden im Bereichsmodul aus der Lage des Projekts erzeugt (CPI, Verzug, überfällige Rechnungen, größtes Risiko).",
+    "Die Personenwertung „Der Projektleiter ist zu unerfahren“ und die Symbole (Lautsprecher, Papierkorb, Bearbeiten) wurden nicht übernommen.",
+    "Frage an den Autor: Soll die Erfassung von Kommentaren (Schreibfunktion) in der HTML-Fassung angedeutet werden?"
+   ],
+   "alt": "Steckbrief des Projekts P2605 Schulcampus Nord zum 30.06.2027: eine Kennzahlenzeile (69 % fertig, CPI 0,90, SPI 0,85, 60 Tage Verzug, DB II laut Forecast −399 T€), darunter Stammdaten zu Auftrag, Kunde und Objekt, Verantwortlichen und Terminen (Laufzeit 475 statt 422 Tage). Unten links der Kommentar des Projektcontrollings zu Ursachen der Kostenüberschreitung, rechts vier Maßnahmen mit Ticket, verantwortlicher Stelle, Termin und Status."
+  },
+  "3.154": {
+   "status": "pruefung",
+   "datei": "Projekterfolg",
+   "kommentare": [
+    "Projekterfolgsrechnung je Objektprojekt aus dem Cockpit-Modell (Standard P2605 Schulcampus Nord): Spalten Auftrag, Nachträge, Plan gesamt, Ist, Rest, Forecast wie im Original; ΔPL als Abweichungsbalken nach Wirkung statt roter Zahlen nach Vorzeichen. „Ø FC %“ und „ΔFC-PL %“ stehen im Tooltip.",
+    "Zeilen an das DB-Schema des Cockpits angeglichen: Material (statt Wareneinsatz), Fremdleistungen, Montage (statt Personalkosten), DB I, Material-/Fertigungsgemeinkosten, DB II. Summe aller Projekte = Business Unit Objektprojekte der DB-Rechnung.",
+    "„DB 3 nach Risiko“ und „DB 4 nach kalk. Zinsen“ heißen „Ergebnis nach Risiko“ bzw. „nach Zinsen“, weil DB III im Cockpit das Ergebnis der Business Unit ist. Drohverluste und Rückstellungen sind zu einer kalkulatorischen Risikovorsorge zusammengefasst (Erwartungswert der Netto-Risiken aus Abb. 3.157 für die Restleistung); kalkulatorische Zinsen 6 % p. a. auf das gebundene Kapital. Beide Größen stehen nicht in der GuV des Modells – bitte fachlich prüfen.",
+    "Wasserfall als waagerechte Kostenbrücke (Auftrag + Nachträge = Plan, Ist + Rest = Forecast, ΔPL) mit Werten statt sieben Farben ohne Achsenwerte.",
+    "Earned-Value-Analyse: „Pl/Soll/Ist“ heißen Planwert, Fertigstellungswert, Istkosten (Einzelkosten); SPI 0,85 und CPI 0,90 mit Termin- und Kostenabweichung in T€ statt orange hinterlegter Zellen. Der Fertigstellungsgrad steht in der Botschaft.",
+    "Originalwerte (Auftrag 1.200 T€, DB 2 FC −244, SPI 0,64, CPI 0,75) durch Modellwerte ersetzt."
+   ],
+   "alt": "Projekterfolgsrechnung des Projekts Schulcampus Nord zum 30.06.2027 mit den Spalten Auftrag, Nachträge, Plan gesamt, Ist, Rest und Forecast vom Umsatz bis zum Ergebnis nach kalkulatorischen Zinsen; Abweichungsbalken zeigen Mehrkosten bei Material und Fremdleistungen, der DB II fällt laut Forecast auf −399 T€ statt 160 T€ im Plan. Rechts eine Kostenbrücke vom Plan (4.832 T€) zum Forecast (5.391 T€) und die Earned-Value-Analyse mit Planwert 3.530, Fertigstellungswert 3.016 und Istkosten 3.356 T€, SPI 0,85 und CPI 0,90."
+  },
+  "3.160": {
+   "status": "pruefung",
+   "datei": "Vollzeitkraefteanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: FTE und Köpfe aus den Einzelsätzen der Mitarbeitenden, Soll = Stellenplan (Plan-FTE des Basismodells); 1.154,4 FTE am 30.06.2027, Besetzung 99,8 % wie im Start-Cockpit. Die Originalwerte (Ø 345,8 FTE in „KST 1“, Teilzeitquote 39,5 %) gehörten zu einem Bereich und passen nicht zum Modell (Teilzeitquote 9,1 %).",
+    "Liniendiagramm mit abgeschnittener Achse (ab 334) ersetzt durch Säulen ab null (Ist, Forecast grau, Soll als Rahmen, Vorjahr als Strich) mit eigener Abweichungszeile ΔSoll.",
+    "Tabelle: Januar–Juni, Ø Ist, ΔSoll als neutraler Balken, Dezember (Forecast), Teilzeitquote; Juli–November nur im Diagramm und in „Werte als Tabelle“. Spalte ΔSoll % entfällt aus Platzgründen (im Tooltip).",
+    "Organisation Unternehmen › Bereich › Kostenstelle statt „Bereich 1, Bereich 2, Bereich 2, Bereich 2“; Datenschnitte Bereich, Kostenstelle, Mitarbeitergruppe, Kennzahl (FTE/Köpfe). Filter Qualifikation entfällt (Stellenplan liegt nicht je Qualifikation vor).",
+    "ΔSoll ist neutral gefärbt (FTE ohne Wirkungsrichtung laut Modell-README); Austritte nach Wirkung (Rückgang günstig).",
+    "Frage an den Autor: Die Abweichungen zum Stellenplan sind im Modell klein (−2,2 FTE). Soll der Stellenplan stärker vom Ist abweichen (Wunsch an das Basismodell)?"
+   ],
+   "alt": "Cockpitseite Vollzeitkräfteanalyse: links vier Kennzahlen (Ø FTE Ist 1.153,0, Ø Soll 1.154,4, Teilzeitquote 9,1 %, 51 Austritte), rechts Monatssäulen 2027 mit Ist, Forecast, Stellenplan und der Abweichung zum Soll. Darunter eine Tabelle Unternehmen, Bereiche und Kostenstellen der Produktion mit Monatswerten, Abweichungsbalken, Forecast Dezember und Teilzeitquote. Aussage: Der Bestand liegt bei 99,8 % des Stellenplans."
+  },
+  "3.161": {
+   "status": "pruefung",
+   "datei": "Austrittsanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Einzelsätze): 51 Austritte Januar–Juni 2027 (Austrittsquote 4,1 %), davon 26 Kündigungen durch Arbeitnehmer (Fluktuationsquote 2,1 %, Anker des Modells; Original 70 / 5,2 % und 32 / 2,4 %).",
+    "Torte der Austrittsgründe ersetzt durch Balken; „Kündigungen“ getrennt in Arbeitnehmer- und Arbeitgeberkündigung (nur erstere zählt zur Fluktuationsquote). „Voraussichtlicher Rentenbeginn“ heißt „Rente“.",
+    "Monatssäulen Januar–Juni mit Vorjahr als Strich (alle zwölf Monate) statt Jahresreihe mit Polynom-Trendlinie; Klick auf einen Grund zeigt dessen Monatsverlauf.",
+    "Quoten mit Ziel (4,0 % / 2,0 % aus dem Modell) und ΔVJ nach Wirkung; Bezugsgröße einheitlich Köpfe im Zeitraum. Rote Zellrahmen ersetzt durch Balken ab null.",
+    "Die im Original leere Spalte Krankenquote ist aus dem Modell gefüllt (Unternehmen 6,5 %).",
+    "Auffällig im Modell: Verwaltung mit 5 Austritten bei 27 Köpfen (18,5 %) – kleine Grundgesamtheit, fachlich prüfen."
+   ],
+   "alt": "Cockpitseite Austrittsanalyse: links Austritte (51, Quote 4,1 %) und Kündigungen durch Arbeitnehmer (26, Fluktuationsquote 2,1 %) mit Ziel und Vorjahresvergleich, in der Mitte Kündigungen je Monat mit Vorjahreswerten, rechts Austritte nach fünf Gründen als Balken. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Austritten je Grund, Köpfen, Austritts-, Fluktuations- und Krankenquote. Aussage: Die Fluktuation ist gegenüber dem Vorjahr um einen Prozentpunkt gesunken und liegt knapp über dem Ziel."
   },
   "3.9.8.a": {
    "status": "pruefung",

@@ -1,0 +1,1561 @@
+﻿Kostenstelle;Bezeichnung;Werk;Jahr;Monat;Art;Kostenart;Plan_variabel_TEUR;Plan_fix_TEUR;Ist_TEUR;Belegungszeit_Plan_h;Belegungszeit_Ist_h
+3100;Druckguss;Werk Nord;2026;1;Ist;Löhne;393,1;27,3;382,9;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Gehälter;20,7;1,4;53,4;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Sozialabgaben;86,9;6,0;91,6;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Leiharbeit;119,6;0,0;154,4;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Energie;88,5;17,1;91,9;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Hilfs- und Betriebsstoffe;14,9;0,0;12,8;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Werkzeuge;21,9;10,2;29,7;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Fremdinstandhaltung;0,0;23,3;22,1;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Abschreibungen;0,0;71,9;71,9;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;Miete und Leasing;0,0;13,0;12,1;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;ILV Instandhaltung;0,0;52,9;54,7;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;ILV Qualitätssicherung;0,0;43,9;45,7;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;1;Ist;ILV Arbeitsvorbereitung;0,0;35,6;38,0;1551,8;1444,0
+3100;Druckguss;Werk Nord;2026;2;Ist;Löhne;395,5;27,3;385,3;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Gehälter;20,8;1,4;53,9;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Sozialabgaben;87,4;6,0;92,2;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Leiharbeit;112,9;0,0;144,6;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Energie;98,9;17,1;100,8;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Hilfs- und Betriebsstoffe;16,6;0,0;15,4;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Werkzeuge;24,4;10,2;32,0;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Fremdinstandhaltung;0,0;24,7;21,4;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Abschreibungen;0,0;71,9;71,9;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;Miete und Leasing;0,0;13,0;13,4;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;ILV Instandhaltung;0,0;53,4;55,5;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;ILV Qualitätssicherung;0,0;44,2;45,8;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;2;Ist;ILV Arbeitsvorbereitung;0,0;35,8;38,0;1733,8;1610,3
+3100;Druckguss;Werk Nord;2026;3;Ist;Löhne;403,0;27,3;393,9;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Gehälter;21,2;1,4;55,1;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Sozialabgaben;89,1;6,0;94,3;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Leiharbeit;125,3;0,0;162,2;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Energie;96,5;17,1;101,4;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Hilfs- und Betriebsstoffe;16,2;0,0;15,8;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Werkzeuge;23,8;10,2;33,3;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Fremdinstandhaltung;0,0;24,3;22,7;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Abschreibungen;0,0;71,9;71,9;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;Miete und Leasing;0,0;13,0;12,5;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;ILV Instandhaltung;0,0;54,1;56,9;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;ILV Qualitätssicherung;0,0;44,9;47,2;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;3;Ist;ILV Arbeitsvorbereitung;0,0;36,4;39,1;1691,5;1578,6
+3100;Druckguss;Werk Nord;2026;4;Ist;Löhne;401,3;27,3;397,4;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Gehälter;21,1;1,4;53,6;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Sozialabgaben;88,7;6,0;94,7;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Leiharbeit;112,7;0,0;148,2;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Energie;96,3;17,1;101,5;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Hilfs- und Betriebsstoffe;16,2;0,0;15,6;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Werkzeuge;23,8;10,2;30,9;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Fremdinstandhaltung;0,0;24,3;22,8;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Abschreibungen;0,0;71,9;71,9;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;Miete und Leasing;0,0;13,0;13,7;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;ILV Instandhaltung;0,0;54,0;55,5;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;ILV Qualitätssicherung;0,0;44,8;46,4;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;4;Ist;ILV Arbeitsvorbereitung;0,0;36,3;38,5;1688,8;1560,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Löhne;399,3;27,3;387,2;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Gehälter;21,0;1,4;58,9;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Sozialabgaben;88,3;6,0;93,7;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Leiharbeit;103,9;0,0;135,8;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Energie;99,8;17,1;110,6;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Hilfs- und Betriebsstoffe;16,8;0,0;16,1;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Werkzeuge;24,6;10,2;33,0;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Fremdinstandhaltung;0,0;24,8;21,3;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Abschreibungen;0,0;71,9;71,9;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;Miete und Leasing;0,0;13,0;12,4;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;ILV Instandhaltung;0,0;53,7;55,7;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;ILV Qualitätssicherung;0,0;44,4;46,2;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;5;Ist;ILV Arbeitsvorbereitung;0,0;36,0;38,2;1749,1;1624,3
+3100;Druckguss;Werk Nord;2026;6;Ist;Löhne;518,5;35,5;499,4;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Gehälter;27,3;1,9;78,0;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Sozialabgaben;114,6;7,9;121,3;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Leiharbeit;125,2;0,0;163,9;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Energie;94,9;17,1;95,7;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Hilfs- und Betriebsstoffe;16,0;0,0;14,2;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Werkzeuge;23,5;10,2;31,5;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Fremdinstandhaltung;0,0;24,2;20,6;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Abschreibungen;0,0;71,9;71,9;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;Miete und Leasing;0,0;13,0;13,7;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;ILV Instandhaltung;0,0;67,4;71,0;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;ILV Qualitätssicherung;0,0;57,1;60,3;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;6;Ist;ILV Arbeitsvorbereitung;0,0;46,5;50,2;1664,6;1538,9
+3100;Druckguss;Werk Nord;2026;7;Ist;Löhne;393,0;27,4;377,0;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Gehälter;20,7;1,4;58,8;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Sozialabgaben;86,9;6,0;91,5;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Leiharbeit;115,4;0,0;150,2;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Energie;83,8;17,1;95,1;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Hilfs- und Betriebsstoffe;14,1;0,0;13,0;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Werkzeuge;20,7;10,2;29,5;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Fremdinstandhaltung;0,0;22,8;20,3;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Abschreibungen;0,0;71,9;71,9;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;Miete und Leasing;0,0;13,0;12,4;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;ILV Instandhaltung;0,0;52,8;55,1;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;ILV Qualitätssicherung;0,0;43,9;45,8;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;7;Ist;ILV Arbeitsvorbereitung;0,0;35,6;38,0;1469,7;1334,5
+3100;Druckguss;Werk Nord;2026;8;Ist;Löhne;386,9;27,4;370,4;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Gehälter;20,4;1,4;57,2;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Sozialabgaben;85,5;6,1;89,8;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Leiharbeit;101,9;0,0;131,7;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Energie;96,0;17,1;96,5;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Hilfs- und Betriebsstoffe;16,1;0,0;14,2;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Werkzeuge;23,7;10,2;33,1;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Fremdinstandhaltung;0,0;24,3;23,4;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Abschreibungen;0,0;71,9;71,9;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;Miete und Leasing;0,0;13,0;13,9;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;ILV Instandhaltung;0,0;52,5;54,4;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;ILV Qualitätssicherung;0,0;43,4;45,0;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;8;Ist;ILV Arbeitsvorbereitung;0,0;35,2;37,3;1682,5;1547,1
+3100;Druckguss;Werk Nord;2026;9;Ist;Löhne;404,5;27,4;391,1;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Gehälter;21,3;1,4;60,1;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Sozialabgaben;89,4;6,1;94,8;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Leiharbeit;125,1;0,0;163,0;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Energie;101,4;17,1;107,0;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Hilfs- und Betriebsstoffe;17,1;0,0;14,8;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Werkzeuge;25,1;10,2;33,2;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Fremdinstandhaltung;0,0;25,0;22,1;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Abschreibungen;0,0;71,9;71,9;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;Miete und Leasing;0,0;13,0;12,8;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;ILV Instandhaltung;0,0;54,2;56,4;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;ILV Qualitätssicherung;0,0;44,9;47,1;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;9;Ist;ILV Arbeitsvorbereitung;0,0;36,4;39,0;1778,6;1610,5
+3100;Druckguss;Werk Nord;2026;10;Ist;Löhne;406,8;27,4;396,7;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Gehälter;21,4;1,4;57,0;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Sozialabgaben;89,9;6,1;95,3;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Leiharbeit;124,5;0,0;161,7;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Energie;100,6;17,1;101,0;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Hilfs- und Betriebsstoffe;16,9;0,0;15,1;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Werkzeuge;24,8;10,2;34,1;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Fremdinstandhaltung;0,0;24,9;23,6;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Abschreibungen;0,0;71,9;71,9;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;Miete und Leasing;0,0;13,0;12,4;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;ILV Instandhaltung;0,0;54,5;56,0;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;ILV Qualitätssicherung;0,0;45,2;46,7;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;10;Ist;ILV Arbeitsvorbereitung;0,0;36,6;38,6;1763,1;1571,9
+3100;Druckguss;Werk Nord;2026;11;Ist;Löhne;512,7;35,7;495,2;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Gehälter;27,0;1,9;71,8;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Sozialabgaben;113,3;7,9;119,1;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Leiharbeit;123,0;0,0;158,3;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Energie;93,4;17,1;102,1;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Hilfs- und Betriebsstoffe;15,7;0,0;13,6;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Werkzeuge;23,1;10,2;33,5;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Fremdinstandhaltung;0,0;24,0;21,5;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Abschreibungen;0,0;71,9;71,9;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;Miete und Leasing;0,0;13,0;12,3;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;ILV Instandhaltung;0,0;66,8;69,2;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;ILV Qualitätssicherung;0,0;56,5;58,8;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;11;Ist;ILV Arbeitsvorbereitung;0,0;46,1;47,8;1637,3;1501,2
+3100;Druckguss;Werk Nord;2026;12;Ist;Löhne;393,4;27,5;380,6;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Gehälter;20,7;1,4;54,3;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Sozialabgaben;87,0;6,1;91,3;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Leiharbeit;108,5;0,0;138,8;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Energie;86,8;17,1;100,8;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Hilfs- und Betriebsstoffe;14,6;0,0;12,5;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Werkzeuge;21,5;10,2;29,3;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Fremdinstandhaltung;0,0;23,1;22,0;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Abschreibungen;0,0;71,9;71,9;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;Miete und Leasing;0,0;13,0;12,8;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;ILV Instandhaltung;0,0;52,8;54,1;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;ILV Qualitätssicherung;0,0;43,8;45,1;1522,2;1357,4
+3100;Druckguss;Werk Nord;2026;12;Ist;ILV Arbeitsvorbereitung;0,0;35,5;36,5;1522,2;1357,4
+3100;Druckguss;Werk Nord;2027;1;Ist;Löhne;407,1;28,2;394,5;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Gehälter;21,4;1,5;57,1;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Sozialabgaben;90,0;6,2;94,8;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Leiharbeit;123,8;0,0;163,7;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Energie;92,1;17,5;126,2;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Hilfs- und Betriebsstoffe;15,5;0,0;18,0;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Werkzeuge;22,8;10,5;36,6;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Fremdinstandhaltung;0,0;24,1;35,3;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Abschreibungen;0,0;71,9;71,9;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;Miete und Leasing;0,0;13,3;13,0;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;ILV Instandhaltung;0,0;54,4;63,1;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;ILV Qualitätssicherung;0,0;45,1;47,6;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;1;Ist;ILV Arbeitsvorbereitung;0,0;36,6;38,6;1574,2;1730,2
+3100;Druckguss;Werk Nord;2027;2;Ist;Löhne;411,5;28,2;403,0;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Gehälter;21,7;1,5;58,0;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Sozialabgaben;91,0;6,2;96,8;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Leiharbeit;122,9;0,0;162,9;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Energie;102,8;17,5;130,2;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Hilfs- und Betriebsstoffe;17,3;0,0;18,0;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Werkzeuge;25,4;10,5;42,1;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Fremdinstandhaltung;0,0;25,5;36,3;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Abschreibungen;0,0;71,9;71,9;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;Miete und Leasing;0,0;13,3;13,6;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;ILV Instandhaltung;0,0;55,0;63,8;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;ILV Qualitätssicherung;0,0;45,4;48,1;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;2;Ist;ILV Arbeitsvorbereitung;0,0;36,8;38,9;1757,2;1953,1
+3100;Druckguss;Werk Nord;2027;3;Ist;Löhne;417,9;28,2;415,1;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Gehälter;22,0;1,5;56,8;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Sozialabgaben;92,4;6,2;99,1;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Leiharbeit;130,3;0,0;173,8;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Energie;100,3;17,5;140,7;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Hilfs- und Betriebsstoffe;16,9;0,0;18,8;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Werkzeuge;24,8;10,5;39,0;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Fremdinstandhaltung;0,0;25,1;32,2;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Abschreibungen;0,0;71,9;71,9;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;Miete und Leasing;0,0;13,3;13,0;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;ILV Instandhaltung;0,0;54,6;63,2;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;ILV Qualitätssicherung;0,0;45,9;48,6;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;3;Ist;ILV Arbeitsvorbereitung;0,0;37,3;39,5;1714,8;1863,5
+3100;Druckguss;Werk Nord;2027;4;Ist;Löhne;422,5;28,3;420,6;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Gehälter;22,2;1,5;57,4;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Sozialabgaben;93,4;6,2;100,4;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Leiharbeit;135,1;0,0;180,6;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Energie;100,2;17,5;145,8;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Hilfs- und Betriebsstoffe;16,8;0,0;17,8;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Werkzeuge;24,8;10,5;41,2;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Fremdinstandhaltung;0,0;25,1;34,4;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Abschreibungen;0,0;71,9;71,9;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;Miete und Leasing;0,0;13,3;14,1;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;ILV Instandhaltung;0,0;55,0;64,2;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;ILV Qualitätssicherung;0,0;46,3;49,4;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;4;Ist;ILV Arbeitsvorbereitung;0,0;37,6;40,0;1712,7;1905,4
+3100;Druckguss;Werk Nord;2027;5;Ist;Löhne;418,4;28,3;413,3;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Gehälter;22,0;1,5;56,5;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Sozialabgaben;92,5;6,3;98,7;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Leiharbeit;119,6;0,0;158,9;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Energie;103,7;17,5;133,8;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Hilfs- und Betriebsstoffe;17,4;0,0;20,1;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Werkzeuge;25,6;10,5;41,2;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Fremdinstandhaltung;0,0;25,6;34,9;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Abschreibungen;0,0;71,9;71,9;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;Miete und Leasing;0,0;13,3;13,2;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;ILV Instandhaltung;0,0;54,7;64,9;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;ILV Qualitätssicherung;0,0;45,8;49,3;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;5;Ist;ILV Arbeitsvorbereitung;0,0;37,2;39,5;1772,5;1996,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Löhne;540,5;36,8;532,6;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Gehälter;28,4;1,9;72,8;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Sozialabgaben;119,5;8,1;127,1;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Leiharbeit;136,6;0,0;182,4;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Energie;99,0;17,5;128,7;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Hilfs- und Betriebsstoffe;16,6;0,0;17,5;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Werkzeuge;24,5;10,5;35,4;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Fremdinstandhaltung;0,0;25,0;35,8;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Abschreibungen;0,0;71,9;71,9;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;Miete und Leasing;0,0;13,3;13,0;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;ILV Instandhaltung;0,0;68,2;78,9;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;ILV Qualitätssicherung;0,0;58,5;62,8;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;6;Ist;ILV Arbeitsvorbereitung;0,0;47,7;50,5;1693,1;1773,9
+3100;Druckguss;Werk Nord;2027;7;Forecast;Löhne;408,0;28,3;391,3;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Gehälter;21,5;1,5;53,5;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Sozialabgaben;90,2;6,3;93,4;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Leiharbeit;120,2;0,0;129,5;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Energie;87,9;17,5;112,5;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Hilfs- und Betriebsstoffe;14,8;0,0;14,9;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Werkzeuge;21,7;10,5;33,8;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Fremdinstandhaltung;0,0;23,6;29,2;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Abschreibungen;0,0;71,9;71,9;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;Miete und Leasing;0,0;13,3;13,6;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;ILV Instandhaltung;0,0;53,2;60,2;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;ILV Qualitätssicherung;0,0;45,0;46,9;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;7;Forecast;ILV Arbeitsvorbereitung;0,0;36,5;38,3;1503,0;1461,4
+3100;Druckguss;Werk Nord;2027;8;Forecast;Löhne;403,9;28,4;387,5;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Gehälter;21,3;1,5;53,0;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Sozialabgaben;89,3;6,3;92,5;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Leiharbeit;116,2;0,0;124,9;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Energie;100,5;17,5;138,9;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Hilfs- und Betriebsstoffe;16,9;0,0;17,3;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Werkzeuge;24,8;10,5;34,6;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Fremdinstandhaltung;0,0;25,2;34,6;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Abschreibungen;0,0;71,9;71,9;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;Miete und Leasing;0,0;13,3;12,8;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;ILV Instandhaltung;0,0;53,2;60,6;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;ILV Qualitätssicherung;0,0;44,6;46,1;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;8;Forecast;ILV Arbeitsvorbereitung;0,0;36,2;37,6;1718,0;1798,1
+3100;Druckguss;Werk Nord;2027;9;Forecast;Löhne;422,2;28,4;404,5;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Gehälter;22,2;1,5;55,3;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Sozialabgaben;93,3;6,3;96,6;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Leiharbeit;136,4;0,0;147,3;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Energie;106,2;17,5;121,9;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Hilfs- und Betriebsstoffe;17,9;0,0;18,2;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Werkzeuge;26,2;10,5;39,8;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Fremdinstandhaltung;0,0;25,9;35,8;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Abschreibungen;0,0;71,9;71,9;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;Miete und Leasing;0,0;13,3;14,5;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;ILV Instandhaltung;0,0;54,9;62,3;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;ILV Qualitätssicherung;0,0;46,1;47,5;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;9;Forecast;ILV Arbeitsvorbereitung;0,0;37,4;38,7;1815,9;1852,3
+3100;Druckguss;Werk Nord;2027;10;Forecast;Löhne;422,8;28,4;405,0;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Gehälter;22,2;1,5;55,4;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Sozialabgaben;93,5;6,3;96,7;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Leiharbeit;129,7;0,0;138,7;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Energie;105,0;17,5;124,3;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Hilfs- und Betriebsstoffe;17,6;0,0;17,8;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Werkzeuge;25,9;10,5;35,2;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Fremdinstandhaltung;0,0;25,7;35,3;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Abschreibungen;0,0;71,9;71,9;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;Miete und Leasing;0,0;13,3;13,9;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;ILV Instandhaltung;0,0;54,9;62,6;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;ILV Qualitätssicherung;0,0;46,0;48,0;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;10;Forecast;ILV Arbeitsvorbereitung;0,0;37,4;39,1;1795,2;1782,7
+3100;Druckguss;Werk Nord;2027;11;Forecast;Löhne;536,5;37,0;514,4;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Gehälter;28,2;1,9;70,3;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Sozialabgaben;118,6;8,2;122,8;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Leiharbeit;140,6;0,0;152,0;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Energie;97,1;17,5;124,2;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Hilfs- und Betriebsstoffe;16,3;0,0;15,0;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Werkzeuge;24,0;10,5;36,7;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Fremdinstandhaltung;0,0;24,7;30,4;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Abschreibungen;0,0;71,9;71,9;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;Miete und Leasing;0,0;13,3;13,3;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;ILV Instandhaltung;0,0;67,5;76,0;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;ILV Qualitätssicherung;0,0;57,9;60,1;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;11;Forecast;ILV Arbeitsvorbereitung;0,0;47,2;49,3;1659,7;1639,0
+3100;Druckguss;Werk Nord;2027;12;Forecast;Löhne;411,4;28,5;394,6;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Gehälter;21,7;1,5;54,0;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Sozialabgaben;90,9;6,3;94,2;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Leiharbeit;123,6;0,0;132,0;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Energie;95,1;17,5;111,6;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Hilfs- und Betriebsstoffe;16,0;0,0;16,1;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Werkzeuge;23,5;10,5;34,9;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Fremdinstandhaltung;0,0;24,5;31,8;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Abschreibungen;0,0;71,9;71,9;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;Miete und Leasing;0,0;13,3;13,8;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;ILV Instandhaltung;0,0;53,4;60,7;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;ILV Qualitätssicherung;0,0;44,9;46,6;1625,6;1622,4
+3100;Druckguss;Werk Nord;2027;12;Forecast;ILV Arbeitsvorbereitung;0,0;36,4;38,0;1625,6;1622,4
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Löhne;567,2;39,4;594,7;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Gehälter;29,9;2,1;37,9;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Sozialabgaben;125,4;8,7;132,8;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Leiharbeit;169,1;0,0;220,2;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Energie;30,1;5,8;31,2;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Hilfs- und Betriebsstoffe;19,2;0,0;18,2;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Werkzeuge;28,9;13,7;43,3;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Fremdinstandhaltung;0,0;20,1;18,2;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Abschreibungen;0,0;56,0;56,0;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;Miete und Leasing;0,0;14,6;15,6;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;ILV Instandhaltung;0,0;69,1;71,2;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;ILV Qualitätssicherung;0,0;58,0;60,4;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;1;Ist;ILV Arbeitsvorbereitung;0,0;47,0;50,1;2049,7;1906,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Löhne;570,6;39,4;604,9;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Gehälter;30,0;2,1;36,2;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Sozialabgaben;126,1;8,7;134,6;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Leiharbeit;159,6;0,0;206,4;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Energie;33,6;5,8;35,0;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Hilfs- und Betriebsstoffe;21,4;0,0;21,2;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Werkzeuge;32,3;13,7;47,2;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Fremdinstandhaltung;0,0;21,2;20,3;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Abschreibungen;0,0;56,0;56,0;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;Miete und Leasing;0,0;14,6;13,5;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;ILV Instandhaltung;0,0;69,8;72,8;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;ILV Qualitätssicherung;0,0;58,3;60,9;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;2;Ist;ILV Arbeitsvorbereitung;0,0;47,3;50,6;2287,2;2142,2
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Löhne;581,4;39,4;618,4;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Gehälter;30,6;2,1;37,0;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Sozialabgaben;128,5;8,7;137,6;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Leiharbeit;177,1;0,0;231,2;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Energie;32,7;5,8;36,9;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Hilfs- und Betriebsstoffe;20,8;0,0;20,2;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Werkzeuge;31,4;13,7;40,7;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Fremdinstandhaltung;0,0;21,0;19,1;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Abschreibungen;0,0;56,0;56,0;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;Miete und Leasing;0,0;14,6;13,9;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;ILV Instandhaltung;0,0;70,5;73,6;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;ILV Qualitätssicherung;0,0;59,1;61,7;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;3;Ist;ILV Arbeitsvorbereitung;0,0;48,0;51,1;2227,1;2063,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Löhne;579,0;39,4;615,0;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Gehälter;30,5;2,1;36,8;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Sozialabgaben;128,0;8,7;136,9;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Leiharbeit;159,2;0,0;208,5;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Energie;32,6;5,8;34,3;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Hilfs- und Betriebsstoffe;20,7;0,0;17,8;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Werkzeuge;31,3;13,7;43,2;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Fremdinstandhaltung;0,0;20,9;20,2;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Abschreibungen;0,0;56,0;56,0;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;Miete und Leasing;0,0;14,6;14,1;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;ILV Instandhaltung;0,0;70,3;72,7;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;ILV Qualitätssicherung;0,0;58,8;61,5;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;4;Ist;ILV Arbeitsvorbereitung;0,0;47,7;51,1;2218,0;2070,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Löhne;576,1;39,4;610,3;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Gehälter;30,3;2,1;36,9;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Sozialabgaben;127,3;8,7;135,9;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Leiharbeit;146,8;0,0;192,6;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Energie;34,0;5,8;39,6;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Hilfs- und Betriebsstoffe;21,7;0,0;18,7;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Werkzeuge;32,6;13,7;46,2;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Fremdinstandhaltung;0,0;21,4;19,1;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Abschreibungen;0,0;56,0;56,0;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;Miete und Leasing;0,0;14,6;15,4;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;ILV Instandhaltung;0,0;70,4;73,4;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;ILV Qualitätssicherung;0,0;58,8;61,7;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;5;Ist;ILV Arbeitsvorbereitung;0,0;47,7;51,0;2315,3;2169,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Löhne;748,1;51,3;788,6;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Gehälter;39,4;2,7;53,0;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Sozialabgaben;165,4;11,3;176,7;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Leiharbeit;176,7;0,0;232,5;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Energie;32,3;5,8;34,8;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Hilfs- und Betriebsstoffe;20,6;0,0;17,3;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Werkzeuge;31,0;13,7;43,0;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Fremdinstandhaltung;0,0;20,8;19,8;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Abschreibungen;0,0;49,4;49,4;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;Miete und Leasing;0,0;14,6;14,2;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;ILV Instandhaltung;0,0;88,1;91,5;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;ILV Qualitätssicherung;0,0;75,4;78,6;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;6;Ist;ILV Arbeitsvorbereitung;0,0;61,4;65,3;2199,4;2004,3
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Löhne;567,0;39,5;595,5;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Gehälter;29,8;2,1;39,9;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Sozialabgaben;125,3;8,7;133,4;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Leiharbeit;162,3;0,0;211,4;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Energie;28,5;5,8;29,8;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Hilfs- und Betriebsstoffe;18,2;0,0;16,2;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Werkzeuge;27,4;13,7;37,1;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Fremdinstandhaltung;0,0;19,6;18,7;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Abschreibungen;0,0;49,4;49,4;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;Miete und Leasing;0,0;14,6;15,2;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;ILV Instandhaltung;0,0;68,9;71,5;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;ILV Qualitätssicherung;0,0;58,0;60,4;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;7;Ist;ILV Arbeitsvorbereitung;0,0;47,1;50,0;1942,9;1758,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Löhne;558,3;39,5;585,5;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Gehälter;29,4;2,1;38,3;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Sozialabgaben;123,4;8,7;131,0;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Leiharbeit;143,1;0,0;186,5;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Energie;32,6;5,8;38,2;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Hilfs- und Betriebsstoffe;20,8;0,0;19,8;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Werkzeuge;31,3;13,7;43,7;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Fremdinstandhaltung;0,0;20,9;18,1;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Abschreibungen;0,0;49,4;49,4;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;Miete und Leasing;0,0;14,6;14,9;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;ILV Instandhaltung;0,0;68,6;71,0;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;ILV Qualitätssicherung;0,0;57,3;59,6;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;8;Ist;ILV Arbeitsvorbereitung;0,0;46,4;49,3;2221,1;2047,0
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Löhne;583,6;39,5;618,1;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Gehälter;30,7;2,1;39,8;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Sozialabgaben;129,0;8,7;138,2;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Leiharbeit;176,6;0,0;229,4;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Energie;34,5;5,8;39,0;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Hilfs- und Betriebsstoffe;22,0;0,0;19,2;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Werkzeuge;33,1;13,7;42,7;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Fremdinstandhaltung;0,0;21,5;19,9;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Abschreibungen;0,0;49,4;49,4;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;Miete und Leasing;0,0;14,6;15,5;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;ILV Instandhaltung;0,0;70,8;73,4;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;ILV Qualitätssicherung;0,0;59,2;62,1;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;9;Ist;ILV Arbeitsvorbereitung;0,0;48,1;51,4;2348,7;2121,5
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Löhne;587,0;39,6;620,7;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Gehälter;30,9;2,1;40,6;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Sozialabgaben;129,8;8,7;138,9;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Leiharbeit;175,8;0,0;228,6;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Energie;34,1;5,8;34,0;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Hilfs- und Betriebsstoffe;21,7;0,0;18,6;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Werkzeuge;32,8;13,7;39,9;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Fremdinstandhaltung;0,0;21,4;20,4;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Abschreibungen;0,0;49,4;49,4;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;Miete und Leasing;0,0;14,6;13,6;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;ILV Instandhaltung;0,0;71,1;73,7;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;ILV Qualitätssicherung;0,0;59,5;62,4;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;10;Ist;ILV Arbeitsvorbereitung;0,0;48,3;51,7;2322,8;2103,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Löhne;739,8;51,5;780,9;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Gehälter;38,9;2,7;50,5;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Sozialabgaben;163,5;11,4;174,6;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Leiharbeit;174,0;0,0;226,8;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Energie;31,7;5,8;32,2;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Hilfs- und Betriebsstoffe;20,2;0,0;18,9;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Werkzeuge;30,5;13,7;42,6;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Fremdinstandhaltung;0,0;20,6;19,1;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Abschreibungen;0,0;49,4;49,4;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;Miete und Leasing;0,0;14,6;14,1;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;ILV Instandhaltung;0,0;87,2;90,2;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;ILV Qualitätssicherung;0,0;74,6;77,7;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;11;Ist;ILV Arbeitsvorbereitung;0,0;60,8;63,1;2160,3;1981,6
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Löhne;567,6;39,6;598,1;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Gehälter;29,9;2,1;38,7;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Sozialabgaben;125,5;8,8;133,7;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Leiharbeit;152,6;0,0;196,3;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Energie;29,6;5,8;30,1;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Hilfs- und Betriebsstoffe;18,9;0,0;18,0;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Werkzeuge;28,5;13,7;41,9;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Fremdinstandhaltung;0,0;20,0;16,6;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Abschreibungen;0,0;49,4;49,4;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;Miete und Leasing;0,0;14,6;15,1;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;ILV Instandhaltung;0,0;69,0;71,3;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;ILV Qualitätssicherung;0,0;58,1;60,7;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2026;12;Ist;ILV Arbeitsvorbereitung;0,0;47,1;49,1;2017,7;1825,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Löhne;587,4;40,7;621,7;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Gehälter;30,9;2,1;40,2;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Sozialabgaben;129,8;9,0;139,0;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Leiharbeit;175,0;0,0;232,1;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Energie;31,6;6,0;42,7;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Hilfs- und Betriebsstoffe;20,1;0,0;23,2;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Werkzeuge;30,3;14,0;47,1;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Fremdinstandhaltung;0,0;20,9;26,8;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Abschreibungen;0,0;49,4;49,4;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;Miete und Leasing;0,0;15,0;15,7;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;ILV Instandhaltung;0,0;71,5;77,8;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;ILV Qualitätssicherung;0,0;60,0;62,9;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;1;Ist;ILV Arbeitsvorbereitung;0,0;48,7;50,9;2095,9;2283,0
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Löhne;593,7;40,7;627,9;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Gehälter;31,2;2,1;40,5;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Sozialabgaben;131,2;9,0;140,3;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Leiharbeit;173,7;0,0;230,9;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Energie;35,2;6,0;44,2;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Hilfs- und Betriebsstoffe;22,4;0,0;26,2;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Werkzeuge;33,8;14,0;53,9;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Fremdinstandhaltung;0,0;22,0;28,8;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Abschreibungen;0,0;49,4;49,4;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;Miete und Leasing;0,0;15,0;15,2;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;ILV Instandhaltung;0,0;72,3;78,8;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;ILV Qualitätssicherung;0,0;60,4;63,5;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;2;Ist;ILV Arbeitsvorbereitung;0,0;49,0;51,4;2338,2;2580,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Löhne;603,0;40,8;641,8;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Gehälter;31,7;2,1;41,5;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Sozialabgaben;133,3;9,0;143,5;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Leiharbeit;184,1;0,0;243,9;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Energie;34,3;6,0;45,0;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Hilfs- und Betriebsstoffe;21,9;0,0;25,0;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Werkzeuge;33,0;14,0;48,5;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Fremdinstandhaltung;0,0;21,8;28,5;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Abschreibungen;0,0;58,5;58,5;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;Miete und Leasing;0,0;15,0;15,7;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;ILV Instandhaltung;0,0;75,0;79,7;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;ILV Qualitätssicherung;0,0;61,0;64,2;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;3;Ist;ILV Arbeitsvorbereitung;0,0;49,5;52,1;2278,6;2459,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Löhne;609,6;40,8;649,9;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Gehälter;32,1;2,1;42,1;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Sozialabgaben;134,8;9,0;145,3;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Leiharbeit;190,8;0,0;255,8;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Energie;34,2;6,0;49,1;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Hilfs- und Betriebsstoffe;21,8;0,0;23,5;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Werkzeuge;32,9;14,0;50,3;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Fremdinstandhaltung;0,0;21,7;30,2;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Abschreibungen;0,0;58,5;58,5;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;Miete und Leasing;0,0;15,0;14,4;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;ILV Instandhaltung;0,0;75,6;80,4;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;ILV Qualitätssicherung;0,0;61,5;64,7;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;4;Ist;ILV Arbeitsvorbereitung;0,0;49,9;52,4;2274,5;2496,7
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Löhne;603,7;40,8;641,4;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Gehälter;31,8;2,1;41,5;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Sozialabgaben;133,4;9,0;143,4;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Leiharbeit;169,0;0,0;226,1;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Energie;35,6;6,0;45,3;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Hilfs- und Betriebsstoffe;22,7;0,0;26,7;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Werkzeuge;34,2;14,0;54,7;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Fremdinstandhaltung;0,0;22,2;30,6;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Abschreibungen;0,0;58,5;58,5;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;Miete und Leasing;0,0;15,0;14,3;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;ILV Instandhaltung;0,0;75,1;81,1;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;ILV Qualitätssicherung;0,0;61,2;64,8;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;5;Ist;ILV Arbeitsvorbereitung;0,0;49,7;51,8;2366,8;2622,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Löhne;780,0;53,1;821,5;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Gehälter;41,1;2,8;58,7;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Sozialabgaben;172,4;11,7;184,8;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Leiharbeit;192,8;0,0;258,4;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Energie;34,1;6,0;40,8;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Hilfs- und Betriebsstoffe;21,7;0,0;21,8;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Werkzeuge;32,7;14,0;49,1;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Fremdinstandhaltung;0,0;21,7;28,6;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Abschreibungen;0,0;58,5;58,5;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;Miete und Leasing;0,0;15,0;14,0;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;ILV Instandhaltung;0,0;94,1;99,6;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;ILV Qualitätssicherung;0,0;78,2;82,8;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;6;Ist;ILV Arbeitsvorbereitung;0,0;63,7;66,5;2262,7;2337,5
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Löhne;588,7;40,9;602,4;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Gehälter;31,0;2,2;43,0;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Sozialabgaben;130,1;9,0;135,5;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Leiharbeit;169,1;0,0;181,7;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Energie;30,1;6,0;38,8;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Hilfs- und Betriebsstoffe;19,2;0,0;18,6;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Werkzeuge;28,9;14,0;42,2;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Fremdinstandhaltung;0,0;20,4;25,0;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Abschreibungen;0,0;58,5;58,5;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;Miete und Leasing;0,0;15,0;14,9;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;ILV Instandhaltung;0,0;73,4;75,8;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;ILV Qualitätssicherung;0,0;59,8;61,1;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;7;Forecast;ILV Arbeitsvorbereitung;0,0;48,5;49,9;1998,3;1904,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Löhne;582,8;40,9;596,7;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Gehälter;30,7;2,2;42,6;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Sozialabgaben;128,8;9,1;134,2;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Leiharbeit;163,2;0,0;175,9;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Energie;34,3;6,0;43,2;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Hilfs- und Betriebsstoffe;21,9;0,0;24,7;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Werkzeuge;33,0;14,0;50,1;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Fremdinstandhaltung;0,0;21,8;27,4;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Abschreibungen;0,0;58,5;58,5;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;Miete und Leasing;0,0;15,0;15,8;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;ILV Instandhaltung;0,0;73,1;76,3;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;ILV Qualitätssicherung;0,0;59,3;60,7;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;8;Forecast;ILV Arbeitsvorbereitung;0,0;48,1;49,5;2281,2;2365,6
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Löhne;609,2;41,0;622,6;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Gehälter;32,1;2,2;44,5;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Sozialabgaben;134,7;9,1;140,1;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Leiharbeit;192,6;0,0;208,5;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Energie;36,4;6,0;44,4;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Hilfs- und Betriebsstoffe;23,2;0,0;24,9;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Werkzeuge;35,0;14,0;52,8;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Fremdinstandhaltung;0,0;22,4;29,0;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Abschreibungen;0,0;58,5;58,5;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;Miete und Leasing;0,0;15,0;16,3;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;ILV Instandhaltung;0,0;75,5;78,7;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;ILV Qualitätssicherung;0,0;61,4;62,8;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;9;Forecast;ILV Arbeitsvorbereitung;0,0;49,8;51,2;2419,0;2447,1
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Löhne;610,0;41,0;623,4;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Gehälter;32,1;2,2;44,5;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Sozialabgaben;134,8;9,1;140,3;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Leiharbeit;183,1;0,0;198,3;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Energie;36,0;6,0;45,0;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Hilfs- und Betriebsstoffe;22,9;0,0;20,8;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Werkzeuge;34,6;14,0;48,3;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Fremdinstandhaltung;0,0;22,3;25,3;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Abschreibungen;0,0;58,5;58,5;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;Miete und Leasing;0,0;15,0;14,0;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;ILV Instandhaltung;0,0;75,4;78,5;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;ILV Qualitätssicherung;0,0;61,3;62,8;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;10;Forecast;ILV Arbeitsvorbereitung;0,0;49,8;51,2;2391,3;2333,2
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Löhne;774,1;53,4;792,0;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Gehälter;40,7;2,8;56,6;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Sozialabgaben;171,1;11,8;178,2;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Leiharbeit;198,8;0,0;215,3;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Energie;33,4;6,0;42,5;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Hilfs- und Betriebsstoffe;21,3;0,0;22,5;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Werkzeuge;32,1;14,0;42,8;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Fremdinstandhaltung;0,0;21,5;25,4;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Abschreibungen;0,0;51,4;51,4;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;Miete und Leasing;0,0;15,0;14,2;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;ILV Instandhaltung;0,0;93,2;96,2;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;ILV Qualitätssicherung;0,0;77,4;79,2;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;11;Forecast;ILV Arbeitsvorbereitung;0,0;63,1;64,9;2219,8;2160,4
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Löhne;593,7;41,1;607,4;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Gehälter;31,2;2,2;43,4;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Sozialabgaben;131,2;9,1;136,7;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Leiharbeit;173,9;0,0;188,3;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Energie;32,8;6,0;42,9;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Hilfs- und Betriebsstoffe;20,9;0,0;21,7;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Werkzeuge;31,5;14,0;43,2;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Fremdinstandhaltung;0,0;21,3;24,5;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Abschreibungen;0,0;51,4;51,4;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;Miete und Leasing;0,0;15,0;16,0;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;ILV Instandhaltung;0,0;73,9;76,8;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;ILV Qualitätssicherung;0,0;60,1;61,3;2176,9;2133,8
+3200;Mechanische Bearbeitung;Werk Nord;2027;12;Forecast;ILV Arbeitsvorbereitung;0,0;48,8;50,0;2176,9;2133,8
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Löhne;216,6;15,0;217,9;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Gehälter;11,4;0,8;23,1;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Sozialabgaben;47,9;3,3;50,6;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Leiharbeit;69,8;0,0;90,3;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Energie;39,0;7,3;43,3;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Hilfs- und Betriebsstoffe;29,1;0,0;27,6;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Werkzeuge;0,0;0,0;0,0;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Fremdinstandhaltung;0,0;9,5;8,2;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Abschreibungen;0,0;25,9;25,9;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;Miete und Leasing;0,0;6,5;6,3;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;ILV Instandhaltung;0,0;27,6;28,6;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;ILV Qualitätssicherung;0,0;22,5;23,6;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;1;Ist;ILV Arbeitsvorbereitung;0,0;18,3;19,6;796,2;745,7
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Löhne;217,9;15,0;219,2;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Gehälter;11,5;0,8;23,3;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Sozialabgaben;48,2;3,3;50,9;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Leiharbeit;66,0;0,0;85,0;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Energie;43,4;7,3;43,7;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Hilfs- und Betriebsstoffe;32,4;0,0;32,0;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Werkzeuge;0,0;0,0;0,0;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Fremdinstandhaltung;0,0;10,0;8,3;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Abschreibungen;0,0;25,9;25,9;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;Miete und Leasing;0,0;6,5;7,0;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;ILV Instandhaltung;0,0;27,8;28,9;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;ILV Qualitätssicherung;0,0;22,6;23,5;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;2;Ist;ILV Arbeitsvorbereitung;0,0;18,3;19,5;887,2;825,5
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Löhne;222,0;15,0;222,1;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Gehälter;11,7;0,8;24,9;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Sozialabgaben;49,1;3,3;51,9;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Leiharbeit;73,2;0,0;94,9;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Energie;42,3;7,3;49,1;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Hilfs- und Betriebsstoffe;31,5;0,0;29,3;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Werkzeuge;0,0;0,0;0,0;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Fremdinstandhaltung;0,0;9,9;8,6;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Abschreibungen;0,0;25,9;25,9;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;Miete und Leasing;0,0;6,5;6,2;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;ILV Instandhaltung;0,0;28,1;29,2;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;ILV Qualitätssicherung;0,0;22,9;23,7;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;3;Ist;ILV Arbeitsvorbereitung;0,0;18,6;19,7;863,7;793,3
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Löhne;221,1;15,0;220,9;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Gehälter;11,6;0,8;24,7;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Sozialabgaben;48,9;3,3;51,6;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Leiharbeit;65,9;0,0;85,1;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Energie;42,2;7,3;47,9;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Hilfs- und Betriebsstoffe;31,5;0,0;31,9;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Werkzeuge;0,0;0,0;0,0;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Fremdinstandhaltung;0,0;9,8;9,2;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Abschreibungen;0,0;25,9;25,9;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;Miete und Leasing;0,0;6,5;6,1;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;ILV Instandhaltung;0,0;28,1;29,2;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;ILV Qualitätssicherung;0,0;22,9;24,1;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;4;Ist;ILV Arbeitsvorbereitung;0,0;18,6;20,0;862,2;811,5
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Löhne;220,0;15,1;219,4;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Gehälter;11,6;0,8;24,6;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Sozialabgaben;48,6;3,3;51,2;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Leiharbeit;60,7;0,0;79,3;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Energie;43,7;7,3;44,6;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Hilfs- und Betriebsstoffe;32,6;0,0;28,4;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Werkzeuge;0,0;0,0;0,0;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Fremdinstandhaltung;0,0;10,0;9,7;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Abschreibungen;0,0;25,9;25,9;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;Miete und Leasing;0,0;6,5;6,1;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;ILV Instandhaltung;0,0;28,0;29,4;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;ILV Qualitätssicherung;0,0;22,7;24,0;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;5;Ist;ILV Arbeitsvorbereitung;0,0;18,4;19,9;893,2;845,3
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Löhne;285,6;19,6;284,7;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Gehälter;15,0;1,0;31,9;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Sozialabgaben;63,1;4,3;66,5;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Leiharbeit;73,2;0,0;95,1;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Energie;41,4;7,3;48,3;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Hilfs- und Betriebsstoffe;30,9;0,0;30,4;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Werkzeuge;0,0;0,0;0,0;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Fremdinstandhaltung;0,0;9,7;9,4;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Abschreibungen;0,0;25,9;25,9;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;Miete und Leasing;0,0;6,5;6,5;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;ILV Instandhaltung;0,0;34,9;36,6;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;ILV Qualitätssicherung;0,0;29,0;30,6;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;6;Ist;ILV Arbeitsvorbereitung;0,0;23,6;25,5;846,0;781,5
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Löhne;216,5;15,1;214,9;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Gehälter;11,4;0,8;24,1;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Sozialabgaben;47,9;3,3;50,2;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Leiharbeit;67,7;0,0;87,1;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Energie;36,6;7,3;40,0;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Hilfs- und Betriebsstoffe;27,3;0,0;26,1;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Werkzeuge;0,0;0,0;0,0;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Fremdinstandhaltung;0,0;9,2;8,1;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Abschreibungen;0,0;25,9;25,9;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;Miete und Leasing;0,0;6,5;6,6;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;ILV Instandhaltung;0,0;27,3;28,3;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;ILV Qualitätssicherung;0,0;22,3;23,2;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;7;Ist;ILV Arbeitsvorbereitung;0,0;18,1;19,2;747,0;674,2
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Löhne;213,2;15,1;210,4;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Gehälter;11,2;0,8;26,9;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Sozialabgaben;47,1;3,3;49,9;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Leiharbeit;59,8;0,0;78,4;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Energie;41,9;7,3;47,7;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Hilfs- und Betriebsstoffe;31,2;0,0;27,6;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Werkzeuge;0,0;0,0;0,0;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Fremdinstandhaltung;0,0;9,8;9,0;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Abschreibungen;0,0;25,9;25,9;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;Miete und Leasing;0,0;6,5;6,1;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;ILV Instandhaltung;0,0;27,2;28,2;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;ILV Qualitätssicherung;0,0;22,1;23,0;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;8;Ist;ILV Arbeitsvorbereitung;0,0;17,9;19,1;856,3;791,8
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Löhne;222,8;15,1;221,9;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Gehälter;11,7;0,8;28,4;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Sozialabgaben;49,3;3,3;52,6;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Leiharbeit;73,1;0,0;95,8;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Energie;44,1;7,3;46,8;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Hilfs- und Betriebsstoffe;32,8;0,0;28,1;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Werkzeuge;0,0;0,0;0,0;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Fremdinstandhaltung;0,0;10,1;8,4;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Abschreibungen;0,0;25,9;25,9;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;Miete und Leasing;0,0;6,5;6,4;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;ILV Instandhaltung;0,0;28,0;29,0;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;ILV Qualitätssicherung;0,0;22,7;23,8;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;9;Ist;ILV Arbeitsvorbereitung;0,0;18,4;19,7;899,6;813,9
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Löhne;224,1;15,1;222,1;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Gehälter;11,8;0,8;29,2;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Sozialabgaben;49,5;3,3;52,8;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Leiharbeit;72,8;0,0;95,5;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Energie;43,4;7,3;44,9;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Hilfs- und Betriebsstoffe;32,4;0,0;30,4;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Werkzeuge;0,0;0,0;0,0;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Fremdinstandhaltung;0,0;10,0;9,0;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Abschreibungen;0,0;25,9;25,9;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;Miete und Leasing;0,0;6,5;6,6;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;ILV Instandhaltung;0,0;28,0;28,9;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;ILV Qualitätssicherung;0,0;22,7;23,7;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;10;Ist;ILV Arbeitsvorbereitung;0,0;18,4;19,6;887,0;799,5
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Löhne;282,5;19,7;277,7;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Gehälter;14,9;1,0;36,5;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Sozialabgaben;62,4;4,3;66,0;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Leiharbeit;71,9;0,0;93,8;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Energie;40,4;7,3;41,4;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Hilfs- und Betriebsstoffe;30,1;0,0;28,1;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Werkzeuge;0,0;0,0;0,0;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Fremdinstandhaltung;0,0;9,6;8,1;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Abschreibungen;0,0;25,9;25,9;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;Miete und Leasing;0,0;6,5;6,9;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;ILV Instandhaltung;0,0;34,4;35,2;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;ILV Qualitätssicherung;0,0;28,5;29,3;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;11;Ist;ILV Arbeitsvorbereitung;0,0;23,2;23,8;825,7;747,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Löhne;216,7;15,1;215,6;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Gehälter;11,4;0,8;24,9;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Sozialabgaben;47,9;3,3;50,5;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Leiharbeit;63,6;0,0;83,3;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Energie;37,5;7,3;40,7;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Hilfs- und Betriebsstoffe;27,9;0,0;24,1;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Werkzeuge;0,0;0,0;0,0;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Fremdinstandhaltung;0,0;9,3;8,3;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Abschreibungen;0,0;25,9;25,9;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;Miete und Leasing;0,0;6,5;6,4;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;ILV Instandhaltung;0,0;27,1;28,1;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;ILV Qualitätssicherung;0,0;22,0;23,1;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2026;12;Ist;ILV Arbeitsvorbereitung;0,0;17,9;18,7;766,0;695,2
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Löhne;224,3;15,5;224,6;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Gehälter;11,8;0,8;25,7;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Sozialabgaben;49,6;3,4;52,6;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Leiharbeit;72,3;0,0;94,7;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Energie;39,7;7,5;51,7;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Hilfs- und Betriebsstoffe;29,6;0,0;33,1;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Werkzeuge;0,0;0,0;0,0;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Fremdinstandhaltung;0,0;9,7;12,4;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Abschreibungen;0,0;25,9;25,9;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;Miete und Leasing;0,0;6,7;7,0;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;ILV Instandhaltung;0,0;27,9;27,8;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;ILV Qualitätssicherung;0,0;22,6;23,3;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;1;Ist;ILV Arbeitsvorbereitung;0,0;18,4;18,9;791,0;846,4
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Löhne;226,7;15,6;227,4;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Gehälter;11,9;0,8;26,1;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Sozialabgaben;50,1;3,4;53,2;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Leiharbeit;71,8;0,0;95,8;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Energie;44,3;7,5;55,6;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Hilfs- und Betriebsstoffe;33,0;0,0;39,1;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Werkzeuge;0,0;0,0;0,0;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Fremdinstandhaltung;0,0;10,2;12,6;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Abschreibungen;0,0;25,9;25,9;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;Miete und Leasing;0,0;6,7;7,0;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;ILV Instandhaltung;0,0;28,2;28,2;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;ILV Qualitätssicherung;0,0;22,8;23,7;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;2;Ist;ILV Arbeitsvorbereitung;0,0;18,5;19,1;882,8;961,7
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Löhne;230,2;15,6;231,6;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Gehälter;12,1;0,8;26,5;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Sozialabgaben;50,9;3,4;54,2;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Leiharbeit;76,1;0,0;101,7;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Energie;43,2;7,5;60,4;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Hilfs- und Betriebsstoffe;32,2;0,0;34,0;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Werkzeuge;0,0;0,0;0,0;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Fremdinstandhaltung;0,0;10,1;13,4;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Abschreibungen;0,0;25,9;25,9;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;Miete und Leasing;0,0;6,7;7,1;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;ILV Instandhaltung;0,0;28,0;28,0;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;ILV Qualitätssicherung;0,0;23,0;24,0;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;3;Ist;ILV Arbeitsvorbereitung;0,0;18,7;19,4;859,8;918,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Löhne;232,8;15,6;232,0;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Gehälter;12,3;0,8;28,2;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Sozialabgaben;51,5;3,4;54,6;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Leiharbeit;79,0;0,0;105,9;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Energie;42,9;7,5;60,2;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Hilfs- und Betriebsstoffe;32,0;0,0;33,6;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Werkzeuge;0,0;0,0;0,0;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Fremdinstandhaltung;0,0;10,0;12,9;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Abschreibungen;0,0;25,9;25,9;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;Miete und Leasing;0,0;6,7;6,7;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;ILV Instandhaltung;0,0;28,1;28,1;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;ILV Qualitätssicherung;0,0;23,1;24,0;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;4;Ist;ILV Arbeitsvorbereitung;0,0;18,8;19,4;854,0;925,4
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Löhne;230,5;15,6;228,9;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Gehälter;12,1;0,8;27,8;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Sozialabgaben;51,0;3,4;53,9;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Leiharbeit;69,9;0,0;93,9;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Energie;44,5;7,5;58,4;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Hilfs- und Betriebsstoffe;33,2;0,0;37,9;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Werkzeuge;0,0;0,0;0,0;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Fremdinstandhaltung;0,0;10,2;13,2;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Abschreibungen;0,0;25,9;25,9;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;Miete und Leasing;0,0;6,7;7,0;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;ILV Instandhaltung;0,0;28,0;28,4;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;ILV Qualitätssicherung;0,0;22,9;24,1;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;5;Ist;ILV Arbeitsvorbereitung;0,0;18,6;19,3;886,3;974,7
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Löhne;297,8;20,3;294,9;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Gehälter;15,7;1,1;35,9;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Sozialabgaben;65,8;4,5;69,5;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Leiharbeit;79,9;0,0;107,5;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Energie;42,7;7,5;50,1;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Hilfs- und Betriebsstoffe;31,8;0,0;35,4;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Werkzeuge;0,0;0,0;0,0;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Fremdinstandhaltung;0,0;10,0;12,3;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Abschreibungen;0,0;25,9;25,9;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;Miete und Leasing;0,0;6,7;6,6;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;ILV Instandhaltung;0,0;35,0;34,8;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;ILV Qualitätssicherung;0,0;29,4;30,8;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;6;Ist;ILV Arbeitsvorbereitung;0,0;23,9;24,7;849,4;869,2
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Löhne;224,8;15,6;215,7;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Gehälter;11,8;0,8;26,2;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Sozialabgaben;49,7;3,5;50,8;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Leiharbeit;70,5;0,0;76,1;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Energie;37,8;7,5;46,2;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Hilfs- und Betriebsstoffe;28,1;0,0;28,2;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Werkzeuge;0,0;0,0;0,0;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Fremdinstandhaltung;0,0;9,4;10,3;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Abschreibungen;0,0;25,9;25,9;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;Miete und Leasing;0,0;6,7;6,6;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;ILV Instandhaltung;0,0;27,2;26,4;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;ILV Qualitätssicherung;0,0;22,5;22,7;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;7;Forecast;ILV Arbeitsvorbereitung;0,0;18,2;18,5;751,7;706,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Löhne;222,5;15,6;213,6;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Gehälter;11,7;0,8;26,0;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Sozialabgaben;49,2;3,5;50,3;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Leiharbeit;68,2;0,0;73,3;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Energie;42,9;7,5;53,1;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Hilfs- und Betriebsstoffe;32,0;0,0;33,2;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Werkzeuge;0,0;0,0;0,0;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Fremdinstandhaltung;0,0;10,1;11,6;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Abschreibungen;0,0;25,9;25,9;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;Miete und Leasing;0,0;6,7;6,9;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;ILV Instandhaltung;0,0;27,1;26,5;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;ILV Qualitätssicherung;0,0;22,2;22,4;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;8;Forecast;ILV Arbeitsvorbereitung;0,0;18,0;18,3;854,7;873,7
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Löhne;232,6;15,7;223,1;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Gehälter;12,2;0,8;27,1;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Sozialabgaben;51,4;3,5;52,5;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Leiharbeit;79,8;0,0;85,7;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Energie;45,3;7,5;54,0;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Hilfs- und Betriebsstoffe;33,7;0,0;33,0;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Werkzeuge;0,0;0,0;0,0;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Fremdinstandhaltung;0,0;10,3;13,1;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Abschreibungen;0,0;25,9;25,9;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;Miete und Leasing;0,0;6,7;7,2;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;ILV Instandhaltung;0,0;27,9;27,6;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;ILV Qualitätssicherung;0,0;22,9;23,4;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;9;Forecast;ILV Arbeitsvorbereitung;0,0;18,6;19,1;901,5;911,1
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Löhne;232,9;15,7;223,3;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Gehälter;12,3;0,8;27,2;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Sozialabgaben;51,5;3,5;52,6;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Leiharbeit;75,8;0,0;81,7;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Energie;44,9;7,5;55,9;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Hilfs- und Betriebsstoffe;33,4;0,0;30,5;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Werkzeuge;0,0;0,0;0,0;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Fremdinstandhaltung;0,0;10,3;11,4;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Abschreibungen;0,0;25,9;25,9;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;Miete und Leasing;0,0;6,7;6,6;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;ILV Instandhaltung;0,0;28,0;27,2;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;ILV Qualitätssicherung;0,0;22,9;23,1;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;10;Forecast;ILV Arbeitsvorbereitung;0,0;18,6;18,8;893,4;857,2
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Löhne;295,6;20,4;283,6;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Gehälter;15,6;1,1;34,5;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Sozialabgaben;65,3;4,5;66,8;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Leiharbeit;82,1;0,0;88,7;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Energie;41,4;7,5;46,7;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Hilfs- und Betriebsstoffe;30,8;0,0;31,5;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Werkzeuge;0,0;0,0;0,0;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Fremdinstandhaltung;0,0;9,9;10,9;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Abschreibungen;0,0;25,9;25,9;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;Miete und Leasing;0,0;6,7;7,0;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;ILV Instandhaltung;0,0;34,3;33,3;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;ILV Qualitätssicherung;0,0;28,7;29,1;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;11;Forecast;ILV Arbeitsvorbereitung;0,0;23,4;23,9;823,8;793,8
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Löhne;226,7;15,7;217,5;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Gehälter;11,9;0,8;26,4;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Sozialabgaben;50,1;3,5;51,2;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Leiharbeit;72,5;0,0;78,5;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Energie;40,5;7,5;47,5;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Hilfs- und Betriebsstoffe;30,2;0,0;31,3;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Werkzeuge;0,0;0,0;0,0;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Fremdinstandhaltung;0,0;9,8;11,5;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Abschreibungen;0,0;25,9;25,9;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;Miete und Leasing;0,0;6,7;6,6;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;ILV Instandhaltung;0,0;27,1;26,7;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;ILV Qualitätssicherung;0,0;22,3;22,7;806,0;788,9
+3300;Oberflächentechnik;Werk Nord;2027;12;Forecast;ILV Arbeitsvorbereitung;0,0;18,1;18,5;806,0;788,9
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Löhne;637,0;44,2;648,8;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Gehälter;33,5;2,3;61,0;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Sozialabgaben;140,8;9,8;149,1;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Leiharbeit;210,6;0,0;270,4;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Energie;6,8;1,3;7,9;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Hilfs- und Betriebsstoffe;10,2;0,0;9,3;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Werkzeuge;4,1;1,9;6,1;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Fremdinstandhaltung;0,0;4,6;3,9;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Abschreibungen;0,0;27,8;27,8;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;Miete und Leasing;0,0;11,4;11,5;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;ILV Instandhaltung;0,0;20,9;21,9;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;ILV Qualitätssicherung;0,0;17,3;18,2;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;1;Ist;ILV Arbeitsvorbereitung;0,0;14,0;15,1;610,1;573,3
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Löhne;640,8;44,2;653,2;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Gehälter;33,7;2,3;61,4;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Sozialabgaben;141,7;9,8;150,1;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Leiharbeit;199,1;0,0;256,1;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Energie;7,6;1,3;8,5;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Hilfs- und Betriebsstoffe;11,3;0,0;11,0;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Werkzeuge;4,5;1,9;6,2;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Fremdinstandhaltung;0,0;4,9;4,3;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Abschreibungen;0,0;27,8;27,8;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;Miete und Leasing;0,0;11,4;12,1;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;ILV Instandhaltung;0,0;21,1;22,0;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;ILV Qualitätssicherung;0,0;17,3;18,0;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;2;Ist;ILV Arbeitsvorbereitung;0,0;14,1;15,0;680,3;634,0
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Löhne;652,9;44,2;670,3;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Gehälter;34,4;2,3;62,3;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Sozialabgaben;144,3;9,8;153,8;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Leiharbeit;221,3;0,0;287,0;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Energie;7,3;1,3;7,6;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Hilfs- und Betriebsstoffe;11,0;0,0;9,3;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Werkzeuge;4,4;1,9;6,0;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Fremdinstandhaltung;0,0;4,8;4,0;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Abschreibungen;0,0;27,8;27,8;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;Miete und Leasing;0,0;11,4;10,7;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;ILV Instandhaltung;0,0;21,3;22,1;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;ILV Qualitätssicherung;0,0;17,5;17,9;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;3;Ist;ILV Arbeitsvorbereitung;0,0;14,2;14,9;660,0;599,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Löhne;650,2;44,3;666,6;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Gehälter;34,2;2,3;62,0;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Sozialabgaben;143,7;9,8;153,0;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Leiharbeit;199,6;0,0;260,3;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Energie;7,3;1,3;8,1;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Hilfs- und Betriebsstoffe;11,0;0,0;9,8;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Werkzeuge;4,4;1,9;6,3;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Fremdinstandhaltung;0,0;4,8;4,5;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Abschreibungen;0,0;27,8;27,8;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;Miete und Leasing;0,0;11,4;10,6;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;ILV Instandhaltung;0,0;21,2;22,2;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;ILV Qualitätssicherung;0,0;17,5;18,5;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;4;Ist;ILV Arbeitsvorbereitung;0,0;14,2;15,3;660,5;620,9
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Löhne;647,0;44,3;661,9;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Gehälter;34,0;2,3;61,7;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Sozialabgaben;143,0;9,8;152,0;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Leiharbeit;183,7;0,0;240,1;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Energie;7,7;1,3;9,0;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Hilfs- und Betriebsstoffe;11,5;0,0;10,0;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Werkzeuge;4,6;1,9;6,2;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Fremdinstandhaltung;0,0;4,9;4,3;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Abschreibungen;0,0;27,8;27,8;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;Miete und Leasing;0,0;11,4;11,3;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;ILV Instandhaltung;0,0;21,2;22,3;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;ILV Qualitätssicherung;0,0;17,5;18,4;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;5;Ist;ILV Arbeitsvorbereitung;0,0;14,2;15,2;690,6;647,4
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Löhne;840,1;57,6;860,2;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Gehälter;44,2;3,0;76,2;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Sozialabgaben;185,7;12,7;196,6;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Leiharbeit;221,9;0,0;288,9;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Energie;7,3;1,3;7,3;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Hilfs- und Betriebsstoffe;10,9;0,0;9,6;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Werkzeuge;4,4;1,9;6,1;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Fremdinstandhaltung;0,0;4,8;4,3;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Abschreibungen;0,0;27,8;27,8;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;Miete und Leasing;0,0;11,4;12,1;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;ILV Instandhaltung;0,0;26,7;27,8;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;ILV Qualitätssicherung;0,0;22,5;23,3;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;6;Ist;ILV Arbeitsvorbereitung;0,0;18,3;19,4;655,7;594,1
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Löhne;636,8;44,3;647,2;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Gehälter;33,5;2,3;58,6;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Sozialabgaben;140,8;9,8;148,2;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Leiharbeit;207,3;0,0;268,2;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Energie;6,4;1,3;6,6;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Hilfs- und Betriebsstoffe;9,6;0,0;8,8;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Werkzeuge;3,9;1,9;5,7;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Fremdinstandhaltung;0,0;4,5;4,1;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Abschreibungen;0,0;27,8;27,8;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;Miete und Leasing;0,0;11,4;12,2;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;ILV Instandhaltung;0,0;21,0;21,8;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;ILV Qualitätssicherung;0,0;17,3;17,9;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;7;Ist;ILV Arbeitsvorbereitung;0,0;14,0;14,8;578,9;521,5
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Löhne;626,9;44,4;638,1;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Gehälter;33,0;2,3;57,2;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Sozialabgaben;138,6;9,8;146,0;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Leiharbeit;183,7;0,0;237,1;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Energie;7,4;1,3;7,5;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Hilfs- und Betriebsstoffe;11,1;0,0;9,4;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Werkzeuge;4,4;1,9;5,6;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Fremdinstandhaltung;0,0;4,8;4,5;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Abschreibungen;0,0;27,8;27,8;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;Miete und Leasing;0,0;11,4;11,9;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;ILV Instandhaltung;0,0;20,8;21,4;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;ILV Qualitätssicherung;0,0;17,1;17,5;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;8;Ist;ILV Arbeitsvorbereitung;0,0;13,9;14,5;664,4;602,9
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Löhne;655,4;44,4;675,4;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Gehälter;34,5;2,3;59,0;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Sozialabgaben;144,9;9,8;154,2;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Leiharbeit;221,4;0,0;287,9;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Energie;7,8;1,3;8,1;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Hilfs- und Betriebsstoffe;11,7;0,0;11,3;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Werkzeuge;4,7;1,9;6,2;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Fremdinstandhaltung;0,0;5,0;4,2;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Abschreibungen;0,0;27,8;27,8;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;Miete und Leasing;0,0;11,4;11,5;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;ILV Instandhaltung;0,0;21,5;22,2;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;ILV Qualitätssicherung;0,0;17,8;18,4;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;9;Ist;ILV Arbeitsvorbereitung;0,0;14,4;15,2;703,8;627,6
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Löhne;659,2;44,4;679,9;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Gehälter;34,7;2,3;59,2;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Sozialabgaben;145,7;9,8;155,2;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Leiharbeit;220,5;0,0;286,5;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Energie;7,7;1,3;7,8;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Hilfs- und Betriebsstoffe;11,5;0,0;10,4;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Werkzeuge;4,6;1,9;6,7;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Fremdinstandhaltung;0,0;4,9;4,2;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Abschreibungen;0,0;27,8;27,8;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;Miete und Leasing;0,0;11,4;11,2;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;ILV Instandhaltung;0,0;21,5;22,7;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;ILV Qualitätssicherung;0,0;17,7;18,9;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;10;Ist;ILV Arbeitsvorbereitung;0,0;14,4;15,6;691,9;636,2
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Löhne;830,8;57,8;850,4;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Gehälter;43,7;3,0;74,0;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Sozialabgaben;183,7;12,8;194,1;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Leiharbeit;216,7;0,0;282,2;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Energie;7,2;1,3;7,4;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Hilfs- und Betriebsstoffe;10,8;0,0;10,1;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Werkzeuge;4,3;1,9;5,8;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Fremdinstandhaltung;0,0;4,7;4,0;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Abschreibungen;0,0;27,8;27,8;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;Miete und Leasing;0,0;11,4;10,5;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;ILV Instandhaltung;0,0;26,5;27,5;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;ILV Qualitätssicherung;0,0;22,3;23,2;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;11;Ist;ILV Arbeitsvorbereitung;0,0;18,2;18,8;646,2;590,7
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Löhne;637,4;44,5;654,5;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Gehälter;33,5;2,3;55,2;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Sozialabgaben;140,9;9,8;149,0;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Leiharbeit;194,7;0,0;250,6;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Energie;6,7;1,3;7,4;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Hilfs- und Betriebsstoffe;10,0;0,0;8,5;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Werkzeuge;4,0;1,9;5,9;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Fremdinstandhaltung;0,0;4,6;4,0;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Abschreibungen;0,0;27,8;27,8;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;Miete und Leasing;0,0;11,4;11,7;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;ILV Instandhaltung;0,0;21,0;21,9;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;ILV Qualitätssicherung;0,0;17,3;18,2;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2026;12;Ist;ILV Arbeitsvorbereitung;0,0;14,0;14,7;601,9;547,2
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Löhne;659,6;45,7;681,9;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Gehälter;34,7;2,4;59,5;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Sozialabgaben;145,8;10,1;155,7;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Leiharbeit;218,0;0,0;287,1;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Energie;7,2;1,4;10,0;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Hilfs- und Betriebsstoffe;10,7;0,0;12,5;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Werkzeuge;4,3;2,0;6,5;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Fremdinstandhaltung;0,0;4,8;6,1;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Abschreibungen;0,0;27,8;27,8;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;Miete und Leasing;0,0;11,7;10,9;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;ILV Instandhaltung;0,0;21,7;21,6;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;ILV Qualitätssicherung;0,0;17,9;18,6;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;1;Ist;ILV Arbeitsvorbereitung;0,0;14,6;15,1;626,6;676,1
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Löhne;666,7;45,7;691,1;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Gehälter;35,1;2,4;59,9;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Sozialabgaben;147,4;10,1;157,7;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Leiharbeit;216,7;0,0;286,6;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Energie;8,0;1,4;11,4;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Hilfs- und Betriebsstoffe;12,0;0,0;12,8;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Werkzeuge;4,8;2,0;6,9;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Fremdinstandhaltung;0,0;5,1;6,1;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Abschreibungen;0,0;27,8;27,8;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;Miete und Leasing;0,0;11,7;11,3;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;ILV Instandhaltung;0,0;22,0;22,0;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;ILV Qualitätssicherung;0,0;18,2;19,0;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;2;Ist;ILV Arbeitsvorbereitung;0,0;14,7;15,3;703,0;771,4
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Löhne;677,1;45,8;702,9;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Gehälter;35,6;2,4;61,4;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Sozialabgaben;149,7;10,1;160,5;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Leiharbeit;230,0;0,0;304,0;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Energie;7,8;1,4;10,5;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Hilfs- und Betriebsstoffe;11,8;0,0;12,8;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Werkzeuge;4,7;2,0;6,8;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Fremdinstandhaltung;0,0;5,0;6,0;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Abschreibungen;0,0;27,8;27,8;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;Miete und Leasing;0,0;11,7;11,7;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;ILV Instandhaltung;0,0;21,9;21,8;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;ILV Qualitätssicherung;0,0;18,4;19,2;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;3;Ist;ILV Arbeitsvorbereitung;0,0;15,0;15,6;687,9;736,7
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Löhne;684,6;45,8;711,7;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Gehälter;36,0;2,4;62,2;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Sozialabgaben;151,3;10,1;162,5;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Leiharbeit;239,2;0,0;317,8;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Energie;7,8;1,4;10,4;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Hilfs- und Betriebsstoffe;11,7;0,0;12,4;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Werkzeuge;4,7;2,0;6,7;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Fremdinstandhaltung;0,0;5,0;6,4;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Abschreibungen;0,0;27,8;27,8;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;Miete und Leasing;0,0;11,7;11,8;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;ILV Instandhaltung;0,0;22,1;22,3;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;ILV Qualitätssicherung;0,0;18,6;19,6;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;4;Ist;ILV Arbeitsvorbereitung;0,0;15,1;15,9;686,5;756,4
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Löhne;677,9;45,9;706,3;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Gehälter;35,7;2,4;61,3;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Sozialabgaben;149,9;10,1;161,2;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Leiharbeit;211,4;0,0;285,1;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Energie;8,1;1,4;10,4;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Hilfs- und Betriebsstoffe;12,2;0,0;14,6;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Werkzeuge;4,9;2,0;8,0;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Fremdinstandhaltung;0,0;5,1;6,0;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Abschreibungen;0,0;27,8;27,8;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;Miete und Leasing;0,0;11,7;11,3;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;ILV Instandhaltung;0,0;22,0;22,4;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;ILV Qualitätssicherung;0,0;18,4;19,5;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;5;Ist;ILV Arbeitsvorbereitung;0,0;15,0;15,6;713,6;790,7
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Löhne;875,9;59,7;907,7;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Gehälter;46,1;3,1;80,3;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Sozialabgaben;193,6;13,2;207,5;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Leiharbeit;242,1;0,0;325,4;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Energie;7,8;1,4;10,3;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Hilfs- und Betriebsstoffe;11,7;0,0;11,6;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Werkzeuge;4,7;2,0;6,4;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Fremdinstandhaltung;0,0;5,0;6,5;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Abschreibungen;0,0;27,8;27,8;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;Miete und Leasing;0,0;11,7;11,9;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;ILV Instandhaltung;0,0;27,6;27,4;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;ILV Qualitätssicherung;0,0;23,7;24,9;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;6;Ist;ILV Arbeitsvorbereitung;0,0;19,3;20,0;685,5;703,9
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Löhne;661,1;45,9;663,9;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Gehälter;34,8;2,4;58,8;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Sozialabgaben;146,1;10,2;151,8;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Leiharbeit;215,9;0,0;234,1;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Energie;6,9;1,4;7,7;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Hilfs- und Betriebsstoffe;10,4;0,0;9,3;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Werkzeuge;4,1;2,0;5,8;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Fremdinstandhaltung;0,0;4,7;5,3;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Abschreibungen;0,0;27,8;27,8;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;Miete und Leasing;0,0;11,7;11,5;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;ILV Instandhaltung;0,0;21,5;20,7;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;ILV Qualitätssicherung;0,0;18,1;18,2;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;7;Forecast;ILV Arbeitsvorbereitung;0,0;14,7;14,9;606,5;568,1
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Löhne;654,5;46,0;657,5;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Gehälter;34,4;2,4;58,2;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Sozialabgaben;144,7;10,2;150,3;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Leiharbeit;209,5;0,0;226,9;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Energie;7,9;1,4;9,6;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Hilfs- und Betriebsstoffe;11,8;0,0;12,8;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Werkzeuge;4,7;2,0;6,6;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Fremdinstandhaltung;0,0;5,0;6,2;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Abschreibungen;0,0;27,8;27,8;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;Miete und Leasing;0,0;11,7;11,0;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;ILV Instandhaltung;0,0;21,4;21,1;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;ILV Qualitätssicherung;0,0;17,9;18,4;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;8;Forecast;ILV Arbeitsvorbereitung;0,0;14,6;15,0;690,5;717,4
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Löhne;684,2;46,0;686,2;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Gehälter;36,0;2,4;60,7;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Sozialabgaben;151,2;10,2;156,9;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Leiharbeit;241,5;0,0;259,7;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Energie;8,3;1,4;9,9;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Hilfs- und Betriebsstoffe;12,5;0,0;13,1;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Werkzeuge;5,0;2,0;7,1;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Fremdinstandhaltung;0,0;5,2;6,5;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Abschreibungen;0,0;27,8;27,8;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;Miete und Leasing;0,0;11,7;12,0;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;ILV Instandhaltung;0,0;22,1;21,7;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;ILV Qualitätssicherung;0,0;18,5;19,0;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;9;Forecast;ILV Arbeitsvorbereitung;0,0;15,0;15,5;730,4;740,0
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Löhne;685,0;46,1;687,1;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Gehälter;36,1;2,4;60,8;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Sozialabgaben;151,4;10,2;157,1;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Leiharbeit;229,6;0,0;247,4;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Energie;8,3;1,4;9,2;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Hilfs- und Betriebsstoffe;12,4;0,0;11,7;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Werkzeuge;5,0;2,0;6,3;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Fremdinstandhaltung;0,0;5,2;5,8;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Abschreibungen;0,0;27,8;27,8;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;Miete und Leasing;0,0;11,7;11,5;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;ILV Instandhaltung;0,0;22,2;21,5;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;ILV Qualitätssicherung;0,0;18,6;18,7;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;10;Forecast;ILV Arbeitsvorbereitung;0,0;15,1;15,3;726,9;696,2
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Löhne;869,4;60,0;872,8;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Gehälter;45,8;3,2;77,2;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Sozialabgaben;192,2;13,3;199,5;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Leiharbeit;247,6;0,0;264,8;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Energie;7,7;1,4;9,3;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Hilfs- und Betriebsstoffe;11,5;0,0;10,8;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Werkzeuge;4,6;2,0;6,8;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Fremdinstandhaltung;0,0;5,0;5,4;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Abschreibungen;0,0;27,8;27,8;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;Miete und Leasing;0,0;11,7;11,7;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;ILV Instandhaltung;0,0;27,4;26,6;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;ILV Qualitätssicherung;0,0;23,5;24,0;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;11;Forecast;ILV Arbeitsvorbereitung;0,0;19,2;19,7;674,4;654,4
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Löhne;666,7;46,2;669,4;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Gehälter;35,1;2,4;59,2;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Sozialabgaben;147,4;10,2;153,0;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Leiharbeit;221,9;0,0;238,3;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Energie;7,5;1,4;9,9;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Hilfs- und Betriebsstoffe;11,3;0,0;12,0;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Werkzeuge;4,5;2,0;6,9;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Fremdinstandhaltung;0,0;4,9;6,1;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Abschreibungen;0,0;27,8;27,8;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;Miete und Leasing;0,0;11,7;11,7;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;ILV Instandhaltung;0,0;21,7;21,2;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;ILV Qualitätssicherung;0,0;18,2;18,6;660,8;646,0
+3400;Montage Lineartechnik;Werk Nord;2027;12;Forecast;ILV Arbeitsvorbereitung;0,0;14,8;15,1;660,8;646,0
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Löhne;794,7;55,1;832,8;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Gehälter;41,8;2,9;60,5;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Sozialabgaben;175,7;12,2;187,6;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Leiharbeit;263,3;0,0;341,5;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Energie;7,8;1,6;8,2;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Hilfs- und Betriebsstoffe;11,4;0,0;10,1;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Werkzeuge;4,5;2,2;6,0;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Fremdinstandhaltung;0,0;5,3;5,0;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Abschreibungen;0,0;24,4;24,4;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;Miete und Leasing;0,0;39,0;37,2;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;ILV Instandhaltung;0,0;24,0;24,8;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;ILV Qualitätssicherung;0,0;19,2;19,9;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;1;Ist;ILV Arbeitsvorbereitung;0,0;15,6;16,5;679,8;627,3
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Löhne;799,5;55,2;835,6;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Gehälter;42,1;2,9;63,2;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Sozialabgaben;176,7;12,2;188,8;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Leiharbeit;249,2;0,0;320,5;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Energie;8,8;1,6;9,5;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Hilfs- und Betriebsstoffe;12,7;0,0;11,7;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Werkzeuge;5,0;2,2;6,7;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Fremdinstandhaltung;0,0;5,6;4,8;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Abschreibungen;0,0;24,4;24,4;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;Miete und Leasing;0,0;39,0;37,9;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;ILV Instandhaltung;0,0;24,1;25,4;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;ILV Qualitätssicherung;0,0;19,4;20,3;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;2;Ist;ILV Arbeitsvorbereitung;0,0;15,7;16,9;760,4;714,5
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Löhne;814,6;55,2;858,4;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Gehälter;42,9;2,9;60,7;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Sozialabgaben;180,1;12,2;193,0;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Leiharbeit;277,0;0,0;360,1;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Energie;8,5;1,6;10,0;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Hilfs- und Betriebsstoffe;12,4;0,0;12,5;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Werkzeuge;4,9;2,2;6,6;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Fremdinstandhaltung;0,0;5,5;4,6;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Abschreibungen;0,0;24,4;24,4;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;Miete und Leasing;0,0;39,0;37,4;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;ILV Instandhaltung;0,0;24,5;26,0;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;ILV Qualitätssicherung;0,0;19,6;20,8;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;3;Ist;ILV Arbeitsvorbereitung;0,0;15,9;17,2;740,1;693,6
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Löhne;811,3;55,2;852,6;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Gehälter;42,7;2,9;61,0;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Sozialabgaben;179,3;12,2;191,8;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Leiharbeit;250,1;0,0;325,4;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Energie;8,5;1,6;9,1;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Hilfs- und Betriebsstoffe;12,3;0,0;10,9;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Werkzeuge;4,9;2,2;6,7;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Fremdinstandhaltung;0,0;5,5;4,6;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Abschreibungen;0,0;24,4;24,4;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;Miete und Leasing;0,0;39,0;36,8;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;ILV Instandhaltung;0,0;24,4;25,1;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;ILV Qualitätssicherung;0,0;19,6;20,1;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;4;Ist;ILV Arbeitsvorbereitung;0,0;15,9;16,8;738,1;678,1
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Löhne;807,2;55,2;844,0;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Gehälter;42,5;2,9;62,1;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Sozialabgaben;178,4;12,2;190,3;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Leiharbeit;230,1;0,0;298,6;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Energie;8,9;1,6;9,4;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Hilfs- und Betriebsstoffe;12,9;0,0;11,9;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Werkzeuge;5,1;2,2;7,1;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Fremdinstandhaltung;0,0;5,7;5,2;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Abschreibungen;0,0;24,4;24,4;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;Miete und Leasing;0,0;39,0;37,1;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;ILV Instandhaltung;0,0;24,4;25,2;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;ILV Qualitätssicherung;0,0;19,6;20,2;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;5;Ist;ILV Arbeitsvorbereitung;0,0;15,9;16,7;772,8;710,9
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Löhne;1048,1;71,8;1096,0;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Gehälter;55,2;3,8;80,2;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Sozialabgaben;231,7;15,9;247,0;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Leiharbeit;278,1;0,0;364,3;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Energie;8,5;1,6;9,3;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Hilfs- und Betriebsstoffe;12,3;0,0;10,8;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Werkzeuge;4,8;2,2;6,1;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Fremdinstandhaltung;0,0;5,5;4,9;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Abschreibungen;0,0;24,4;24,4;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;Miete und Leasing;0,0;39,0;41,5;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;ILV Instandhaltung;0,0;30,8;32,1;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;ILV Qualitätssicherung;0,0;25,3;26,1;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;6;Ist;ILV Arbeitsvorbereitung;0,0;20,6;21,7;737,0;665,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Löhne;794,5;55,3;829,3;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Gehälter;41,8;2,9;60,5;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Sozialabgaben;175,6;12,2;186,8;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Leiharbeit;261,1;0,0;338,2;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Energie;7,5;1,6;8,0;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Hilfs- und Betriebsstoffe;10,9;0,0;9,2;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Werkzeuge;4,3;2,2;5,7;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Fremdinstandhaltung;0,0;5,2;4,8;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Abschreibungen;0,0;24,4;24,4;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;Miete und Leasing;0,0;39,0;38,1;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;ILV Instandhaltung;0,0;24,2;25,5;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;ILV Qualitätssicherung;0,0;19,5;20,4;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;7;Ist;ILV Arbeitsvorbereitung;0,0;15,8;16,9;651,6;593,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Löhne;782,2;55,4;814,0;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Gehälter;41,2;2,9;58,8;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Sozialabgaben;172,9;12,2;183,3;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Leiharbeit;231,7;0,0;298,8;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Energie;8,6;1,6;10,0;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Hilfs- und Betriebsstoffe;12,4;0,0;11,0;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Werkzeuge;4,9;2,2;6,7;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Fremdinstandhaltung;0,0;5,6;4,7;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Abschreibungen;0,0;24,4;24,4;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;Miete und Leasing;0,0;39,0;38,1;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;ILV Instandhaltung;0,0;23,9;24,9;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;ILV Qualitätssicherung;0,0;19,2;19,8;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;8;Ist;ILV Arbeitsvorbereitung;0,0;15,5;16,4;743,8;681,7
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Löhne;817,7;55,4;859,2;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Gehälter;43,0;2,9;62,4;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Sozialabgaben;180,8;12,2;193,5;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Leiharbeit;277,5;0,0;362,4;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Energie;9,1;1,6;10,0;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Hilfs- und Betriebsstoffe;13,2;0,0;11,6;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Werkzeuge;5,2;2,2;6,4;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Fremdinstandhaltung;0,0;5,7;5,3;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Abschreibungen;0,0;24,4;24,4;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;Miete und Leasing;0,0;39,0;37,8;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;ILV Instandhaltung;0,0;24,8;25,9;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;ILV Qualitätssicherung;0,0;20,0;20,8;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;9;Ist;ILV Arbeitsvorbereitung;0,0;16,2;17,2;791,9;711,8
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Löhne;822,5;55,5;863,8;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Gehälter;43,3;2,9;63,0;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Sozialabgaben;181,8;12,3;194,6;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Leiharbeit;276,3;0,0;361,2;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Energie;9,1;1,6;10,1;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Hilfs- und Betriebsstoffe;13,1;0,0;12,0;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Werkzeuge;5,2;2,2;6,9;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Fremdinstandhaltung;0,0;5,7;4,8;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Abschreibungen;0,0;24,4;24,4;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;Miete und Leasing;0,0;39,0;39,6;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;ILV Instandhaltung;0,0;25,0;26,0;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;ILV Qualitätssicherung;0,0;20,1;21,1;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;10;Ist;ILV Arbeitsvorbereitung;0,0;16,3;17,4;785,6;709,2
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Löhne;1036,5;72,1;1076,9;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Gehälter;54,6;3,8;80,8;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Sozialabgaben;229,1;15,9;243,1;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Leiharbeit;271,0;0,0;350,0;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Energie;8,4;1,6;9,1;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Hilfs- und Betriebsstoffe;12,2;0,0;10,5;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Werkzeuge;4,8;2,2;6,3;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Fremdinstandhaltung;0,0;5,5;5,3;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Abschreibungen;0,0;24,4;24,4;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;Miete und Leasing;0,0;39,0;39,7;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;ILV Instandhaltung;0,0;30,7;32,3;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;ILV Qualitätssicherung;0,0;25,2;26,6;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;11;Ist;ILV Arbeitsvorbereitung;0,0;20,5;21,7;730,1;679,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Löhne;795,2;55,5;827,2;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Gehälter;41,9;2,9;61,6;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Sozialabgaben;175,8;12,3;186,6;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Leiharbeit;245,2;0,0;318,9;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Energie;7,9;1,6;9,1;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Hilfs- und Betriebsstoffe;11,4;0,0;10,0;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Werkzeuge;4,5;2,2;5,8;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Fremdinstandhaltung;0,0;5,3;4,9;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Abschreibungen;0,0;24,4;24,4;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;Miete und Leasing;0,0;39,0;39,6;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;ILV Instandhaltung;0,0;24,4;25,3;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;ILV Qualitätssicherung;0,0;19,7;20,4;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2026;12;Ist;ILV Arbeitsvorbereitung;0,0;16,0;16,5;684,0;613,9
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Löhne;822,9;57,0;859,9;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Gehälter;43,3;3,0;63,9;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Sozialabgaben;181,9;12,6;194,0;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Leiharbeit;272,6;0,0;361,0;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Energie;8,4;1,6;10,5;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Hilfs- und Betriebsstoffe;12,2;0,0;12,7;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Werkzeuge;4,8;2,2;7,7;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Fremdinstandhaltung;0,0;5,6;6,6;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Abschreibungen;0,0;24,4;24,4;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;Miete und Leasing;0,0;40,0;37,9;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;ILV Instandhaltung;0,0;25,3;25,1;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;ILV Qualitätssicherung;0,0;20,4;21,2;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;1;Ist;ILV Arbeitsvorbereitung;0,0;16,6;17,2;713,7;769,7
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Löhne;831,8;57,1;871,9;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Gehälter;43,8;3,0;64,0;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Sozialabgaben;183,9;12,6;196,6;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Leiharbeit;271,1;0,0;355,9;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Energie;9,4;1,6;12,7;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Hilfs- und Betriebsstoffe;13,7;0,0;14,2;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Werkzeuge;5,4;2,2;8,1;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Fremdinstandhaltung;0,0;5,9;7,9;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Abschreibungen;0,0;24,4;24,4;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;Miete und Leasing;0,0;40,0;39,5;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;ILV Instandhaltung;0,0;25,5;25,2;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;ILV Qualitätssicherung;0,0;20,6;21,3;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;2;Ist;ILV Arbeitsvorbereitung;0,0;16,7;17,2;797,0;864,8
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Löhne;844,8;57,1;891,7;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Gehälter;44,5;3,0;65,2;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Sozialabgaben;186,7;12,6;201,0;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Leiharbeit;287,9;0,0;381,9;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Energie;9,2;1,6;12,6;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Hilfs- und Betriebsstoffe;13,4;0,0;14,3;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Werkzeuge;5,3;2,2;8,4;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Fremdinstandhaltung;0,0;5,8;6,7;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Abschreibungen;0,0;24,4;24,4;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;Miete und Leasing;0,0;40,0;37,8;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;ILV Instandhaltung;0,0;25,5;25,2;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;ILV Qualitätssicherung;0,0;20,9;21,7;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;3;Ist;ILV Arbeitsvorbereitung;0,0;17,0;17,6;781,7;831,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Löhne;854,1;57,2;900,1;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Gehälter;45,0;3,0;67,5;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Sozialabgaben;188,8;12,6;203,2;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Leiharbeit;299,8;0,0;398,2;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Energie;9,3;1,6;12,4;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Hilfs- und Betriebsstoffe;13,4;0,0;13,7;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Werkzeuge;5,3;2,2;7,5;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Fremdinstandhaltung;0,0;5,9;7,9;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Abschreibungen;0,0;24,4;24,4;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;Miete und Leasing;0,0;40,0;40,8;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;ILV Instandhaltung;0,0;25,8;25,7;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;ILV Qualitätssicherung;0,0;21,2;22,1;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;4;Ist;ILV Arbeitsvorbereitung;0,0;17,2;17,9;784,3;854,0
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Löhne;845,8;57,2;888,3;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Gehälter;44,5;3,0;66,6;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Sozialabgaben;187,0;12,6;200,5;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Leiharbeit;264,8;0,0;352,9;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Energie;9,6;1,6;11,8;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Hilfs- und Betriebsstoffe;13,9;0,0;16,5;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Werkzeuge;5,5;2,2;7,8;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Fremdinstandhaltung;0,0;6,0;7,9;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Abschreibungen;0,0;24,4;24,4;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;Miete und Leasing;0,0;40,0;42,5;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;ILV Instandhaltung;0,0;25,6;25,7;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;ILV Qualitätssicherung;0,0;21,0;22,0;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;5;Ist;ILV Arbeitsvorbereitung;0,0;17,1;17,6;814,3;891,5
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Löhne;1092,8;74,4;1144,8;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Gehälter;57,5;3,9;85,9;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Sozialabgaben;241,6;16,5;258,4;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Leiharbeit;303,5;0,0;408,5;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Energie;9,2;1,6;11,8;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Hilfs- und Betriebsstoffe;13,3;0,0;12,7;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Werkzeuge;5,2;2,2;8,1;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Fremdinstandhaltung;0,0;5,8;7,1;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Abschreibungen;0,0;24,4;24,4;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;Miete und Leasing;0,0;40,0;39,6;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;ILV Instandhaltung;0,0;32,0;31,6;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;ILV Qualitätssicherung;0,0;26,9;28,1;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;6;Ist;ILV Arbeitsvorbereitung;0,0;21,9;22,6;777,5;792,9
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Löhne;824,7;57,3;839,6;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Gehälter;43,4;3,0;63,0;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Sozialabgaben;182,3;12,7;189,5;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Leiharbeit;272,0;0,0;294,4;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Energie;8,1;1,6;9,3;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Hilfs- und Betriebsstoffe;11,8;0,0;11,6;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Werkzeuge;4,6;2,2;6,4;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Fremdinstandhaltung;0,0;5,5;5,8;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Abschreibungen;0,0;24,4;24,4;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;Miete und Leasing;0,0;40,0;40,9;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;ILV Instandhaltung;0,0;25,0;24,2;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;ILV Qualitätssicherung;0,0;20,6;20,9;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;7;Forecast;ILV Arbeitsvorbereitung;0,0;16,7;17,1;687,6;651,7
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Löhne;816,5;57,4;831,6;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Gehälter;43,0;3,0;62,4;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Sozialabgaben;180,5;12,7;187,7;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Leiharbeit;264,3;0,0;285,9;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Energie;9,3;1,6;11,6;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Hilfs- und Betriebsstoffe;13,5;0,0;14,8;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Werkzeuge;5,3;2,2;7,4;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Fremdinstandhaltung;0,0;5,9;7,0;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Abschreibungen;0,0;24,4;24,4;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;Miete und Leasing;0,0;40,0;39,3;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;ILV Instandhaltung;0,0;25,0;24,4;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;ILV Qualitätssicherung;0,0;20,5;20,8;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;8;Forecast;ILV Arbeitsvorbereitung;0,0;16,6;16,9;788,4;809,4
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Löhne;853,6;57,4;867,8;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Gehälter;44,9;3,0;65,1;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Sozialabgaben;188,7;12,7;195,9;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Leiharbeit;302,6;0,0;326,5;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Energie;9,9;1,6;12,9;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Hilfs- und Betriebsstoffe;14,4;0,0;14,3;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Werkzeuge;5,7;2,2;8,5;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Fremdinstandhaltung;0,0;6,1;7,4;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Abschreibungen;0,0;24,4;24,4;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;Miete und Leasing;0,0;40,0;43,5;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;ILV Instandhaltung;0,0;25,9;24,9;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;ILV Qualitätssicherung;0,0;21,3;21,3;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;9;Forecast;ILV Arbeitsvorbereitung;0,0;17,3;17,4;837,9;830,2
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Löhne;854,6;57,5;868,9;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Gehälter;45,0;3,0;65,2;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Sozialabgaben;188,9;12,7;196,2;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Leiharbeit;287,7;0,0;311,6;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Energie;9,8;1,6;12,3;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Hilfs- und Betriebsstoffe;14,2;0,0;15,0;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Werkzeuge;5,6;2,2;7,7;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Fremdinstandhaltung;0,0;6,0;7,3;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Abschreibungen;0,0;24,4;24,4;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;Miete und Leasing;0,0;40,0;41,7;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;ILV Instandhaltung;0,0;25,8;25,1;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;ILV Qualitätssicherung;0,0;21,2;21,6;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;10;Forecast;ILV Arbeitsvorbereitung;0,0;17,2;17,6;828,0;801,4
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Löhne;1084,6;74,8;1103,8;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Gehälter;57,1;3,9;82,8;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Sozialabgaben;239,8;16,5;249,2;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Leiharbeit;309,6;0,0;330,4;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Energie;9,1;1,6;11,7;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Hilfs- und Betriebsstoffe;13,2;0,0;12,6;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Werkzeuge;5,2;2,2;7,5;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Fremdinstandhaltung;0,0;5,8;6,8;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Abschreibungen;0,0;24,4;24,4;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;Miete und Leasing;0,0;40,0;39,5;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;ILV Instandhaltung;0,0;32,0;30,9;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;ILV Qualitätssicherung;0,0;26,9;27,3;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;11;Forecast;ILV Arbeitsvorbereitung;0,0;22,0;22,4;772,5;743,9
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Löhne;831,8;57,6;846,6;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Gehälter;43,8;3,0;63,5;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Sozialabgaben;183,9;12,7;191,1;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Leiharbeit;279,4;0,0;300,5;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Energie;9,0;1,6;11,5;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Hilfs- und Betriebsstoffe;13,0;0,0;11,9;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Werkzeuge;5,1;2,2;6,7;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Fremdinstandhaltung;0,0;5,8;6,2;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Abschreibungen;0,0;24,4;24,4;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;Miete und Leasing;0,0;40,0;43,1;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;ILV Instandhaltung;0,0;25,4;24,5;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;ILV Qualitätssicherung;0,0;20,9;20,9;758,7;728,0
+3500;Montage Antriebstechnik;Werk Süd;2027;12;Forecast;ILV Arbeitsvorbereitung;0,0;17,0;17,1;758,7;728,0

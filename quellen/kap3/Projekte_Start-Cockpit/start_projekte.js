@@ -331,7 +331,7 @@ const PJH = (() => {
         }
         const txtW = s.textBreite || 50, sp = spanne[s.key];
         const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
-        const kls = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 0);
+        const kls = v == null ? "neutral" : wirkung(v, z.richtung ?? s.richtung, s.nk ?? 0);
         const txt = v == null ? "–" : s.fmt ? s.fmt(v) : delta(v, s.nk ?? 0);
         sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
                      style: `font-size:14px;font-family:var(--schrift);fill:${farbe(kls)};font-weight:${fett}` }, svg, txt);

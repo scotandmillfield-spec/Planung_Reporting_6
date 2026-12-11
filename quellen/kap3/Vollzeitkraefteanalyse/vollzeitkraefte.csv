@@ -1,0 +1,1441 @@
+﻿Jahr;Monat;Art;Bereich;Kostenstelle;Mitarbeitergruppe;FTE;Koepfe;Soll_FTE;Soll_Koepfe
+2026;1;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,98;3
+2026;1;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,0;7
+2026;1;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;1;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,18;5
+2026;1;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,97;6
+2026;1;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,2;11
+2026;1;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;42,75;45;42,96;45
+2026;1;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,53;7
+2026;1;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,9;35;33,65;35
+2026;1;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;1,0;1;0,99;1
+2026;1;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Produktion;3100 Druckguss;gewerblich;105,4;108;105,75;108
+2026;1;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,03;10
+2026;1;Ist;Produktion;3100 Druckguss;Auszubildende;3,0;3;3,01;3
+2026;1;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;160,85;165;161,26;165
+2026;1;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;5,0;5;5,01;5
+2026;1;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;2,0;2;2,0;2
+2026;1;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,28;66
+2026;1;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,01;4
+2026;1;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2026;1;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;194,85;199;194,88;205
+2026;1;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;11,0;11
+2026;1;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,0;2
+2026;1;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;246,45;257;247,02;259
+2026;1;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;12,3;13;12,33;13
+2026;1;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,34;8
+2026;1;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,54;14
+2026;1;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,3;14
+2026;1;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,55;17
+2026;1;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,85;29
+2026;1;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,97;5
+2026;1;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,7;8;6,37;7
+2026;1;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,93;14
+2026;1;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,98;4
+2026;1;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,19;76
+2026;1;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;3,0;3;3,01;3
+2026;1;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;1;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;1;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,32;17
+2026;1;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;2;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,0;7
+2026;2;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;2;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,18;5
+2026;2;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,97;6
+2026;2;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,2;11
+2026;2;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;42,75;45;42,98;45
+2026;2;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,54;7
+2026;2;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,9;35;33,67;35
+2026;2;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;1,0;1;0,99;1
+2026;2;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Produktion;3100 Druckguss;gewerblich;105,4;108;105,79;108
+2026;2;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,04;10
+2026;2;Ist;Produktion;3100 Druckguss;Auszubildende;3,0;3;3,01;3
+2026;2;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,45;167;161,33;165
+2026;2;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;5,0;5;5,01;5
+2026;2;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;2;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,31;66
+2026;2;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,01;4
+2026;2;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2026;2;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;194,85;199;194,96;205
+2026;2;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;11,01;11
+2026;2;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,0;2
+2026;2;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,95;257;247,13;260
+2026;2;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;12,3;13;12,33;13
+2026;2;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;1,0;1;0,0;0
+2026;2;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,35;8
+2026;2;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,55;14
+2026;2;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,3;14
+2026;2;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,56;17
+2026;2;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,86;29
+2026;2;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,98;5
+2026;2;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,7;8;6,37;7
+2026;2;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,94;14
+2026;2;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,98;4
+2026;2;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,22;76
+2026;2;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;3,0;3;3,01;3
+2026;2;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;2;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;2;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,32;17
+2026;2;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;3;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,0;7
+2026;3;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;3;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,18;5
+2026;3;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,97;6
+2026;3;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,21;11
+2026;3;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;42,75;45;43,0;45
+2026;3;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,54;7
+2026;3;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,68;35
+2026;3;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;0,99;1
+2026;3;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Produktion;3100 Druckguss;gewerblich;105,4;108;105,83;108
+2026;3;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,04;10
+2026;3;Ist;Produktion;3100 Druckguss;Auszubildende;3,0;3;3,01;3
+2026;3;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,45;167;161,4;165
+2026;3;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;5,0;5;5,02;5
+2026;3;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;3;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,33;66
+2026;3;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,01;4
+2026;3;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2026;3;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,25;199;195,04;206
+2026;3;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;11,01;11
+2026;3;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,0;2
+2026;3;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;246,95;258;247,23;260
+2026;3;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,34;13
+2026;3;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;1,0;1;0,0;0
+2026;3;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,35;8
+2026;3;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,56;14
+2026;3;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,31;14
+2026;3;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,56;17
+2026;3;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,88;29
+2026;3;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,98;5
+2026;3;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,7;8;6,37;7
+2026;3;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,94;14
+2026;3;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,98;4
+2026;3;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,25;76
+2026;3;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;3,0;3;3,01;3
+2026;3;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;3;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;3;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,33;17
+2026;3;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;4;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,0;7
+2026;4;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;4;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,18;5
+2026;4;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,98;6
+2026;4;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,21;11
+2026;4;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,02;45
+2026;4;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;5,5;6;6,54;7
+2026;4;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,7;35
+2026;4;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;0,99;1
+2026;4;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Produktion;3100 Druckguss;gewerblich;106,2;109;105,88;108
+2026;4;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,04;10
+2026;4;Ist;Produktion;3100 Druckguss;Auszubildende;3,0;3;3,01;3
+2026;4;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,45;167;161,47;165
+2026;4;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;5,0;5;5,02;5
+2026;4;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;4;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,36;66
+2026;4;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,02;4
+2026;4;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2026;4;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,25;199;195,12;206
+2026;4;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;11,02;11
+2026;4;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,0;2
+2026;4;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;246,95;258;247,34;260
+2026;4;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,34;13
+2026;4;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;1,0;1;0,0;0
+2026;4;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,35;8
+2026;4;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,56;14
+2026;4;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,32;14
+2026;4;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,57;17
+2026;4;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,89;29
+2026;4;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,98;5
+2026;4;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,38;7
+2026;4;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,95;14
+2026;4;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,98;4
+2026;4;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,28;76
+2026;4;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;3,0;3;3,01;3
+2026;4;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;4;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;4;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,34;17
+2026;4;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;5;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,01;7
+2026;5;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;5;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,19;5
+2026;5;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,98;6
+2026;5;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,21;11
+2026;5;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,03;45
+2026;5;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;5,5;6;6,54;7
+2026;5;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,71;35
+2026;5;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;0,99;1
+2026;5;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Produktion;3100 Druckguss;gewerblich;104,2;107;105,92;108
+2026;5;Ist;Produktion;3100 Druckguss;angestellt;11,0;11;10,05;10
+2026;5;Ist;Produktion;3100 Druckguss;Auszubildende;4,0;4;3,02;3
+2026;5;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,45;167;161,54;165
+2026;5;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;5,0;5;5,02;5
+2026;5;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;5;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,39;66
+2026;5;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,02;4
+2026;5;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2026;5;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,25;199;195,21;206
+2026;5;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;11,02;11
+2026;5;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,0;2
+2026;5;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,95;257;247,44;260
+2026;5;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,35;13
+2026;5;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;2,0;2;0,0;0
+2026;5;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,36;8
+2026;5;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,57;14
+2026;5;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,32;14
+2026;5;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,58;17
+2026;5;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,9;29
+2026;5;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,98;5
+2026;5;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,38;7
+2026;5;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,95;14
+2026;5;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,99;4
+2026;5;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,0;75;76,31;76
+2026;5;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;3,01;3
+2026;5;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;5;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;5;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,34;17
+2026;5;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;6;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,01;7
+2026;6;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;6;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,19;5
+2026;6;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,98;6
+2026;6;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,22;11
+2026;6;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;42,75;45;43,05;45
+2026;6;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,55;7
+2026;6;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,72;35
+2026;6;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;0,99;1
+2026;6;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Produktion;3100 Druckguss;gewerblich;103,2;106;105,97;108
+2026;6;Ist;Produktion;3100 Druckguss;angestellt;11,0;11;10,05;10
+2026;6;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,02;3
+2026;6;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;161,95;166;161,6;165
+2026;6;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,02;5
+2026;6;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;6;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,41;66
+2026;6;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,02;4
+2026;6;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2026;6;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,85;200;195,29;206
+2026;6;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,03;11
+2026;6;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,0;2
+2026;6;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,95;257;247,54;260
+2026;6;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,36;13
+2026;6;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;2,0;2;0,0;0
+2026;6;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,36;8
+2026;6;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,57;14
+2026;6;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,33;14
+2026;6;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,58;17
+2026;6;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,91;29
+2026;6;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,99;5
+2026;6;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,38;7
+2026;6;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,96;14
+2026;6;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,99;4
+2026;6;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;74,0;74;76,34;76
+2026;6;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;5,0;5;3,01;3
+2026;6;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;6;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;6;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,35;17
+2026;6;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;7;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,01;7
+2026;7;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;7;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,19;5
+2026;7;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,98;6
+2026;7;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,23;11
+2026;7;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;42,75;45;43,09;45
+2026;7;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,55;7
+2026;7;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,75;35
+2026;7;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;1,0;1
+2026;7;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Produktion;3100 Druckguss;gewerblich;103,2;106;106,06;109
+2026;7;Ist;Produktion;3100 Druckguss;angestellt;11,0;11;10,06;10
+2026;7;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,02;3
+2026;7;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;161,95;166;161,74;165
+2026;7;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,03;5
+2026;7;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;7;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,47;66
+2026;7;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,02;4
+2026;7;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,01;1
+2026;7;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;194,85;199;195,45;206
+2026;7;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,03;11
+2026;7;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,01;2
+2026;7;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,45;257;247,75;260
+2026;7;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,37;13
+2026;7;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;3,0;3;0,0;0
+2026;7;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,36;8
+2026;7;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,58;14
+2026;7;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,33;14
+2026;7;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,59;17
+2026;7;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,93;29
+2026;7;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,99;5
+2026;7;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,38;7
+2026;7;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,96;14
+2026;7;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,99;4
+2026;7;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;74,0;74;76,41;76
+2026;7;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;5,0;5;3,02;3
+2026;7;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;7;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;7;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,36;17
+2026;7;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;2,99;3
+2026;8;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,01;7
+2026;8;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;8;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,19;5
+2026;8;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,99;6
+2026;8;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,23;11
+2026;8;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,13;45
+2026;8;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,56;7
+2026;8;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,78;35
+2026;8;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;1,0;1
+2026;8;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Produktion;3100 Druckguss;gewerblich;103,2;106;106,15;109
+2026;8;Ist;Produktion;3100 Druckguss;angestellt;11,0;11;10,07;10
+2026;8;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,02;3
+2026;8;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;161,95;166;161,88;165
+2026;8;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,03;5
+2026;8;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;8;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,52;66
+2026;8;Ist;Produktion;3300 Oberflächentechnik;angestellt;5,0;5;4,03;4
+2026;8;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,01;1
+2026;8;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,85;200;195,62;206
+2026;8;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,04;11
+2026;8;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,01;2
+2026;8;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,45;257;247,96;260
+2026;8;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,38;13
+2026;8;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;3,0;3;0,0;0
+2026;8;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,37;8
+2026;8;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,59;14
+2026;8;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,34;14
+2026;8;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,6;17
+2026;8;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,94;29
+2026;8;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,99;5
+2026;8;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,39;7
+2026;8;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,97;14
+2026;8;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,99;4
+2026;8;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,0;75;76,47;76
+2026;8;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;5,0;5;3,02;3
+2026;8;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;8;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;8;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,36;17
+2026;8;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2026;9;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,02;7
+2026;9;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;9;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,19;5
+2026;9;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,99;6
+2026;9;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,24;11
+2026;9;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,16;45
+2026;9;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,56;7
+2026;9;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,81;35
+2026;9;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;1,0;1
+2026;9;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Produktion;3100 Druckguss;gewerblich;103,2;106;106,24;109
+2026;9;Ist;Produktion;3100 Druckguss;angestellt;11,0;11;10,08;10
+2026;9;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,02;3
+2026;9;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;161,95;166;162,01;166
+2026;9;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,04;5
+2026;9;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,01;2
+2026;9;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,58;66
+2026;9;Ist;Produktion;3300 Oberflächentechnik;angestellt;5,0;5;4,03;4
+2026;9;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,01;1
+2026;9;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,85;200;195,78;206
+2026;9;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,05;11
+2026;9;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,01;2
+2026;9;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;246,05;258;248,17;261
+2026;9;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,39;13
+2026;9;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;3,0;3;0,0;0
+2026;9;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,37;8
+2026;9;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,59;14
+2026;9;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,34;14
+2026;9;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,6;17
+2026;9;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,95;29
+2026;9;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,99;5
+2026;9;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,39;7
+2026;9;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,97;14
+2026;9;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;3,99;4
+2026;9;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,0;75;76,54;77
+2026;9;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;5,0;5;3,02;3
+2026;9;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;9;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;9;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,37;17
+2026;9;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2026;10;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,02;7
+2026;10;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;10;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,19;5
+2026;10;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,99;6
+2026;10;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,25;11
+2026;10;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,2;45
+2026;10;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,57;7
+2026;10;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,84;35
+2026;10;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;1,0;1
+2026;10;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Produktion;3100 Druckguss;gewerblich;104,2;107;106,33;109
+2026;10;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,09;10
+2026;10;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,03;3
+2026;10;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;161,95;166;162,15;166
+2026;10;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,04;5
+2026;10;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,02;2
+2026;10;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,63;66
+2026;10;Ist;Produktion;3300 Oberflächentechnik;angestellt;5,0;5;4,03;4
+2026;10;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,01;1
+2026;10;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,85;200;195,94;207
+2026;10;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,06;11
+2026;10;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,01;2
+2026;10;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;246,05;258;248,38;261
+2026;10;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,4;13
+2026;10;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;3,0;3;0,0;0
+2026;10;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,5;9;8,38;8
+2026;10;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,6;14
+2026;10;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,35;14
+2026;10;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,61;17
+2026;10;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,96;29
+2026;10;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;4,99;5
+2026;10;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,39;7
+2026;10;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,98;14
+2026;10;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2026;10;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,6;77
+2026;10;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;3,02;3
+2026;10;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;10;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;10;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,38;17
+2026;10;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2026;11;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,02;7
+2026;11;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;11;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,2;5
+2026;11;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Verwaltung;1400 IT;angestellt;6,0;6;5,99;6
+2026;11;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,26;11
+2026;11;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,23;45
+2026;11;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,57;7
+2026;11;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,87;35
+2026;11;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;1,0;1
+2026;11;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Produktion;3100 Druckguss;gewerblich;104,2;107;106,41;109
+2026;11;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,1;10
+2026;11;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,03;3
+2026;11;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,7;167;162,28;166
+2026;11;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,04;5
+2026;11;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,02;2
+2026;11;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;64,69;66
+2026;11;Ist;Produktion;3300 Oberflächentechnik;angestellt;5,0;5;4,04;4
+2026;11;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,01;1
+2026;11;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;195,85;200;196,11;207
+2026;11;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,07;11
+2026;11;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,01;2
+2026;11;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,05;257;248,59;261
+2026;11;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,41;13
+2026;11;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;4,0;4;0,0;0
+2026;11;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;8,0;8;8,38;8
+2026;11;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;13,8;15;13,6;14
+2026;11;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Produktion;3700 Qualitätssicherung;gewerblich;14,3;15;13,35;14
+2026;11;Ist;Produktion;3700 Qualitätssicherung;angestellt;15,55;16;16,62;17
+2026;11;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,97;29
+2026;11;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,0;5
+2026;11;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,39;7
+2026;11;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,99;14
+2026;11;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2026;11;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,67;77
+2026;11;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;3,03;3
+2026;11;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;11;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;11;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,39;17
+2026;11;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2026;12;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;6,2;7;6,02;7
+2026;12;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2026;12;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,2;5
+2026;12;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,0;6
+2026;12;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,27;11
+2026;12;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,27;45
+2026;12;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,58;7
+2026;12;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,9;35
+2026;12;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;1,0;1
+2026;12;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Produktion;3100 Druckguss;gewerblich;104,2;107;106,5;109
+2026;12;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,11;10
+2026;12;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;3,03;3
+2026;12;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,7;167;162,42;166
+2026;12;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;5,05;5
+2026;12;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;2,02;2
+2026;12;Ist;Produktion;3300 Oberflächentechnik;gewerblich;65,1;66;64,74;66
+2026;12;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,04;4
+2026;12;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,01;1
+2026;12;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,85;201;196,27;207
+2026;12;Ist;Produktion;3400 Montage Lineartechnik;angestellt;10,0;10;11,08;11
+2026;12;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,02;2
+2026;12;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,55;258;248,79;261
+2026;12;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;12,42;13
+2026;12;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;4,0;4;0,0;0
+2026;12;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;8,38;8
+2026;12;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;13,61;14
+2026;12;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,36;14
+2026;12;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,62;17
+2026;12;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;28,99;29
+2026;12;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,0;5
+2026;12;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,4;7
+2026;12;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;13,99;14
+2026;12;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2026;12;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,73;77
+2026;12;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;3,03;3
+2026;12;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2026;12;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2026;12;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,39;17
+2026;12;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2027;1;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;5,7;7;6,03;7
+2027;1;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2027;1;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,2;5
+2027;1;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,0;6
+2027;1;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,28;11
+2027;1;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,44;45
+2027;1;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,45;7
+2027;1;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;32,92;34
+2027;1;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;2,0;2
+2027;1;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Produktion;3100 Druckguss;gewerblich;104,2;107;104,67;107
+2027;1;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,04;10
+2027;1;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;5,02;5
+2027;1;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,7;167;162,63;166
+2027;1;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;6,0;6
+2027;1;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;1;Ist;Produktion;3300 Oberflächentechnik;gewerblich;65,1;66;64,87;66
+2027;1;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;3,99;4
+2027;1;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2027;1;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,45;201;197,5;208
+2027;1;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,03;10
+2027;1;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,01;2
+2027;1;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,55;258;246,1;259
+2027;1;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;11,32;12
+2027;1;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;4,0;4;4,01;4
+2027;1;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;9,08;9
+2027;1;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;12,92;13
+2027;1;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,37;14
+2027;1;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,63;17
+2027;1;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,0;29
+2027;1;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,0;5
+2027;1;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,4;7
+2027;1;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,0;14
+2027;1;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2027;1;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;75,83;76
+2027;1;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;3,99;4
+2027;1;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;1;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;1;Ist;Sonstige;6100 Entwicklung;angestellt;16,5;17;16,4;17
+2027;1;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2027;2;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;5,7;7;6,03;7
+2027;2;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2027;2;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,2;5
+2027;2;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,0;6
+2027;2;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,29;11
+2027;2;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,47;45
+2027;2;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,46;7
+2027;2;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;32,95;34
+2027;2;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;2,0;2
+2027;2;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Produktion;3100 Druckguss;gewerblich;105,2;108;104,76;107
+2027;2;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,05;10
+2027;2;Ist;Produktion;3100 Druckguss;Auszubildende;5,0;5;5,03;5
+2027;2;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,2;166;162,77;166
+2027;2;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;6,0;6
+2027;2;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;2;Ist;Produktion;3300 Oberflächentechnik;gewerblich;65,1;66;64,92;66
+2027;2;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;3,99;4
+2027;2;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2027;2;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,45;201;197,67;208
+2027;2;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,04;10
+2027;2;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,01;2
+2027;2;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,55;258;246,3;259
+2027;2;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;11,34;12
+2027;2;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;4,0;4;4,01;4
+2027;2;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;9,09;9
+2027;2;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;12,92;13
+2027;2;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,37;14
+2027;2;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,64;17
+2027;2;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,01;29
+2027;2;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,0;5
+2027;2;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,4;7
+2027;2;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,01;14
+2027;2;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2027;2;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;75,9;76
+2027;2;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;4,0;4
+2027;2;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;2;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;2;Ist;Sonstige;6100 Entwicklung;angestellt;16,3;17;16,41;17
+2027;2;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2027;3;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;5,7;7;6,03;7
+2027;3;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2027;3;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,2;5
+2027;3;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,0;6
+2027;3;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,29;11
+2027;3;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,51;45
+2027;3;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,46;7
+2027;3;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;32,98;34
+2027;3;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;2,0;2
+2027;3;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Produktion;3100 Druckguss;gewerblich;106,2;109;104,85;107
+2027;3;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,06;10
+2027;3;Ist;Produktion;3100 Druckguss;Auszubildende;4,0;4;5,03;5
+2027;3;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,95;167;162,91;166
+2027;3;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;6,01;6
+2027;3;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;3;Ist;Produktion;3300 Oberflächentechnik;gewerblich;65,1;66;64,97;66
+2027;3;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;3,99;4
+2027;3;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;1,0;1;1,0;1
+2027;3;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,45;201;197,84;208
+2027;3;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,05;10
+2027;3;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,01;2
+2027;3;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;246,55;259;246,51;259
+2027;3;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;11,34;12
+2027;3;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;4,0;4;4,02;4
+2027;3;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;9,09;9
+2027;3;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;12,93;13
+2027;3;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,38;14
+2027;3;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,65;17
+2027;3;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,02;29
+2027;3;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,0;5
+2027;3;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,41;7
+2027;3;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,01;14
+2027;3;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2027;3;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;75,96;76
+2027;3;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;4,0;4
+2027;3;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;3;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;3;Ist;Sonstige;6100 Entwicklung;angestellt;16,3;17;16,41;17
+2027;3;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2027;4;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;5,7;7;6,04;7
+2027;4;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2027;4;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,21;5
+2027;4;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;4;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,3;11
+2027;4;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,75;46;43,55;45
+2027;4;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,47;7
+2027;4;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,01;34
+2027;4;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;2,01;2
+2027;4;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Produktion;3100 Druckguss;gewerblich;106,2;109;104,94;107
+2027;4;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,07;10
+2027;4;Ist;Produktion;3100 Druckguss;Auszubildende;4,0;4;5,04;5
+2027;4;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,95;167;163,04;167
+2027;4;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;6,01;6
+2027;4;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;4;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;65,03;66
+2027;4;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,0;4
+2027;4;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;4;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,45;201;198,0;209
+2027;4;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,06;10
+2027;4;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;2,0;2;2,01;2
+2027;4;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,55;258;246,72;259
+2027;4;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;11,35;12
+2027;4;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,0;5;4,02;4
+2027;4;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;9,09;9
+2027;4;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;12,93;13
+2027;4;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Produktion;3700 Qualitätssicherung;gewerblich;13,3;14;13,38;14
+2027;4;Ist;Produktion;3700 Qualitätssicherung;angestellt;16,55;17;16,65;17
+2027;4;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,03;29
+2027;4;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;4;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,41;7
+2027;4;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,02;14
+2027;4;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,0;4
+2027;4;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,03;76
+2027;4;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;4,0;4
+2027;4;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;4;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;4;Ist;Sonstige;6100 Entwicklung;angestellt;16,3;17;16,42;17
+2027;4;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,0;3
+2027;5;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;5,7;7;6,04;7
+2027;5;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2027;5;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1300 Personal;angestellt;4,0;6;4,21;5
+2027;5;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;5;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,31;11
+2027;5;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,35;46;43,58;45
+2027;5;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,47;7
+2027;5;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,03;35
+2027;5;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;2,01;2
+2027;5;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Produktion;3100 Druckguss;gewerblich;105,7;108;105,02;108
+2027;5;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,08;10
+2027;5;Ist;Produktion;3100 Druckguss;Auszubildende;4,0;4;5,04;5
+2027;5;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,95;167;163,18;167
+2027;5;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;6,0;6;6,02;6
+2027;5;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;5;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;65,08;67
+2027;5;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,0;4
+2027;5;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;5;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,45;201;198,16;209
+2027;5;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,07;10
+2027;5;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,01;2
+2027;5;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,55;258;246,92;260
+2027;5;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;11,36;12
+2027;5;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,0;5;4,02;4
+2027;5;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;9,1;9
+2027;5;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;12,94;13
+2027;5;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Produktion;3700 Qualitätssicherung;gewerblich;12,8;13;13,39;14
+2027;5;Ist;Produktion;3700 Qualitätssicherung;angestellt;17,55;18;16,66;17
+2027;5;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,05;29
+2027;5;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;5;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,41;7
+2027;5;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,02;14
+2027;5;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,01;4
+2027;5;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;76,0;76;76,09;76
+2027;5;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;4,0;4;4,0;4
+2027;5;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;5;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;5;Ist;Sonstige;6100 Entwicklung;angestellt;16,3;17;16,43;17
+2027;5;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;6;Ist;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1200 Finanzen und Controlling;angestellt;5,7;7;6,04;7
+2027;6;Ist;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,0;1;0,97;1
+2027;6;Ist;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1300 Personal;angestellt;4,5;6;4,21;5
+2027;6;Ist;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;6;Ist;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Einkauf;2100 Einkauf;angestellt;10,25;11;10,32;11
+2027;6;Ist;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,35;46;43,62;45
+2027;6;Ist;Lager;2200 Lager und Versand Werk Nord;angestellt;6,5;7;6,48;7
+2027;6;Ist;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Lager;2300 Lager und Versand Werk Süd;gewerblich;32,9;34;33,06;35
+2027;6;Ist;Lager;2300 Lager und Versand Werk Süd;angestellt;2,0;2;2,01;2
+2027;6;Ist;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Produktion;3100 Druckguss;gewerblich;105,7;108;105,11;108
+2027;6;Ist;Produktion;3100 Druckguss;angestellt;10,0;10;10,09;10
+2027;6;Ist;Produktion;3100 Druckguss;Auszubildende;4,0;4;5,04;5
+2027;6;Ist;Produktion;3200 Mechanische Bearbeitung;gewerblich;161,95;166;163,31;167
+2027;6;Ist;Produktion;3200 Mechanische Bearbeitung;angestellt;7,0;7;6,02;6
+2027;6;Ist;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;6;Ist;Produktion;3300 Oberflächentechnik;gewerblich;64,1;65;65,14;67
+2027;6;Ist;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,0;4
+2027;6;Ist;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;6;Ist;Produktion;3400 Montage Lineartechnik;gewerblich;196,45;201;198,33;209
+2027;6;Ist;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,07;10
+2027;6;Ist;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,02;2
+2027;6;Ist;Produktion;3500 Montage Antriebstechnik;gewerblich;245,55;258;247,13;260
+2027;6;Ist;Produktion;3500 Montage Antriebstechnik;angestellt;11,3;12;11,37;12
+2027;6;Ist;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,0;5;4,03;4
+2027;6;Ist;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,0;9;9,1;9
+2027;6;Ist;Produktion;3600 Arbeitsvorbereitung;angestellt;12,8;14;12,94;13
+2027;6;Ist;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Produktion;3700 Qualitätssicherung;gewerblich;12,8;13;13,39;14
+2027;6;Ist;Produktion;3700 Qualitätssicherung;angestellt;17,55;18;16,67;17
+2027;6;Ist;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;6;Ist;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;6;Ist;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,2;8;6,41;7
+2027;6;Ist;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;6;Ist;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Vertrieb;4300 Marketing;angestellt;4,5;5;4,01;4
+2027;6;Ist;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,0;75;76,15;76
+2027;6;Ist;Produktion;5100 Montageservice Objektprojekte;angestellt;5,0;5;4,01;4
+2027;6;Ist;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;6;Ist;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;6;Ist;Sonstige;6100 Entwicklung;angestellt;16,3;17;16,43;17
+2027;6;Ist;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;7;Forecast;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1200 Finanzen und Controlling;angestellt;5,96;7;6,04;7
+2027;7;Forecast;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,04;1;0,97;1
+2027;7;Forecast;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1300 Personal;angestellt;4,2;6;4,21;5
+2027;7;Forecast;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;7;Forecast;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Einkauf;2100 Einkauf;angestellt;10,31;11;10,33;11
+2027;7;Forecast;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,52;46;43,66;45
+2027;7;Forecast;Lager;2200 Lager und Versand Werk Nord;angestellt;6,53;7;6,49;7
+2027;7;Forecast;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,03;34;33,09;35
+2027;7;Forecast;Lager;2300 Lager und Versand Werk Süd;angestellt;2,01;2;2,01;2
+2027;7;Forecast;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Produktion;3100 Druckguss;gewerblich;106,07;108;105,22;108
+2027;7;Forecast;Produktion;3100 Druckguss;angestellt;10,04;10;10,1;10
+2027;7;Forecast;Produktion;3100 Druckguss;Auszubildende;4,01;4;5,05;5
+2027;7;Forecast;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,16;166;163,48;167
+2027;7;Forecast;Produktion;3200 Mechanische Bearbeitung;angestellt;7,01;7;6,03;6
+2027;7;Forecast;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,0;1
+2027;7;Forecast;Produktion;3300 Oberflächentechnik;gewerblich;64,07;65;65,2;67
+2027;7;Forecast;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,01;4
+2027;7;Forecast;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;7;Forecast;Produktion;3400 Montage Lineartechnik;gewerblich;196,23;201;198,53;209
+2027;7;Forecast;Produktion;3400 Montage Lineartechnik;angestellt;10,99;11;10,09;10
+2027;7;Forecast;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,02;2
+2027;7;Forecast;Produktion;3500 Montage Antriebstechnik;gewerblich;245,94;258;247,37;260
+2027;7;Forecast;Produktion;3500 Montage Antriebstechnik;angestellt;11,32;12;11,38;12
+2027;7;Forecast;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,01;5;4,03;4
+2027;7;Forecast;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,08;9;9,1;9
+2027;7;Forecast;Produktion;3600 Arbeitsvorbereitung;angestellt;12,92;14;12,94;13
+2027;7;Forecast;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Produktion;3700 Qualitätssicherung;gewerblich;12,65;13;13,39;14
+2027;7;Forecast;Produktion;3700 Qualitätssicherung;angestellt;17,35;18;16,67;17
+2027;7;Forecast;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;7;Forecast;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;7;Forecast;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,4;8;6,41;7
+2027;7;Forecast;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;7;Forecast;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Vertrieb;4300 Marketing;angestellt;4,0;4;4,01;4
+2027;7;Forecast;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,08;75;76,23;76
+2027;7;Forecast;Produktion;5100 Montageservice Objektprojekte;angestellt;5,0;5;4,01;4
+2027;7;Forecast;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;7;Forecast;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;7;Forecast;Sonstige;6100 Entwicklung;angestellt;16,4;17;16,43;17
+2027;7;Forecast;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;8;Forecast;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1200 Finanzen und Controlling;angestellt;5,96;7;6,04;7
+2027;8;Forecast;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,04;1;0,97;1
+2027;8;Forecast;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1300 Personal;angestellt;4,2;6;4,21;5
+2027;8;Forecast;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;8;Forecast;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Einkauf;2100 Einkauf;angestellt;10,32;11;10,34;11
+2027;8;Forecast;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,57;46;43,71;45
+2027;8;Forecast;Lager;2200 Lager und Versand Werk Nord;angestellt;6,53;7;6,49;7
+2027;8;Forecast;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,06;34;33,13;35
+2027;8;Forecast;Lager;2300 Lager und Versand Werk Süd;angestellt;2,01;2;2,01;2
+2027;8;Forecast;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Produktion;3100 Druckguss;gewerblich;106,18;109;105,32;108
+2027;8;Forecast;Produktion;3100 Druckguss;angestellt;10,04;10;10,11;10
+2027;8;Forecast;Produktion;3100 Druckguss;Auszubildende;4,02;4;5,05;5
+2027;8;Forecast;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,32;166;163,64;167
+2027;8;Forecast;Produktion;3200 Mechanische Bearbeitung;angestellt;7,02;7;6,04;6
+2027;8;Forecast;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,01;1
+2027;8;Forecast;Produktion;3300 Oberflächentechnik;gewerblich;64,14;65;65,27;67
+2027;8;Forecast;Produktion;3300 Oberflächentechnik;angestellt;4,0;4;4,01;4
+2027;8;Forecast;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;8;Forecast;Produktion;3400 Montage Lineartechnik;gewerblich;196,42;201;198,73;209
+2027;8;Forecast;Produktion;3400 Montage Lineartechnik;angestellt;11,0;11;10,1;10
+2027;8;Forecast;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,02;2
+2027;8;Forecast;Produktion;3500 Montage Antriebstechnik;gewerblich;246,18;259;247,62;260
+2027;8;Forecast;Produktion;3500 Montage Antriebstechnik;angestellt;11,33;12;11,39;12
+2027;8;Forecast;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,01;5;4,03;4
+2027;8;Forecast;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,08;9;9,1;9
+2027;8;Forecast;Produktion;3600 Arbeitsvorbereitung;angestellt;12,92;14;12,94;13
+2027;8;Forecast;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Produktion;3700 Qualitätssicherung;gewerblich;12,65;13;13,39;14
+2027;8;Forecast;Produktion;3700 Qualitätssicherung;angestellt;17,35;18;16,67;17
+2027;8;Forecast;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;8;Forecast;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;8;Forecast;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,4;8;6,41;7
+2027;8;Forecast;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;8;Forecast;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Vertrieb;4300 Marketing;angestellt;4,0;4;4,01;4
+2027;8;Forecast;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,15;75;76,31;76
+2027;8;Forecast;Produktion;5100 Montageservice Objektprojekte;angestellt;5,01;5;4,02;4
+2027;8;Forecast;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;8;Forecast;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;8;Forecast;Sonstige;6100 Entwicklung;angestellt;16,4;17;16,43;17
+2027;8;Forecast;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;9;Forecast;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1200 Finanzen und Controlling;angestellt;5,96;7;6,04;7
+2027;9;Forecast;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,04;1;0,97;1
+2027;9;Forecast;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1300 Personal;angestellt;4,2;6;4,21;5
+2027;9;Forecast;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;9;Forecast;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Einkauf;2100 Einkauf;angestellt;10,33;11;10,35;11
+2027;9;Forecast;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,61;46;43,75;45
+2027;9;Forecast;Lager;2200 Lager und Versand Werk Nord;angestellt;6,54;7;6,5;7
+2027;9;Forecast;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,09;34;33,16;35
+2027;9;Forecast;Lager;2300 Lager und Versand Werk Süd;angestellt;2,01;2;2,02;2
+2027;9;Forecast;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Produktion;3100 Druckguss;gewerblich;106,28;109;105,42;108
+2027;9;Forecast;Produktion;3100 Druckguss;angestellt;10,05;10;10,12;10
+2027;9;Forecast;Produktion;3100 Druckguss;Auszubildende;4,02;4;5,06;5
+2027;9;Forecast;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,48;167;163,8;167
+2027;9;Forecast;Produktion;3200 Mechanische Bearbeitung;angestellt;7,02;7;6,04;6
+2027;9;Forecast;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,01;1
+2027;9;Forecast;Produktion;3300 Oberflächentechnik;gewerblich;64,2;65;65,33;67
+2027;9;Forecast;Produktion;3300 Oberflächentechnik;angestellt;4,01;4;4,01;4
+2027;9;Forecast;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;9;Forecast;Produktion;3400 Montage Lineartechnik;gewerblich;196,62;201;198,93;210
+2027;9;Forecast;Produktion;3400 Montage Lineartechnik;angestellt;11,01;11;10,11;10
+2027;9;Forecast;Produktion;3400 Montage Lineartechnik;Auszubildende;3,0;3;2,02;2
+2027;9;Forecast;Produktion;3500 Montage Antriebstechnik;gewerblich;246,43;259;247,87;261
+2027;9;Forecast;Produktion;3500 Montage Antriebstechnik;angestellt;11,34;12;11,41;12
+2027;9;Forecast;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,02;5;4,04;4
+2027;9;Forecast;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,08;9;9,1;9
+2027;9;Forecast;Produktion;3600 Arbeitsvorbereitung;angestellt;12,92;14;12,94;13
+2027;9;Forecast;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Produktion;3700 Qualitätssicherung;gewerblich;12,65;13;13,39;14
+2027;9;Forecast;Produktion;3700 Qualitätssicherung;angestellt;17,35;18;16,67;17
+2027;9;Forecast;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;9;Forecast;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;9;Forecast;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,4;8;6,41;7
+2027;9;Forecast;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;9;Forecast;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Vertrieb;4300 Marketing;angestellt;4,0;4;4,01;4
+2027;9;Forecast;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,22;75;76,38;76
+2027;9;Forecast;Produktion;5100 Montageservice Objektprojekte;angestellt;5,01;5;4,02;4
+2027;9;Forecast;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;9;Forecast;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;9;Forecast;Sonstige;6100 Entwicklung;angestellt;16,4;17;16,43;17
+2027;9;Forecast;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;10;Forecast;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1200 Finanzen und Controlling;angestellt;5,96;7;6,04;7
+2027;10;Forecast;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,04;1;0,97;1
+2027;10;Forecast;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1300 Personal;angestellt;4,2;6;4,21;5
+2027;10;Forecast;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;10;Forecast;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Einkauf;2100 Einkauf;angestellt;10,34;11;10,36;11
+2027;10;Forecast;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,65;46;43,79;45
+2027;10;Forecast;Lager;2200 Lager und Versand Werk Nord;angestellt;6,55;7;6,51;7
+2027;10;Forecast;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,13;34;33,19;35
+2027;10;Forecast;Lager;2300 Lager und Versand Werk Süd;angestellt;2,01;2;2,02;2
+2027;10;Forecast;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Produktion;3100 Druckguss;gewerblich;106,39;109;105,53;108
+2027;10;Forecast;Produktion;3100 Druckguss;angestellt;10,06;10;10,13;10
+2027;10;Forecast;Produktion;3100 Druckguss;Auszubildende;4,03;4;5,06;5
+2027;10;Forecast;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,65;167;163,97;168
+2027;10;Forecast;Produktion;3200 Mechanische Bearbeitung;angestellt;7,03;7;6,05;6
+2027;10;Forecast;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,01;1
+2027;10;Forecast;Produktion;3300 Oberflächentechnik;gewerblich;64,27;65;65,4;67
+2027;10;Forecast;Produktion;3300 Oberflächentechnik;angestellt;4,01;4;4,02;4
+2027;10;Forecast;Produktion;3300 Oberflächentechnik;Auszubildende;2,0;2;1,0;1
+2027;10;Forecast;Produktion;3400 Montage Lineartechnik;gewerblich;196,81;201;199,12;210
+2027;10;Forecast;Produktion;3400 Montage Lineartechnik;angestellt;11,02;11;10,12;10
+2027;10;Forecast;Produktion;3400 Montage Lineartechnik;Auszubildende;3,01;3;2,02;2
+2027;10;Forecast;Produktion;3500 Montage Antriebstechnik;gewerblich;246,67;259;248,12;261
+2027;10;Forecast;Produktion;3500 Montage Antriebstechnik;angestellt;11,35;12;11,42;12
+2027;10;Forecast;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,02;5;4,04;4
+2027;10;Forecast;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,08;9;9,1;9
+2027;10;Forecast;Produktion;3600 Arbeitsvorbereitung;angestellt;12,92;14;12,94;13
+2027;10;Forecast;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Produktion;3700 Qualitätssicherung;gewerblich;12,65;13;13,39;14
+2027;10;Forecast;Produktion;3700 Qualitätssicherung;angestellt;17,35;18;16,67;17
+2027;10;Forecast;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;10;Forecast;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;10;Forecast;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,4;8;6,41;7
+2027;10;Forecast;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;10;Forecast;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Vertrieb;4300 Marketing;angestellt;4,0;4;4,01;4
+2027;10;Forecast;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,3;75;76,46;76
+2027;10;Forecast;Produktion;5100 Montageservice Objektprojekte;angestellt;5,02;5;4,02;4
+2027;10;Forecast;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;10;Forecast;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;10;Forecast;Sonstige;6100 Entwicklung;angestellt;16,4;17;16,43;17
+2027;10;Forecast;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;11;Forecast;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1200 Finanzen und Controlling;angestellt;5,96;7;6,04;7
+2027;11;Forecast;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,04;1;0,97;1
+2027;11;Forecast;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1300 Personal;angestellt;4,2;6;4,21;5
+2027;11;Forecast;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;11;Forecast;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Einkauf;2100 Einkauf;angestellt;10,35;11;10,37;11
+2027;11;Forecast;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,7;46;43,84;45
+2027;11;Forecast;Lager;2200 Lager und Versand Werk Nord;angestellt;6,55;7;6,51;7
+2027;11;Forecast;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,16;34;33,23;35
+2027;11;Forecast;Lager;2300 Lager und Versand Werk Süd;angestellt;2,02;2;2,02;2
+2027;11;Forecast;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Produktion;3100 Druckguss;gewerblich;106,5;109;105,64;108
+2027;11;Forecast;Produktion;3100 Druckguss;angestellt;10,07;10;10,14;10
+2027;11;Forecast;Produktion;3100 Druckguss;Auszubildende;4,03;4;5,07;5
+2027;11;Forecast;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,81;167;164,13;168
+2027;11;Forecast;Produktion;3200 Mechanische Bearbeitung;angestellt;7,04;7;6,05;6
+2027;11;Forecast;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,0;1;1,01;1
+2027;11;Forecast;Produktion;3300 Oberflächentechnik;gewerblich;64,33;65;65,46;67
+2027;11;Forecast;Produktion;3300 Oberflächentechnik;angestellt;4,01;4;4,02;4
+2027;11;Forecast;Produktion;3300 Oberflächentechnik;Auszubildende;2,01;2;1,01;1
+2027;11;Forecast;Produktion;3400 Montage Lineartechnik;gewerblich;197,01;202;199,32;210
+2027;11;Forecast;Produktion;3400 Montage Lineartechnik;angestellt;11,03;11;10,13;10
+2027;11;Forecast;Produktion;3400 Montage Lineartechnik;Auszubildende;3,01;3;2,02;2
+2027;11;Forecast;Produktion;3500 Montage Antriebstechnik;gewerblich;246,92;260;248,36;261
+2027;11;Forecast;Produktion;3500 Montage Antriebstechnik;angestellt;11,36;12;11,43;12
+2027;11;Forecast;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,03;5;4,05;4
+2027;11;Forecast;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,08;9;9,1;9
+2027;11;Forecast;Produktion;3600 Arbeitsvorbereitung;angestellt;12,92;14;12,94;13
+2027;11;Forecast;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Produktion;3700 Qualitätssicherung;gewerblich;12,65;13;13,39;14
+2027;11;Forecast;Produktion;3700 Qualitätssicherung;angestellt;17,35;18;16,67;17
+2027;11;Forecast;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;11;Forecast;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;11;Forecast;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,4;8;6,41;7
+2027;11;Forecast;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;11;Forecast;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Vertrieb;4300 Marketing;angestellt;4,0;4;4,01;4
+2027;11;Forecast;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,38;75;76,53;77
+2027;11;Forecast;Produktion;5100 Montageservice Objektprojekte;angestellt;5,03;5;4,03;4
+2027;11;Forecast;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;11;Forecast;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;11;Forecast;Sonstige;6100 Entwicklung;angestellt;16,4;17;16,43;17
+2027;11;Forecast;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1100 Geschäftsleitung;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1100 Geschäftsleitung;angestellt;3,0;3;3,01;3
+2027;12;Forecast;Verwaltung;1100 Geschäftsleitung;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1200 Finanzen und Controlling;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1200 Finanzen und Controlling;angestellt;5,96;7;6,04;7
+2027;12;Forecast;Verwaltung;1200 Finanzen und Controlling;Auszubildende;1,04;1;0,97;1
+2027;12;Forecast;Verwaltung;1300 Personal;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1300 Personal;angestellt;4,2;6;4,21;5
+2027;12;Forecast;Verwaltung;1300 Personal;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1400 IT;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Verwaltung;1400 IT;angestellt;6,0;6;6,01;6
+2027;12;Forecast;Verwaltung;1400 IT;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Einkauf;2100 Einkauf;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Einkauf;2100 Einkauf;angestellt;10,36;11;10,38;11
+2027;12;Forecast;Einkauf;2100 Einkauf;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Lager;2200 Lager und Versand Werk Nord;gewerblich;43,74;46;43,88;46
+2027;12;Forecast;Lager;2200 Lager und Versand Werk Nord;angestellt;6,56;7;6,52;7
+2027;12;Forecast;Lager;2200 Lager und Versand Werk Nord;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Lager;2300 Lager und Versand Werk Süd;gewerblich;33,19;34;33,26;35
+2027;12;Forecast;Lager;2300 Lager und Versand Werk Süd;angestellt;2,02;2;2,02;2
+2027;12;Forecast;Lager;2300 Lager und Versand Werk Süd;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Produktion;3100 Druckguss;gewerblich;106,6;109;105,74;108
+2027;12;Forecast;Produktion;3100 Druckguss;angestellt;10,09;10;10,15;10
+2027;12;Forecast;Produktion;3100 Druckguss;Auszubildende;4,03;4;5,07;5
+2027;12;Forecast;Produktion;3200 Mechanische Bearbeitung;gewerblich;162,97;167;164,29;168
+2027;12;Forecast;Produktion;3200 Mechanische Bearbeitung;angestellt;7,04;7;6,06;6
+2027;12;Forecast;Produktion;3200 Mechanische Bearbeitung;Auszubildende;1,01;1;1,01;1
+2027;12;Forecast;Produktion;3300 Oberflächentechnik;gewerblich;64,39;65;65,53;67
+2027;12;Forecast;Produktion;3300 Oberflächentechnik;angestellt;4,02;4;4,03;4
+2027;12;Forecast;Produktion;3300 Oberflächentechnik;Auszubildende;2,01;2;1,01;1
+2027;12;Forecast;Produktion;3400 Montage Lineartechnik;gewerblich;197,21;202;199,52;210
+2027;12;Forecast;Produktion;3400 Montage Lineartechnik;angestellt;11,04;11;10,14;10
+2027;12;Forecast;Produktion;3400 Montage Lineartechnik;Auszubildende;3,01;3;2,03;2
+2027;12;Forecast;Produktion;3500 Montage Antriebstechnik;gewerblich;247,16;260;248,61;261
+2027;12;Forecast;Produktion;3500 Montage Antriebstechnik;angestellt;11,37;12;11,44;12
+2027;12;Forecast;Produktion;3500 Montage Antriebstechnik;Auszubildende;5,03;5;4,05;4
+2027;12;Forecast;Produktion;3600 Arbeitsvorbereitung;gewerblich;9,08;9;9,1;9
+2027;12;Forecast;Produktion;3600 Arbeitsvorbereitung;angestellt;12,92;14;12,94;13
+2027;12;Forecast;Produktion;3600 Arbeitsvorbereitung;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Produktion;3700 Qualitätssicherung;gewerblich;12,65;13;13,39;14
+2027;12;Forecast;Produktion;3700 Qualitätssicherung;angestellt;17,35;18;16,67;17
+2027;12;Forecast;Produktion;3700 Qualitätssicherung;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Produktion;3800 Instandhaltung;gewerblich;29,0;29;29,06;29
+2027;12;Forecast;Produktion;3800 Instandhaltung;angestellt;5,0;5;5,01;5
+2027;12;Forecast;Produktion;3800 Instandhaltung;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Vertrieb;4100 Vertriebsinnendienst;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Vertrieb;4100 Vertriebsinnendienst;angestellt;6,4;8;6,41;7
+2027;12;Forecast;Vertrieb;4100 Vertriebsinnendienst;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Vertrieb;4200 Außendienst;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Vertrieb;4200 Außendienst;angestellt;14,0;14;14,03;14
+2027;12;Forecast;Vertrieb;4200 Außendienst;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Vertrieb;4300 Marketing;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Vertrieb;4300 Marketing;angestellt;4,0;4;4,01;4
+2027;12;Forecast;Vertrieb;4300 Marketing;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Produktion;5100 Montageservice Objektprojekte;gewerblich;75,45;75;76,61;77
+2027;12;Forecast;Produktion;5100 Montageservice Objektprojekte;angestellt;5,03;5;4,03;4
+2027;12;Forecast;Produktion;5100 Montageservice Objektprojekte;Auszubildende;0,0;0;0,0;0
+2027;12;Forecast;Sonstige;6100 Entwicklung;gewerblich;0,0;0;0,0;0
+2027;12;Forecast;Sonstige;6100 Entwicklung;angestellt;16,4;17;16,43;17
+2027;12;Forecast;Sonstige;6100 Entwicklung;Auszubildende;0,0;0;0,0;0

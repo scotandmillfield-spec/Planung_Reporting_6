@@ -1,0 +1,25 @@
+﻿Bereich;Faktor;Lage_2027;Chance_Risiko;Gewicht;Bewertung_Ist_2027;Bewertung_Vorjahr_2026;Bewertung_2030_pessimistisch;Bewertung_2030_realistisch;Bewertung_2030_optimistisch;Punkte_Ist_2027
+Politisch;Politische Stabilität;hoch;Chance;0,07;9;9;7;8;9;0,63
+Politisch;Gesetzgebung Handel;keine Änderungen;;0,03;6;6;5;6;8;0,18
+Politisch;Steuergesetzgebung;Vorteile entfallen;Risiko;0,07;4;5;3;4;5;0,28
+Politisch;Umweltgesetzgebung;höhere Grenzwerte;Risiko;0,03;3;4;2;3;4;0,09
+Politisch;Kapitalregulierung;Kredite strenger;Risiko;0,03;3;3;2;3;4;0,09
+Politisch;Arbeitsmarkt;Fachkräfte knapp;Risiko;0,05;4;5;3;4;5;0,20
+Wirtschaftlich;BIP-Trend;leicht steigend;Chance;0,03;5;4;4;5;7;0,15
+Wirtschaftlich;Arbeitslosigkeit;sehr gering;Chance;0,04;9;9;8;8;9;0,36
+Wirtschaftlich;Zinsentwicklung;steigend;Risiko;0,04;2;3;2;3;4;0,08
+Wirtschaftlich;Geldpolitik;wenig Einfluss;;0,03;5;5;4;5;6;0,15
+Wirtschaftlich;Wechselkurse;Euro wertet auf;Risiko;0,05;3;4;2;3;4;0,15
+Wirtschaftlich;Verfügbare Kaufkraft;hoch;Chance;0,04;7;7;6;7;8;0,28
+Sozio-kulturell;Demografie;stabil;;0,04;6;6;5;6;6;0,24
+Sozio-kulturell;Bevölkerung;wächst kaum;Risiko;0,03;4;4;3;4;4;0,12
+Sozio-kulturell;Bildungsstand;sehr hoch;Chance;0,04;9;9;8;9;9;0,36
+Sozio-kulturell;Kultur, Lebensstil;Wohnen wichtiger;Chance;0,03;8;8;7;8;9;0,24
+Sozio-kulturell;Karriereerwartungen;hoch;Chance;0,03;7;7;6;7;7;0,21
+Technologisch;Innovationspotenzial;sehr hoch;Chance;0,06;9;9;8;9;10;0,54
+Technologisch;Automatisierung;sehr hoch;Chance;0,03;9;9;5;9;10;0,27
+Technologisch;Digitalisierung;mittelmäßig;;0,06;5;4;4;5;8;0,30
+Technologisch;Neuentwicklungen;wenige Patente;Risiko;0,04;3;3;3;3;3;0,12
+Technologisch;Patentschutz;hoch;Chance;0,03;6;6;6;6;7;0,18
+Technologisch;Staatliche Forschung;mittelmäßig;;0,05;5;5;5;5;6;0,25
+Technologisch;Private Forschung;hohe Ausgaben;Chance;0,05;8;8;7;8;9;0,40

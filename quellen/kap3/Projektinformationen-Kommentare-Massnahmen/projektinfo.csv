@@ -1,0 +1,72 @@
+﻿Projekt_Nr;Projekt;Satzart;Ticket;Text;Verantwortlich;Termin;Status
+P2401;Pflegezentrum Am Stadtpark;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2401;Pflegezentrum Am Stadtpark;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2401;Pflegezentrum Am Stadtpark;Maßnahme;T31011;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2402;Klinik Nord, Bettenhaus B;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2402;Klinik Nord, Bettenhaus B;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2402;Klinik Nord, Bettenhaus B;Maßnahme;T31021;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2403;Wohnanlage Hafenkante;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2404;Seniorenresidenz Lindenhof;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2404;Seniorenresidenz Lindenhof;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2404;Seniorenresidenz Lindenhof;Maßnahme;T31041;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2405;Schulzentrum West;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2405;Schulzentrum West;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2405;Schulzentrum West;Maßnahme;T31051;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2501;Hotel am Markt;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2502;Klinik Süd, Station 3;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2502;Klinik Süd, Station 3;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2502;Klinik Süd, Station 3;Maßnahme;T32021;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2503;Bürohaus Mitte;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2504;Pflegeheim Sonnenhang;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2504;Pflegeheim Sonnenhang;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2504;Pflegeheim Sonnenhang;Maßnahme;T32041;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2505;Wohnquartier Feldmark;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2505;Wohnquartier Feldmark;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2505;Wohnquartier Feldmark;Maßnahme;T32051;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2601;Klinikum Ost, Neubau;Kommentar;;"Projekt abgenommen; Schlussrechnung gestellt.";Frau Albrecht;06/2027;
+P2601;Klinikum Ost, Neubau;Kommentar;;Schlussrechnung noch offen – Zahlungseingang überwachen.;Frau Albrecht;06/2027;
+P2601;Klinikum Ost, Neubau;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2601;Klinikum Ost, Neubau;Maßnahme;T33011;Zahlungseingang Schlussrechnung klären;Finanzbuchhaltung;07/2027;offen
+P2601;Klinikum Ost, Neubau;Maßnahme;T33012;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2602;Seniorenzentrum Talblick;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2602;Seniorenzentrum Talblick;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2602;Seniorenzentrum Talblick;Maßnahme;T33021;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2603;Hotel Seeblick;Kommentar;;Projekt abgenommen und vollständig bezahlt.;Frau Albrecht;06/2027;
+P2603;Hotel Seeblick;Kommentar;;"Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.";Frau Albrecht;06/2027;
+P2603;Hotel Seeblick;Maßnahme;T33031;Nachkalkulation auswerten;Frau Albrecht;08/2027;in Arbeit
+P2604;Verwaltungsgebäude Kreishaus;Kommentar;;Kosten über Soll (CPI 0,95) wegen Fehllieferungen und fehlender Wareneingangsprüfung.;Frau Albrecht;06/2027;
+P2604;Verwaltungsgebäude Kreishaus;Kommentar;;Abnahme voraussichtlich am 01.08.2027, 36 Tage nach Plan.;Frau Albrecht;06/2027;
+P2604;Verwaltungsgebäude Kreishaus;Kommentar;;Forecast mit Verlust nach Gemeinkosten.;Frau Albrecht;06/2027;
+P2604;Verwaltungsgebäude Kreishaus;Maßnahme;T33041;Regress beim Lieferanten prüfen;Einkauf;08/2027;in Arbeit
+P2604;Verwaltungsgebäude Kreishaus;Maßnahme;T33042;Wareneingangsprüfung nach Prüfplan;Herr Weiß;07/2027;offen
+P2604;Verwaltungsgebäude Kreishaus;Maßnahme;T33043;Nachträge für Mehrleistungen anmelden;Herr Kaiser;07/2027;offen
+P2604;Verwaltungsgebäude Kreishaus;Maßnahme;T33044;Zusätzliches Montageteam einsetzen;Herr Weiß;07/2027;offen
+P2604;Verwaltungsgebäude Kreishaus;Maßnahme;T33045;Alternative Lieferanten;Einkauf;09/2027;offen
+P2605;Schulcampus Nord;Kommentar;;Kosten über Soll (CPI 0,90) wegen Fehllieferungen und fehlender Wareneingangsprüfung.;Frau Albrecht;06/2027;
+P2605;Schulcampus Nord;Kommentar;;Abnahme voraussichtlich am 28.12.2027, 60 Tage nach Plan.;Frau Albrecht;06/2027;
+P2605;Schulcampus Nord;Kommentar;;Forecast mit Verlust nach Gemeinkosten.;Frau Albrecht;06/2027;
+P2605;Schulcampus Nord;Maßnahme;T33051;Regress beim Lieferanten prüfen;Einkauf;08/2027;in Arbeit
+P2605;Schulcampus Nord;Maßnahme;T33052;Wareneingangsprüfung nach Prüfplan;Herr Petersen;07/2027;offen
+P2605;Schulcampus Nord;Maßnahme;T33053;Nachträge für Mehrleistungen anmelden;Herr Brandl;07/2027;offen
+P2605;Schulcampus Nord;Maßnahme;T33054;Zusätzliches Montageteam einsetzen;Herr Petersen;07/2027;in Arbeit
+P2701;Pflegezentrum Rosengarten;Kommentar;;Kosten über Soll (CPI 0,94) wegen unklarem Leistungsumfang und spät angemeldeten Nachträgen.;Frau Albrecht;06/2027;
+P2701;Pflegezentrum Rosengarten;Kommentar;;Abnahme voraussichtlich am 06.01.2028, 38 Tage nach Plan.;Frau Albrecht;06/2027;
+P2701;Pflegezentrum Rosengarten;Kommentar;;Forecast mit Verlust nach Gemeinkosten.;Frau Albrecht;06/2027;
+P2701;Pflegezentrum Rosengarten;Maßnahme;T34011;Nachträge für Mehrleistungen anmelden;Herr Ott;07/2027;offen
+P2701;Pflegezentrum Rosengarten;Maßnahme;T34012;Zusätzliches Montageteam einsetzen;Frau Hofer;07/2027;offen
+P2702;Ärztehaus am Ring;Kommentar;;Kosten über Soll (CPI 0,89) wegen Mehraufwand der Montage durch Vorgewerke.;Frau Albrecht;06/2027;
+P2702;Ärztehaus am Ring;Kommentar;;Abnahme voraussichtlich am 26.10.2027, 30 Tage nach Plan.;Frau Albrecht;06/2027;
+P2702;Ärztehaus am Ring;Kommentar;;Forecast mit Verlust nach Gemeinkosten.;Frau Albrecht;06/2027;
+P2702;Ärztehaus am Ring;Maßnahme;T34021;Nachträge für Mehrleistungen anmelden;Frau Lenz;07/2027;offen
+P2702;Ärztehaus am Ring;Maßnahme;T34022;Zusätzliches Montageteam einsetzen;Frau Nowak;07/2027;offen
+P2703;Wohnanlage Parkterrassen;Kommentar;;Kosten über Soll (CPI 0,96) wegen Fehllieferungen und fehlender Wareneingangsprüfung.;Frau Albrecht;06/2027;
+P2703;Wohnanlage Parkterrassen;Kommentar;;Forecast mit Verlust nach Gemeinkosten.;Frau Albrecht;06/2027;
+P2703;Wohnanlage Parkterrassen;Maßnahme;T34031;Regress beim Lieferanten prüfen;Einkauf;08/2027;in Arbeit
+P2703;Wohnanlage Parkterrassen;Maßnahme;T34032;Wareneingangsprüfung nach Prüfplan;Herr Gruber;07/2027;offen
+P2704;Klinik West, OP-Trakt;Kommentar;;Kosten über Soll (CPI 0,93) wegen unklarem Leistungsumfang und spät angemeldeten Nachträgen.;Frau Albrecht;06/2027;
+P2704;Klinik West, OP-Trakt;Kommentar;;Abnahme voraussichtlich am 06.08.2028, 40 Tage nach Plan.;Frau Albrecht;06/2027;
+P2704;Klinik West, OP-Trakt;Kommentar;;Forecast mit Verlust nach Gemeinkosten.;Frau Albrecht;06/2027;
+P2704;Klinik West, OP-Trakt;Maßnahme;T34041;Nachträge für Mehrleistungen anmelden;Herr Brandl;07/2027;offen
+P2704;Klinik West, OP-Trakt;Maßnahme;T34042;Zusätzliches Montageteam einsetzen;Frau Nowak;07/2027;offen
+P2705;Hotel Altstadt;Kommentar;;Projekt weitgehend im Plan.;Frau Albrecht;06/2027;
+P2705;Hotel Altstadt;Maßnahme;T34051;Schnittstellenplan, Baubesprechung;Bauleitung;09/2027;offen

@@ -996,11 +996,13 @@ const LB = (() => {
       const zeigen = alleEt || (o.etiketten || []).includes(i) || o.auswahl === i;
       if (zeigen && s.wert != null) {
         const tops = [s.wert, s.plan, s.vj].filter(v => v != null);
-        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule, damit er nicht über dem Planrahmen steht
+        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule (nicht über dem Planrahmen). Reicht er
+        // über den eigenen Platz hinaus, rückt er nach links und steht dann über allen Marken der Spalte.
         const bt = tw(o.fmt(s.wert));
-        const y = paar ? (s.wert >= 0 ? sy(Math.max(s.wert, s.vj ?? 0)) - 5 : sy(s.wert) + 14)
-                       : (s.wert >= 0 ? sy(Math.max(...tops, 0)) - 5 : sy(Math.min(...tops, 0)) + 14);
-        const xt = paar ? Math.min(xi, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        let xt = paar ? Math.min(xi, slot * (i + 1) - bt - 1, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        const ueber = paar && xt < xi - 1;
+        const top = paar && !ueber ? Math.max(s.wert, s.vj ?? -Infinity) : Math.max(...tops, 0);
+        const y = s.wert >= 0 ? sy(top) - (top === s.vj ? 7 : 5) : sy(Math.min(...tops, 0)) + 14;
         sv("text", { x: xt, y, "text-anchor": "start",
                      style: "paint-order:stroke;stroke:#FFFFFF;stroke-width:3px" + (s.fett ? ";font-weight:bold" : "") }, g, o.fmt(s.wert));
       }

@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gesamtanlageneffektivität</title>
+<style>
+/* dashkit.css – einheitliche Buch-Dashboards (6. Auflage)
+   Seite 1024 x 646 px = 155 x 97,8 mm im Druck; 14 px entsprechen dort 6,0 pt (Untergrenze). */
+:root {
+  --ac: #3A3F44;          /* Ist (Actual) – Anthrazit wie in den Abbildungen */
+  --fc: #8F8F8F;          /* Vorschau/Forecast – Mittelgrau (Schraffur ist in Standard-Visuals nicht möglich) */
+  --py: #C9C9C9;          /* Vorjahr – Hellgrau */
+  --pl: #FFFFFF;          /* Plan – weiß mit Anthrazit-Kontur */
+  --gut: #00806B;         /* günstige Abweichung – Blaugrün */
+  --schlecht: #C62828;    /* ungünstige Abweichung – Rot der Abbildungen */
+  --text: #1A1A1A;
+  --muted: #4D4D4D;
+  --linie: #D9D9D9;       /* Haarlinien */
+  --flaeche: #F6F6F6;     /* Bandfläche der Abbildungen */
+  --schrift: Arial, "Liberation Sans", Helvetica, sans-serif;
+}
+body[data-gut="gruen"] { --gut: #2E7D32; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #ECECEC; color: var(--text); font-family: var(--schrift); }
+body.print { background: #FFFFFF; }
+
+/* ---------- Lernplattform-Leiste (nicht im Druck) ---------- */
+.dk-leiste { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #FFFFFF;
+  border-bottom: 1px solid var(--linie); display: flex; align-items: center; gap: 8px; padding: 0 16px;
+  font-size: 14px; z-index: 30; }
+.dk-leiste .dk-leiste-titel { font-weight: bold; margin-right: auto; }
+.dk-leiste button { font: inherit; font-size: 14px; color: var(--text); background: #FFFFFF;
+  border: 1px solid #9A9A9A; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
+.dk-leiste button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF; }
+body.print .dk-leiste, body.print .dk-panel { display: none !important; }
+
+.dk-buehne { position: absolute; top: 44px; left: 0; right: 0; bottom: 0; overflow: auto; }
+body.print .dk-buehne { position: static; overflow: visible; }
+.dk-rahmen { margin: 16px auto; box-shadow: 0 1px 3px rgba(0,0,0,.18); background: #FFFFFF; }
+body.print .dk-rahmen { margin: 0; box-shadow: none; }
+
+/* ---------- Berichtsseite ---------- */
+.dk-seite { position: relative; width: 1024px; height: 646px; background: #FFFFFF; transform-origin: 0 0;
+  font-size: 14px; line-height: 1.2; overflow: hidden; }
+.dk-abs { position: absolute; }
+.dk-haar { position: absolute; left: 16px; right: 16px; height: 0; border-top: 1px solid var(--linie); }
+
+/* Kopf */
+.dk-titel { font-size: 22px; font-weight: bold; }
+.dk-untertitel, .dk-quelle { font-size: 14px; color: var(--muted); }
+.dk-legende { display: flex; gap: 14px; justify-content: flex-end; font-size: 14px; color: var(--muted); }
+.dk-legende span { display: inline-flex; align-items: center; gap: 5px; }
+.dk-legende i { display: inline-block; width: 12px; height: 12px; }
+
+/* Datenschnitte */
+.dk-filter { display: flex; align-items: flex-end; gap: 24px; }
+.dk-filter .dk-schnitt { display: flex; flex-direction: column; gap: 3px; }
+.dk-filter .dk-schnitt > label { font-size: 14px; color: var(--muted); }
+.dk-filter .dk-rechts { margin-left: auto; }
+.dk-knoepfe { display: flex; }
+.dk-knoepfe button { font: inherit; font-size: 14px; height: 30px; min-width: 54px; padding: 0 12px;
+  background: #FFFFFF; color: var(--text); border: 1px solid #9A9A9A; margin-left: -1px; cursor: pointer; }
+.dk-knoepfe button:first-child { margin-left: 0; border-radius: 3px 0 0 3px; }
+.dk-knoepfe button:last-child { border-radius: 0 3px 3px 0; }
+.dk-knoepfe button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF;
+  position: relative; z-index: 1; }
+.dk-filter select { font: inherit; font-size: 14px; height: 30px; padding: 0 8px; color: var(--text);
+  background: #FFFFFF; border: 1px solid #9A9A9A; border-radius: 3px; }
+
+/* KPI-Leiste (Karte mit Referenzbeschriftung) */
+.dk-kpis { display: flex; }
+.dk-kpi { flex: 1 1 0; padding: 0 12px; border-left: 1px solid var(--linie); }
+.dk-kpi:first-child { border-left: none; padding-left: 0; }
+.dk-kpi-label { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.dk-kpi-wert { font-size: 26px; font-weight: bold; margin: 3px 0 2px; white-space: nowrap; }
+.dk-kpi-delta { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.gut { color: var(--gut); } .schlecht { color: var(--schlecht); } .neutral { color: var(--text); }
+.dk-kpi-delta b { font-weight: bold; }
+.dk-kpi-einheit { font-size: 14px; font-weight: normal; color: var(--muted); margin-left: 4px; }
+
+/* Visual */
+.dk-visual-titel { font-size: 16px; font-weight: bold; white-space: nowrap; }
+.dk-visual-titel .dk-einheit { font-weight: normal; color: var(--muted); }
+.dk-botschaft { font-size: 14px; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden;
+  text-overflow: ellipsis; }
+.dk-visual svg { display: block; overflow: visible; }
+.dk-visual svg text { font-family: var(--schrift); font-size: 14px; fill: var(--text); }
+.dk-visual svg text.muted { fill: var(--muted); }
+.dk-klick { cursor: pointer; }
+.dk-blass { opacity: .32; }
+.dk-titelzeile { display: flex; align-items: baseline; gap: 10px; }
+.dk-titelzeile .dk-knoepfe { margin-left: auto; }
+.dk-titelzeile .dk-knoepfe button { height: 24px; min-width: 0; padding: 0 8px; }
+
+/* Matrix */
+table.dk-matrix { border-collapse: collapse; width: 100%; font-size: 14px; }
+.dk-matrix th { font-weight: normal; color: var(--muted); text-align: right; padding: 0 8px 4px;
+  border-bottom: 1px solid var(--ac); white-space: nowrap; }
+.dk-matrix th:first-child, .dk-matrix td:first-child { text-align: left; padding-left: 0; }
+.dk-matrix td { text-align: right; padding: 0 8px; height: 21px; white-space: nowrap;
+  font-variant-numeric: tabular-nums; border-bottom: 1px solid #EFEFEF; }
+.dk-matrix tr.dk-summe td { font-weight: bold; border-top: 1px solid var(--ac); border-bottom: none; }
+.dk-matrix tbody tr.dk-zeile { cursor: pointer; }
+.dk-matrix tbody tr.dk-zeile:hover td { background: var(--flaeche); }
+.dk-matrix tr.dk-blass td { opacity: .32; }
+.dk-matrix tr.dk-trenner td { border-bottom-color: #9A9A9A; }
+.dk-matrix td.dk-dbalken { padding: 0 4px; }
+.dk-matrix th.dk-sortierbar { cursor: pointer; }
+.dk-matrix th.dk-sortierbar:hover { color: var(--text); text-decoration: underline; }
+
+/* Tooltip */
+.dk-tooltip { position: fixed; pointer-events: none; background: #FFFFFF; border: 1px solid #9A9A9A;
+  border-radius: 3px; padding: 6px 8px; font-size: 13px; line-height: 1.35; color: var(--text); z-index: 50;
+  box-shadow: 0 1px 4px rgba(0,0,0,.15); display: none; max-width: 280px; }
+.dk-tooltip b { font-size: 14px; display: block; margin-bottom: 2px; }
+
+/* Ebenen der Lernplattform */
+.dk-marke { position: absolute; z-index: 20; min-width: 22px; height: 22px; border-radius: 11px; padding: 0 6px;
+  background: var(--ac); color: #FFFFFF; font-size: 13px; font-weight: bold; display: flex; align-items: center;
+  justify-content: center; box-shadow: 0 0 0 2px #FFFFFF; cursor: pointer; }
+.dk-marke.nachbau { background: #FFFFFF; color: var(--ac); border: 2px solid var(--ac); }
+.dk-marke.aktiv { background: var(--schlecht); color: #FFFFFF; border-color: var(--schlecht); }
+.dk-panel { position: fixed; top: 44px; right: 0; bottom: 0; width: 380px; background: #FFFFFF;
+  border-left: 1px solid var(--linie); overflow: auto; padding: 16px 18px; font-size: 14px; line-height: 1.4;
+  z-index: 25; display: none; }
+.dk-panel h2 { font-size: 17px; margin: 0 0 4px; }
+.dk-panel .dk-panel-intro { color: var(--muted); margin-bottom: 12px; }
+.dk-panel .dk-eintrag { padding: 10px 0; border-top: 1px solid var(--linie); }
+.dk-panel .dk-eintrag.aktiv { background: var(--flaeche); margin: 0 -18px; padding: 10px 18px; }
+.dk-panel .dk-eintrag-kopf { display: flex; gap: 8px; align-items: baseline; font-weight: bold; }
+.dk-panel .dk-regel { font-size: 12px; letter-spacing: .04em; color: var(--muted); font-weight: bold; }
+.dk-panel dl { margin: 6px 0 0; display: grid; grid-template-columns: 92px 1fr; gap: 3px 8px; }
+.dk-panel dt { color: var(--muted); }
+.dk-panel dd { margin: 0; }
+.dk-panel code { font-size: 12.5px; background: var(--flaeche); padding: 0 3px; }
+.dk-tabelle-ansicht { position: absolute; inset: 44px 0 0 0; overflow: auto; background: #FFFFFF; }
+.dk-tabelle-ansicht table { border-collapse: collapse; font-size: 14px; }
+.dk-tabelle-ansicht td, .dk-tabelle-ansicht th { padding: 2px 8px; text-align: right; border-bottom: 1px solid #EFEFEF; }
+.dk-tabelle-ansicht th { font-weight: normal; color: var(--muted); border-bottom: 1px solid var(--ac); }
+.dk-tabelle-ansicht td:first-child, .dk-tabelle-ansicht th:first-child { text-align: left; }
+
+</style>
+</head>
+<body>
+<script>const DATA = {"rahmen":{"stem":"Gesamtanlageneffektivitaet","nr":"3.129","titel":"Gesamtanlageneffektivität","caption":"Gesamtanlageneffektivität","bereich":"produktion","ist_start":false,"stand":"30.06.2027","startmenue":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits","bereiche":[{"id":"cockpit","name":"Controlling-Cockpit","start":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits"},{"id":"leitung","name":"Leitung operativ","start":"Start-Cockpit_fuer_die_Leitung_operatives_Controlling"},{"id":"strategie","name":"Leitung strategisch","start":"Strategische_Planung_-_Start-Cockpit"},{"id":"vertrieb","name":"Vertrieb","start":"Vertrieb_Start-Cockpit"},{"id":"produktion","name":"Produktion","start":"Start-Cockpit_des_operativen_Produktions-Controllings"},{"id":"einkauf","name":"Einkauf","start":"Einkauf_Start-Cockpit"},{"id":"projekte","name":"Projekte","start":"Projekte_Start-Cockpit"},{"id":"personal","name":"Personal","start":"Personal_Start_Cockpit"}],"seiten":[{"nr":"3.123","stem":"Start-Cockpit_des_operativen_Produktions-Controllings","titel":"Start-Cockpit","caption":"Start-Cockpit des operativen Produktions-Controllings","art":"V"},{"nr":"3.124","stem":"Produktionsprogrammanalyse","titel":"Produktionsprogrammanalyse","caption":"Produktionsprogrammanalyse","art":"V"},{"nr":"3.125","stem":"Produktionsprogrammplanung_-_3-Monats-Forecast","titel":"Produktionsprogramm 3-Monats-Forecast","caption":"Produktionsprogrammplanung – 3-Monats-Forecast","art":"V"},{"nr":"3.126","stem":"Abweichungen_in_der_flexiblen_Plankostenrechnung_auf_Vollkostenbasis","titel":"Abweichungen Plankostenrechnung","caption":"Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis","art":"D"},{"nr":"3.127","stem":"Werksergebnis-Fertigungskostenstellenanalyse","titel":"Werksergebnis/Fertigungskostenstellen","caption":"Werksergebnis/Fertigungskostenstellenanalyse","art":"V"},{"nr":"3.128","stem":"Produktivitaet","titel":"Produktivität","caption":"Produktivität","art":"V"},{"nr":"3.129","stem":"Gesamtanlageneffektivitaet","titel":"Gesamtanlageneffektivität","caption":"Gesamtanlageneffektivität","art":"V"},{"nr":"3.130","stem":"Anlagenauslastung_-_Nutzzeiten","titel":"Anlagen: Nutzzeiten","caption":"Anlagenauslastung – Nutzzeiten","art":"V"},{"nr":"3.131","stem":"Anlagenauslastung_-_Leerzeiten_und_Instandhaltung","titel":"Anlagen: Leerzeiten und Instandhaltung","caption":"Anlagenauslastung – Leerzeiten und Instandhaltung","art":"V"},{"nr":"3.132","stem":"Anlagenauslastung_-_Anlagekosten_zur_Auslastung","titel":"Anlagen: Kosten zur Auslastung","caption":"Anlagenauslastung – Anlagekosten zur Auslastung","art":"V"},{"nr":"3.133","stem":"Fertigungsmitarbeiter","titel":"Fertigungsmitarbeiter","caption":"Fertigungsmitarbeiter","art":"V"},{"nr":"3.134","stem":"Bestandsmanagement","titel":"Bestandsmanagement","caption":"Bestandsmanagement","art":"V"},{"nr":"3.135","stem":"Termineinhaltung","titel":"Termineinhaltung","caption":"Termineinhaltung","art":"V"},{"nr":"3.136","stem":"Qualitaets-Cockpit_-_PFQ_Ausschuss_2_Wahl_und_Reklamation","titel":"Qualität: Ausschuss, 2. Wahl, Reklamation","caption":"Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation","art":"V"},{"nr":"3.137","stem":"Qualitaets-Cockpit_-_Fehlerart-Fehlergrund","titel":"Qualität: Fehlerart/Fehlergrund","caption":"Qualitäts-Cockpit – Fehlerart/Fehlergrund","art":"V"}]},"werke":["Werk Nord","Werk Süd"],"gruppen":["Druckguss","Mechanische Bearbeitung","Oberflächentechnik","Montage Lineartechnik","Montage Antriebstechnik","Prüfstände"],"anlagen":[{"id":"A01","name":"Druckgießzelle 1","gruppe":0,"werk":0,"kst":"3100","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[374.6,417.7,409.5,404.8,421.4,399.2,346.2,401.3,417.8,407.8,389.4,352.1,439.1,495.7,473.0,483.6,506.8,450.2],"laufzeit":[273.4,304.9,298.9,295.4,307.5,291.3,252.7,292.9,304.9,297.6,284.2,257.0,295.6,333.7,318.4,325.6,341.2,303.1],"ruestzeit":[73.9,82.4,80.8,79.8,83.1,78.7,68.3,79.2,82.4,80.4,76.8,69.5,93.2,105.2,100.4,102.7,107.6,95.6],"stoerzeit":[27.3,30.5,29.9,29.5,30.8,29.1,25.3,29.3,30.5,29.8,28.4,25.7,50.3,56.7,54.1,55.4,58.0,51.5],"sollzeit":[221.1,246.6,241.7,238.9,248.7,235.6,204.3,236.9,246.6,240.7,229.8,207.8,222.4,251.0,239.5,244.9,256.6,228.0],"gutzeit":[218.4,243.3,239.0,236.0,245.7,232.8,201.9,234.0,243.4,237.8,227.1,205.5,219.7,247.8,236.4,241.7,253.3,225.2]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[408.7,456.2,445.2,444.6,460.2,439.6,390.2,446.0,471.5,466.1,430.9,422.0],"laufzeit":[289.3,322.9,315.1,314.7,325.7,311.1,276.2,315.7,333.7,329.9,305.0,298.7],"ruestzeit":[84.7,94.6,92.3,92.2,95.4,91.1,80.9,92.4,97.7,96.6,89.3,87.5],"stoerzeit":[34.7,38.7,37.8,37.8,39.1,37.3,33.1,37.9,40.0,39.6,36.6,35.8],"sollzeit":[224.6,250.7,244.7,244.4,252.9,241.6,214.4,245.1,259.1,256.1,236.8,231.9],"gutzeit":[222.4,248.2,242.2,241.9,250.4,239.1,212.3,242.7,256.5,253.6,234.4,229.6]}},{"id":"A02","name":"Druckgießzelle 2","gruppe":0,"werk":0,"kst":"3100","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[326.9,364.5,357.4,353.2,367.7,348.4,302.1,350.2,364.6,355.8,339.8,307.3,422.6,477.1,455.2,465.4,487.8,433.3],"laufzeit":[238.1,265.5,260.3,257.3,267.9,253.8,220.1,255.1,265.6,259.2,247.5,223.8,257.5,290.7,277.4,283.6,297.2,264.0],"ruestzeit":[64.9,72.4,71.0,70.2,73.1,69.2,60.0,69.6,72.4,70.7,67.5,61.1,81.9,92.5,88.3,90.2,94.6,84.0],"stoerzeit":[23.8,26.6,26.0,25.7,26.8,25.4,22.0,25.5,26.6,25.9,24.8,22.4,83.2,93.9,89.6,91.6,96.0,85.3],"sollzeit":[192.6,214.8,210.5,208.1,216.6,205.2,178.0,206.3,214.8,209.6,200.2,181.0,193.7,218.7,208.6,213.3,223.5,198.6],"gutzeit":[190.3,212.0,208.2,205.6,214.0,202.8,175.8,203.9,212.0,207.1,197.8,179.0,191.4,215.8,205.9,210.5,220.6,196.2]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[356.7,398.1,388.5,388.0,401.6,383.6,340.5,389.3,411.4,406.7,376.0,368.3],"laufzeit":[252.0,281.3,274.5,274.1,283.7,271.0,240.6,275.0,290.7,287.4,265.7,260.2],"ruestzeit":[74.5,83.1,81.1,81.0,83.8,80.1,71.1,81.3,85.9,84.9,78.5,76.9],"stoerzeit":[30.2,33.8,32.9,32.9,34.0,32.5,28.9,33.0,34.9,34.5,31.9,31.2],"sollzeit":[195.6,218.4,213.1,212.8,220.3,210.4,186.8,213.5,225.7,223.1,206.3,202.0],"gutzeit":[193.7,216.2,211.0,210.7,218.1,208.3,184.9,211.4,223.4,220.9,204.2,200.0]}},{"id":"A03","name":"Druckgießzelle 3","gruppe":0,"werk":0,"kst":"3100","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[388.8,433.6,425.1,420.2,437.4,414.4,359.4,416.6,433.7,423.3,404.2,365.5,455.2,513.8,490.3,501.3,525.4,466.7],"laufzeit":[289.1,322.4,316.0,312.4,325.2,308.1,267.2,309.7,322.4,314.7,300.5,271.8,312.6,352.9,336.7,344.3,360.8,320.5],"ruestzeit":[70.8,79.0,77.5,76.6,79.7,75.5,65.5,75.9,79.0,77.1,73.7,66.6,89.4,100.9,96.3,98.4,103.2,91.7],"stoerzeit":[28.9,32.2,31.6,31.2,32.5,30.8,26.7,31.0,32.2,31.5,30.1,27.2,53.1,60.0,57.2,58.5,61.3,54.5],"sollzeit":[233.8,260.7,255.6,252.6,263.0,249.2,216.1,250.5,260.8,254.5,243.1,219.8,235.2,265.5,253.3,259.0,271.4,241.1],"gutzeit":[231.0,257.3,252.8,249.6,259.8,246.2,213.5,247.5,257.4,251.5,240.1,217.4,232.3,262.0,250.0,255.6,267.9,238.2]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[423.9,473.1,461.7,461.1,477.2,455.9,404.7,462.6,488.9,483.3,446.9,437.7],"laufzeit":[305.9,341.5,333.2,332.8,344.4,329.0,292.1,333.9,352.9,348.9,322.5,315.9],"ruestzeit":[81.2,90.7,88.5,88.4,91.4,87.4,77.5,88.6,93.7,92.6,85.6,83.9],"stoerzeit":[36.7,41.0,40.0,39.9,41.3,39.5,35.0,40.1,42.3,41.9,38.7,37.9],"sollzeit":[237.5,265.1,258.7,258.4,267.4,255.5,226.8,259.2,274.0,270.9,250.4,245.3],"gutzeit":[235.1,262.5,256.1,255.8,264.7,252.9,224.5,256.6,271.2,268.1,247.9,242.8]}},{"id":"A04","name":"Druckgießzelle 4","gruppe":0,"werk":0,"kst":"3100","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[353.7,394.4,386.6,382.2,397.8,376.9,326.9,378.9,394.5,385.0,367.7,332.5,413.2,466.5,445.1,455.1,476.9,423.6],"laufzeit":[269.4,300.4,294.5,291.1,303.1,287.1,249.0,288.6,300.5,293.3,280.1,253.3,291.4,328.9,313.8,320.9,336.3,298.7],"ruestzeit":[57.3,63.9,62.7,61.9,64.5,61.1,53.0,61.4,63.9,62.4,59.6,53.9,72.3,81.6,77.9,79.6,83.5,74.1],"stoerzeit":[26.9,30.0,29.5,29.1,30.3,28.7,24.9,28.9,30.0,29.3,28.0,25.3,49.5,55.9,53.3,54.5,57.2,50.8],"sollzeit":[217.9,243.0,238.2,235.4,245.1,232.2,201.4,233.4,243.0,237.2,226.5,204.8,219.1,247.4,236.0,241.3,252.9,224.7],"gutzeit":[215.3,239.8,235.6,232.6,242.2,229.4,199.0,230.6,239.9,234.3,223.8,202.6,216.5,244.2,233.0,238.2,249.6,222.0]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[385.0,429.8,419.4,418.9,433.5,414.1,367.6,420.2,444.1,439.1,405.9,397.6],"laufzeit":[285.1,318.2,310.6,310.2,321.0,306.6,272.2,311.1,328.9,325.1,300.6,294.4],"ruestzeit":[65.7,73.3,71.6,71.5,74.0,70.7,62.7,71.7,75.8,74.9,69.3,67.9],"stoerzeit":[34.2,38.2,37.3,37.2,38.5,36.8,32.7,37.3,39.5,39.0,36.1,35.3],"sollzeit":[221.3,247.1,241.1,240.8,249.2,238.1,211.3,241.6,255.3,252.4,233.4,228.6],"gutzeit":[219.1,244.6,238.7,238.4,246.7,235.7,209.2,239.1,252.8,249.9,231.0,226.3]}},{"id":"A05","name":"Bearbeitungszentrum 1","gruppe":1,"werk":0,"kst":"3200","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[325.6,365.8,352.4,353.6,370.4,342.3,300.3,349.6,362.3,359.2,338.4,311.8,412.0,465.7,379.1,384.7,404.1,360.2],"laufzeit":[249.4,280.2,269.9,270.8,283.7,262.2,230.0,267.8,277.5,275.2,259.2,238.8,272.5,308.1,250.7,254.5,267.3,238.3],"ruestzeit":[51.2,57.6,55.5,55.6,58.3,53.9,47.3,55.0,57.0,56.5,53.3,49.1,65.3,73.8,60.1,61.0,64.1,57.1],"stoerzeit":[24.9,28.0,27.0,27.1,28.4,26.2,23.0,26.8,27.8,27.5,25.9,23.9,74.1,83.8,68.2,69.2,72.7,64.8],"sollzeit":[201.7,226.6,218.3,219.0,229.5,212.0,186.0,216.6,224.4,222.5,209.6,193.2,205.0,231.7,188.6,191.4,201.0,179.2],"gutzeit":[199.3,223.7,215.9,216.4,226.7,209.5,183.8,214.0,221.5,219.9,207.1,191.0,202.5,228.7,186.1,188.9,198.4,177.1]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[357.3,398.6,331.1,330.5,343.9,328.8,290.4,331.5,351.5,347.5,322.6,316.3],"laufzeit":[266.2,296.9,246.6,246.2,256.2,244.9,216.3,246.9,261.8,258.8,240.3,235.6],"ruestzeit":[59.2,66.1,54.9,54.8,57.0,54.5,48.1,55.0,58.3,57.6,53.5,52.5],"stoerzeit":[31.9,35.6,29.6,29.5,30.7,29.4,26.0,29.6,31.4,31.1,28.8,28.3],"sollzeit":[206.6,230.5,191.5,191.1,198.9,190.1,167.9,191.7,203.3,201.0,186.5,182.9],"gutzeit":[204.6,228.2,189.6,189.2,196.9,188.2,166.2,189.8,201.2,198.9,184.7,181.1]}},{"id":"A06","name":"Bearbeitungszentrum 2","gruppe":1,"werk":0,"kst":"3200","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[399.6,449.0,432.4,433.9,454.6,420.1,368.6,429.0,444.6,440.9,415.3,382.6,472.2,533.8,434.4,441.0,463.1,412.9],"laufzeit":[300.4,337.6,325.1,326.3,341.8,315.8,277.1,322.6,334.3,331.5,312.3,287.7,328.3,371.1,302.1,306.6,322.0,287.0],"ruestzeit":[69.1,77.6,74.8,75.0,78.6,72.6,63.7,74.2,76.9,76.2,71.8,66.2,88.1,99.6,81.0,82.2,86.4,77.0],"stoerzeit":[30.0,33.8,32.5,32.6,34.2,31.6,27.7,32.3,33.4,33.1,31.2,28.8,55.8,63.1,51.4,52.1,54.7,48.8],"sollzeit":[243.0,273.0,263.0,263.9,276.4,255.4,224.1,260.9,270.4,268.1,252.6,232.7,246.9,279.1,227.2,230.6,242.2,215.9],"gutzeit":[240.1,269.5,260.1,260.7,273.1,252.4,221.4,257.7,266.9,264.9,249.5,230.1,244.0,275.5,224.2,227.6,239.0,213.3]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[439.0,489.7,406.8,406.0,422.5,403.9,356.7,407.2,431.8,426.9,396.3,388.6],"laufzeit":[320.6,357.7,297.1,296.6,308.6,295.0,260.6,297.4,315.4,311.8,289.4,283.8],"ruestzeit":[79.9,89.1,74.0,73.9,76.9,73.5,64.9,74.1,78.6,77.7,72.1,70.7],"stoerzeit":[38.5,42.9,35.7,35.6,37.0,35.4,31.3,35.7,37.8,37.4,34.7,34.1],"sollzeit":[248.9,277.7,230.7,230.3,239.6,229.1,202.3,230.9,244.9,242.1,224.7,220.4],"gutzeit":[246.4,274.9,228.4,228.0,237.2,226.8,200.3,228.6,242.4,239.7,222.5,218.2]}},{"id":"A07","name":"Bearbeitungszentrum 3","gruppe":1,"werk":0,"kst":"3200","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[377.0,423.6,408.0,409.4,428.9,396.4,347.8,404.8,419.5,416.0,391.9,361.1,446.4,504.6,410.8,416.9,437.9,390.3],"laufzeit":[276.5,310.7,299.2,300.2,314.6,290.7,255.0,296.9,307.7,305.1,287.4,264.8,302.1,341.5,278.0,282.2,296.3,264.2],"ruestzeit":[72.9,81.9,78.9,79.2,82.9,76.6,67.2,78.3,81.1,80.4,75.8,69.8,92.9,105.1,85.5,86.8,91.1,81.3],"stoerzeit":[27.6,31.1,29.9,30.0,31.5,29.1,25.5,29.7,30.8,30.5,28.7,26.5,51.4,58.1,47.3,48.0,50.4,44.9],"sollzeit":[223.6,251.3,242.0,242.8,254.4,235.1,206.3,240.1,248.8,246.7,232.4,214.1,227.2,256.9,209.1,212.2,222.9,198.7],"gutzeit":[220.9,248.0,239.3,239.9,251.3,232.3,203.8,237.2,245.6,243.8,229.6,211.8,224.5,253.5,206.4,209.5,220.0,196.3]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[414.8,462.7,384.3,383.6,399.2,381.6,337.1,384.8,408.0,403.3,374.4,367.2],"laufzeit":[295.1,329.2,273.4,272.9,284.0,271.5,239.8,273.7,290.3,286.9,266.4,261.2],"ruestzeit":[84.3,94.0,78.1,78.0,81.1,77.6,68.5,78.2,82.9,82.0,76.1,74.6],"stoerzeit":[35.4,39.5,32.8,32.8,34.1,32.6,28.8,32.8,34.8,34.4,32.0,31.3],"sollzeit":[229.1,255.6,212.3,211.9,220.5,210.8,186.2,212.5,225.4,222.8,206.8,202.8],"gutzeit":[226.8,253.0,210.2,209.8,218.3,208.7,184.3,210.4,223.1,220.6,204.7,200.8]}},{"id":"A08","name":"Bearbeitungszentrum 4","gruppe":1,"werk":0,"kst":"3200","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[367.2,412.6,397.4,398.8,417.8,386.0,338.7,394.3,408.6,405.2,381.7,351.7,435.1,491.8,400.3,406.3,426.7,380.4],"laufzeit":[266.9,299.9,288.9,289.9,303.7,280.6,246.2,286.6,297.0,294.5,277.5,255.6,291.7,329.7,268.4,272.4,286.1,255.0],"ruestzeit":[73.6,82.7,79.6,79.9,83.7,77.3,67.9,79.0,81.9,81.2,76.5,70.5,93.8,106.0,86.3,87.6,92.0,82.0],"stoerzeit":[26.7,30.0,28.9,29.0,30.4,28.1,24.6,28.7,29.7,29.5,27.7,25.6,49.6,56.1,45.6,46.3,48.6,43.4],"sollzeit":[215.9,242.6,233.6,234.4,245.6,227.0,199.1,231.8,240.2,238.2,224.4,206.7,219.4,248.0,201.9,204.9,215.2,191.8],"gutzeit":[213.3,239.4,231.1,231.6,242.7,224.2,196.7,229.0,237.1,235.3,221.7,204.5,216.8,244.8,199.2,202.2,212.4,189.5]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[404.1,450.8,374.5,373.8,389.0,371.9,328.4,374.9,397.6,393.0,364.8,357.8],"laufzeit":[284.9,317.8,264.0,263.5,274.2,262.1,231.5,264.3,280.2,277.0,257.2,252.2],"ruestzeit":[85.1,94.9,78.8,78.7,81.9,78.3,69.1,78.9,83.7,82.7,76.8,75.3],"stoerzeit":[34.2,38.1,31.7,31.6,32.9,31.5,27.8,31.7,33.6,33.2,30.9,30.3],"sollzeit":[221.2,246.7,205.0,204.6,212.9,203.5,179.7,205.2,217.6,215.1,199.7,195.8],"gutzeit":[219.0,244.3,202.9,202.5,210.8,201.5,177.9,203.1,215.4,212.9,197.7,193.8]}},{"id":"A09","name":"Bearbeitungszentrum 5","gruppe":1,"werk":0,"kst":"3200","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[437.1,491.2,473.1,474.7,497.3,459.6,403.2,469.3,486.4,482.3,454.4,418.6,517.3,584.8,476.0,483.1,507.4,452.3],"laufzeit":[322.6,362.5,349.2,350.4,367.1,339.2,297.6,346.4,359.0,356.0,335.4,309.0,352.6,398.5,324.4,329.3,345.8,308.3],"ruestzeit":[82.2,92.4,89.0,89.3,93.5,86.4,75.8,88.3,91.5,90.7,85.5,78.7,104.8,118.5,96.4,97.9,102.8,91.7],"stoerzeit":[32.3,36.3,34.9,35.0,36.7,33.9,29.8,34.6,35.9,35.6,33.5,30.9,59.9,67.8,55.1,56.0,58.8,52.4],"sollzeit":[260.9,293.2,282.4,283.4,296.9,274.3,240.7,280.2,290.4,287.9,271.2,249.9,265.2,299.8,244.0,247.6,260.1,231.9],"gutzeit":[257.8,289.4,279.3,280.0,293.3,271.0,237.8,276.8,286.6,284.5,268.0,247.1,262.0,295.9,240.8,244.4,256.7,229.1]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[480.7,536.3,445.4,444.6,462.7,442.3,390.6,446.0,472.9,467.5,433.9,425.6],"laufzeit":[344.3,384.1,319.1,318.5,331.4,316.8,279.8,319.4,338.7,334.8,310.8,304.8],"ruestzeit":[95.1,106.0,88.1,87.9,91.5,87.5,77.2,88.2,93.5,92.4,85.8,84.2],"stoerzeit":[41.3,46.1,38.3,38.2,39.8,38.0,33.6,38.3,40.6,40.2,37.3,36.6],"sollzeit":[267.3,298.2,247.7,247.3,257.3,246.0,217.3,248.0,263.0,260.0,241.3,236.7],"gutzeit":[264.7,295.3,245.2,244.8,254.7,243.5,215.1,245.5,260.4,257.4,238.9,234.3]}},{"id":"A10","name":"Bearbeitungszentrum 6","gruppe":1,"werk":0,"kst":"3200","ist":{"plankap":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,493.3,516.8,446.3,516.8],"belegung":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,359.3,364.6,383.0,341.4],"laufzeit":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,251.7,255.5,268.3,239.2],"ruestzeit":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,64.7,65.7,69.0,61.5],"stoerzeit":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,42.8,43.4,45.6,40.7],"sollzeit":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,189.3,192.2,201.8,179.9],"gutzeit":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,186.9,189.7,199.2,177.8]},"plan":{"plankap":[0.0,0.0,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[0.0,0.0,336.4,335.8,349.5,334.1,295.0,336.8,357.2,353.1,327.8,321.4],"laufzeit":[0.0,0.0,247.6,247.2,257.2,245.9,217.1,247.9,262.9,259.8,241.2,236.5],"ruestzeit":[0.0,0.0,59.1,59.0,61.4,58.7,51.9,59.2,62.8,62.0,57.6,56.5],"stoerzeit":[0.0,0.0,29.7,29.7,30.9,29.5,26.1,29.7,31.5,31.2,28.9,28.4],"sollzeit":[0.0,0.0,192.2,191.9,199.7,190.9,168.6,192.5,204.1,201.7,187.3,183.7],"gutzeit":[0.0,0.0,190.3,190.0,197.7,189.0,166.9,190.5,202.0,199.7,185.4,181.8]}},{"id":"A11","name":"Pulverbeschichtungsanlage","gruppe":2,"werk":0,"kst":"3300","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[374.9,415.0,398.8,407.9,424.9,392.8,338.9,398.0,409.1,401.9,375.6,349.5,425.3,483.2,461.4,465.0,489.7,436.7],"laufzeit":[287.5,318.2,305.8,312.8,325.9,301.3,259.9,305.2,313.8,308.2,288.1,268.0,302.0,343.2,327.7,330.2,347.8,310.2],"ruestzeit":[58.6,64.9,62.4,63.8,66.5,61.5,53.0,62.3,64.0,62.9,58.8,54.7,71.9,81.7,78.0,78.6,82.8,73.8],"stoerzeit":[28.7,31.8,30.6,31.3,32.6,30.1,26.0,30.5,31.4,30.8,28.8,26.8,51.3,58.3,55.7,56.1,59.1,52.7],"sollzeit":[232.5,257.4,247.3,253.0,263.6,243.6,210.2,246.9,253.7,249.3,233.0,216.7,227.2,258.1,246.5,248.4,261.6,233.3],"gutzeit":[229.7,254.0,244.6,250.0,260.4,240.7,207.7,243.9,250.4,246.3,230.2,214.4,224.4,254.8,243.3,245.1,258.2,230.5]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[397.5,443.6,432.1,429.1,445.4,426.8,377.7,429.5,453.0,448.9,414.0,405.0],"laufzeit":[296.4,330.8,322.2,320.0,332.1,318.3,281.7,320.3,337.8,334.8,308.7,302.0],"ruestzeit":[65.5,73.1,71.2,70.7,73.4,70.3,62.3,70.8,74.7,74.0,68.2,66.8],"stoerzeit":[35.6,39.7,38.7,38.4,39.9,38.2,33.8,38.4,40.5,40.2,37.0,36.2],"sollzeit":[230.1,256.9,250.2,248.5,257.9,247.1,218.7,248.7,262.3,259.9,239.7,234.5],"gutzeit":[227.8,254.3,247.7,246.0,255.3,244.7,216.5,246.2,259.7,257.3,237.3,232.2]}},{"id":"A12","name":"Gleitschleifanlage","gruppe":2,"werk":0,"kst":"3300","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[370.8,410.5,394.5,403.6,420.4,388.6,335.3,393.8,404.8,397.6,371.6,345.7,421.1,478.5,456.9,460.4,485.0,432.5],"laufzeit":[280.8,310.9,298.7,305.6,318.3,294.3,253.9,298.1,306.5,301.1,281.4,261.8,295.0,335.2,320.1,322.6,339.8,303.0],"ruestzeit":[62.0,68.6,65.9,67.4,70.2,64.9,56.0,65.8,67.6,66.4,62.1,57.8,76.0,86.3,82.4,83.0,87.5,78.0],"stoerzeit":[28.1,31.1,29.9,30.6,31.8,29.4,25.4,29.8,30.6,30.1,28.1,26.2,50.2,57.0,54.4,54.8,57.8,51.5],"sollzeit":[227.1,251.4,241.6,247.1,257.4,238.0,205.3,241.1,247.9,243.5,227.6,211.7,221.9,252.1,240.8,242.6,255.5,227.9],"gutzeit":[224.4,248.1,238.9,244.2,254.3,235.1,202.8,238.2,244.6,240.6,224.8,209.4,219.2,248.8,237.6,239.5,252.2,225.1]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[393.5,439.2,427.7,424.8,440.9,422.6,373.9,425.2,448.5,444.4,409.8,401.0],"laufzeit":[289.5,323.1,314.7,312.6,324.4,310.9,275.1,312.8,330.0,327.0,301.5,295.0],"ruestzeit":[69.2,77.3,75.2,74.7,77.6,74.3,65.8,74.8,78.9,78.2,72.1,70.5],"stoerzeit":[34.7,38.8,37.8,37.5,38.9,37.3,33.0,37.5,39.6,39.2,36.2,35.4],"sollzeit":[224.8,250.9,244.4,242.7,251.9,241.4,213.6,242.9,256.2,253.9,234.1,229.1],"gutzeit":[222.5,248.4,241.9,240.3,249.4,239.0,211.5,240.5,253.6,251.4,231.8,226.8]}},{"id":"A13","name":"Montagelinie Auszüge","gruppe":3,"werk":0,"kst":"3400","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[347.8,384.6,364.0,376.7,392.8,360.4,316.4,365.8,380.8,386.0,358.4,332.0,410.0,467.8,446.8,458.7,479.5,426.9],"laufzeit":[256.7,283.8,268.6,278.0,289.9,266.0,233.5,269.9,281.0,284.8,264.5,245.0,279.4,318.8,304.4,312.5,326.7,290.9],"ruestzeit":[65.5,72.4,68.5,70.9,74.0,67.9,59.6,68.9,71.7,72.7,67.5,62.5,83.2,94.9,90.6,93.0,97.3,86.6],"stoerzeit":[25.7,28.4,26.9,27.8,29.0,26.6,23.3,27.0,28.1,28.5,26.4,24.5,47.5,54.2,51.8,53.1,55.5,49.4],"sollzeit":[207.6,229.6,217.2,224.8,234.4,215.1,188.8,218.3,227.3,230.4,213.9,198.2,210.1,239.7,229.0,235.1,245.8,218.8],"gutzeit":[205.1,226.6,214.8,222.1,231.6,212.5,186.6,215.7,224.3,227.6,211.3,196.0,207.6,236.6,226.0,232.0,242.6,216.1]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[380.1,426.4,417.2,416.4,432.9,415.8,367.9,418.8,443.0,440.9,409.0,400.8],"laufzeit":[272.2,305.4,298.8,298.2,310.0,297.8,263.5,299.9,317.3,315.8,292.9,287.1],"ruestzeit":[75.2,84.4,82.6,82.4,85.7,82.3,72.8,82.9,87.7,87.3,81.0,79.3],"stoerzeit":[32.7,36.6,35.9,35.8,37.2,35.7,31.6,36.0,38.1,37.9,35.2,34.4],"sollzeit":[211.3,237.1,232.0,231.5,240.7,231.2,204.6,232.9,246.3,245.2,227.4,222.9],"gutzeit":[209.2,234.7,229.7,229.2,238.3,228.9,202.5,230.6,243.9,242.7,225.2,220.6]}},{"id":"A14","name":"Montagelinie Linearmodule","gruppe":3,"werk":0,"kst":"3400","ist":{"plankap":[328.8,313.2,344.5,313.2,281.9,344.5,360.2,328.8,344.5,344.5,328.8,344.5,313.2,313.2,328.8,344.5,297.5,344.5],"belegung":[225.5,249.3,235.9,244.2,254.6,233.6,205.1,237.1,246.8,250.2,232.3,215.2,266.1,303.6,289.9,297.6,311.2,277.0],"laufzeit":[163.9,181.2,171.5,177.5,185.1,169.8,149.1,172.3,179.4,181.9,168.9,156.4,178.4,203.5,194.4,199.5,208.6,185.7],"ruestzeit":[45.2,50.0,47.3,48.9,51.0,46.8,41.1,47.5,49.5,50.1,46.5,43.1,57.4,65.5,62.5,64.2,67.1,59.7],"stoerzeit":[16.4,18.1,17.1,17.8,18.5,17.0,14.9,17.2,17.9,18.2,16.9,15.6,30.3,34.6,33.0,33.9,35.5,31.6],"sollzeit":[132.5,146.6,138.7,143.6,149.7,137.3,120.6,139.4,145.1,147.1,136.6,126.5,134.2,153.1,146.2,150.1,156.9,139.7],"gutzeit":[131.0,144.7,137.2,141.8,147.9,135.7,119.1,137.7,143.2,145.3,134.9,125.1,132.6,151.1,144.3,148.1,154.9,138.0]},"plan":{"plankap":[313.2,313.2,328.8,344.5,297.5,344.5,344.5,344.5,344.5,328.8,344.5,360.2],"belegung":[246.5,276.6,270.6,270.1,280.8,269.7,238.6,271.7,287.4,286.0,265.3,260.0],"laufzeit":[173.8,195.0,190.8,190.4,197.9,190.1,168.2,191.5,202.6,201.6,187.0,183.3],"ruestzeit":[51.9,58.2,57.0,56.9,59.1,56.8,50.2,57.2,60.5,60.2,55.9,54.7],"stoerzeit":[20.9,23.4,22.9,22.8,23.7,22.8,20.2,23.0,24.3,24.2,22.4,22.0],"sollzeit":[134.9,151.4,148.1,147.8,153.7,147.6,130.6,148.7,157.3,156.5,145.2,142.3],"gutzeit":[133.6,149.9,146.6,146.4,152.1,146.1,129.3,147.2,155.7,155.0,143.8,140.9]}},{"id":"A15","name":"Montagelinie Antriebe","gruppe":4,"werk":1,"kst":"3500","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[338.1,386.6,376.6,365.7,384.1,359.8,320.8,368.9,384.9,381.5,365.9,330.6,415.3,465.2,447.4,457.6,478.5,426.1],"laufzeit":[248.0,283.5,276.2,268.2,281.7,263.9,235.3,270.5,282.3,279.8,268.4,242.5,281.1,314.9,302.9,309.7,323.9,288.4],"ruestzeit":[65.3,74.7,72.8,70.7,74.2,69.5,62.0,71.3,74.4,73.7,70.7,63.9,86.4,96.8,93.1,95.2,99.5,88.6],"stoerzeit":[24.8,28.4,27.6,26.8,28.2,26.4,23.5,27.1,28.2,28.0,26.8,24.2,47.8,53.5,51.5,52.7,55.1,49.0],"sollzeit":[200.6,229.3,223.4,216.9,227.9,213.4,190.3,218.8,228.3,226.3,217.0,196.1,211.4,236.8,227.8,233.0,243.6,216.9],"gutzeit":[198.2,226.3,220.9,214.3,225.1,210.8,188.0,216.2,225.3,223.6,214.4,194.0,208.9,233.8,224.8,229.9,240.4,214.3]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[384.5,428.7,420.3,421.7,438.1,417.9,369.2,423.5,450.5,444.4,414.7,407.4],"laufzeit":[273.6,305.1,299.1,300.1,311.8,297.4,262.7,301.4,320.6,316.2,295.1,289.9],"ruestzeit":[78.1,87.1,85.4,85.6,89.0,84.9,75.0,86.0,91.5,90.2,84.2,82.7],"stoerzeit":[32.8,36.6,35.9,36.0,37.4,35.7,31.5,36.2,38.5,37.9,35.4,34.8],"sollzeit":[212.4,236.9,232.2,233.0,242.1,230.9,204.0,234.0,248.9,245.5,229.1,225.0],"gutzeit":[210.3,234.5,229.9,230.6,239.6,228.6,201.9,231.6,246.4,243.1,226.8,222.8]}},{"id":"A16","name":"Prüfstand Antriebe","gruppe":5,"werk":1,"kst":"3500","ist":{"plankap":[493.3,469.8,516.8,469.8,422.8,516.8,540.2,493.3,516.8,516.8,493.3,516.8,469.8,469.8,493.3,516.8,446.3,516.8],"belegung":[289.2,327.9,317.0,312.4,326.7,305.9,272.9,312.9,326.9,327.8,314.0,283.2,354.4,399.6,383.6,396.5,413.0,366.9],"laufzeit":[217.5,246.6,238.4,234.9,245.7,230.1,205.2,235.3,245.9,246.5,236.2,213.0,246.5,277.9,266.8,275.7,287.3,255.1],"ruestzeit":[49.9,56.6,54.8,54.0,56.4,52.8,47.1,54.0,56.5,56.6,54.2,48.9,66.0,74.5,71.5,73.9,77.0,68.4],"stoerzeit":[21.8,24.7,23.8,23.5,24.6,23.0,20.5,23.5,24.6,24.7,23.6,21.3,41.9,47.2,45.4,46.9,48.8,43.4],"sollzeit":[175.9,199.5,192.8,190.0,198.7,186.1,166.0,190.3,198.9,199.4,191.0,172.3,185.4,209.0,200.7,207.4,216.1,191.9],"gutzeit":[173.8,196.9,190.7,187.7,196.4,183.9,164.0,188.0,196.3,197.0,188.7,170.4,183.2,206.3,198.1,204.7,213.2,189.6]},"plan":{"plankap":[469.8,469.8,493.3,516.8,446.3,516.8,516.8,516.8,516.8,493.3,516.8,540.2],"belegung":[329.1,368.3,361.4,362.7,376.2,359.6,318.4,364.8,387.4,383.6,357.8,351.3],"laufzeit":[240.5,269.1,264.0,264.9,274.8,262.8,232.6,266.5,283.0,280.3,261.4,256.7],"ruestzeit":[59.8,66.9,65.7,65.9,68.4,65.4,57.9,66.3,70.4,69.7,65.0,63.9],"stoerzeit":[28.9,32.3,31.7,31.8,33.0,31.5,27.9,32.0,34.0,33.6,31.4,30.8],"sollzeit":[186.7,208.9,205.0,205.7,213.4,204.0,180.6,206.9,219.7,217.6,203.0,199.3],"gutzeit":[184.8,206.8,202.9,203.6,211.3,202.0,178.8,204.9,217.5,215.4,200.9,197.3]}}]};</script>
+<script>
+/* dashkit.js – Bausteine für die Buch-Dashboards (6. Auflage)
+   Jeder Baustein entspricht einem Standard-Visual von Power BI.
+   Seite: 1024 x 646 px. Parameter: ?print (Druckansicht ohne Leiste), ?gut=gruen (Farbvariante). */
+const DK = (() => {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const Q = new URLSearchParams(location.search);
+  const PRINT = Q.has("print");
+  let SEITE_B = 1024, SEITE_H = 646;          // Dashboard; Einzelvisual: init({breite: 727, hoehe: …})
+  if (Q.get("gut") === "gruen") document.body.dataset.gut = "gruen";
+  if (PRINT) document.body.classList.add("print");
+
+  /* ---------------- Format ---------------- */
+  const NF = {};
+  const nf = nk => NF[nk] || (NF[nk] = new Intl.NumberFormat("de-DE", { minimumFractionDigits: nk, maximumFractionDigits: nk }));
+  const MINUS = "−", NBSP = String.fromCharCode(0xA0);
+  function zahl(v, nk = 0) { return (v < 0 ? MINUS : "") + nf(nk).format(Math.abs(v)); }
+  function delta(v, nk = 0, einheit = "") {
+    const r = Number(v.toFixed(nk));
+    const vz = r > 0 ? "+" : r < 0 ? MINUS : "±";
+    return vz + nf(nk).format(Math.abs(r)) + einheit;
+  }
+  function prozent(v, nk = 1) { return zahl(v * 100, nk) + NBSP + "%"; }
+  /* Wirkung: richtung +1 = Anstieg günstig, -1 = Anstieg ungünstig, 0 = neutral */
+  function wirkung(d, richtung, nk = 1) {
+    if (!richtung || Number(d.toFixed(nk)) === 0) return "neutral";
+    return d * richtung > 0 ? "gut" : "schlecht";
+  }
+  const FARBE = { gut: "var(--gut)", schlecht: "var(--schlecht)", neutral: "var(--ac)",
+                  ist: "var(--ac)", fc: "var(--fc)", vj: "var(--py)" };
+
+  /* ---------------- Textmessung ---------------- */
+  const ctx = document.createElement("canvas").getContext("2d");
+  function tw(t, px = 14, bold = false) {
+    ctx.font = (bold ? "bold " : "") + px + "px Arial, 'Liberation Sans', Helvetica, sans-serif";
+    return ctx.measureText(String(t)).width;
+  }
+
+  /* ---------------- DOM/SVG ---------------- */
+  function el(tag, attrs = {}, parent, text) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") e.className = v; else if (k === "style") e.style.cssText = v; else e.setAttribute(k, v);
+    }
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function sv(tag, attrs = {}, parent, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  /* ---------------- Tooltip ---------------- */
+  let tip;
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const zeilen = zeilenFn();
+      tip.textContent = "";
+      zeilen.forEach((z, i) => el(i === 0 ? "b" : "div", {}, tip, z));
+      tip.style.display = "block";
+      const r = tip.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      tip.style.left = x + "px"; tip.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+  }
+
+  /* ---------------- Seite, Skalierung, Leiste ---------------- */
+  let seite, rahmen, buehne, panel;
+  function init(o) {
+    document.title = o.titel;
+    if (o.breite) SEITE_B = o.breite;
+    if (o.hoehe) SEITE_H = o.hoehe;
+    if (!PRINT) {
+      const leiste = el("div", { class: "dk-leiste" }, document.body);
+      el("div", { class: "dk-leiste-titel" }, leiste, o.titel);
+      o.knoepfe = leiste;
+    }
+    buehne = el("div", { class: "dk-buehne" }, document.body);
+    rahmen = el("div", { class: "dk-rahmen" }, buehne);
+    seite = el("div", { class: "dk-seite", id: "seite", style: `width:${SEITE_B}px;height:${SEITE_H}px` }, rahmen);
+    panel = el("div", { class: "dk-panel" }, document.body);
+    tip = el("div", { class: "dk-tooltip" }, document.body);
+    const skalieren = () => {
+      if (PRINT) { rahmen.style.width = SEITE_B + "px"; rahmen.style.height = SEITE_H + "px"; return; }
+      const frei = panel.style.display === "block" ? 380 : 0;
+      const s = Math.max(0.4, Math.min((innerWidth - frei - 32) / SEITE_B, (innerHeight - 44 - 32) / SEITE_H));
+      seite.style.transform = `scale(${s})`;
+      rahmen.style.width = SEITE_B * s + "px"; rahmen.style.height = SEITE_H * s + "px";
+      rahmen.style.marginLeft = frei ? "16px" : "auto";
+    };
+    addEventListener("resize", skalieren);
+    DK._skalieren = skalieren;
+    skalieren();
+    return seite;
+  }
+  function box(id, x, y, w, h, cls = "") {
+    return el("div", { id, class: "dk-abs " + cls, style: `left:${x}px;top:${y}px;width:${w}px;height:${h}px` }, seite);
+  }
+  function haarlinie(y, links = 16, rechts = 16) {
+    el("div", { class: "dk-haar", style: `top:${y}px;left:${links}px;right:${rechts}px` }, seite);
+  }
+
+  /* ---------------- Kopf ---------------- */
+  function kopf(ziel, o) {
+    ziel.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, ziel);
+    el("div", { class: "dk-titel" }, l, o.titel);
+    el("div", { class: "dk-untertitel", style: "margin-top:3px" }, l, o.untertitel);
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, ziel);
+    el("div", { class: "dk-quelle" }, r, o.quelle);
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    o.legende.forEach(([farbe, text, rahmenFarbe]) => {
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rahmenFarbe ? "outline:1px solid " + rahmenFarbe + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+  }
+
+  /* ---------------- Datenschnitte (Slicer) ---------------- */
+  function knoepfe(ziel, o) {
+    const g = el("div", { class: "dk-knoepfe", role: "group" }, ziel);
+    const bs = o.optionen.map(([wert, text]) => {
+      const b = el("button", { type: "button", "aria-pressed": String(wert === o.wert) }, g, text);
+      b.addEventListener("click", () => { bs.forEach(x => x.setAttribute("aria-pressed", String(x === b))); o.onChange(wert); });
+      return b;
+    });
+    return g;
+  }
+  function schnitt(ziel, label, typ, o) {
+    const s = el("div", { class: "dk-schnitt" }, ziel);
+    el("label", {}, s, label);
+    if (typ === "knoepfe") return knoepfe(s, o);
+    const sel = el("select", { "aria-label": label, style: o.breite ? `width:${o.breite}px` : "" }, s);
+    o.optionen.forEach(([wert, text]) => { const op = el("option", { value: wert }, sel, text); if (wert === o.wert) op.selected = true; });
+    sel.addEventListener("change", () => o.onChange(sel.value));
+    return sel;
+  }
+
+  /* ---------------- KPI-Leiste (Karte mit Referenzbeschriftung) ---------------- */
+  function kpis(ziel, items) {
+    ziel.textContent = "";
+    const w = el("div", { class: "dk-kpis" }, ziel);
+    items.forEach(k => {
+      const c = el("div", { class: "dk-kpi" }, w);
+      el("div", { class: "dk-kpi-label" }, c, k.label);
+      const wz = el("div", { class: "dk-kpi-wert" + (k.wertKlasse ? " " + k.wertKlasse : "") }, c, k.wert);
+      if (k.einheit) el("span", { class: "dk-kpi-einheit" }, wz, k.einheit);
+      const d = el("div", { class: "dk-kpi-delta" }, c, (k.bezug ?? "ΔVJ") + " ");
+      el("b", { class: k.klasse }, d, k.delta);
+    });
+  }
+
+  /* ---------------- Visual-Rahmen: Titel + Botschaft ---------------- */
+  function visual(ziel, o) {
+    ziel.textContent = "";
+    ziel.classList.add("dk-visual");
+    const tz = el("div", { class: "dk-titelzeile" }, ziel);
+    const t = el("div", { class: "dk-visual-titel" }, tz, o.titel);
+    if (o.einheit) { t.appendChild(document.createTextNode(", ")); el("span", { class: "dk-einheit" }, t, o.einheit); }
+    if (o.schalter) knoepfe(tz, o.schalter);
+    if (o.botschaft !== undefined) el("div", { class: "dk-botschaft", title: o.botschaft }, ziel, o.botschaft);
+    const top = (o.botschaft !== undefined ? 42 : 24) + (o.abstand || 6);
+    return { flaeche: el("div", { style: `position:absolute;left:0;top:${top}px;right:0;bottom:0` }, ziel),
+             breite: ziel.clientWidth, hoehe: ziel.clientHeight - top };
+  }
+
+  /* ---------------- Balkendiagramm (gruppiertes Balkendiagramm) ---------------- */
+  function balken(ziel, o) {
+    const W = o.breite, n = o.zeilen.length;
+    const rh = o.zeilenhoehe || Math.floor(o.hoehe / n), bh = Math.round(rh * 0.7);
+    const H = rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vw = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.wert))))) + 8;
+    const max = Math.max(...o.zeilen.map(z => z.wert), 1e-9);
+    const pw = W - lw - vw;
+    o.zeilen.forEach((z, i) => {
+      const y = i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: lw - 10, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, z.label);
+      const bw = Math.max(z.wert > 0 ? 1 : 0, z.wert / max * pw);
+      if (z.kontur) sv("rect", { x: lw + 0.5, y: y + (rh - bh) / 2 + 0.5, width: Math.max(0, bw - 1), height: bh - 1,
+                                 fill: "#FFFFFF", stroke: z.kontur, "stroke-width": 1 }, g);
+      else sv("rect", { x: lw, y: y + (rh - bh) / 2, width: bw, height: bh, fill: z.farbe || FARBE.ist }, g);
+      sv("text", { x: lw + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.wert));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    return svg;
+  }
+
+  /* ---------------- Bevölkerungspyramide (gestapeltes Balkendiagramm, Männer negativ) ---------------- */
+  function pyramide(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 18;
+    const rh = o.zeilenhoehe || Math.floor((o.hoehe - kopfH) / n), bh = Math.round(rh * 0.72);
+    const H = kopfH + rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vl = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.m))))) + 7;
+    const vr = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.w))))) + 7;
+    const maxM = Math.max(...o.zeilen.map(z => z.m), 1e-9), maxW = Math.max(...o.zeilen.map(z => z.w), 1e-9);
+    const k = (W - lw - vl - vr - 2) / (maxM + maxW);      // ein Maßstab für beide Seiten
+    const x0 = lw + vl + maxM * k + 1;
+    sv("text", { x: x0 - 6, y: 12, "text-anchor": "end", class: "muted" }, svg, o.kopf[0]);
+    sv("text", { x: x0 + 6, y: 12, class: "muted" }, svg, o.kopf[1]);
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: 0, y: y + rh / 2, dy: "0.35em" }, g, z.label);
+      const bm = z.m * k, bw = z.w * k;
+      sv("rect", { x: x0 - 1 - bm, y: y + (rh - bh) / 2, width: bm, height: bh, fill: FARBE.ist }, g);
+      sv("rect", { x: x0 + 1, y: y + (rh - bh) / 2, width: bw, height: bh, fill: FARBE.ist }, g);
+      sv("text", { x: x0 - 1 - bm - 5, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, o.fmt(z.m));
+      sv("text", { x: x0 + 1 + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.w));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    sv("line", { x1: x0, x2: x0, y1: kopfH - 2, y2: H, stroke: "#FFFFFF", "stroke-width": 2 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Gestapeltes Säulendiagramm ---------------- */
+  function saeulen(ziel, o) {
+    const W = o.breite, H = o.hoehe, n = o.spalten.length;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.segNamen.map(t => tw(t)))) + 10;
+    const oben = 20, unten = 20, PH = H - oben - unten;
+    const slot = (W - lw) / n, bw = Math.min(26, slot * 0.72);
+    const max = Math.max(...o.spalten.map(s => s.segs.reduce((a, b) => a + b, 0)), 1e-9);
+    const k = PH / max, basis = oben + PH;
+    o.spalten.forEach((s, i) => {
+      const cx = lw + slot * i + slot / 2, x = cx - bw / 2;
+      const g = sv("g", {}, svg);
+      let y = basis, summe = 0;
+      s.segs.forEach((v, j) => {
+        const h = v * k;
+        sv("rect", { x, y: y - h, width: bw, height: Math.max(0, h - (j < s.segs.length - 1 ? 0 : 0)),
+                     fill: FARBE[s.szenario] }, g);
+        if (j > 0) sv("line", { x1: x - 1, x2: x + bw + 1, y1: y, y2: y, stroke: "#FFFFFF", "stroke-width": 2 }, g);
+        if (i === 0 && h >= 15) sv("text", { x: lw - 10, y: y - h / 2, dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, o.segNamen[j]);
+        y -= h; summe += v;
+      });
+      sv("text", { x: cx, y: y - 5, "text-anchor": "middle" }, g, o.fmt(summe));
+      sv("text", { x: cx, y: H - 3, "text-anchor": "middle" }, g, s.label);
+      const hit = sv("rect", { x: lw + slot * i, y: 0, width: slot, height: H, fill: "transparent" }, g);
+      if (o.tooltip) tooltip(hit, () => o.tooltip(s, summe));
+    });
+    sv("line", { x1: lw - 2, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Matrix / Tabelle mit Datenbalken ----------------
+     Spaltentypen: (leer) Zahl rechtsbündig über s.fmt · "text" linksbündig · "delta" Abweichung mit Balken
+     an einer Mittellinie, gefärbt nach Wirkung (s.richtung) · "anteil" Fortschritt 0..1 als Balken ab Null.
+     null-Werte erscheinen als „–“ ohne Balken. o.zeilenhoehe (Standard 21), o.onSort(key) macht Köpfe klickbar. */
+  function matrix(ziel, o) {
+    ziel.textContent = "";
+    const zh = o.zeilenhoehe || 21, H = zh - 3;
+    const t = el("table", { class: "dk-matrix" }, ziel);
+    const kopf = el("tr", {}, el("thead", {}, t));
+    o.spalten.forEach(s => {
+      const st = (s.breite ? `width:${s.breite}px;` : "") + (s.typ === "delta" || s.typ === "anteil" ? "text-align:center;" : "") +
+                 (s.typ === "text" ? "text-align:left;" : "");
+      const th = el("th", s.id ? { style: st, id: s.id } : { style: st }, kopf, s.titel);
+      if (o.onSort && !PRINT) {
+        th.classList.add("dk-sortierbar");
+        th.title = "Klick sortiert";
+        th.addEventListener("click", () => o.onSort(s.key));
+        if (o.sortierung && o.sortierung.key === s.key) th.appendChild(document.createTextNode(o.sortierung.ab ? " ▾" : " ▴"));
+      }
+    });
+    const tb = el("tbody", {}, t);
+    // Achse der Abweichungsbalken proportional (wie „Achse: automatisch“ bei Datenbalken in Power BI)
+    const spanne = {};
+    o.spalten.filter(s => s.typ === "delta").forEach(s => {
+      const w = o.zeilen.filter(z => !z.summe && z.werte[s.key] != null).map(z => z.werte[s.key]);
+      spanne[s.key] = { neg: Math.max(0, ...w.map(v => -v)), pos: Math.max(0, ...w) };
+    });
+    const hoehe = o.zeilenhoehe ? `height:${zh}px` : "";
+    o.zeilen.forEach(z => {
+      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key;
+      // Trennlinie über einer neuen Gruppe: an der Vorzeile setzen (im border-collapse gewinnt die obere Zelle)
+      if (z.trenner && tb.lastChild) tb.lastChild.classList.add("dk-trenner");
+      const tr = el("tr", { class: (z.summe ? "dk-summe" : "dk-zeile") + (blass ? " dk-blass" : "") }, tb);
+      o.spalten.forEach((s, j) => {
+        if (j === 0) { el("td", { style: hoehe }, tr, z.label); return; }
+        const v = z.werte[s.key];
+        if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v); return; }
+        if (s.typ !== "delta" && s.typ !== "anteil") { el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v)); return; }
+        const td = el("td", { class: "dk-dbalken", style: hoehe }, tr);
+        const W = s.breite - 8, svg = sv("svg", { width: W, height: H, style: "display:block" }, td);
+        if (s.typ === "anteil") {
+          const txtW = s.textBreite || 48, pw = W - txtW - 2;
+          sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end", style: "font-size:14px" }, svg,
+             v == null ? "–" : zahl(v * 100, 0) + NBSP + "%");
+          if (v != null) sv("rect", { x: txtW, y: (H - 10) / 2, width: Math.max(v > 0 ? 1 : 0, Math.min(1, v) * pw), height: 10, fill: FARBE.ist }, svg);
+          sv("line", { x1: txtW, x2: txtW, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+          return;
+        }
+        const txtW = s.textBreite || 50, sp = spanne[s.key];
+        const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
+        const kl = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 1);
+        sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
+                     style: `font-size:14px;fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]};font-weight:${z.summe ? "bold" : "normal"}` },
+           svg, v == null ? "–" : delta(v, s.nk ?? 1));
+        if (!z.summe && v != null) {
+          const bwid = Math.abs(v) * k;
+          sv("rect", { x: v >= 0 ? mitte : mitte - bwid, y: (H - 10) / 2, width: bwid, height: 10, fill: FARBE[kl] }, svg);
+        }
+        sv("line", { x1: mitte, x2: mitte, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+      });
+      if (!z.summe && o.onClick) tr.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip && !z.summe) tooltip(tr, () => o.tooltip(z));
+    });
+    return t;
+  }
+
+  /* ---------------- Streudiagramm (Punktdiagramm mit Größe) ----------------
+     o.punkte: [{key, x, y, g}] – g bestimmt die Kreisfläche. o.x / o.y: {min, max, ticks, titel, fmt}.
+     o.linien: {x, y} Konstantenlinien; o.felder: [{ecke: "ol"|"or"|"ul"|"ur", text}] Beschriftung der Quadranten. */
+  function streuung(ziel, o) {
+    const W = o.breite, H = o.hoehe;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const fx = o.x.fmt || String, fy = o.y.fmt || String;
+    const links = Math.ceil(Math.max(...o.y.ticks.map(t => tw(fy(t))))) + 8;
+    const rechts = Math.ceil(tw(fx(o.x.ticks[o.x.ticks.length - 1])) / 2) + 2;
+    const oben = 22, unten = 38, PW = W - links - rechts, PH = H - oben - unten;
+    const sx = v => links + (v - o.x.min) / (o.x.max - o.x.min) * PW;
+    const sy = v => oben + PH - (v - o.y.min) / (o.y.max - o.y.min) * PH;
+    sv("text", { x: 0, y: 12, class: "muted" }, svg, o.y.titel);
+    sv("text", { x: links + PW, y: H - 3, "text-anchor": "end", class: "muted" }, svg, o.x.titel);
+    o.y.ticks.forEach(t => sv("text", { x: links - 6, y: sy(t), dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, fy(t)));
+    o.x.ticks.forEach(t => sv("text", { x: sx(t), y: oben + PH + 16, "text-anchor": "middle", class: "muted" }, svg, fx(t)));
+    if (o.linien) {
+      const st = { stroke: "#9A9A9A", "stroke-width": 1, "stroke-dasharray": "3 3" };
+      if (o.linien.x != null) sv("line", { x1: sx(o.linien.x), x2: sx(o.linien.x), y1: oben, y2: oben + PH, ...st }, svg);
+      if (o.linien.y != null) sv("line", { x1: links, x2: links + PW, y1: sy(o.linien.y), y2: sy(o.linien.y), ...st }, svg);
+    }
+    (o.felder || []).forEach(f => {
+      const l = f.ecke[1] === "l", ob = f.ecke[0] === "o";
+      sv("text", { x: l ? links + 6 : links + PW - 6, y: ob ? oben + 13 : oben + PH - 6, "text-anchor": l ? "start" : "end",
+                   class: "muted" }, svg, f.text);
+    });
+    sv("line", { x1: links, x2: links, y1: oben, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    sv("line", { x1: links, x2: links + PW, y1: oben + PH, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    const gMax = Math.max(...o.punkte.map(p => p.g || 0), 1e-9), rMax = o.rMax || 13, rMin = o.rMin || 3;
+    const kreise = o.punkte.slice().sort((a, b) => (b.g || 0) - (a.g || 0))
+      .map(p => ({ p, cx: sx(p.x), cy: sy(p.y), r: Math.max(rMin, Math.sqrt((p.g || 0) / gMax) * rMax) }));
+    const gruppen = new Map();
+    kreise.forEach(({ p, cx, cy, r }) => {
+      const blass = o.auswahl && !o.auswahl(p);
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("circle", { cx, cy, r, fill: p.farbe || FARBE.ist, "fill-opacity": 0.8, stroke: "#FFFFFF", "stroke-width": 1 }, g);
+      const hit = sv("circle", { cx, cy, r: Math.max(r, 6), fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(p.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(p));
+      gruppen.set(p, g);
+    });
+    // Beschriftungen nach allen Kreisen: rechts, links, oben, unten – erste Lage ohne Überdeckung
+    const belegt = [];
+    const schneidetKreis = (b, k) => {
+      const nx = Math.max(b.x, Math.min(k.cx, b.x + b.w)), ny = Math.max(b.y, Math.min(k.cy, b.y + b.h));
+      return (nx - k.cx) ** 2 + (ny - k.cy) ** 2 < (k.r + 1) ** 2;
+    };
+    const schneidet = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    kreise.filter(k => k.p.label).forEach(k => {
+      const w = tw(k.p.label), h = 16, { cx, cy, r } = k;
+      const lagen = [[cx + r + 4, cy - h / 2], [cx - r - 4 - w, cy - h / 2], [cx - w / 2, cy - r - 2 - h], [cx - w / 2, cy + r + 2]];
+      const frei = b => b.x >= links && b.x + b.w <= links + PW && b.y >= oben && b.y + b.h <= oben + PH &&
+        !kreise.some(a => a !== k && schneidetKreis(b, a)) && !belegt.some(c => schneidet(b, c));
+      const b = lagen.map(([x, y]) => ({ x, y, w, h })).find(frei) || { x: lagen[0][0], y: lagen[0][1], w, h };
+      belegt.push(b);
+      sv("text", { x: b.x, y: b.y + h / 2, dy: "0.35em" }, gruppen.get(k.p), k.p.label);
+    });
+    return svg;
+  }
+
+  /* ---------------- Berichtsdesign für Power BI (Theme-JSON) ---------------- */
+  function thema() {
+    const GUT = getComputedStyle(document.body).getPropertyValue("--gut").trim() || "#00806B";
+    return { name: "6. Auflage – Buchstil", dataColors: ["#3A3F44", "#8F8F8F", "#C9C9C9", GUT, "#C62828"],
+      background: "#FFFFFF", foreground: "#1A1A1A", tableAccent: "#3A3F44", good: GUT, neutral: "#8F8F8F", bad: "#C62828",
+      maximum: "#3A3F44", center: "#C9C9C9", minimum: "#F6F6F6",
+      textClasses: { callout: { fontSize: 19.5, fontFace: "Arial", color: "#1A1A1A" },
+                     title: { fontSize: 12, fontFace: "Arial", color: "#1A1A1A" },
+                     header: { fontSize: 10.5, fontFace: "Arial", color: "#4D4D4D" },
+                     label: { fontSize: 10.5, fontFace: "Arial", color: "#1A1A1A" } },
+      visualStyles: { "*": { "*": { border: [{ show: false }], dropShadow: [{ show: false }], background: [{ show: false }] } } } };
+  }
+
+  /* ---------------- Ebenen der Lernplattform ---------------- */
+  function download(name, inhalt, typ = "text/csv;charset=utf-8") {
+    const blob = new Blob([String.fromCharCode(0xFEFF) + inhalt], { type: typ });
+    const a = el("a", { href: URL.createObjectURL(blob), download: name }, document.body);
+    a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function ebenen(o) {
+    if (PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    let modus = null;
+    const marken = [];
+    const knopf = (text, fn) => { const b = el("button", { type: "button", "aria-pressed": "false" }, leiste, text); b.addEventListener("click", fn); return b; };
+    const kRegeln = knopf("Designregeln", () => umschalten("regeln"));
+    const kNachbau = knopf("Nachbau in Power BI", () => umschalten("nachbau"));
+    const kTab = knopf("Werte als Tabelle", () => umschalten("tabelle"));
+    knopf("Daten (CSV)", () => download(o.csv.name, o.csv.text()));
+    function markenWeg() { marken.forEach(m => m.remove()); marken.length = 0; }
+    function markeSetzen(eintrag, text, cls) {
+      const z = document.getElementById(eintrag.ziel);
+      if (!z) return;
+      const [dx, dy] = eintrag.versatz || [0, 0];
+      const sr = seite.getBoundingClientRect(), r = z.getBoundingClientRect(), sk = sr.width / SEITE_B;
+      // anker "rechts" (Standard): Marke auf der rechten oberen Ecke des Ziels; "links": links neben dem Ziel
+      const x = eintrag.anker === "links" ? (r.left - sr.left) / sk - 28 : (r.right - sr.left) / sk - 22;
+      const m = el("div", { class: "dk-marke " + cls, style: `left:${x + dx}px;top:${(r.top - sr.top) / sk - 4 + dy}px` }, seite, text);
+      m.addEventListener("click", () => aktiv(text));
+      marken.push(m);
+    }
+    function aktiv(text) {
+      panel.querySelectorAll(".dk-eintrag").forEach(e => e.classList.toggle("aktiv", e.dataset.marke === text));
+      marken.forEach(m => m.classList.toggle("aktiv", m.textContent === text));
+      const e = panel.querySelector(`.dk-eintrag[data-marke="${text}"]`);
+      if (e) e.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+    function umschalten(m) {
+      modus = modus === m ? null : m;
+      [kRegeln, kNachbau, kTab].forEach((b, i) => b.setAttribute("aria-pressed", String(modus === ["regeln", "nachbau", "tabelle"][i])));
+      markenWeg(); panel.textContent = "";
+      panel.style.display = modus ? "block" : "none";
+      DK._skalieren();
+      if (modus === "regeln") {
+        el("h2", {}, panel, "Designregeln (SUCCESS)");
+        el("div", { class: "dk-panel-intro" }, panel, "SUCCESS-Formel nach Hichert/Faisst (IBCS): Say, Unify, Condense, Check, Express, Simplify, Structure. Die Nummern im Dashboard zeigen, wo eine Regel angewendet ist.");
+        o.regeln.forEach(r => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": String(r.nr) }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, r.nr + "."); el("span", {}, k, r.titel);
+          el("div", { class: "dk-regel" }, e, r.regel);
+          el("div", {}, e, r.text);
+          markeSetzen(r, String(r.nr), "");
+        });
+      } else if (modus === "nachbau") {
+        el("h2", {}, panel, "Nachbau in Power BI");
+        el("div", { class: "dk-panel-intro" }, panel, o.nachbauIntro);
+        if (o.theme) { const b = el("button", { type: "button", style: "margin-bottom:10px;font:inherit;padding:5px 10px;border:1px solid #9A9A9A;background:#fff;border-radius:3px;cursor:pointer" }, panel, "Berichtsdesign (JSON) herunterladen");
+          b.addEventListener("click", () => download("berichtsdesign.json", JSON.stringify(o.theme, null, 2), "application/json")); }
+        o.nachbau.forEach(n => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": n.id }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, n.id); el("span", {}, k, n.titel);
+          const dl = el("dl", {}, e);
+          [["Visual", n.visual], ["Felder", n.felder], ["Format", n.format], ["Hinweis", n.hinweis]].forEach(([a, b]) => {
+            if (!b) return; el("dt", {}, dl, a); el("dd", {}, dl, b);
+          });
+          markeSetzen(n, n.id, "nachbau");
+        });
+      } else if (modus === "tabelle") {
+        el("h2", {}, panel, "Werte als Tabelle");
+        el("div", { class: "dk-panel-intro" }, panel, "Alle Werte der Visuals in der aktuellen Filterung (entspricht „Als Tabelle anzeigen“ in Power BI).");
+        o.tabellen().forEach(tab => {
+          el("div", { style: "font-weight:bold;margin:12px 0 4px" }, panel, tab.titel);
+          const t = el("table", { class: "dk-matrix" }, panel);
+          const hr = el("tr", {}, el("thead", {}, t));
+          tab.kopf.forEach(h => el("th", {}, hr, h));
+          const tb = el("tbody", {}, t);
+          tab.zeilen.forEach(z => { const tr = el("tr", {}, tb); z.forEach(c => el("td", {}, tr, c)); });
+        });
+      }
+    }
+    DK._ebenenNeu = () => { if (modus) { const m = modus; modus = null; umschalten(m); } };
+  }
+
+  return { PRINT, NBSP, zahl, delta, prozent, wirkung, FARBE, tw, el, sv, init, box, haarlinie, kopf, schnitt, knoepfe,
+           kpis, visual, balken, pyramide, saeulen, matrix, streuung, thema, ebenen, download };
+})();
+
+</script>
+<script>
+/* RAHMEN-ANFANG */
+/* Seitenrahmen des Controlling-Cockpits (Kap. 3.9, 6. Auflage) – Version 1.0. Gemeinsamer Teil aller Cockpitseiten.
+   Quelle: quellen/kap3/_cockpit/rahmen.js; in die Seiten kopiert mit rahmen_einsetzen.py – in der Seite nicht ändern.
+   Erwartet dashkit (DK) und DATA.rahmen (im daten_*.py: G["rahmen_daten"](STEM)). Beschreibung: _cockpit/README.md.
+   RAHMEN.seite({untertitel, legende, navigation, filterLinie}) → {kopf, filter, inhalt: {x, y, b, h}, nav}
+   RAHMEN.bullet(flaeche, {...}) · RAHMEN.tooltip(ziel, fn) · RAHMEN.link(parent, text, stem) · RAHMEN.mio(v, nk) ·
+   RAHMEN.zeitraum(m0, m1) · RAHMEN.monat(m) */
+const RAHMEN = (() => {
+  "use strict";
+  const { el, sv, tw, zahl, delta, wirkung, FARBE, NBSP } = DK;
+  const R = (typeof DATA !== "undefined" && DATA.rahmen) || {};
+  const NAV_B = 200;
+  const LEGENDE = {
+    ist: ["var(--ac)", "Ist"], plan: ["#FFFFFF", "Plan", "var(--ac)"], vj: ["var(--py)", "Vorjahr"],
+    fc: ["var(--fc)", "Forecast"], gut: ["var(--gut)", "günstig"], schlecht: ["var(--schlecht)", "ungünstig"],
+  };
+  const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
+                  "November", "Dezember"];
+  el("style", {}, document.head, `
+    .rh-titel { font-size: 22px; font-weight: bold; white-space: nowrap; }
+    .rh-titel .rh-bereich { font-weight: normal; color: var(--muted); }
+    .rh-titel a.rh-link, .rh-titel a.rh-link:visited { color: inherit; text-decoration: none; }
+    body:not(.print) .rh-titel a.rh-link:hover { text-decoration: underline; }
+    a.rh-link, a.rh-link:visited { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+    a.rh-link:hover { color: var(--ac); text-decoration-thickness: 2px; }
+    .rh-nav { font-size: 14px; line-height: 18px; }
+    .rh-nav .rh-kopf { font-weight: bold; margin: 0 0 4px; white-space: nowrap; }
+    .rh-nav ul { list-style: none; margin: 0 0 12px; padding: 0; }
+    .rh-nav li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rh-nav li.rh-aktiv { font-weight: bold; }
+    .rh-leiste { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 14px; }
+    .rh-leiste select { font: inherit; font-size: 14px; height: 28px; border: 1px solid #9A9A9A; border-radius: 3px;
+      background: #FFFFFF; color: var(--text); max-width: 260px; }
+    .dk-leiste .dk-leiste-titel { margin-right: 18px; }
+    .rh-vlinie { position: absolute; width: 0; border-left: 1px solid var(--linie); }`);
+
+  /* ---------- Hilfen ---------- */
+  const mio = (v, nk = 1) => zahl(v / 1000, nk);
+  const monat = m => MONATE[((m % 12) + 12) % 12];
+  const jahr = m => 2024 + Math.floor(m / 12);
+  function zeitraum(m0, m1) {
+    if (m0 === m1) return `${monat(m0)} ${jahr(m0)}`;
+    return jahr(m0) === jahr(m1) ? `${monat(m0)}–${monat(m1)} ${jahr(m1)}` : `${monat(m0)} ${jahr(m0)} – ${monat(m1)} ${jahr(m1)}`;
+  }
+  function link(parent, text, stem, attrs = {}) {
+    if (!stem) return el("span", attrs, parent, text);
+    return el("a", { class: "rh-link", href: stem + ".html", ...attrs }, parent, text);
+  }
+  const tip = () => document.querySelector(".dk-tooltip");
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const t = tip();
+      t.textContent = "";
+      zeilenFn().filter(Boolean).forEach((z, i) => el(i === 0 ? "b" : "div", {}, t, z));
+      t.style.display = "block";
+      const r = t.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      t.style.left = x + "px"; t.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip().style.display = "none"; });
+  }
+  const bereich = id => (R.bereiche || []).find(b => b.id === id) || {};
+  const aktuellerBereich = () => bereich(R.bereich);
+
+  /* ---------- Kopf: Brotkrume „Bereich › Seite“, Untertitel, Stand, Legende ---------- */
+  function kopf(box, o) {
+    box.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, box);
+    const t = el("div", { class: "rh-titel" }, l);
+    const b = aktuellerBereich();
+    const ziel = R.ist_start ? (R.bereich === "cockpit" ? null : R.startmenue) : b.start;
+    const bs = el("span", { class: "rh-bereich" }, t);
+    link(bs, b.name || "Controlling-Cockpit", ziel, { id: "rh-krume" });
+    t.appendChild(document.createTextNode(" › "));
+    el("span", {}, t, o.titel || R.titel || "");
+    el("div", { class: "dk-untertitel", style: "margin-top:3px;white-space:nowrap" }, l, o.untertitel || "");
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, box);
+    el("div", { class: "dk-quelle", id: "rh-stand" }, r, "Stand " + (R.stand || ""));
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    (o.legende || ["ist", "plan", "vj", "fc"]).forEach(k => {
+      const [farbe, text, rand] = LEGENDE[k];
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rand ? "outline:1px solid " + rand + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+    // Platzprüfung: Titel und Untertitel dürfen Stand und Legende nicht berühren
+    const frei = box.clientWidth - Math.max(r.querySelector("#rh-stand").offsetWidth, lg.offsetWidth) - 16;
+    if (t.offsetWidth > frei || l.querySelector(".dk-untertitel").offsetWidth > box.clientWidth - lg.offsetWidth - 16)
+      console.error("Rahmen: Titel oder Untertitel zu lang für den Kopf");
+  }
+
+  /* ---------- Navigation ---------- */
+  function navLeiste() {
+    if (DK.PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    if (!leiste) return;
+    const nav = el("nav", { class: "rh-leiste", "aria-label": "Cockpit-Navigation" });
+    leiste.insertBefore(nav, leiste.children[1] || null);
+    if (R.bereich !== "cockpit") link(nav, "Startmenü", R.startmenue);
+    const b = aktuellerBereich();
+    if (!R.ist_start && b.start) link(nav, "Start-Cockpit " + b.name, b.start);
+    const sel = el("select", { "aria-label": "Seite wählen" }, nav);
+    const gruppe = (label, liste) => {
+      const g = el("optgroup", { label }, sel);
+      liste.forEach(s => { const op = el("option", { value: s.stem }, g, s.titel); if (s.stem === R.stem) op.selected = true; });
+    };
+    gruppe(b.name || "Cockpit", (R.seiten || []).filter(s => s.art === "V"));
+    gruppe("Start-Cockpits", (R.bereiche || []).filter(x => x.start && x.id !== R.bereich)
+      .map(x => ({ stem: x.start, titel: x.name })));
+    sel.addEventListener("change", () => { if (sel.value !== R.stem) location.href = sel.value + ".html"; });
+  }
+  function navSpalte(box, o = {}) {
+    box.textContent = "";
+    box.classList.add("rh-nav");
+    const b = aktuellerBereich();
+    el("div", { class: "rh-kopf", id: "rh-nav-kopf" }, box, o.titel || "Analysen " + (b.name || ""));
+    const ul = el("ul", { id: "rh-nav-liste" }, box);
+    (R.seiten || []).filter(s => s.art === "V" && s.stem !== R.stem).forEach(s => {
+      const li = el("li", { title: s.caption }, ul);
+      link(li, s.titel, s.stem);
+    });
+    el("div", { class: "rh-kopf" }, box, "Weitere Bereiche");
+    const ul2 = el("ul", { id: "rh-nav-bereiche" }, box);
+    (R.bereiche || []).filter(x => x.id !== R.bereich && x.id !== "cockpit")
+      .forEach(x => link(el("li", {}, ul2), x.name, x.start));
+    link(el("li", {}, ul2), "Startmenü", R.startmenue);
+    if (box.scrollHeight > box.clientHeight + 1) console.error("Rahmen: Navigation passt nicht in die Spalte");
+    box.querySelectorAll("li").forEach(li => { if (li.scrollWidth > li.clientWidth + 1) console.error("Rahmen: Navigationseintrag gekürzt: " + li.textContent); });
+  }
+
+  /* ---------- Seite ---------- */
+  function seite(o = {}) {
+    DK.init({ titel: R.caption || R.titel || document.title });
+    navLeiste();
+    const spalte = o.navigation === "spalte";
+    const W = spalte ? 992 - NAV_B - 20 : 992;
+    const k = DK.box("kopf", 16, 10, 992, 46);
+    kopf(k, o);
+    DK.haarlinie(62);
+    const filter = DK.box("filter", 16, 68, W, 46, "dk-filter");
+    filter.style.justifyContent = "flex-start";
+    if (o.filterLinie !== false) DK.haarlinie(122, 16, spalte ? 1024 - 16 - W : 16);
+    let nav = null;
+    if (spalte) {
+      el("div", { class: "rh-vlinie", style: `left:${16 + W + 10}px;top:68px;height:574px` }, document.getElementById("seite"));
+      nav = DK.box("navigation", 16 + W + 20, 68, NAV_B, 574);
+      navSpalte(nav, o.nav || {});
+    }
+    return { kopf: k, filter, nav, inhalt: { x: 16, y: 130, b: W, h: 512 }, kopfNeu: oo => kopf(k, { ...o, ...oo }) };
+  }
+
+  /* ---------- Bullet-Chart (Start-Cockpits): Ist anthrazit, Vorjahr grau, Plan als Strich ----------
+     o.zeilen: [{key, label, einheit, ist, plan, vj, fmt(v), richtung, prozent?, hinweis?}] – prozent: true für
+     Quoten (Δ in %-Pkt.), sonst Δ in % des Vergleichswerts. o.auswahl, o.onClick(key), o.tooltip(z) optional. */
+  function bullet(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 20;
+    const rh = Math.floor((o.hoehe - kopfH) / n);
+    const svg = sv("svg", { width: W, height: kopfH + rh * n, role: "img", "aria-label": o.aria || "Bullet-Charts" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => Math.max(tw(z.label, 14, true), tw(z.einheit || ""))))) + 14;
+    const sp = o.spalten || [["Ist", 74], ["ΔPL", 96], ["ΔVJ", 96]];
+    const rw = sp.reduce((s, x) => s + x[1], 0) + 8;
+    const bw = W - lw - rw;
+    const dTxt = (z, ref) => {
+      if (ref == null || z.ist == null) return ["–", "neutral"];
+      const d = z.prozent ? (z.ist - ref) * 100 : (z.ist - ref) / Math.abs(ref) * 100;
+      return [delta(d, 1, z.prozent ? NBSP + "%-Pkt." : NBSP + "%"), wirkung(d, z.richtung ?? 1, 1)];
+    };
+    const kopf = sv("g", { id: "bu-kopf" }, svg);
+    let x0 = W - rw + 8;
+    sp.forEach(([t, w]) => { sv("text", { x: x0 + w, y: 13, "text-anchor": "end", class: "muted" }, kopf, t); x0 += w; });
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, yc = y + rh / 2, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (blass ? " dk-blass" : ""), id: "bu-" + z.key }, svg);
+      sv("text", { x: 0, y: yc - 8, dy: "0.35em", style: "font-weight:bold" }, g, z.label);
+      if (z.einheit) sv("text", { x: 0, y: yc + 9, dy: "0.35em", class: "muted" }, g, z.einheit);
+      const werte = [z.ist, z.plan, z.vj].filter(v => v != null);
+      const lo = Math.min(0, ...werte), hi = Math.max(...werte) * 1.08 || 1;
+      const sx = v => lw + (v - lo) / (hi - lo) * bw;
+      const bh = Math.min(24, rh * 0.62);
+      if (z.vj != null) sv("rect", { x: Math.min(sx(0), sx(z.vj)), y: yc - bh / 2, width: Math.abs(sx(z.vj) - sx(0)), height: bh, fill: FARBE.vj }, g);
+      if (z.ist != null) sv("rect", { x: Math.min(sx(0), sx(z.ist)), y: yc - bh / 6, width: Math.abs(sx(z.ist) - sx(0)), height: bh / 3, fill: FARBE.ist }, g);
+      if (z.plan != null) sv("line", { x1: sx(z.plan), x2: sx(z.plan), y1: yc - bh * 0.5 - 3, y2: yc + bh * 0.5 + 3, stroke: "#1A1A1A", "stroke-width": 2.5 }, g);
+      sv("line", { x1: sx(0), x2: sx(0), y1: yc - bh / 2 - 4, y2: yc + bh / 2 + 4, stroke: "#8C8C8C", "stroke-width": 1 }, g);
+      let x = W - rw + 8;
+      const zellen = [[z.ist == null ? "–" : z.fmt(z.ist), "font-weight:bold"]];
+      [z.plan, z.vj].forEach(ref => { const [t, kl] = dTxt(z, ref); zellen.push([t, `fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]}`]); });
+      zellen.forEach(([t, st], c) => { x += sp[c][1]; sv("text", { x, y: yc, dy: "0.35em", "text-anchor": "end", style: st }, g, t); });
+      if (tw(z.fmt(z.ist ?? 0), 14, true) > sp[0][1] - 6) console.error("Bullet: Wert zu breit: " + z.label);
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      tooltip(hit, () => (o.tooltip ? o.tooltip(z) : [z.label + (z.einheit ? ", " + z.einheit : ""),
+        `Ist ${z.ist == null ? "–" : z.fmt(z.ist)} · Plan ${z.plan == null ? "–" : z.fmt(z.plan)} · Vorjahr ${z.vj == null ? "–" : z.fmt(z.vj)}`,
+        `ΔPL ${dTxt(z, z.plan)[0]} · ΔVJ ${dTxt(z, z.vj)[0]}`, z.hinweis, o.onClick ? "Klick hebt hervor" : ""]));
+    });
+    return svg;
+  }
+
+  return { seite, kopf, navSpalte, bullet, tooltip, link, mio, monat, jahr, zeitraum, daten: R, NAV_B, LEGENDE };
+})();
+/* RAHMEN-ENDE */
+/* Abb. 3.129 „Gesamtanlageneffektivität“ (6. Auflage, Kap. 3.9) – Dashboard 1024 × 646 px.
+   OEE = Verfügbarkeit × Leistungsgrad × Qualitätsrate: oben links die vier Kennzahlen Januar–Juni 2027 als
+   Bullet-Charts (Ist, Plan, Vorjahr), unten links die Zerlegung der Plankapazität bis zur Gutzeit (Wasserfall in % der
+   Plankapazität, Ist und Plan), rechts der Monatsverlauf 2027 aller vier Grade (Plan als Rahmen, Ist anthrazit).
+   Daten: oee.json aus daten_oee.py (Anlagenzeiten des Cockpit-Modells). Datenschnitte Werk, Anlagengruppe, Anlage
+   wirken auf alle Visuals. Klick auf Kennzahl, Verluststufe oder Monat hebt hervor, Esc hebt auf. */
+(() => {
+  "use strict";
+  const { zahl, delta, NBSP, sv, el, tw, FARBE } = DK;
+  const AN = DATA.anlagen, GR = DATA.gruppen, WERKE = DATA.werke;
+  const MON = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+  const FELD = ["plankap", "belegung", "laufzeit", "ruestzeit", "stoerzeit", "sollzeit", "gutzeit"];
+  const S = { werk: "alle", gruppe: "alle", anlage: "alle", auswahl: null };
+  addEventListener("keydown", e => { if (e.key === "Escape" && S.auswahl) { S.auswahl = null; zeichnen(); } });
+  const waehlen = (typ, key) => {
+    S.auswahl = S.auswahl && S.auswahl.typ === typ && S.auswahl.key === key ? null : { typ, key };
+    zeichnen();
+  };
+  const pc = (v, nk = 1) => zahl(v * 100, nk) + NBSP + "%";
+  const dp = (a, b) => delta((a - b) * 100, 1, NBSP + "%-Pkt.");
+  const passt = (texte, b) => texte.find(t => tw(t) <= b) || texte[texte.length - 1];
+
+  /* ---------- Auswahl und Kennzahlen ---------- */
+  const imWerkGruppe = a => (S.werk === "alle" || a.werk === +S.werk) && (S.gruppe === "alle" || a.gruppe === +S.gruppe);
+  const anlagen = () => AN.filter((a, i) => imWerkGruppe(a) && (S.anlage === "alle" || i === +S.anlage));
+  const auswahlName = () => (S.anlage !== "alle" ? AN[+S.anlage].name : S.gruppe !== "alle" ? GR[+S.gruppe] : S.werk === "alle" ? "Alle Anlagen" : WERKE[+S.werk]);
+  function zeiten(sz, idx) {
+    const o = {};
+    FELD.forEach(f => { o[f] = anlagen().reduce((s, a) => s + idx.reduce((t, i) => t + a[sz][f][i], 0), 0); });
+    o.vg = o.plankap ? o.laufzeit / o.plankap : 0; o.lg = o.laufzeit ? o.sollzeit / o.laufzeit : 0;
+    o.qr = o.sollzeit ? o.gutzeit / o.sollzeit : 0; o.oee = o.plankap ? o.gutzeit / o.plankap : 0;
+    return o;
+  }
+  const H1 = [12, 13, 14, 15, 16, 17], VJ = [0, 1, 2, 3, 4, 5], PL = [0, 1, 2, 3, 4, 5];
+  const GRADE = [["oee", "OEE", "%, Gutzeit / Plankapazität"], ["vg", "Verfügbarkeit", "%, Laufzeit / Plankapazität"],
+                 ["lg", "Leistungsgrad", "%, Sollzeit / Laufzeit"], ["qr", "Qualitätsrate", "%, Gut- / Bruttomenge"]];
+
+  /* ---------- Layout ---------- */
+  const L = RAHMEN.seite({ legende: ["ist", "plan", "vj", "gut", "schlecht"], untertitel: "Alle Anlagen · Januar–Juni 2027 kumuliert" });
+  function filterZeichnen() {
+    L.filter.textContent = "";
+    DK.schnitt(L.filter, "Werk", "knoepfe", { optionen: [["alle", "Alle"], ["0", WERKE[0]], ["1", WERKE[1]]], wert: S.werk,
+      onChange: w => { S.werk = w; if (S.gruppe !== "alle" && !AN.some(a => a.gruppe === +S.gruppe && (w === "alle" || a.werk === +w))) S.gruppe = "alle";
+                       S.anlage = "alle"; S.auswahl = null; filterZeichnen(); zeichnen(); } });
+    const gr = GR.map((g, i) => [String(i), g]).filter(([i]) => AN.some(a => a.gruppe === +i && (S.werk === "alle" || a.werk === +S.werk)));
+    DK.schnitt(L.filter, "Anlagengruppe", "dropdown", { optionen: [["alle", "Alle Anlagengruppen"], ...gr], wert: S.gruppe, breite: 230,
+      onChange: w => { S.gruppe = w; S.anlage = "alle"; S.auswahl = null; filterZeichnen(); zeichnen(); } });
+    const an = AN.map((a, i) => [String(i), `${a.id} ${a.name}`]).filter(([i]) => imWerkGruppe(AN[+i]));
+    DK.schnitt(L.filter, "Anlage", "dropdown", { optionen: [["alle", "Alle Anlagen"], ...an], wert: S.anlage, breite: 260,
+      onChange: w => { S.anlage = w; S.auswahl = null; zeichnen(); } });
+    const info = el("div", { class: "dk-schnitt", style: "color:var(--muted)" }, L.filter);
+    el("label", {}, info, "Zeitraum");
+    el("div", { style: "height:30px;line-height:30px;color:var(--text)" }, info, "Januar–Juni 2027");
+  }
+  filterZeichnen();
+  const WL = 474, WR = 992 - WL - 24;
+  const bKz = DK.box("v-kennzahlen", 16, 130, WL, 212);
+  el("div", { class: "dk-haar", style: `top:350px;left:16px;width:${WL}px` }, document.getElementById("seite"));
+  const bWf = DK.box("v-zerlegung", 16, 358, WL, 284);
+  const bMo = DK.box("v-monate", 16 + WL + 24, 130, WR, 512);
+  el("div", { class: "rh-vlinie", style: `left:${16 + WL + 12}px;top:130px;height:512px` }, document.getElementById("seite"));
+
+  /* ---------- Bullet-Charts ---------- */
+  function kennzahlen() {
+    const i = zeiten("ist", H1), p = zeiten("plan", PL), v = zeiten("ist", VJ);
+    return { i, p, v, zeilen: GRADE.map(([k, label, einheit]) => ({ key: k, label, einheit, ist: i[k], plan: p[k], vj: v[k], fmt: pc, prozent: true, richtung: 1,
+      hinweis: k === "oee" ? `${pc(i.vg)} × ${pc(i.lg)} × ${pc(i.qr)} = ${pc(i.oee)}` : k === "qr" ? "Qualitätsrate des Unternehmens im Monat (für alle Anlagen gleich)" : "" })) };
+  }
+  function botschaftKz(k) {
+    const z = Object.fromEntries(k.zeilen.map(x => [x.key, x]));
+    if (S.auswahl && S.auswahl.typ === "kz") {
+      const x = z[S.auswahl.key];
+      return passt([`${x.label} ${pc(x.ist)}: ${dp(x.ist, x.plan)} zum Plan, ${dp(x.ist, x.vj)} zum Vorjahr`, `${x.label}: ${dp(x.ist, x.plan)} zum Plan`], WL);
+    }
+    const t = ["vg", "lg", "qr"].map(key => z[key]).sort((a, b) => (a.ist - a.plan) - (b.ist - b.plan))[0];
+    return passt([`OEE ${pc(z.oee.ist)} statt ${pc(z.oee.plan)} – Treiber ${t.label} (${dp(t.ist, t.plan)} zum Plan)`,
+                  `OEE ${pc(z.oee.ist)}, Treiber ${t.label} ${dp(t.ist, t.plan)}`], WL);
+  }
+
+  /* ---------- Zerlegung der Plankapazität (waagerechter Wasserfall, % der Plankapazität) ---------- */
+  function stufen(x) {
+    const pk = x.plankap || 1;
+    return [
+      { key: "pk", label: "Plankapazität", wert: 1, summe: true },
+      { key: "ruest", label: "Rüstzeit", wert: -x.ruestzeit / pk },
+      { key: "stoer", label: "Störzeit", wert: -x.stoerzeit / pk },
+      { key: "leer", label: "Leerzeit (Saldo)", wert: -(x.plankap - x.belegung) / pk },
+      { key: "lauf", label: "Laufzeit = Verfügbarkeit", wert: x.vg, summe: true },
+      { key: "leist", label: "Leistungsverlust", wert: -(x.laufzeit - x.sollzeit) / pk },
+      { key: "soll", label: "Sollzeit", wert: x.sollzeit / pk, summe: true },
+      { key: "qual", label: "Qualitätsverlust", wert: -(x.sollzeit - x.gutzeit) / pk },
+      { key: "gut", label: "Gutzeit = OEE", wert: x.oee, summe: true } ];
+  }
+  function zerlegung(ziel, breite, hoehe, k) {
+    const si = stufen(k.i), sp = stufen(k.p), n = si.length, kopf = 18, rh = Math.floor((hoehe - kopf) / n), bh = Math.round(rh * 0.6);
+    const svg = sv("svg", { width: breite, height: kopf + rh * n, role: "img", "aria-label": "Zerlegung der Plankapazität bis zur OEE" }, ziel);
+    const lw = 170, rw = 100, PW = breite - lw - rw, lo = Math.min(0, ...si.map((s, j) => si.slice(0, j + 1).reduce((a, b) => a + (b.summe ? 0 : b.wert), 0)));
+    const sx = v => lw + (v - Math.min(lo, 0)) / (1 - Math.min(lo, 0)) * PW;
+    const g0 = sv("g", { id: "wf-kopf" }, svg);
+    sv("text", { x: lw + PW + 54, y: 12, "text-anchor": "end", class: "muted" }, g0, "Ist");
+    sv("text", { x: breite, y: 12, "text-anchor": "end", class: "muted" }, g0, "ΔPL");
+    let stand = 0;
+    si.forEach((s, j) => {
+      const y = kopf + j * rh, yc = y + rh / 2, blass = S.auswahl && S.auswahl.typ === "stufe" && S.auswahl.key !== s.key;
+      const g = sv("g", { class: "dk-klick" + (blass ? " dk-blass" : ""), id: "wf-" + s.key }, svg);
+      sv("text", { x: 0, y: yc, dy: "0.35em", style: s.summe ? "font-weight:bold" : "" }, g, s.label);
+      if (s.summe) {
+        sv("rect", { x: sx(0), y: yc - bh / 2, width: Math.max(1, sx(s.wert) - sx(0)), height: bh, fill: FARBE.ist }, g);
+        stand = s.wert;
+      } else {
+        const neu = stand + s.wert;
+        sv("rect", { x: Math.min(sx(neu), sx(stand)), y: yc - bh / 2, width: Math.max(1, Math.abs(sx(stand) - sx(neu))), height: bh, fill: "#A9A9A9" }, g);
+        sv("line", { x1: sx(stand) + 0.5, x2: sx(stand) + 0.5, y1: yc - rh / 2, y2: yc - bh / 2, stroke: "#8C8C8C", "stroke-width": 1 }, g);
+        stand = neu;
+      }
+      // Plan als Strich am Ende der Stufe (Summen) bzw. Verlust laut Plan im Tooltip
+      if (s.summe) sv("line", { x1: sx(sp[j].wert), x2: sx(sp[j].wert), y1: yc - bh / 2 - 3, y2: yc + bh / 2 + 3, stroke: "#1A1A1A", "stroke-width": 2.5 }, g);
+      sv("text", { x: lw + PW + 54, y: yc, dy: "0.35em", "text-anchor": "end", style: s.summe ? "font-weight:bold" : "" }, g, (s.summe ? "" : "−") + zahl(Math.abs(s.wert) * 100, 1));
+      if (j > 0) {
+        const d = (s.wert - sp[j].wert) * 100, kl = DK.wirkung(d, 1, 1);
+        sv("text", { x: breite, y: yc, dy: "0.35em", "text-anchor": "end", style: `fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]}` }, g, delta(d, 1));
+      }
+      const hit = sv("rect", { x: 0, y, width: breite, height: rh, fill: "transparent" }, g);
+      hit.addEventListener("click", () => waehlen("stufe", s.key));
+      RAHMEN.tooltip(hit, () => [`${s.label} – ${auswahlName()}`, `Ist ${pc(Math.abs(s.wert))} der Plankapazität · Plan ${pc(Math.abs(sp[j].wert))}`,
+        s.key === "leer" ? "Plankapazität − Belegungszeit; negativ bei Zusatzschichten" : s.key === "leist" ? "Laufzeit − Sollzeit (langsamer als Sollgeschwindigkeit, Kurzstillstände)" :
+        s.key === "qual" ? "Sollzeit für Ausschuss und 2. Wahl" : "", `Plankapazität ${zahl(k.i.plankap, 0)} h`, "Klick hebt hervor"]);
+    });
+    sv("line", { x1: sx(0) + 0.5, x2: sx(0) + 0.5, y1: kopf, y2: kopf + rh * n, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+  }
+  function botschaftWf(k) {
+    const si = stufen(k.i), sp = stufen(k.p);
+    if (S.auswahl && S.auswahl.typ === "stufe") {
+      const j = si.findIndex(s => s.key === S.auswahl.key), s = si[j];
+      return passt([`${s.label}: ${pc(Math.abs(s.wert))} der Plankapazität, Plan ${pc(Math.abs(sp[j].wert))}`], WL);
+    }
+    const v = si.map((s, j) => ({ s, d: s.summe ? 0 : (s.wert - sp[j].wert) })).sort((a, b) => a.d - b.d)[0];
+    return passt([`Größter Mehrverlust: ${v.s.label} ${pc(-v.s.wert)} statt ${pc(-sp[si.indexOf(v.s)].wert)} der Kapazität`,
+                  `Größter Mehrverlust: ${v.s.label} (${delta(v.d * 100, 1, NBSP + "%-Pkt.")})`], WL);
+  }
+
+  /* ---------- Monatsverlauf 2027 (kleine Vielfache) ---------- */
+  function monate() {
+    const ist = H1.map(i => zeiten("ist", [i])), plan = MON.map((_, i) => zeiten("plan", [i])), vj = VJ.map(i => zeiten("ist", [i]));
+    return GRADE.map(([k, label]) => ({ key: k, label, ist: ist.map(x => x[k]), plan: plan.map(x => x[k]), vj: vj.map(x => x[k]) }));
+  }
+  function monatsDiagramm(ziel, breite, hoehe, reihen) {
+    const svg = sv("svg", { width: breite, height: hoehe, role: "img", "aria-label": "OEE und Teilgrade je Monat 2027" }, ziel);
+    const n = reihen.length, rh = Math.floor((hoehe - 18) / n), lw = 0, slot = (breite - lw) / 12, bw = Math.min(12, slot * 0.36);
+    reihen.forEach((r, j) => {
+      const y0 = j * rh, oben = y0 + 36, PH = rh - 42;
+      const sy = v => oben + PH - Math.max(0, v) * PH;              // Skala 0–100 %
+      const g0 = sv("g", { id: "mo-" + r.key }, svg);
+      sv("text", { x: 0, y: y0 + 13, style: "font-weight:bold" }, g0, r.label);
+      const jun = r.ist[5];
+      sv("text", { x: breite, y: y0 + 13, "text-anchor": "end" }, g0, `Juni ${pc(jun)} (Plan ${pc(r.plan[5])})`);
+      for (let i = 0; i < 12; i++) {
+        const cx = lw + slot * i + slot / 2, blass = S.auswahl && S.auswahl.typ === "monat" && S.auswahl.key !== i;
+        const g = sv("g", { class: "dk-klick" + (blass ? " dk-blass" : "") }, g0);
+        sv("rect", { x: cx - bw - 0.5, y: sy(r.plan[i]) + 0.5, width: bw - 1, height: Math.max(0, sy(0) - sy(r.plan[i]) - 1), fill: "#FFFFFF", stroke: "var(--ac)", "stroke-width": 1 }, g);
+        if (i < 6) {
+          sv("rect", { x: cx + 0.5, y: sy(r.ist[i]), width: bw, height: sy(0) - sy(r.ist[i]), fill: FARBE.ist }, g);
+          sv("text", { x: cx, y: sy(Math.max(r.ist[i], r.plan[i])) - 4, "text-anchor": "middle" }, g, zahl(r.ist[i] * 100, 0));
+        }
+        if (j === n - 1) sv("text", { x: cx, y: hoehe - 3, "text-anchor": "middle" }, g, MON[i]);
+        const hit = sv("rect", { x: lw + slot * i, y: y0, width: slot, height: rh, fill: "transparent" }, g);
+        hit.addEventListener("click", () => waehlen("monat", i));
+        RAHMEN.tooltip(hit, () => [`${RAHMEN.monat(i)} 2027 – ${r.label}`, i < 6 ? `Ist ${pc(r.ist[i])} · Plan ${pc(r.plan[i])} · Vorjahr ${pc(r.vj[i])}` : `Plan ${pc(r.plan[i])} (Ist liegt noch nicht vor)`,
+          i < 6 ? `Abweichung zum Plan ${dp(r.ist[i], r.plan[i])}` : "", "Klick hebt den Monat hervor"]);
+      }
+      sv("line", { x1: 0, x2: breite, y1: sy(0) + 0.5, y2: sy(0) + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, g0);
+    });
+  }
+  function botschaftMo(r) {
+    const o = r[0];
+    if (S.auswahl && S.auswahl.typ === "monat") {
+      const i = S.auswahl.key;
+      return i < 6 ? passt([`${RAHMEN.monat(i)}: OEE ${pc(o.ist[i])} (Plan ${pc(o.plan[i])}), Verfügbarkeit ${pc(r[1].ist[i])}, Leistungsgrad ${pc(r[2].ist[i])}`,
+                            `${RAHMEN.monat(i)}: OEE ${pc(o.ist[i])} (Plan ${pc(o.plan[i])})`], WR)
+                   : `${RAHMEN.monat(i)}: Plan-OEE ${pc(o.plan[i])}`;
+    }
+    const q1 = (o.ist[0] + o.ist[1] + o.ist[2]) / 3, q2 = (o.ist[3] + o.ist[4] + o.ist[5]) / 3;
+    return passt([`OEE im 2. Quartal ${pc(q2)} nach ${pc(q1)} im 1. Quartal – Leistungsgrad ${r[2].ist[5] < r[2].plan[5] ? "unter" : "über"} Plan`,
+                  `OEE 2. Quartal ${pc(q2)} nach ${pc(q1)}`], WR);
+  }
+
+  /* ---------- Zeichnen ---------- */
+  function zeichnen() {
+    L.kopfNeu({ untertitel: `${auswahlName()} · Januar–Juni 2027 kumuliert` });
+    const k = kennzahlen();
+    let v = DK.visual(bKz, { titel: "OEE = Verfügbarkeit × Leistung × Qualität", einheit: "%", botschaft: botschaftKz(k) });
+    RAHMEN.bullet(v.flaeche, { breite: v.breite, hoehe: v.hoehe, zeilen: k.zeilen, labelBreite: 176, spalten: [["Ist", 58], ["ΔPL", 88], ["ΔVJ", 88]],
+      auswahl: S.auswahl && S.auswahl.typ === "kz" ? S.auswahl.key : null, onClick: key => waehlen("kz", key) });
+    v = DK.visual(bWf, { titel: "Von der Plankapazität zur OEE", einheit: "% der Plankapazität", botschaft: botschaftWf(k) });
+    zerlegung(v.flaeche, v.breite, v.hoehe, k);
+    const r = monate();
+    v = DK.visual(bMo, { titel: "OEE und Teilgrade 2027 je Monat", einheit: "%", botschaft: botschaftMo(r) });
+    monatsDiagramm(v.flaeche, v.breite, v.hoehe, r);
+    if (DK._ebenenNeu) DK._ebenenNeu();
+  }
+
+  /* ---------- Lernplattform ---------- */
+  DK.ebenen({
+    regeln: [
+      { nr: 1, ziel: "v-kennzahlen", versatz: [0, 0], regel: "SAY – Botschaft vermitteln", titel: "Treiber benennen",
+        text: "Die Botschaft nennt die OEE gegenüber Plan und den Teilgrad, der sie am stärksten senkt; die Zerlegung nennt den größten Mehrverlust. Das Original zeigte nur die Werte in Rot oder Grün neben dem Titel." },
+      { nr: 2, ziel: "kopf-legende", anker: "links", versatz: [-6, -2], regel: "UNIFY – Semantische Notation", titel: "Plan als Rahmen, Ist anthrazit",
+        text: "In allen Visuals ist Ist anthrazit und der Plan ein Rahmen bzw. Strich, das Vorjahr hellgrau; Abweichungen sind nach Wirkung gefärbt. Im Original waren Plan blau, Ist schwarz, der Durchschnitt eine grüne Linie und die vier Grade in der Liniengrafik violett, rot, orange und dunkelblau." },
+      { nr: 3, ziel: "wf-leer", anker: "links", versatz: [150, 0], regel: "EXPRESS – Passende Darstellung", titel: "Zerlegung statt Liniengrafik",
+        text: "Der Wasserfall zeigt den Mechanismus der OEE: Von der Plankapazität gehen Rüst-, Stör- und Leerzeit ab (Verfügbarkeit), dann der Leistungs- und der Qualitätsverlust; übrig bleibt die Gutzeit = OEE. Das Original zeigte vier Linien GAE, VG, LG und QR auf einer Achse – das Produkt der Faktoren war nicht zu sehen." },
+      { nr: 4, ziel: "mo-oee", versatz: [-200, 18], regel: "CONDENSE – Informationsdichte", titel: "Vier Verläufe in einem Raster",
+        text: "Die Monatswerte der vier Grade stehen als kleine Vielfache mit gleicher Skala 0–100 % untereinander; der Juniwert steht rechts als Zahl. Das Original brauchte dafür vier Säulendiagramme mit eigener Legende und konstanter Durchschnittslinie." },
+      { nr: 5, ziel: "wf-gut", anker: "links", versatz: [150, 0], regel: "CHECK – Visuelle Integrität", titel: "Werte aus einem Modell",
+        text: "Verfügbarkeit, Leistungsgrad und Qualitätsrate sind aus den Anlagenzeiten des Cockpit-Modells berechnet; ihr Produkt ergibt die OEE von 46,3 % wie im Start-Cockpit. Im Original stand im Juli bis Dezember ein Ist von 0 % bzw. eine konstante Qualitätsrate von 94 %, die Kennzahl lautete 89 %." },
+      { nr: 6, ziel: "bu-oee", anker: "links", versatz: [206, -22], regel: "EXPRESS – Passende Darstellung", titel: "Bullet-Charts statt Balken mit Linie",
+        text: "Die vier Kennzahlen sind Bullet-Charts mit Plan als Strich und Vorjahr als grauem Balken. Das Original nutzte vier Balken mit roter Querlinie, die Achsen reichten unterschiedlich weit." },
+      { nr: 7, ziel: "filter", versatz: [-60, 14], regel: "STRUCTURE – Inhalte ordnen", titel: "Werk › Anlagengruppe › Anlage",
+        text: "Die Datenschnitte folgen der Anlagenhierarchie; die Liste der Anlagen passt sich der gewählten Gruppe an. Filter wie Firma, BU, Produktionsbereich und Kostenstelle aus dem Original entfallen, weil sie dieselbe Auswahl doppelt abbildeten." },
+      { nr: 8, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Gitter und Legenden",
+        text: "Gitternetz, Achsen mit 10-%-Schritten, sechs Legenden und der Stempel entfallen. Die Formel steht im Titel des ersten Visuals statt als Diagrammtitel „GAE = VG x LG x QR“." },
+    ],
+    nachbauIntro: "Seitengröße benutzerdefiniert 1024 × 646 px. Schrift Arial: Beschriftungen 10,5 pt, Visualtitel 12 pt, Berichtstitel 16,5 pt. Datenmodell: Faktentabelle Anlagenzeiten (Szenario, Anlage, Monat, Plankapazität, Belegungs-, Lauf-, Rüst-, Stör-, Soll- und Gutzeit) wie in der CSV-Datei, Dimension Anlage (Werk, Anlagengruppe).",
+    nachbau: [
+      { id: "A", ziel: "filter", versatz: [-60, 14], titel: "Datenschnitte", visual: "Datenschnitt (Kacheln) Werk, Datenschnitt (Dropdown) Anlagengruppe und Anlage",
+        felder: "Werk; Anlagengruppe; Anlage", hinweis: "Mit „Datenschnitte synchronisieren“ filtern sich die Dropdowns gegenseitig." },
+      { id: "B", ziel: "v-kennzahlen", versatz: [0, 0], titel: "OEE und Teilgrade", visual: "Gruppiertes Balkendiagramm je Kennzahl mit Fehlerbalken",
+        felder: "Vorjahr (#C9C9C9, breit), Ist (#3A3F44), Fehlerbalken Plan; Tabelle rechts: Ist, ΔPL, ΔVJ",
+        hinweis: "OEE = DIVIDE(SUM(Gutzeit), SUM(Plankapazität)); Verfügbarkeit = DIVIDE(SUM(Laufzeit), SUM(Plankapazität)); Leistungsgrad = DIVIDE(SUM(Sollzeit), SUM(Laufzeit))." },
+      { id: "C", ziel: "v-zerlegung", versatz: [0, 0], titel: "Von der Plankapazität zur OEE", visual: "Wasserfalldiagramm (waagerecht: gestapeltes Balkendiagramm mit transparenter Basisreihe)",
+        felder: "Kategorie: Stufe (Tabelle mit Reihenfolge); Werte: Anteil an der Plankapazität; Summen als eigene Reihe", format: "Summen #3A3F44, Verluste #A9A9A9; Plan als Fehlerbalken" },
+      { id: "D", ziel: "v-monate", versatz: [0, 0], titel: "OEE und Teilgrade je Monat", visual: "Gruppiertes Säulendiagramm mit kleinen Vielfachen (Zeilen: Kennzahl über Feldparameter)",
+        felder: "X: Monat; Werte: Plan, Ist", format: "Plan weiß mit Rahmen #3A3F44, Ist #3A3F44; Y-Achse fest 0–100 %, ausgeblendet; Datenbeschriftung Ist" },
+    ],
+    theme: DK.thema(),
+    csv: { name: "gesamtanlageneffektivitaet_daten.csv", text: () => {
+      const z = ["Szenario;Werk;Anlagengruppe;Anlage;Bezeichnung;Jahr;Monat;" + FELD.map(f => f + "_h").join(";")];
+      AN.forEach(a => [["ist", 24], ["plan", 36]].forEach(([sz, m0]) => a[sz].plankap.forEach((_, i) => { const m = m0 + i;
+        z.push([sz === "ist" ? "Ist" : "Plan", WERKE[a.werk], GR[a.gruppe], a.id, a.name, 2024 + Math.floor(m / 12), m % 12 + 1, ...FELD.map(f => String(a[sz][f][i]).replace(".", ","))].join(";")); })));
+      return z.join("\r\n"); } },
+    tabellen: () => {
+      const k = kennzahlen(), r = monate(), si = stufen(k.i), sp = stufen(k.p);
+      return [
+        { titel: `OEE und Teilgrade Januar–Juni 2027 – ${auswahlName()}`, kopf: ["Kennzahl", "Ist", "Plan", "Vorjahr", "ΔPL", "ΔVJ"],
+          zeilen: k.zeilen.map(x => [x.label, pc(x.ist), pc(x.plan), pc(x.vj), dp(x.ist, x.plan), dp(x.ist, x.vj)]) },
+        { titel: "Von der Plankapazität zur OEE (% der Plankapazität)", kopf: ["Stufe", "Ist", "Plan"], zeilen: si.map((s, j) => [s.label, zahl(s.wert * 100, 1), zahl(sp[j].wert * 100, 1)]) },
+        { titel: "OEE und Teilgrade je Monat 2027 (%, Ist | Plan)", kopf: ["Monat", ...r.map(x => x.label)],
+          zeilen: MON.map((m, i) => [m, ...r.map(x => (i < 6 ? zahl(x.ist[i] * 100, 1) : "–") + " | " + zahl(x.plan[i] * 100, 1))]) },
+      ];
+    },
+  });
+  zeichnen();
+})();
+
+</script>
+</body>
+</html>

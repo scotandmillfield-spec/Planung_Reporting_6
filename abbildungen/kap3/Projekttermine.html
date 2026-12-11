@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projekttermine</title>
+<style>
+/* dashkit.css – einheitliche Buch-Dashboards (6. Auflage)
+   Seite 1024 x 646 px = 155 x 97,8 mm im Druck; 14 px entsprechen dort 6,0 pt (Untergrenze). */
+:root {
+  --ac: #3A3F44;          /* Ist (Actual) – Anthrazit wie in den Abbildungen */
+  --fc: #8F8F8F;          /* Vorschau/Forecast – Mittelgrau (Schraffur ist in Standard-Visuals nicht möglich) */
+  --py: #C9C9C9;          /* Vorjahr – Hellgrau */
+  --pl: #FFFFFF;          /* Plan – weiß mit Anthrazit-Kontur */
+  --gut: #00806B;         /* günstige Abweichung – Blaugrün */
+  --schlecht: #C62828;    /* ungünstige Abweichung – Rot der Abbildungen */
+  --text: #1A1A1A;
+  --muted: #4D4D4D;
+  --linie: #D9D9D9;       /* Haarlinien */
+  --flaeche: #F6F6F6;     /* Bandfläche der Abbildungen */
+  --schrift: Arial, "Liberation Sans", Helvetica, sans-serif;
+}
+body[data-gut="gruen"] { --gut: #2E7D32; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #ECECEC; color: var(--text); font-family: var(--schrift); }
+body.print { background: #FFFFFF; }
+
+/* ---------- Lernplattform-Leiste (nicht im Druck) ---------- */
+.dk-leiste { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #FFFFFF;
+  border-bottom: 1px solid var(--linie); display: flex; align-items: center; gap: 8px; padding: 0 16px;
+  font-size: 14px; z-index: 30; }
+.dk-leiste .dk-leiste-titel { font-weight: bold; margin-right: auto; }
+.dk-leiste button { font: inherit; font-size: 14px; color: var(--text); background: #FFFFFF;
+  border: 1px solid #9A9A9A; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
+.dk-leiste button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF; }
+body.print .dk-leiste, body.print .dk-panel { display: none !important; }
+
+.dk-buehne { position: absolute; top: 44px; left: 0; right: 0; bottom: 0; overflow: auto; }
+body.print .dk-buehne { position: static; overflow: visible; }
+.dk-rahmen { margin: 16px auto; box-shadow: 0 1px 3px rgba(0,0,0,.18); background: #FFFFFF; }
+body.print .dk-rahmen { margin: 0; box-shadow: none; }
+
+/* ---------- Berichtsseite ---------- */
+.dk-seite { position: relative; width: 1024px; height: 646px; background: #FFFFFF; transform-origin: 0 0;
+  font-size: 14px; line-height: 1.2; overflow: hidden; }
+.dk-abs { position: absolute; }
+.dk-haar { position: absolute; left: 16px; right: 16px; height: 0; border-top: 1px solid var(--linie); }
+
+/* Kopf */
+.dk-titel { font-size: 22px; font-weight: bold; }
+.dk-untertitel, .dk-quelle { font-size: 14px; color: var(--muted); }
+.dk-legende { display: flex; gap: 14px; justify-content: flex-end; font-size: 14px; color: var(--muted); }
+.dk-legende span { display: inline-flex; align-items: center; gap: 5px; }
+.dk-legende i { display: inline-block; width: 12px; height: 12px; }
+
+/* Datenschnitte */
+.dk-filter { display: flex; align-items: flex-end; gap: 24px; }
+.dk-filter .dk-schnitt { display: flex; flex-direction: column; gap: 3px; }
+.dk-filter .dk-schnitt > label { font-size: 14px; color: var(--muted); }
+.dk-filter .dk-rechts { margin-left: auto; }
+.dk-knoepfe { display: flex; }
+.dk-knoepfe button { font: inherit; font-size: 14px; height: 30px; min-width: 54px; padding: 0 12px;
+  background: #FFFFFF; color: var(--text); border: 1px solid #9A9A9A; margin-left: -1px; cursor: pointer; }
+.dk-knoepfe button:first-child { margin-left: 0; border-radius: 3px 0 0 3px; }
+.dk-knoepfe button:last-child { border-radius: 0 3px 3px 0; }
+.dk-knoepfe button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF;
+  position: relative; z-index: 1; }
+.dk-filter select { font: inherit; font-size: 14px; height: 30px; padding: 0 8px; color: var(--text);
+  background: #FFFFFF; border: 1px solid #9A9A9A; border-radius: 3px; }
+
+/* KPI-Leiste (Karte mit Referenzbeschriftung) */
+.dk-kpis { display: flex; }
+.dk-kpi { flex: 1 1 0; padding: 0 12px; border-left: 1px solid var(--linie); }
+.dk-kpi:first-child { border-left: none; padding-left: 0; }
+.dk-kpi-label { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.dk-kpi-wert { font-size: 26px; font-weight: bold; margin: 3px 0 2px; white-space: nowrap; }
+.dk-kpi-delta { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.gut { color: var(--gut); } .schlecht { color: var(--schlecht); } .neutral { color: var(--text); }
+.dk-kpi-delta b { font-weight: bold; }
+.dk-kpi-einheit { font-size: 14px; font-weight: normal; color: var(--muted); margin-left: 4px; }
+
+/* Visual */
+.dk-visual-titel { font-size: 16px; font-weight: bold; white-space: nowrap; }
+.dk-visual-titel .dk-einheit { font-weight: normal; color: var(--muted); }
+.dk-botschaft { font-size: 14px; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden;
+  text-overflow: ellipsis; }
+.dk-visual svg { display: block; overflow: visible; }
+.dk-visual svg text { font-family: var(--schrift); font-size: 14px; fill: var(--text); }
+.dk-visual svg text.muted { fill: var(--muted); }
+.dk-klick { cursor: pointer; }
+.dk-blass { opacity: .32; }
+.dk-titelzeile { display: flex; align-items: baseline; gap: 10px; }
+.dk-titelzeile .dk-knoepfe { margin-left: auto; }
+.dk-titelzeile .dk-knoepfe button { height: 24px; min-width: 0; padding: 0 8px; }
+
+/* Matrix */
+table.dk-matrix { border-collapse: collapse; width: 100%; font-size: 14px; }
+.dk-matrix th { font-weight: normal; color: var(--muted); text-align: right; padding: 0 8px 4px;
+  border-bottom: 1px solid var(--ac); white-space: nowrap; }
+.dk-matrix th:first-child, .dk-matrix td:first-child { text-align: left; padding-left: 0; }
+.dk-matrix td { text-align: right; padding: 0 8px; height: 21px; white-space: nowrap;
+  font-variant-numeric: tabular-nums; border-bottom: 1px solid #EFEFEF; }
+.dk-matrix tr.dk-summe td { font-weight: bold; border-top: 1px solid var(--ac); border-bottom: none; }
+.dk-matrix tbody tr.dk-zeile { cursor: pointer; }
+.dk-matrix tbody tr.dk-zeile:hover td { background: var(--flaeche); }
+.dk-matrix tr.dk-blass td { opacity: .32; }
+.dk-matrix tr.dk-trenner td { border-bottom-color: #9A9A9A; }
+.dk-matrix td.dk-dbalken { padding: 0 4px; }
+.dk-matrix th.dk-sortierbar { cursor: pointer; }
+.dk-matrix th.dk-sortierbar:hover { color: var(--text); text-decoration: underline; }
+
+/* Tooltip */
+.dk-tooltip { position: fixed; pointer-events: none; background: #FFFFFF; border: 1px solid #9A9A9A;
+  border-radius: 3px; padding: 6px 8px; font-size: 13px; line-height: 1.35; color: var(--text); z-index: 50;
+  box-shadow: 0 1px 4px rgba(0,0,0,.15); display: none; max-width: 280px; }
+.dk-tooltip b { font-size: 14px; display: block; margin-bottom: 2px; }
+
+/* Ebenen der Lernplattform */
+.dk-marke { position: absolute; z-index: 20; min-width: 22px; height: 22px; border-radius: 11px; padding: 0 6px;
+  background: var(--ac); color: #FFFFFF; font-size: 13px; font-weight: bold; display: flex; align-items: center;
+  justify-content: center; box-shadow: 0 0 0 2px #FFFFFF; cursor: pointer; }
+.dk-marke.nachbau { background: #FFFFFF; color: var(--ac); border: 2px solid var(--ac); }
+.dk-marke.aktiv { background: var(--schlecht); color: #FFFFFF; border-color: var(--schlecht); }
+.dk-panel { position: fixed; top: 44px; right: 0; bottom: 0; width: 380px; background: #FFFFFF;
+  border-left: 1px solid var(--linie); overflow: auto; padding: 16px 18px; font-size: 14px; line-height: 1.4;
+  z-index: 25; display: none; }
+.dk-panel h2 { font-size: 17px; margin: 0 0 4px; }
+.dk-panel .dk-panel-intro { color: var(--muted); margin-bottom: 12px; }
+.dk-panel .dk-eintrag { padding: 10px 0; border-top: 1px solid var(--linie); }
+.dk-panel .dk-eintrag.aktiv { background: var(--flaeche); margin: 0 -18px; padding: 10px 18px; }
+.dk-panel .dk-eintrag-kopf { display: flex; gap: 8px; align-items: baseline; font-weight: bold; }
+.dk-panel .dk-regel { font-size: 12px; letter-spacing: .04em; color: var(--muted); font-weight: bold; }
+.dk-panel dl { margin: 6px 0 0; display: grid; grid-template-columns: 92px 1fr; gap: 3px 8px; }
+.dk-panel dt { color: var(--muted); }
+.dk-panel dd { margin: 0; }
+.dk-panel code { font-size: 12.5px; background: var(--flaeche); padding: 0 3px; }
+.dk-tabelle-ansicht { position: absolute; inset: 44px 0 0 0; overflow: auto; background: #FFFFFF; }
+.dk-tabelle-ansicht table { border-collapse: collapse; font-size: 14px; }
+.dk-tabelle-ansicht td, .dk-tabelle-ansicht th { padding: 2px 8px; text-align: right; border-bottom: 1px solid #EFEFEF; }
+.dk-tabelle-ansicht th { font-weight: normal; color: var(--muted); border-bottom: 1px solid var(--ac); }
+.dk-tabelle-ansicht td:first-child, .dk-tabelle-ansicht th:first-child { text-align: left; }
+
+</style>
+</head>
+<body>
+<script>const DATA = {"rahmen":{"stem":"Projekttermine","nr":"3.155","titel":"Projekttermine","caption":"Projekttermine","bereich":"projekte","ist_start":false,"stand":"30.06.2027","startmenue":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits","bereiche":[{"id":"cockpit","name":"Controlling-Cockpit","start":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits"},{"id":"leitung","name":"Leitung operativ","start":"Start-Cockpit_fuer_die_Leitung_operatives_Controlling"},{"id":"strategie","name":"Leitung strategisch","start":"Strategische_Planung_-_Start-Cockpit"},{"id":"vertrieb","name":"Vertrieb","start":"Vertrieb_Start-Cockpit"},{"id":"produktion","name":"Produktion","start":"Start-Cockpit_des_operativen_Produktions-Controllings"},{"id":"einkauf","name":"Einkauf","start":"Einkauf_Start-Cockpit"},{"id":"projekte","name":"Projekte","start":"Projekte_Start-Cockpit"},{"id":"personal","name":"Personal","start":"Personal_Start_Cockpit"}],"seiten":[{"nr":"3.150","stem":"Projekte_Start-Cockpit","titel":"Start-Cockpit","caption":"Projekte Start-Cockpit","art":"V"},{"nr":"3.151","stem":"Projektuebersicht","titel":"Projektübersicht","caption":"Projektübersicht","art":"V"},{"nr":"3.152","stem":"Projektuebersicht_mit_Kontextmenue","titel":"Übersicht mit Kontextmenü","caption":"Projektübersicht mit Kontextmenü","art":"V"},{"nr":"3.153","stem":"Projektinformationen-Kommentare-Massnahmen","titel":"Projektinformationen","caption":"Projektinformationen/Kommentare/Maßnahmen","art":"V"},{"nr":"3.154","stem":"Projekterfolg","titel":"Projekterfolg","caption":"Projekterfolg","art":"V"},{"nr":"3.155","stem":"Projekttermine","titel":"Projekttermine","caption":"Projekttermine","art":"V"},{"nr":"3.156","stem":"Projekt-Finanzen","titel":"Projekt-Finanzen","caption":"Projekt-Finanzen","art":"V"},{"nr":"3.157","stem":"Projekt-Risiken","titel":"Projekt-Risiken","caption":"Projekt-Risiken","art":"V"},{"nr":"3.158","stem":"Projekt_Ressourcen","titel":"Projektressourcen","caption":"Projekt Ressourcen","art":"V"}]},"standard":"P2605","stichtag":1276,"nl":["Hamburg","Köln","Frankfurt","Berlin","München","Wien","Zürich"],"pl":["Herr Brandl","Herr Huber","Herr Kaiser","Frau Lenz","Frau Meyer","Herr Ott"],"gt":["Klinik","Pflegeheim","Schule","Wohnanlage","Hotel","Bürogebäude"],"projekte":[{"id":"P2401","name":"Pflegezentrum Am Stadtpark","gt":1,"nl":1,"pl":"Herr Kaiser","kunde":"Kunde 147","kg":"Objektkunden","status":"abgeschlossen","laufend":false,"aw":2850,"nt":114.0,"gw":2964.0,"az":285.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.996,"verzug":1,"db1fc":50.2,"db2fc":-538.5,"db2pl":-477.1,"leistung":2964.0,"fakt":2964.0,"erhalten":2964.0,"offen":0,"cf":50.2,"ueber":[0.0,0.0,0.0],"pv":2902.4,"ev":2902.4,"ac":2913.8,"rb":26,"rn":10,"bp":1,"bi":2,"ep":271,"ef":272,"bauleiter":"Frau Nowak","h_soll":46795,"h_ist":45349,"h_plan":46795,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":1,"plan_bis":33,"ist_von":2,"fc_bis":34,"fertig":1.0,"arbeitstage_plan":24,"arbeitstage_fc":23},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":23,"plan_bis":98,"ist_von":24,"fc_bis":99,"fertig":1.0,"arbeitstage_plan":52,"arbeitstage_fc":52},{"vorgang":"Vormontage","ebene":0,"plan_von":71,"plan_bis":114,"ist_von":72,"fc_bis":115,"fertig":1.0,"arbeitstage_plan":30,"arbeitstage_fc":30},{"vorgang":"Montage","ebene":0,"plan_von":98,"plan_bis":249,"ist_von":99,"fc_bis":250,"fertig":1.0,"arbeitstage_plan":107,"arbeitstage_fc":106},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":98,"plan_bis":163,"ist_von":99,"fc_bis":164,"fertig":1.0,"arbeitstage_plan":45,"arbeitstage_fc":45},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":141,"plan_bis":212,"ist_von":142,"fc_bis":213,"fertig":1.0,"arbeitstage_plan":52,"arbeitstage_fc":52},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":185,"plan_bis":249,"ist_von":186,"fc_bis":250,"fertig":1.0,"arbeitstage_plan":47,"arbeitstage_fc":46},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":244,"plan_bis":263,"ist_von":245,"fc_bis":264,"fertig":1.0,"arbeitstage_plan":15,"arbeitstage_fc":15},{"vorgang":"Abnahme","ebene":0,"plan_von":263,"plan_bis":271,"ist_von":264,"fc_bis":272,"fertig":1.0,"arbeitstage_plan":6,"arbeitstage_fc":5}]},{"id":"P2402","name":"Klinik Nord, Bettenhaus B","gt":0,"nl":0,"pl":"Frau Lenz","kunde":"Kunde 162","kg":"Objektkunden","status":"abgeschlossen","laufend":false,"aw":5600,"nt":0,"gw":5600,"az":560.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.951,"verzug":25,"db1fc":418.2,"db2fc":-205.6,"db2pl":111.6,"leistung":5600.0,"fakt":5600.0,"erhalten":5600.0,"offen":0,"cf":418.2,"ueber":[0.0,0.0,0.0],"pv":4928.0,"ev":4928.0,"ac":5181.8,"rb":9,"rn":6,"bp":61,"bi":64,"ep":484,"ef":509,"bauleiter":"Herr Petersen","h_soll":39930,"h_ist":38941,"h_plan":39930,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":61,"plan_bis":112,"ist_von":64,"fc_bis":117,"fertig":1.0,"arbeitstage_plan":34,"arbeitstage_fc":37},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":95,"plan_bis":213,"ist_von":100,"fc_bis":224,"fertig":1.0,"arbeitstage_plan":82,"arbeitstage_fc":86},{"vorgang":"Vormontage","ebene":0,"plan_von":171,"plan_bis":239,"ist_von":180,"fc_bis":251,"fertig":1.0,"arbeitstage_plan":49,"arbeitstage_fc":50},{"vorgang":"Montage","ebene":0,"plan_von":213,"plan_bis":450,"ist_von":224,"fc_bis":473,"fertig":1.0,"arbeitstage_plan":166,"arbeitstage_fc":175},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":213,"plan_bis":315,"ist_von":224,"fc_bis":331,"fertig":1.0,"arbeitstage_plan":72,"arbeitstage_fc":77},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":281,"plan_bis":391,"ist_von":295,"fc_bis":411,"fertig":1.0,"arbeitstage_plan":76,"arbeitstage_fc":81},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":349,"plan_bis":450,"ist_von":367,"fc_bis":473,"fertig":1.0,"arbeitstage_plan":70,"arbeitstage_fc":76},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":442,"plan_bis":471,"ist_von":464,"fc_bis":496,"fertig":1.0,"arbeitstage_plan":22,"arbeitstage_fc":20},{"vorgang":"Abnahme","ebene":0,"plan_von":471,"plan_bis":484,"ist_von":496,"fc_bis":509,"fertig":1.0,"arbeitstage_plan":8,"arbeitstage_fc":10}]},{"id":"P2403","name":"Wohnanlage Hafenkante","gt":3,"nl":0,"pl":"Herr Kaiser","kunde":"Kunde 174","kg":"Öffentliche Auftraggeber","status":"abgeschlossen","laufend":false,"aw":2100,"nt":0,"gw":2100,"az":210.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":1.0,"verzug":9,"db1fc":251.2,"db2fc":29.0,"db2pl":52.7,"leistung":2100.0,"fakt":2100.0,"erhalten":2100.0,"offen":0,"cf":251.2,"ueber":[0.0,0.0,0.0],"pv":1848.0,"ev":1848.0,"ac":1848.8,"rb":36,"rn":30,"bp":122,"bi":121,"ep":361,"ef":370,"bauleiter":"Herr Petersen","h_soll":14028,"h_ist":14106,"h_plan":14028,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":122,"plan_bis":151,"ist_von":121,"fc_bis":151,"fertig":1.0,"arbeitstage_plan":20,"arbeitstage_fc":20},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":141,"plan_bis":208,"ist_von":141,"fc_bis":211,"fertig":1.0,"arbeitstage_plan":49,"arbeitstage_fc":51},{"vorgang":"Vormontage","ebene":0,"plan_von":184,"plan_bis":222,"ist_von":186,"fc_bis":226,"fertig":1.0,"arbeitstage_plan":28,"arbeitstage_fc":29},{"vorgang":"Montage","ebene":0,"plan_von":208,"plan_bis":342,"ist_von":211,"fc_bis":350,"fertig":1.0,"arbeitstage_plan":94,"arbeitstage_fc":99},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":208,"plan_bis":265,"ist_von":211,"fc_bis":270,"fertig":1.0,"arbeitstage_plan":40,"arbeitstage_fc":44},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":246,"plan_bis":308,"ist_von":250,"fc_bis":315,"fertig":1.0,"arbeitstage_plan":44,"arbeitstage_fc":45},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":285,"plan_bis":342,"ist_von":290,"fc_bis":350,"fertig":1.0,"arbeitstage_plan":40,"arbeitstage_fc":43},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":337,"plan_bis":354,"ist_von":345,"fc_bis":363,"fertig":1.0,"arbeitstage_plan":14,"arbeitstage_fc":11},{"vorgang":"Abnahme","ebene":0,"plan_von":354,"plan_bis":361,"ist_von":363,"fc_bis":370,"fertig":1.0,"arbeitstage_plan":4,"arbeitstage_fc":4}]},{"id":"P2404","name":"Seniorenresidenz Lindenhof","gt":1,"nl":4,"pl":"Herr Ott","kunde":"Kunde 183","kg":"Öffentliche Auftraggeber","status":"abgeschlossen","laufend":false,"aw":3300,"nt":198.0,"gw":3498.0,"az":330.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.97,"verzug":-6,"db1fc":324.1,"db2fc":-30.3,"db2pl":100.8,"leistung":3498.0,"fakt":3498.0,"erhalten":3498.0,"offen":0,"cf":324.1,"ueber":[0.0,0.0,0.0],"pv":3078.2,"ev":3078.2,"ac":3173.9,"rb":61,"rn":49,"bp":183,"bi":186,"ep":482,"ef":476,"bauleiter":"Frau Hofer","h_soll":21326,"h_ist":21025,"h_plan":21326,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":183,"plan_bis":219,"ist_von":186,"fc_bis":221,"fertig":1.0,"arbeitstage_plan":27,"arbeitstage_fc":26},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":207,"plan_bis":291,"ist_von":209,"fc_bis":290,"fertig":1.0,"arbeitstage_plan":60,"arbeitstage_fc":58},{"vorgang":"Vormontage","ebene":0,"plan_von":261,"plan_bis":309,"ist_von":261,"fc_bis":308,"fertig":1.0,"arbeitstage_plan":34,"arbeitstage_fc":33},{"vorgang":"Montage","ebene":0,"plan_von":291,"plan_bis":458,"ist_von":290,"fc_bis":453,"fertig":1.0,"arbeitstage_plan":117,"arbeitstage_fc":114},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":291,"plan_bis":362,"ist_von":290,"fc_bis":360,"fertig":1.0,"arbeitstage_plan":49,"arbeitstage_fc":49},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":338,"plan_bis":416,"ist_von":337,"fc_bis":412,"fertig":1.0,"arbeitstage_plan":54,"arbeitstage_fc":51},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":386,"plan_bis":458,"ist_von":383,"fc_bis":453,"fertig":1.0,"arbeitstage_plan":53,"arbeitstage_fc":50},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":452,"plan_bis":473,"ist_von":447,"fc_bis":467,"fertig":1.0,"arbeitstage_plan":15,"arbeitstage_fc":15},{"vorgang":"Abnahme","ebene":0,"plan_von":473,"plan_bis":482,"ist_von":467,"fc_bis":476,"fertig":1.0,"arbeitstage_plan":4,"arbeitstage_fc":4}]},{"id":"P2405","name":"Schulzentrum West","gt":2,"nl":1,"pl":"Frau Lenz","kunde":"Kunde 195","kg":"Öffentliche Auftraggeber","status":"abgeschlossen","laufend":false,"aw":4200,"nt":84.0,"gw":4284.0,"az":420.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.933,"verzug":31,"db1fc":243.0,"db2fc":-200.3,"db2pl":114.5,"leistung":4284.0,"fakt":4284.0,"erhalten":4284.0,"offen":0,"cf":243.0,"ueber":[0.0,0.0,0.0],"pv":3769.9,"ev":3769.9,"ac":4041.0,"rb":37,"rn":26,"bp":245,"bi":244,"ep":605,"ef":636,"bauleiter":"Frau Nowak","h_soll":26330,"h_ist":25198,"h_plan":26330,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":245,"plan_bis":288,"ist_von":244,"fc_bis":291,"fertig":1.0,"arbeitstage_plan":31,"arbeitstage_fc":34},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":274,"plan_bis":375,"ist_von":275,"fc_bis":385,"fertig":1.0,"arbeitstage_plan":70,"arbeitstage_fc":75},{"vorgang":"Vormontage","ebene":0,"plan_von":339,"plan_bis":396,"ist_von":346,"fc_bis":409,"fertig":1.0,"arbeitstage_plan":39,"arbeitstage_fc":43},{"vorgang":"Montage","ebene":0,"plan_von":375,"plan_bis":576,"ist_von":385,"fc_bis":605,"fertig":1.0,"arbeitstage_plan":139,"arbeitstage_fc":154},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":375,"plan_bis":461,"ist_von":385,"fc_bis":479,"fertig":1.0,"arbeitstage_plan":61,"arbeitstage_fc":67},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":432,"plan_bis":526,"ist_von":448,"fc_bis":550,"fertig":1.0,"arbeitstage_plan":62,"arbeitstage_fc":70},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":490,"plan_bis":576,"ist_von":511,"fc_bis":605,"fertig":1.0,"arbeitstage_plan":61,"arbeitstage_fc":67},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":569,"plan_bis":594,"ist_von":597,"fc_bis":624,"fertig":1.0,"arbeitstage_plan":18,"arbeitstage_fc":20},{"vorgang":"Abnahme","ebene":0,"plan_von":594,"plan_bis":605,"ist_von":624,"fc_bis":636,"fertig":1.0,"arbeitstage_plan":9,"arbeitstage_fc":9}]},{"id":"P2501","name":"Hotel am Markt","gt":4,"nl":5,"pl":"Herr Huber","kunde":"Kunde 159","kg":"Objektkunden","status":"abgeschlossen","laufend":false,"aw":2700,"nt":162.0,"gw":2862.0,"az":270.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.98,"verzug":7,"db1fc":290.9,"db2fc":0.2,"db2pl":74.6,"leistung":2862.0,"fakt":2862.0,"erhalten":2862.0,"offen":0,"cf":290.9,"ueber":[0.0,0.0,0.0],"pv":2518.6,"ev":2518.6,"ac":2571.1,"rb":77,"rn":57,"bp":367,"bi":374,"ep":634,"ef":641,"bauleiter":"Herr Gruber","h_soll":17809,"h_ist":16778,"h_plan":17809,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":367,"plan_bis":399,"ist_von":374,"fc_bis":406,"fertig":1.0,"arbeitstage_plan":23,"arbeitstage_fc":23},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":388,"plan_bis":463,"ist_von":395,"fc_bis":470,"fertig":1.0,"arbeitstage_plan":54,"arbeitstage_fc":54},{"vorgang":"Vormontage","ebene":0,"plan_von":436,"plan_bis":479,"ist_von":443,"fc_bis":486,"fertig":1.0,"arbeitstage_plan":30,"arbeitstage_fc":29},{"vorgang":"Montage","ebene":0,"plan_von":463,"plan_bis":613,"ist_von":470,"fc_bis":620,"fertig":1.0,"arbeitstage_plan":104,"arbeitstage_fc":104},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":463,"plan_bis":527,"ist_von":470,"fc_bis":534,"fertig":1.0,"arbeitstage_plan":42,"arbeitstage_fc":42},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":506,"plan_bis":575,"ist_von":513,"fc_bis":582,"fertig":1.0,"arbeitstage_plan":48,"arbeitstage_fc":48},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":549,"plan_bis":613,"ist_von":556,"fc_bis":620,"fertig":1.0,"arbeitstage_plan":47,"arbeitstage_fc":47},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":607,"plan_bis":626,"ist_von":614,"fc_bis":633,"fertig":1.0,"arbeitstage_plan":14,"arbeitstage_fc":14},{"vorgang":"Abnahme","ebene":0,"plan_von":626,"plan_bis":634,"ist_von":633,"fc_bis":641,"fertig":1.0,"arbeitstage_plan":7,"arbeitstage_fc":6}]},{"id":"P2502","name":"Klinik Süd, Station 3","gt":0,"nl":4,"pl":"Herr Ott","kunde":"Kunde 171","kg":"Objektkunden","status":"abgeschlossen","laufend":false,"aw":3900,"nt":0,"gw":3900,"az":390.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.942,"verzug":29,"db1fc":256.2,"db2fc":-181.0,"db2pl":82.0,"leistung":3900.0,"fakt":3900.0,"erhalten":3900.0,"offen":0,"cf":256.2,"ueber":[0.0,0.0,0.0],"pv":3432.0,"ev":3432.0,"ac":3643.8,"rb":69,"rn":41,"bp":426,"bi":433,"ep":755,"ef":784,"bauleiter":"Frau Hofer","h_soll":25802,"h_ist":25450,"h_plan":25802,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":426,"plan_bis":465,"ist_von":433,"fc_bis":475,"fertig":1.0,"arbeitstage_plan":29,"arbeitstage_fc":29},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":452,"plan_bis":544,"ist_von":461,"fc_bis":559,"fertig":1.0,"arbeitstage_plan":61,"arbeitstage_fc":65},{"vorgang":"Vormontage","ebene":0,"plan_von":512,"plan_bis":564,"ist_von":524,"fc_bis":580,"fertig":1.0,"arbeitstage_plan":37,"arbeitstage_fc":39},{"vorgang":"Montage","ebene":0,"plan_von":544,"plan_bis":729,"ist_von":559,"fc_bis":756,"fertig":1.0,"arbeitstage_plan":129,"arbeitstage_fc":137},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":544,"plan_bis":623,"ist_von":559,"fc_bis":644,"fertig":1.0,"arbeitstage_plan":56,"arbeitstage_fc":60},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":597,"plan_bis":683,"ist_von":616,"fc_bis":707,"fertig":1.0,"arbeitstage_plan":62,"arbeitstage_fc":65},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":650,"plan_bis":729,"ist_von":672,"fc_bis":756,"fertig":1.0,"arbeitstage_plan":55,"arbeitstage_fc":58},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":722,"plan_bis":745,"ist_von":749,"fc_bis":773,"fertig":1.0,"arbeitstage_plan":15,"arbeitstage_fc":19},{"vorgang":"Abnahme","ebene":0,"plan_von":745,"plan_bis":755,"ist_von":773,"fc_bis":784,"fertig":1.0,"arbeitstage_plan":7,"arbeitstage_fc":8}]},{"id":"P2503","name":"Bürohaus Mitte","gt":5,"nl":2,"pl":"Frau Lenz","kunde":"Kunde 179","kg":"Öffentliche Auftraggeber","status":"abgeschlossen","laufend":false,"aw":1800,"nt":36.0,"gw":1836.0,"az":180.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":1.01,"verzug":-4,"db1fc":236.1,"db2fc":49.6,"db2pl":47.2,"leistung":1836.0,"fakt":1836.0,"erhalten":1836.0,"offen":0,"cf":236.1,"ueber":[0.0,0.0,0.0],"pv":1615.7,"ev":1615.7,"ac":1599.9,"rb":63,"rn":45,"bp":487,"bi":487,"ep":694,"ef":690,"bauleiter":"Herr Weiß","h_soll":11527,"h_ist":11006,"h_plan":11527,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":487,"plan_bis":512,"ist_von":487,"fc_bis":511,"fertig":1.0,"arbeitstage_plan":18,"arbeitstage_fc":17},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":504,"plan_bis":562,"ist_von":503,"fc_bis":560,"fertig":1.0,"arbeitstage_plan":41,"arbeitstage_fc":39},{"vorgang":"Vormontage","ebene":0,"plan_von":541,"plan_bis":574,"ist_von":540,"fc_bis":572,"fertig":1.0,"arbeitstage_plan":24,"arbeitstage_fc":24},{"vorgang":"Montage","ebene":0,"plan_von":562,"plan_bis":677,"ist_von":560,"fc_bis":674,"fertig":1.0,"arbeitstage_plan":82,"arbeitstage_fc":82},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":562,"plan_bis":611,"ist_von":560,"fc_bis":609,"fertig":1.0,"arbeitstage_plan":36,"arbeitstage_fc":36},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":595,"plan_bis":648,"ist_von":593,"fc_bis":645,"fertig":1.0,"arbeitstage_plan":39,"arbeitstage_fc":36},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":628,"plan_bis":677,"ist_von":625,"fc_bis":674,"fertig":1.0,"arbeitstage_plan":34,"arbeitstage_fc":35},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":673,"plan_bis":688,"ist_von":670,"fc_bis":684,"fertig":1.0,"arbeitstage_plan":12,"arbeitstage_fc":10},{"vorgang":"Abnahme","ebene":0,"plan_von":688,"plan_bis":694,"ist_von":684,"fc_bis":690,"fertig":1.0,"arbeitstage_plan":5,"arbeitstage_fc":5}]},{"id":"P2504","name":"Pflegeheim Sonnenhang","gt":1,"nl":3,"pl":"Herr Kaiser","kunde":"Kunde 193","kg":"Öffentliche Auftraggeber","status":"abgeschlossen","laufend":false,"aw":3100,"nt":0,"gw":3100,"az":310.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.96,"verzug":1,"db1fc":259.4,"db2fc":-116.3,"db2pl":26.8,"leistung":3100.0,"fakt":3100.0,"erhalten":3100.0,"offen":0,"cf":259.4,"ueber":[0.0,0.0,0.0],"pv":2728.0,"ev":2728.0,"ac":2840.6,"rb":39,"rn":29,"bp":518,"bi":522,"ep":818,"ef":819,"bauleiter":"Herr Schuster","h_soll":23852,"h_ist":22711,"h_plan":23852,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":518,"plan_bis":554,"ist_von":522,"fc_bis":558,"fertig":1.0,"arbeitstage_plan":26,"arbeitstage_fc":25},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":542,"plan_bis":626,"ist_von":546,"fc_bis":629,"fertig":1.0,"arbeitstage_plan":61,"arbeitstage_fc":60},{"vorgang":"Vormontage","ebene":0,"plan_von":596,"plan_bis":644,"ist_von":599,"fc_bis":647,"fertig":1.0,"arbeitstage_plan":34,"arbeitstage_fc":34},{"vorgang":"Montage","ebene":0,"plan_von":626,"plan_bis":794,"ist_von":629,"fc_bis":795,"fertig":1.0,"arbeitstage_plan":117,"arbeitstage_fc":116},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":626,"plan_bis":698,"ist_von":629,"fc_bis":700,"fertig":1.0,"arbeitstage_plan":51,"arbeitstage_fc":50},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":674,"plan_bis":752,"ist_von":676,"fc_bis":754,"fertig":1.0,"arbeitstage_plan":54,"arbeitstage_fc":53},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":722,"plan_bis":794,"ist_von":724,"fc_bis":795,"fertig":1.0,"arbeitstage_plan":50,"arbeitstage_fc":49},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":788,"plan_bis":809,"ist_von":789,"fc_bis":810,"fertig":1.0,"arbeitstage_plan":16,"arbeitstage_fc":15},{"vorgang":"Abnahme","ebene":0,"plan_von":809,"plan_bis":818,"ist_von":810,"fc_bis":819,"fertig":1.0,"arbeitstage_plan":6,"arbeitstage_fc":6}]},{"id":"P2505","name":"Wohnquartier Feldmark","gt":3,"nl":6,"pl":"Frau Meyer","kunde":"Kunde 153","kg":"Objektkunden","status":"abgeschlossen","laufend":false,"aw":2400,"nt":144.0,"gw":2544.0,"az":240.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.97,"verzug":31,"db1fc":235.7,"db2fc":-123.4,"db2pl":-24.2,"leistung":2544.0,"fakt":2544.0,"erhalten":2544.0,"offen":0,"cf":235.7,"ueber":[0.0,0.0,0.0],"pv":2238.7,"ev":2238.7,"ac":2308.3,"rb":13,"rn":12,"bp":610,"bi":609,"ep":877,"ef":908,"bauleiter":"Frau Steiner","h_soll":23968,"h_ist":23109,"h_plan":23968,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":610,"plan_bis":642,"ist_von":609,"fc_bis":645,"fertig":1.0,"arbeitstage_plan":23,"arbeitstage_fc":26},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":631,"plan_bis":706,"ist_von":633,"fc_bis":717,"fertig":1.0,"arbeitstage_plan":53,"arbeitstage_fc":60},{"vorgang":"Vormontage","ebene":0,"plan_von":679,"plan_bis":722,"ist_von":687,"fc_bis":735,"fertig":1.0,"arbeitstage_plan":32,"arbeitstage_fc":32},{"vorgang":"Montage","ebene":0,"plan_von":706,"plan_bis":856,"ist_von":717,"fc_bis":884,"fertig":1.0,"arbeitstage_plan":102,"arbeitstage_fc":112},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":706,"plan_bis":770,"ist_von":717,"fc_bis":788,"fertig":1.0,"arbeitstage_plan":43,"arbeitstage_fc":49},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":749,"plan_bis":818,"ist_von":764,"fc_bis":842,"fertig":1.0,"arbeitstage_plan":50,"arbeitstage_fc":55},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":792,"plan_bis":856,"ist_von":812,"fc_bis":884,"fertig":1.0,"arbeitstage_plan":44,"arbeitstage_fc":48},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":850,"plan_bis":869,"ist_von":878,"fc_bis":899,"fertig":1.0,"arbeitstage_plan":12,"arbeitstage_fc":16},{"vorgang":"Abnahme","ebene":0,"plan_von":869,"plan_bis":877,"ist_von":899,"fc_bis":908,"fertig":1.0,"arbeitstage_plan":6,"arbeitstage_fc":7}]},{"id":"P2601","name":"Klinikum Ost, Neubau","gt":0,"nl":3,"pl":"Herr Ott","kunde":"Kunde 166","kg":"Objektkunden","status":"abgeschlossen","laufend":true,"aw":6400,"nt":128.0,"gw":6528.0,"az":640.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.915,"verzug":65,"db1fc":253.0,"db2fc":-520.1,"db2pl":89.2,"leistung":6528.0,"fakt":6528.0,"erhalten":5875.2,"offen":652.8,"cf":240.2,"ueber":[0.0,0.0,0.0],"pv":5744.6,"ev":5744.6,"ac":6275.0,"rb":19,"rn":10,"bp":732,"bi":733,"ep":1210,"ef":1275,"bauleiter":"Herr Schuster","h_soll":46461,"h_ist":44201,"h_plan":46461,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":732,"plan_bis":789,"ist_von":733,"fc_bis":798,"fertig":1.0,"arbeitstage_plan":41,"arbeitstage_fc":46},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":770,"plan_bis":904,"ist_von":776,"fc_bis":928,"fertig":1.0,"arbeitstage_plan":92,"arbeitstage_fc":105},{"vorgang":"Vormontage","ebene":0,"plan_von":856,"plan_bis":933,"ist_von":874,"fc_bis":961,"fertig":1.0,"arbeitstage_plan":54,"arbeitstage_fc":62},{"vorgang":"Montage","ebene":0,"plan_von":904,"plan_bis":1172,"ist_von":928,"fc_bis":1232,"fertig":1.0,"arbeitstage_plan":191,"arbeitstage_fc":211},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":904,"plan_bis":1019,"ist_von":928,"fc_bis":1058,"fertig":1.0,"arbeitstage_plan":84,"arbeitstage_fc":93},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":981,"plan_bis":1105,"ist_von":1015,"fc_bis":1156,"fertig":1.0,"arbeitstage_plan":87,"arbeitstage_fc":100},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1057,"plan_bis":1172,"ist_von":1102,"fc_bis":1232,"fertig":1.0,"arbeitstage_plan":82,"arbeitstage_fc":89},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1162,"plan_bis":1196,"ist_von":1221,"fc_bis":1259,"fertig":1.0,"arbeitstage_plan":23,"arbeitstage_fc":25},{"vorgang":"Abnahme","ebene":0,"plan_von":1196,"plan_bis":1210,"ist_von":1259,"fc_bis":1275,"fertig":1.0,"arbeitstage_plan":10,"arbeitstage_fc":12}]},{"id":"P2602","name":"Seniorenzentrum Talblick","gt":1,"nl":1,"pl":"Frau Lenz","kunde":"Kunde 177","kg":"Öffentliche Auftraggeber","status":"abgeschlossen","laufend":false,"aw":2900,"nt":116.0,"gw":3016.0,"az":290.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.96,"verzug":-3,"db1fc":252.4,"db2fc":-113.9,"db2pl":40.4,"leistung":3016.0,"fakt":3016.0,"erhalten":3016.0,"offen":0,"cf":252.4,"ueber":[0.0,0.0,0.0],"pv":2654.1,"ev":2654.1,"ac":2763.6,"rb":21,"rn":14,"bp":791,"bi":791,"ep":1092,"ef":1089,"bauleiter":"Frau Nowak","h_soll":21666,"h_ist":22172,"h_plan":21666,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":791,"plan_bis":827,"ist_von":791,"fc_bis":827,"fertig":1.0,"arbeitstage_plan":25,"arbeitstage_fc":25},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":815,"plan_bis":899,"ist_von":815,"fc_bis":898,"fertig":1.0,"arbeitstage_plan":56,"arbeitstage_fc":55},{"vorgang":"Vormontage","ebene":0,"plan_von":869,"plan_bis":917,"ist_von":868,"fc_bis":916,"fertig":1.0,"arbeitstage_plan":34,"arbeitstage_fc":34},{"vorgang":"Montage","ebene":0,"plan_von":899,"plan_bis":1068,"ist_von":898,"fc_bis":1065,"fertig":1.0,"arbeitstage_plan":122,"arbeitstage_fc":120},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":899,"plan_bis":972,"ist_von":898,"fc_bis":970,"fertig":1.0,"arbeitstage_plan":52,"arbeitstage_fc":53},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":948,"plan_bis":1026,"ist_von":946,"fc_bis":1023,"fertig":1.0,"arbeitstage_plan":57,"arbeitstage_fc":56},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":996,"plan_bis":1068,"ist_von":994,"fc_bis":1065,"fertig":1.0,"arbeitstage_plan":53,"arbeitstage_fc":52},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1062,"plan_bis":1083,"ist_von":1059,"fc_bis":1080,"fertig":1.0,"arbeitstage_plan":15,"arbeitstage_fc":16},{"vorgang":"Abnahme","ebene":0,"plan_von":1083,"plan_bis":1092,"ist_von":1080,"fc_bis":1089,"fertig":1.0,"arbeitstage_plan":5,"arbeitstage_fc":7}]},{"id":"P2603","name":"Hotel Seeblick","gt":4,"nl":6,"pl":"Frau Meyer","kunde":"Kunde 190","kg":"Objektkunden","status":"abgeschlossen","laufend":true,"aw":2300,"nt":0,"gw":2300,"az":230.0,"fg":1.0,"fgp":1.0,"spi":1.0,"cpi":0.924,"verzug":26,"db1fc":109.8,"db2fc":-149.3,"db2pl":52.6,"leistung":2300.0,"fakt":2300.0,"erhalten":2300.0,"offen":0,"cf":109.8,"ueber":[0.0,0.0,0.0],"pv":2024.0,"ev":2024.0,"ac":2190.2,"rb":31,"rn":18,"bp":852,"bi":859,"ep":1121,"ef":1147,"bauleiter":"Frau Steiner","h_soll":14260,"h_ist":14512,"h_plan":14260,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":852,"plan_bis":884,"ist_von":859,"fc_bis":894,"fertig":1.0,"arbeitstage_plan":21,"arbeitstage_fc":23},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":874,"plan_bis":949,"ist_von":882,"fc_bis":963,"fertig":1.0,"arbeitstage_plan":54,"arbeitstage_fc":60},{"vorgang":"Vormontage","ebene":0,"plan_von":922,"plan_bis":965,"ist_von":934,"fc_bis":980,"fertig":1.0,"arbeitstage_plan":30,"arbeitstage_fc":33},{"vorgang":"Montage","ebene":0,"plan_von":949,"plan_bis":1099,"ist_von":963,"fc_bis":1124,"fertig":1.0,"arbeitstage_plan":105,"arbeitstage_fc":114},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":949,"plan_bis":1013,"ist_von":963,"fc_bis":1032,"fertig":1.0,"arbeitstage_plan":46,"arbeitstage_fc":50},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":992,"plan_bis":1062,"ist_von":1009,"fc_bis":1084,"fertig":1.0,"arbeitstage_plan":50,"arbeitstage_fc":54},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1035,"plan_bis":1099,"ist_von":1055,"fc_bis":1124,"fertig":1.0,"arbeitstage_plan":44,"arbeitstage_fc":48},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1094,"plan_bis":1113,"ist_von":1118,"fc_bis":1138,"fertig":1.0,"arbeitstage_plan":13,"arbeitstage_fc":15},{"vorgang":"Abnahme","ebene":0,"plan_von":1113,"plan_bis":1121,"ist_von":1138,"fc_bis":1147,"fertig":1.0,"arbeitstage_plan":7,"arbeitstage_fc":6}]},{"id":"P2604","name":"Verwaltungsgebäude Kreishaus","gt":5,"nl":2,"pl":"Herr Kaiser","kunde":"Kunde 150","kg":"Objektkunden","status":"in Arbeit","laufend":true,"aw":3600,"nt":0,"gw":3600,"az":360.0,"fg":0.9766,"fgp":1.0,"spi":0.977,"cpi":0.951,"verzug":36,"db1fc":268.9,"db2fc":-102.2,"db2pl":103.2,"leistung":3515.6,"fakt":3240.0,"erhalten":2160.0,"offen":1080.0,"cf":-733.1,"ueber":[1080.0,0.0,0.0],"pv":3168.0,"ev":3093.8,"ac":3253.1,"rb":54,"rn":42,"bp":913,"bi":913,"ep":1272,"ef":1308,"bauleiter":"Herr Weiß","h_soll":19666,"h_ist":19153,"h_plan":20137,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":913,"plan_bis":956,"ist_von":913,"fc_bis":960,"fertig":1.0,"arbeitstage_plan":32,"arbeitstage_fc":34},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":942,"plan_bis":1042,"ist_von":945,"fc_bis":1055,"fertig":1.0,"arbeitstage_plan":71,"arbeitstage_fc":80},{"vorgang":"Vormontage","ebene":0,"plan_von":1006,"plan_bis":1064,"ist_von":1016,"fc_bis":1079,"fertig":1.0,"arbeitstage_plan":41,"arbeitstage_fc":46},{"vorgang":"Montage","ebene":0,"plan_von":1042,"plan_bis":1243,"ist_von":1055,"fc_bis":1276,"fertig":0.998,"arbeitstage_plan":139,"arbeitstage_fc":152},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1042,"plan_bis":1128,"ist_von":1055,"fc_bis":1150,"fertig":1.0,"arbeitstage_plan":60,"arbeitstage_fc":66},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1100,"plan_bis":1193,"ist_von":1118,"fc_bis":1221,"fertig":1.0,"arbeitstage_plan":66,"arbeitstage_fc":71},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1157,"plan_bis":1243,"ist_von":1182,"fc_bis":1276,"fertig":0.996,"arbeitstage_plan":59,"arbeitstage_fc":65},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1236,"plan_bis":1261,"ist_von":1268,"fc_bis":1296,"fertig":0.271,"arbeitstage_plan":18,"arbeitstage_fc":21},{"vorgang":"Abnahme","ebene":0,"plan_von":1261,"plan_bis":1272,"ist_von":1296,"fc_bis":1308,"fertig":0.0,"arbeitstage_plan":9,"arbeitstage_fc":9}]},{"id":"P2605","name":"Schulcampus Nord","gt":2,"nl":0,"pl":"Herr Brandl","kunde":"Kunde 164","kg":"Öffentliche Auftraggeber","status":"in Arbeit","laufend":true,"aw":4800,"nt":192.0,"gw":4992.0,"az":480.0,"fg":0.6866,"fgp":0.8037,"spi":0.854,"cpi":0.899,"verzug":60,"db1fc":103.8,"db2fc":-399.0,"db2pl":160.1,"leistung":3427.4,"fakt":2995.2,"erhalten":1497.6,"offen":1497.6,"cf":-1378.6,"ueber":[0.0,0.0,0.0],"pv":3530.4,"ev":3016.1,"ac":3356.2,"rb":62,"rn":43,"bp":975,"bi":982,"ep":1397,"ef":1457,"bauleiter":"Herr Petersen","h_soll":18121,"h_ist":17323,"h_plan":26393,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":975,"plan_bis":1026,"ist_von":982,"fc_bis":1039,"fertig":1.0,"arbeitstage_plan":38,"arbeitstage_fc":42},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":1009,"plan_bis":1127,"ist_von":1020,"fc_bis":1153,"fertig":1.0,"arbeitstage_plan":83,"arbeitstage_fc":93},{"vorgang":"Vormontage","ebene":0,"plan_von":1085,"plan_bis":1152,"ist_von":1106,"fc_bis":1182,"fertig":1.0,"arbeitstage_plan":48,"arbeitstage_fc":54},{"vorgang":"Montage","ebene":0,"plan_von":1127,"plan_bis":1363,"ist_von":1153,"fc_bis":1419,"fertig":0.462,"arbeitstage_plan":166,"arbeitstage_fc":186},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1127,"plan_bis":1228,"ist_von":1153,"fc_bis":1267,"fertig":1.0,"arbeitstage_plan":71,"arbeitstage_fc":77},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1194,"plan_bis":1304,"ist_von":1229,"fc_bis":1352,"fertig":0.381,"arbeitstage_plan":77,"arbeitstage_fc":87},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1262,"plan_bis":1363,"ist_von":1305,"fc_bis":1419,"fertig":0.0,"arbeitstage_plan":73,"arbeitstage_fc":82},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1355,"plan_bis":1384,"ist_von":1410,"fc_bis":1443,"fertig":0.0,"arbeitstage_plan":21,"arbeitstage_fc":24},{"vorgang":"Abnahme","ebene":0,"plan_von":1384,"plan_bis":1397,"ist_von":1443,"fc_bis":1457,"fertig":0.0,"arbeitstage_plan":10,"arbeitstage_fc":11}]},{"id":"P2701","name":"Pflegezentrum Rosengarten","gt":1,"nl":4,"pl":"Herr Ott","kunde":"Kunde 175","kg":"Objektkunden","status":"in Arbeit","laufend":true,"aw":3400,"nt":68.0,"gw":3468.0,"az":340.0,"fg":0.5,"fgp":0.5695,"spi":0.878,"cpi":0.942,"verzug":38,"db1fc":227.9,"db2fc":-103.3,"db2pl":116.8,"leistung":1734.0,"fakt":1040.4,"erhalten":0,"offen":1040.4,"cf":-1280.1,"ueber":[1040.4,0.0,0.0],"pv":1738.1,"ev":1525.9,"ac":1620.1,"rb":32,"rn":26,"bp":1097,"bi":1099,"ep":1428,"ef":1466,"bauleiter":"Frau Hofer","h_soll":8998,"h_ist":8015,"h_plan":17996,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":1097,"plan_bis":1137,"ist_von":1099,"fc_bis":1143,"fertig":1.0,"arbeitstage_plan":29,"arbeitstage_fc":33},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":1123,"plan_bis":1216,"ist_von":1128,"fc_bis":1231,"fertig":1.0,"arbeitstage_plan":65,"arbeitstage_fc":71},{"vorgang":"Vormontage","ebene":0,"plan_von":1183,"plan_bis":1236,"ist_von":1194,"fc_bis":1253,"fertig":1.0,"arbeitstage_plan":37,"arbeitstage_fc":40},{"vorgang":"Montage","ebene":0,"plan_von":1216,"plan_bis":1402,"ist_von":1231,"fc_bis":1437,"fertig":0.218,"arbeitstage_plan":131,"arbeitstage_fc":147},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1216,"plan_bis":1296,"ist_von":1231,"fc_bis":1319,"fertig":0.51,"arbeitstage_plan":55,"arbeitstage_fc":63},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1269,"plan_bis":1355,"ist_von":1290,"fc_bis":1385,"fertig":0.0,"arbeitstage_plan":63,"arbeitstage_fc":68},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1322,"plan_bis":1402,"ist_von":1349,"fc_bis":1437,"fertig":0.0,"arbeitstage_plan":58,"arbeitstage_fc":63},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1395,"plan_bis":1418,"ist_von":1429,"fc_bis":1455,"fertig":0.0,"arbeitstage_plan":18,"arbeitstage_fc":19},{"vorgang":"Abnahme","ebene":0,"plan_von":1418,"plan_bis":1428,"ist_von":1455,"fc_bis":1466,"fertig":0.0,"arbeitstage_plan":7,"arbeitstage_fc":9}]},{"id":"P2702","name":"Ärztehaus am Ring","gt":0,"nl":1,"pl":"Frau Lenz","kunde":"Kunde 184","kg":"Öffentliche Auftraggeber","status":"in Arbeit","laufend":true,"aw":2200,"nt":132.0,"gw":2332.0,"az":220.0,"fg":0.5849,"fgp":0.687,"spi":0.851,"cpi":0.891,"verzug":30,"db1fc":27.5,"db2fc":-188.6,"db2pl":86.2,"leistung":1363.9,"fakt":699.6,"erhalten":699.6,"offen":0,"cf":-428.3,"ueber":[0.0,0.0,0.0],"pv":1409.9,"ev":1200.3,"ac":1347.9,"rb":16,"rn":9,"bp":1128,"bi":1128,"ep":1364,"ef":1394,"bauleiter":"Frau Nowak","h_soll":6645,"h_ist":6137,"h_plan":11361,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":1128,"plan_bis":1156,"ist_von":1128,"fc_bis":1160,"fertig":1.0,"arbeitstage_plan":21,"arbeitstage_fc":24},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":1147,"plan_bis":1213,"ist_von":1149,"fc_bis":1224,"fertig":1.0,"arbeitstage_plan":46,"arbeitstage_fc":51},{"vorgang":"Vormontage","ebene":0,"plan_von":1189,"plan_bis":1227,"ist_von":1197,"fc_bis":1240,"fertig":1.0,"arbeitstage_plan":27,"arbeitstage_fc":30},{"vorgang":"Montage","ebene":0,"plan_von":1213,"plan_bis":1345,"ist_von":1224,"fc_bis":1373,"fertig":0.351,"arbeitstage_plan":93,"arbeitstage_fc":106},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1213,"plan_bis":1270,"ist_von":1224,"fc_bis":1288,"fertig":0.818,"arbeitstage_plan":40,"arbeitstage_fc":45},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1251,"plan_bis":1312,"ist_von":1266,"fc_bis":1335,"fertig":0.14,"arbeitstage_plan":44,"arbeitstage_fc":50},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1288,"plan_bis":1345,"ist_von":1309,"fc_bis":1373,"fertig":0.0,"arbeitstage_plan":42,"arbeitstage_fc":47},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1340,"plan_bis":1357,"ist_von":1367,"fc_bis":1386,"fertig":0.0,"arbeitstage_plan":12,"arbeitstage_fc":14},{"vorgang":"Abnahme","ebene":0,"plan_von":1357,"plan_bis":1364,"ist_von":1386,"fc_bis":1394,"fertig":0.0,"arbeitstage_plan":5,"arbeitstage_fc":7}]},{"id":"P2703","name":"Wohnanlage Parkterrassen","gt":3,"nl":5,"pl":"Herr Huber","kunde":"Kunde 198","kg":"Öffentliche Auftraggeber","status":"in Arbeit","laufend":true,"aw":2600,"nt":156.0,"gw":2756.0,"az":260.0,"fg":0.3491,"fgp":0.3491,"spi":1.0,"cpi":0.96,"verzug":-4,"db1fc":230.6,"db2fc":-28.4,"db2pl":80.4,"leistung":962.1,"fakt":826.8,"erhalten":0,"offen":826.8,"cf":-621.6,"ueber":[0.0,0.0,0.0],"pv":846.6,"ev":846.6,"ac":881.6,"rb":67,"rn":55,"bp":1156,"bi":1163,"ep":1454,"ef":1450,"bauleiter":"Herr Gruber","h_soll":5385,"h_ist":4179,"h_plan":15426,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":1156,"plan_bis":1192,"ist_von":1163,"fc_bis":1197,"fertig":1.0,"arbeitstage_plan":25,"arbeitstage_fc":23},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":1180,"plan_bis":1263,"ist_von":1186,"fc_bis":1266,"fertig":1.0,"arbeitstage_plan":56,"arbeitstage_fc":55},{"vorgang":"Vormontage","ebene":0,"plan_von":1233,"plan_bis":1281,"ist_von":1238,"fc_bis":1284,"fertig":0.836,"arbeitstage_plan":35,"arbeitstage_fc":34},{"vorgang":"Montage","ebene":0,"plan_von":1263,"plan_bis":1430,"ist_von":1266,"fc_bis":1427,"fertig":0.06,"arbeitstage_plan":120,"arbeitstage_fc":115},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1263,"plan_bis":1335,"ist_von":1266,"fc_bis":1335,"fertig":0.141,"arbeitstage_plan":52,"arbeitstage_fc":50},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1311,"plan_bis":1388,"ist_von":1312,"fc_bis":1387,"fertig":0.0,"arbeitstage_plan":56,"arbeitstage_fc":54},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1359,"plan_bis":1430,"ist_von":1358,"fc_bis":1427,"fertig":0.0,"arbeitstage_plan":52,"arbeitstage_fc":50},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1424,"plan_bis":1445,"ist_von":1421,"fc_bis":1441,"fertig":0.0,"arbeitstage_plan":16,"arbeitstage_fc":15},{"vorgang":"Abnahme","ebene":0,"plan_von":1445,"plan_bis":1454,"ist_von":1441,"fc_bis":1450,"fertig":0.0,"arbeitstage_plan":7,"arbeitstage_fc":7}]},{"id":"P2704","name":"Klinik West, OP-Trakt","gt":0,"nl":1,"pl":"Herr Brandl","kunde":"Kunde 160","kg":"Objektkunden","status":"in Arbeit","laufend":true,"aw":5200,"nt":104.0,"gw":5304.0,"az":520.0,"fg":0.0952,"fgp":0.1061,"spi":0.897,"cpi":0.933,"verzug":40,"db1fc":300.8,"db2fc":-268.1,"db2pl":78.7,"leistung":504.7,"fakt":0,"erhalten":0,"offen":0,"cf":43.9,"ueber":[0.0,0.0,0.0],"pv":495.4,"ev":444.2,"ac":476.1,"rb":47,"rn":28,"bp":1187,"bi":1189,"ep":1639,"ef":1679,"bauleiter":"Frau Nowak","h_soll":3509,"h_ist":2131,"h_plan":36871,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":1187,"plan_bis":1241,"ist_von":1189,"fc_bis":1248,"fertig":1.0,"arbeitstage_plan":37,"arbeitstage_fc":41},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":1223,"plan_bis":1350,"ist_von":1228,"fc_bis":1365,"fertig":0.348,"arbeitstage_plan":89,"arbeitstage_fc":97},{"vorgang":"Vormontage","ebene":0,"plan_von":1305,"plan_bis":1377,"ist_von":1316,"fc_bis":1395,"fertig":0.0,"arbeitstage_plan":52,"arbeitstage_fc":58},{"vorgang":"Montage","ebene":0,"plan_von":1350,"plan_bis":1603,"ist_von":1365,"fc_bis":1640,"fertig":0.0,"arbeitstage_plan":178,"arbeitstage_fc":193},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1350,"plan_bis":1458,"ist_von":1365,"fc_bis":1483,"fertig":0.0,"arbeitstage_plan":78,"arbeitstage_fc":85},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1422,"plan_bis":1540,"ist_von":1444,"fc_bis":1571,"fertig":0.0,"arbeitstage_plan":85,"arbeitstage_fc":90},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1494,"plan_bis":1603,"ist_von":1522,"fc_bis":1640,"fertig":0.0,"arbeitstage_plan":75,"arbeitstage_fc":80},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1594,"plan_bis":1625,"ist_von":1630,"fc_bis":1664,"fertig":0.0,"arbeitstage_plan":20,"arbeitstage_fc":25},{"vorgang":"Abnahme","ebene":0,"plan_von":1625,"plan_bis":1639,"ist_von":1664,"fc_bis":1679,"fertig":0.0,"arbeitstage_plan":11,"arbeitstage_fc":10}]},{"id":"P2705","name":"Hotel Altstadt","gt":4,"nl":3,"pl":"Frau Meyer","kunde":"Kunde 173","kg":"Objektkunden","status":"in Arbeit","laufend":true,"aw":1900,"nt":38.0,"gw":1938.0,"az":190.0,"fg":0.0482,"fgp":0.0482,"spi":1.0,"cpi":0.98,"verzug":-5,"db1fc":197.0,"db2fc":-0.5,"db2pl":31.5,"leistung":93.5,"fakt":0,"erhalten":0,"offen":0,"cf":106.0,"ueber":[0.0,0.0,0.0],"pv":82.3,"ev":82.3,"ac":84.0,"rb":65,"rn":52,"bp":1248,"bi":1253,"ep":1487,"ef":1482,"bauleiter":"Herr Schuster","h_soll":636,"h_ist":395,"h_plan":13191,"termine":[{"vorgang":"Aufmaß und Ausführungsplanung","ebene":0,"plan_von":1248,"plan_bis":1277,"ist_von":1253,"fc_bis":1280,"fertig":0.837,"arbeitstage_plan":22,"arbeitstage_fc":20},{"vorgang":"Fertigung und Beschaffung","ebene":0,"plan_von":1267,"plan_bis":1334,"ist_von":1271,"fc_bis":1335,"fertig":0.073,"arbeitstage_plan":50,"arbeitstage_fc":46},{"vorgang":"Vormontage","ebene":0,"plan_von":1310,"plan_bis":1348,"ist_von":1313,"fc_bis":1349,"fertig":0.0,"arbeitstage_plan":29,"arbeitstage_fc":26},{"vorgang":"Montage","ebene":0,"plan_von":1334,"plan_bis":1468,"ist_von":1335,"fc_bis":1464,"fertig":0.0,"arbeitstage_plan":96,"arbeitstage_fc":92},{"vorgang":"Bauabschnitt 1 (EG)","ebene":1,"plan_von":1334,"plan_bis":1391,"ist_von":1335,"fc_bis":1390,"fertig":0.0,"arbeitstage_plan":41,"arbeitstage_fc":40},{"vorgang":"Bauabschnitt 2 (OG)","ebene":1,"plan_von":1372,"plan_bis":1434,"ist_von":1372,"fc_bis":1432,"fertig":0.0,"arbeitstage_plan":45,"arbeitstage_fc":45},{"vorgang":"Bauabschnitt 3 (DG)","ebene":1,"plan_von":1411,"plan_bis":1468,"ist_von":1409,"fc_bis":1464,"fertig":0.0,"arbeitstage_plan":41,"arbeitstage_fc":40},{"vorgang":"Inbetriebnahme","ebene":0,"plan_von":1463,"plan_bis":1480,"ist_von":1459,"fc_bis":1475,"fertig":0.0,"arbeitstage_plan":14,"arbeitstage_fc":12},{"vorgang":"Abnahme","ebene":0,"plan_von":1480,"plan_bis":1487,"ist_von":1475,"fc_bis":1482,"fertig":0.0,"arbeitstage_plan":6,"arbeitstage_fc":5}]}]};</script>
+<script>
+/* dashkit.js – Bausteine für die Buch-Dashboards (6. Auflage)
+   Jeder Baustein entspricht einem Standard-Visual von Power BI.
+   Seite: 1024 x 646 px. Parameter: ?print (Druckansicht ohne Leiste), ?gut=gruen (Farbvariante). */
+const DK = (() => {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const Q = new URLSearchParams(location.search);
+  const PRINT = Q.has("print");
+  let SEITE_B = 1024, SEITE_H = 646;          // Dashboard; Einzelvisual: init({breite: 727, hoehe: …})
+  if (Q.get("gut") === "gruen") document.body.dataset.gut = "gruen";
+  if (PRINT) document.body.classList.add("print");
+
+  /* ---------------- Format ---------------- */
+  const NF = {};
+  const nf = nk => NF[nk] || (NF[nk] = new Intl.NumberFormat("de-DE", { minimumFractionDigits: nk, maximumFractionDigits: nk }));
+  const MINUS = "−", NBSP = String.fromCharCode(0xA0);
+  function zahl(v, nk = 0) { return (v < 0 ? MINUS : "") + nf(nk).format(Math.abs(v)); }
+  function delta(v, nk = 0, einheit = "") {
+    const r = Number(v.toFixed(nk));
+    const vz = r > 0 ? "+" : r < 0 ? MINUS : "±";
+    return vz + nf(nk).format(Math.abs(r)) + einheit;
+  }
+  function prozent(v, nk = 1) { return zahl(v * 100, nk) + NBSP + "%"; }
+  /* Wirkung: richtung +1 = Anstieg günstig, -1 = Anstieg ungünstig, 0 = neutral */
+  function wirkung(d, richtung, nk = 1) {
+    if (!richtung || Number(d.toFixed(nk)) === 0) return "neutral";
+    return d * richtung > 0 ? "gut" : "schlecht";
+  }
+  const FARBE = { gut: "var(--gut)", schlecht: "var(--schlecht)", neutral: "var(--ac)",
+                  ist: "var(--ac)", fc: "var(--fc)", vj: "var(--py)" };
+
+  /* ---------------- Textmessung ---------------- */
+  const ctx = document.createElement("canvas").getContext("2d");
+  function tw(t, px = 14, bold = false) {
+    ctx.font = (bold ? "bold " : "") + px + "px Arial, 'Liberation Sans', Helvetica, sans-serif";
+    return ctx.measureText(String(t)).width;
+  }
+
+  /* ---------------- DOM/SVG ---------------- */
+  function el(tag, attrs = {}, parent, text) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") e.className = v; else if (k === "style") e.style.cssText = v; else e.setAttribute(k, v);
+    }
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function sv(tag, attrs = {}, parent, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  /* ---------------- Tooltip ---------------- */
+  let tip;
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const zeilen = zeilenFn();
+      tip.textContent = "";
+      zeilen.forEach((z, i) => el(i === 0 ? "b" : "div", {}, tip, z));
+      tip.style.display = "block";
+      const r = tip.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      tip.style.left = x + "px"; tip.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+  }
+
+  /* ---------------- Seite, Skalierung, Leiste ---------------- */
+  let seite, rahmen, buehne, panel;
+  function init(o) {
+    document.title = o.titel;
+    if (o.breite) SEITE_B = o.breite;
+    if (o.hoehe) SEITE_H = o.hoehe;
+    if (!PRINT) {
+      const leiste = el("div", { class: "dk-leiste" }, document.body);
+      el("div", { class: "dk-leiste-titel" }, leiste, o.titel);
+      o.knoepfe = leiste;
+    }
+    buehne = el("div", { class: "dk-buehne" }, document.body);
+    rahmen = el("div", { class: "dk-rahmen" }, buehne);
+    seite = el("div", { class: "dk-seite", id: "seite", style: `width:${SEITE_B}px;height:${SEITE_H}px` }, rahmen);
+    panel = el("div", { class: "dk-panel" }, document.body);
+    tip = el("div", { class: "dk-tooltip" }, document.body);
+    const skalieren = () => {
+      if (PRINT) { rahmen.style.width = SEITE_B + "px"; rahmen.style.height = SEITE_H + "px"; return; }
+      const frei = panel.style.display === "block" ? 380 : 0;
+      const s = Math.max(0.4, Math.min((innerWidth - frei - 32) / SEITE_B, (innerHeight - 44 - 32) / SEITE_H));
+      seite.style.transform = `scale(${s})`;
+      rahmen.style.width = SEITE_B * s + "px"; rahmen.style.height = SEITE_H * s + "px";
+      rahmen.style.marginLeft = frei ? "16px" : "auto";
+    };
+    addEventListener("resize", skalieren);
+    DK._skalieren = skalieren;
+    skalieren();
+    return seite;
+  }
+  function box(id, x, y, w, h, cls = "") {
+    return el("div", { id, class: "dk-abs " + cls, style: `left:${x}px;top:${y}px;width:${w}px;height:${h}px` }, seite);
+  }
+  function haarlinie(y, links = 16, rechts = 16) {
+    el("div", { class: "dk-haar", style: `top:${y}px;left:${links}px;right:${rechts}px` }, seite);
+  }
+
+  /* ---------------- Kopf ---------------- */
+  function kopf(ziel, o) {
+    ziel.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, ziel);
+    el("div", { class: "dk-titel" }, l, o.titel);
+    el("div", { class: "dk-untertitel", style: "margin-top:3px" }, l, o.untertitel);
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, ziel);
+    el("div", { class: "dk-quelle" }, r, o.quelle);
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    o.legende.forEach(([farbe, text, rahmenFarbe]) => {
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rahmenFarbe ? "outline:1px solid " + rahmenFarbe + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+  }
+
+  /* ---------------- Datenschnitte (Slicer) ---------------- */
+  function knoepfe(ziel, o) {
+    const g = el("div", { class: "dk-knoepfe", role: "group" }, ziel);
+    const bs = o.optionen.map(([wert, text]) => {
+      const b = el("button", { type: "button", "aria-pressed": String(wert === o.wert) }, g, text);
+      b.addEventListener("click", () => { bs.forEach(x => x.setAttribute("aria-pressed", String(x === b))); o.onChange(wert); });
+      return b;
+    });
+    return g;
+  }
+  function schnitt(ziel, label, typ, o) {
+    const s = el("div", { class: "dk-schnitt" }, ziel);
+    el("label", {}, s, label);
+    if (typ === "knoepfe") return knoepfe(s, o);
+    const sel = el("select", { "aria-label": label, style: o.breite ? `width:${o.breite}px` : "" }, s);
+    o.optionen.forEach(([wert, text]) => { const op = el("option", { value: wert }, sel, text); if (wert === o.wert) op.selected = true; });
+    sel.addEventListener("change", () => o.onChange(sel.value));
+    return sel;
+  }
+
+  /* ---------------- KPI-Leiste (Karte mit Referenzbeschriftung) ---------------- */
+  function kpis(ziel, items) {
+    ziel.textContent = "";
+    const w = el("div", { class: "dk-kpis" }, ziel);
+    items.forEach(k => {
+      const c = el("div", { class: "dk-kpi" }, w);
+      el("div", { class: "dk-kpi-label" }, c, k.label);
+      const wz = el("div", { class: "dk-kpi-wert" + (k.wertKlasse ? " " + k.wertKlasse : "") }, c, k.wert);
+      if (k.einheit) el("span", { class: "dk-kpi-einheit" }, wz, k.einheit);
+      const d = el("div", { class: "dk-kpi-delta" }, c, (k.bezug ?? "ΔVJ") + " ");
+      el("b", { class: k.klasse }, d, k.delta);
+    });
+  }
+
+  /* ---------------- Visual-Rahmen: Titel + Botschaft ---------------- */
+  function visual(ziel, o) {
+    ziel.textContent = "";
+    ziel.classList.add("dk-visual");
+    const tz = el("div", { class: "dk-titelzeile" }, ziel);
+    const t = el("div", { class: "dk-visual-titel" }, tz, o.titel);
+    if (o.einheit) { t.appendChild(document.createTextNode(", ")); el("span", { class: "dk-einheit" }, t, o.einheit); }
+    if (o.schalter) knoepfe(tz, o.schalter);
+    if (o.botschaft !== undefined) el("div", { class: "dk-botschaft", title: o.botschaft }, ziel, o.botschaft);
+    const top = (o.botschaft !== undefined ? 42 : 24) + (o.abstand || 6);
+    return { flaeche: el("div", { style: `position:absolute;left:0;top:${top}px;right:0;bottom:0` }, ziel),
+             breite: ziel.clientWidth, hoehe: ziel.clientHeight - top };
+  }
+
+  /* ---------------- Balkendiagramm (gruppiertes Balkendiagramm) ---------------- */
+  function balken(ziel, o) {
+    const W = o.breite, n = o.zeilen.length;
+    const rh = o.zeilenhoehe || Math.floor(o.hoehe / n), bh = Math.round(rh * 0.7);
+    const H = rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vw = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.wert))))) + 8;
+    const max = Math.max(...o.zeilen.map(z => z.wert), 1e-9);
+    const pw = W - lw - vw;
+    o.zeilen.forEach((z, i) => {
+      const y = i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: lw - 10, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, z.label);
+      const bw = Math.max(z.wert > 0 ? 1 : 0, z.wert / max * pw);
+      if (z.kontur) sv("rect", { x: lw + 0.5, y: y + (rh - bh) / 2 + 0.5, width: Math.max(0, bw - 1), height: bh - 1,
+                                 fill: "#FFFFFF", stroke: z.kontur, "stroke-width": 1 }, g);
+      else sv("rect", { x: lw, y: y + (rh - bh) / 2, width: bw, height: bh, fill: z.farbe || FARBE.ist }, g);
+      sv("text", { x: lw + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.wert));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    return svg;
+  }
+
+  /* ---------------- Bevölkerungspyramide (gestapeltes Balkendiagramm, Männer negativ) ---------------- */
+  function pyramide(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 18;
+    const rh = o.zeilenhoehe || Math.floor((o.hoehe - kopfH) / n), bh = Math.round(rh * 0.72);
+    const H = kopfH + rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vl = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.m))))) + 7;
+    const vr = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.w))))) + 7;
+    const maxM = Math.max(...o.zeilen.map(z => z.m), 1e-9), maxW = Math.max(...o.zeilen.map(z => z.w), 1e-9);
+    const k = (W - lw - vl - vr - 2) / (maxM + maxW);      // ein Maßstab für beide Seiten
+    const x0 = lw + vl + maxM * k + 1;
+    sv("text", { x: x0 - 6, y: 12, "text-anchor": "end", class: "muted" }, svg, o.kopf[0]);
+    sv("text", { x: x0 + 6, y: 12, class: "muted" }, svg, o.kopf[1]);
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: 0, y: y + rh / 2, dy: "0.35em" }, g, z.label);
+      const bm = z.m * k, bw = z.w * k;
+      sv("rect", { x: x0 - 1 - bm, y: y + (rh - bh) / 2, width: bm, height: bh, fill: FARBE.ist }, g);
+      sv("rect", { x: x0 + 1, y: y + (rh - bh) / 2, width: bw, height: bh, fill: FARBE.ist }, g);
+      sv("text", { x: x0 - 1 - bm - 5, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, o.fmt(z.m));
+      sv("text", { x: x0 + 1 + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.w));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    sv("line", { x1: x0, x2: x0, y1: kopfH - 2, y2: H, stroke: "#FFFFFF", "stroke-width": 2 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Gestapeltes Säulendiagramm ---------------- */
+  function saeulen(ziel, o) {
+    const W = o.breite, H = o.hoehe, n = o.spalten.length;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.segNamen.map(t => tw(t)))) + 10;
+    const oben = 20, unten = 20, PH = H - oben - unten;
+    const slot = (W - lw) / n, bw = Math.min(26, slot * 0.72);
+    const max = Math.max(...o.spalten.map(s => s.segs.reduce((a, b) => a + b, 0)), 1e-9);
+    const k = PH / max, basis = oben + PH;
+    o.spalten.forEach((s, i) => {
+      const cx = lw + slot * i + slot / 2, x = cx - bw / 2;
+      const g = sv("g", {}, svg);
+      let y = basis, summe = 0;
+      s.segs.forEach((v, j) => {
+        const h = v * k;
+        sv("rect", { x, y: y - h, width: bw, height: Math.max(0, h - (j < s.segs.length - 1 ? 0 : 0)),
+                     fill: FARBE[s.szenario] }, g);
+        if (j > 0) sv("line", { x1: x - 1, x2: x + bw + 1, y1: y, y2: y, stroke: "#FFFFFF", "stroke-width": 2 }, g);
+        if (i === 0 && h >= 15) sv("text", { x: lw - 10, y: y - h / 2, dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, o.segNamen[j]);
+        y -= h; summe += v;
+      });
+      sv("text", { x: cx, y: y - 5, "text-anchor": "middle" }, g, o.fmt(summe));
+      sv("text", { x: cx, y: H - 3, "text-anchor": "middle" }, g, s.label);
+      const hit = sv("rect", { x: lw + slot * i, y: 0, width: slot, height: H, fill: "transparent" }, g);
+      if (o.tooltip) tooltip(hit, () => o.tooltip(s, summe));
+    });
+    sv("line", { x1: lw - 2, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Matrix / Tabelle mit Datenbalken ----------------
+     Spaltentypen: (leer) Zahl rechtsbündig über s.fmt · "text" linksbündig · "delta" Abweichung mit Balken
+     an einer Mittellinie, gefärbt nach Wirkung (s.richtung) · "anteil" Fortschritt 0..1 als Balken ab Null.
+     null-Werte erscheinen als „–“ ohne Balken. o.zeilenhoehe (Standard 21), o.onSort(key) macht Köpfe klickbar. */
+  function matrix(ziel, o) {
+    ziel.textContent = "";
+    const zh = o.zeilenhoehe || 21, H = zh - 3;
+    const t = el("table", { class: "dk-matrix" }, ziel);
+    const kopf = el("tr", {}, el("thead", {}, t));
+    o.spalten.forEach(s => {
+      const st = (s.breite ? `width:${s.breite}px;` : "") + (s.typ === "delta" || s.typ === "anteil" ? "text-align:center;" : "") +
+                 (s.typ === "text" ? "text-align:left;" : "");
+      const th = el("th", s.id ? { style: st, id: s.id } : { style: st }, kopf, s.titel);
+      if (o.onSort && !PRINT) {
+        th.classList.add("dk-sortierbar");
+        th.title = "Klick sortiert";
+        th.addEventListener("click", () => o.onSort(s.key));
+        if (o.sortierung && o.sortierung.key === s.key) th.appendChild(document.createTextNode(o.sortierung.ab ? " ▾" : " ▴"));
+      }
+    });
+    const tb = el("tbody", {}, t);
+    // Achse der Abweichungsbalken proportional (wie „Achse: automatisch“ bei Datenbalken in Power BI)
+    const spanne = {};
+    o.spalten.filter(s => s.typ === "delta").forEach(s => {
+      const w = o.zeilen.filter(z => !z.summe && z.werte[s.key] != null).map(z => z.werte[s.key]);
+      spanne[s.key] = { neg: Math.max(0, ...w.map(v => -v)), pos: Math.max(0, ...w) };
+    });
+    const hoehe = o.zeilenhoehe ? `height:${zh}px` : "";
+    o.zeilen.forEach(z => {
+      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key;
+      // Trennlinie über einer neuen Gruppe: an der Vorzeile setzen (im border-collapse gewinnt die obere Zelle)
+      if (z.trenner && tb.lastChild) tb.lastChild.classList.add("dk-trenner");
+      const tr = el("tr", { class: (z.summe ? "dk-summe" : "dk-zeile") + (blass ? " dk-blass" : "") }, tb);
+      o.spalten.forEach((s, j) => {
+        if (j === 0) { el("td", { style: hoehe }, tr, z.label); return; }
+        const v = z.werte[s.key];
+        if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v); return; }
+        if (s.typ !== "delta" && s.typ !== "anteil") { el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v)); return; }
+        const td = el("td", { class: "dk-dbalken", style: hoehe }, tr);
+        const W = s.breite - 8, svg = sv("svg", { width: W, height: H, style: "display:block" }, td);
+        if (s.typ === "anteil") {
+          const txtW = s.textBreite || 48, pw = W - txtW - 2;
+          sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end", style: "font-size:14px" }, svg,
+             v == null ? "–" : zahl(v * 100, 0) + NBSP + "%");
+          if (v != null) sv("rect", { x: txtW, y: (H - 10) / 2, width: Math.max(v > 0 ? 1 : 0, Math.min(1, v) * pw), height: 10, fill: FARBE.ist }, svg);
+          sv("line", { x1: txtW, x2: txtW, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+          return;
+        }
+        const txtW = s.textBreite || 50, sp = spanne[s.key];
+        const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
+        const kl = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 1);
+        sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
+                     style: `font-size:14px;fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]};font-weight:${z.summe ? "bold" : "normal"}` },
+           svg, v == null ? "–" : delta(v, s.nk ?? 1));
+        if (!z.summe && v != null) {
+          const bwid = Math.abs(v) * k;
+          sv("rect", { x: v >= 0 ? mitte : mitte - bwid, y: (H - 10) / 2, width: bwid, height: 10, fill: FARBE[kl] }, svg);
+        }
+        sv("line", { x1: mitte, x2: mitte, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+      });
+      if (!z.summe && o.onClick) tr.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip && !z.summe) tooltip(tr, () => o.tooltip(z));
+    });
+    return t;
+  }
+
+  /* ---------------- Streudiagramm (Punktdiagramm mit Größe) ----------------
+     o.punkte: [{key, x, y, g}] – g bestimmt die Kreisfläche. o.x / o.y: {min, max, ticks, titel, fmt}.
+     o.linien: {x, y} Konstantenlinien; o.felder: [{ecke: "ol"|"or"|"ul"|"ur", text}] Beschriftung der Quadranten. */
+  function streuung(ziel, o) {
+    const W = o.breite, H = o.hoehe;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const fx = o.x.fmt || String, fy = o.y.fmt || String;
+    const links = Math.ceil(Math.max(...o.y.ticks.map(t => tw(fy(t))))) + 8;
+    const rechts = Math.ceil(tw(fx(o.x.ticks[o.x.ticks.length - 1])) / 2) + 2;
+    const oben = 22, unten = 38, PW = W - links - rechts, PH = H - oben - unten;
+    const sx = v => links + (v - o.x.min) / (o.x.max - o.x.min) * PW;
+    const sy = v => oben + PH - (v - o.y.min) / (o.y.max - o.y.min) * PH;
+    sv("text", { x: 0, y: 12, class: "muted" }, svg, o.y.titel);
+    sv("text", { x: links + PW, y: H - 3, "text-anchor": "end", class: "muted" }, svg, o.x.titel);
+    o.y.ticks.forEach(t => sv("text", { x: links - 6, y: sy(t), dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, fy(t)));
+    o.x.ticks.forEach(t => sv("text", { x: sx(t), y: oben + PH + 16, "text-anchor": "middle", class: "muted" }, svg, fx(t)));
+    if (o.linien) {
+      const st = { stroke: "#9A9A9A", "stroke-width": 1, "stroke-dasharray": "3 3" };
+      if (o.linien.x != null) sv("line", { x1: sx(o.linien.x), x2: sx(o.linien.x), y1: oben, y2: oben + PH, ...st }, svg);
+      if (o.linien.y != null) sv("line", { x1: links, x2: links + PW, y1: sy(o.linien.y), y2: sy(o.linien.y), ...st }, svg);
+    }
+    (o.felder || []).forEach(f => {
+      const l = f.ecke[1] === "l", ob = f.ecke[0] === "o";
+      sv("text", { x: l ? links + 6 : links + PW - 6, y: ob ? oben + 13 : oben + PH - 6, "text-anchor": l ? "start" : "end",
+                   class: "muted" }, svg, f.text);
+    });
+    sv("line", { x1: links, x2: links, y1: oben, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    sv("line", { x1: links, x2: links + PW, y1: oben + PH, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    const gMax = Math.max(...o.punkte.map(p => p.g || 0), 1e-9), rMax = o.rMax || 13, rMin = o.rMin || 3;
+    const kreise = o.punkte.slice().sort((a, b) => (b.g || 0) - (a.g || 0))
+      .map(p => ({ p, cx: sx(p.x), cy: sy(p.y), r: Math.max(rMin, Math.sqrt((p.g || 0) / gMax) * rMax) }));
+    const gruppen = new Map();
+    kreise.forEach(({ p, cx, cy, r }) => {
+      const blass = o.auswahl && !o.auswahl(p);
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("circle", { cx, cy, r, fill: p.farbe || FARBE.ist, "fill-opacity": 0.8, stroke: "#FFFFFF", "stroke-width": 1 }, g);
+      const hit = sv("circle", { cx, cy, r: Math.max(r, 6), fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(p.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(p));
+      gruppen.set(p, g);
+    });
+    // Beschriftungen nach allen Kreisen: rechts, links, oben, unten – erste Lage ohne Überdeckung
+    const belegt = [];
+    const schneidetKreis = (b, k) => {
+      const nx = Math.max(b.x, Math.min(k.cx, b.x + b.w)), ny = Math.max(b.y, Math.min(k.cy, b.y + b.h));
+      return (nx - k.cx) ** 2 + (ny - k.cy) ** 2 < (k.r + 1) ** 2;
+    };
+    const schneidet = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    kreise.filter(k => k.p.label).forEach(k => {
+      const w = tw(k.p.label), h = 16, { cx, cy, r } = k;
+      const lagen = [[cx + r + 4, cy - h / 2], [cx - r - 4 - w, cy - h / 2], [cx - w / 2, cy - r - 2 - h], [cx - w / 2, cy + r + 2]];
+      const frei = b => b.x >= links && b.x + b.w <= links + PW && b.y >= oben && b.y + b.h <= oben + PH &&
+        !kreise.some(a => a !== k && schneidetKreis(b, a)) && !belegt.some(c => schneidet(b, c));
+      const b = lagen.map(([x, y]) => ({ x, y, w, h })).find(frei) || { x: lagen[0][0], y: lagen[0][1], w, h };
+      belegt.push(b);
+      sv("text", { x: b.x, y: b.y + h / 2, dy: "0.35em" }, gruppen.get(k.p), k.p.label);
+    });
+    return svg;
+  }
+
+  /* ---------------- Berichtsdesign für Power BI (Theme-JSON) ---------------- */
+  function thema() {
+    const GUT = getComputedStyle(document.body).getPropertyValue("--gut").trim() || "#00806B";
+    return { name: "6. Auflage – Buchstil", dataColors: ["#3A3F44", "#8F8F8F", "#C9C9C9", GUT, "#C62828"],
+      background: "#FFFFFF", foreground: "#1A1A1A", tableAccent: "#3A3F44", good: GUT, neutral: "#8F8F8F", bad: "#C62828",
+      maximum: "#3A3F44", center: "#C9C9C9", minimum: "#F6F6F6",
+      textClasses: { callout: { fontSize: 19.5, fontFace: "Arial", color: "#1A1A1A" },
+                     title: { fontSize: 12, fontFace: "Arial", color: "#1A1A1A" },
+                     header: { fontSize: 10.5, fontFace: "Arial", color: "#4D4D4D" },
+                     label: { fontSize: 10.5, fontFace: "Arial", color: "#1A1A1A" } },
+      visualStyles: { "*": { "*": { border: [{ show: false }], dropShadow: [{ show: false }], background: [{ show: false }] } } } };
+  }
+
+  /* ---------------- Ebenen der Lernplattform ---------------- */
+  function download(name, inhalt, typ = "text/csv;charset=utf-8") {
+    const blob = new Blob([String.fromCharCode(0xFEFF) + inhalt], { type: typ });
+    const a = el("a", { href: URL.createObjectURL(blob), download: name }, document.body);
+    a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function ebenen(o) {
+    if (PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    let modus = null;
+    const marken = [];
+    const knopf = (text, fn) => { const b = el("button", { type: "button", "aria-pressed": "false" }, leiste, text); b.addEventListener("click", fn); return b; };
+    const kRegeln = knopf("Designregeln", () => umschalten("regeln"));
+    const kNachbau = knopf("Nachbau in Power BI", () => umschalten("nachbau"));
+    const kTab = knopf("Werte als Tabelle", () => umschalten("tabelle"));
+    knopf("Daten (CSV)", () => download(o.csv.name, o.csv.text()));
+    function markenWeg() { marken.forEach(m => m.remove()); marken.length = 0; }
+    function markeSetzen(eintrag, text, cls) {
+      const z = document.getElementById(eintrag.ziel);
+      if (!z) return;
+      const [dx, dy] = eintrag.versatz || [0, 0];
+      const sr = seite.getBoundingClientRect(), r = z.getBoundingClientRect(), sk = sr.width / SEITE_B;
+      // anker "rechts" (Standard): Marke auf der rechten oberen Ecke des Ziels; "links": links neben dem Ziel
+      const x = eintrag.anker === "links" ? (r.left - sr.left) / sk - 28 : (r.right - sr.left) / sk - 22;
+      const m = el("div", { class: "dk-marke " + cls, style: `left:${x + dx}px;top:${(r.top - sr.top) / sk - 4 + dy}px` }, seite, text);
+      m.addEventListener("click", () => aktiv(text));
+      marken.push(m);
+    }
+    function aktiv(text) {
+      panel.querySelectorAll(".dk-eintrag").forEach(e => e.classList.toggle("aktiv", e.dataset.marke === text));
+      marken.forEach(m => m.classList.toggle("aktiv", m.textContent === text));
+      const e = panel.querySelector(`.dk-eintrag[data-marke="${text}"]`);
+      if (e) e.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+    function umschalten(m) {
+      modus = modus === m ? null : m;
+      [kRegeln, kNachbau, kTab].forEach((b, i) => b.setAttribute("aria-pressed", String(modus === ["regeln", "nachbau", "tabelle"][i])));
+      markenWeg(); panel.textContent = "";
+      panel.style.display = modus ? "block" : "none";
+      DK._skalieren();
+      if (modus === "regeln") {
+        el("h2", {}, panel, "Designregeln (SUCCESS)");
+        el("div", { class: "dk-panel-intro" }, panel, "SUCCESS-Formel nach Hichert/Faisst (IBCS): Say, Unify, Condense, Check, Express, Simplify, Structure. Die Nummern im Dashboard zeigen, wo eine Regel angewendet ist.");
+        o.regeln.forEach(r => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": String(r.nr) }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, r.nr + "."); el("span", {}, k, r.titel);
+          el("div", { class: "dk-regel" }, e, r.regel);
+          el("div", {}, e, r.text);
+          markeSetzen(r, String(r.nr), "");
+        });
+      } else if (modus === "nachbau") {
+        el("h2", {}, panel, "Nachbau in Power BI");
+        el("div", { class: "dk-panel-intro" }, panel, o.nachbauIntro);
+        if (o.theme) { const b = el("button", { type: "button", style: "margin-bottom:10px;font:inherit;padding:5px 10px;border:1px solid #9A9A9A;background:#fff;border-radius:3px;cursor:pointer" }, panel, "Berichtsdesign (JSON) herunterladen");
+          b.addEventListener("click", () => download("berichtsdesign.json", JSON.stringify(o.theme, null, 2), "application/json")); }
+        o.nachbau.forEach(n => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": n.id }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, n.id); el("span", {}, k, n.titel);
+          const dl = el("dl", {}, e);
+          [["Visual", n.visual], ["Felder", n.felder], ["Format", n.format], ["Hinweis", n.hinweis]].forEach(([a, b]) => {
+            if (!b) return; el("dt", {}, dl, a); el("dd", {}, dl, b);
+          });
+          markeSetzen(n, n.id, "nachbau");
+        });
+      } else if (modus === "tabelle") {
+        el("h2", {}, panel, "Werte als Tabelle");
+        el("div", { class: "dk-panel-intro" }, panel, "Alle Werte der Visuals in der aktuellen Filterung (entspricht „Als Tabelle anzeigen“ in Power BI).");
+        o.tabellen().forEach(tab => {
+          el("div", { style: "font-weight:bold;margin:12px 0 4px" }, panel, tab.titel);
+          const t = el("table", { class: "dk-matrix" }, panel);
+          const hr = el("tr", {}, el("thead", {}, t));
+          tab.kopf.forEach(h => el("th", {}, hr, h));
+          const tb = el("tbody", {}, t);
+          tab.zeilen.forEach(z => { const tr = el("tr", {}, tb); z.forEach(c => el("td", {}, tr, c)); });
+        });
+      }
+    }
+    DK._ebenenNeu = () => { if (modus) { const m = modus; modus = null; umschalten(m); } };
+  }
+
+  return { PRINT, NBSP, zahl, delta, prozent, wirkung, FARBE, tw, el, sv, init, box, haarlinie, kopf, schnitt, knoepfe,
+           kpis, visual, balken, pyramide, saeulen, matrix, streuung, thema, ebenen, download };
+})();
+
+</script>
+<script>
+/* RAHMEN-ANFANG */
+/* Seitenrahmen des Controlling-Cockpits (Kap. 3.9, 6. Auflage) – Version 1.0. Gemeinsamer Teil aller Cockpitseiten.
+   Quelle: quellen/kap3/_cockpit/rahmen.js; in die Seiten kopiert mit rahmen_einsetzen.py – in der Seite nicht ändern.
+   Erwartet dashkit (DK) und DATA.rahmen (im daten_*.py: G["rahmen_daten"](STEM)). Beschreibung: _cockpit/README.md.
+   RAHMEN.seite({untertitel, legende, navigation, filterLinie}) → {kopf, filter, inhalt: {x, y, b, h}, nav}
+   RAHMEN.bullet(flaeche, {...}) · RAHMEN.tooltip(ziel, fn) · RAHMEN.link(parent, text, stem) · RAHMEN.mio(v, nk) ·
+   RAHMEN.zeitraum(m0, m1) · RAHMEN.monat(m) */
+const RAHMEN = (() => {
+  "use strict";
+  const { el, sv, tw, zahl, delta, wirkung, FARBE, NBSP } = DK;
+  const R = (typeof DATA !== "undefined" && DATA.rahmen) || {};
+  const NAV_B = 200;
+  const LEGENDE = {
+    ist: ["var(--ac)", "Ist"], plan: ["#FFFFFF", "Plan", "var(--ac)"], vj: ["var(--py)", "Vorjahr"],
+    fc: ["var(--fc)", "Forecast"], gut: ["var(--gut)", "günstig"], schlecht: ["var(--schlecht)", "ungünstig"],
+  };
+  const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
+                  "November", "Dezember"];
+  el("style", {}, document.head, `
+    .rh-titel { font-size: 22px; font-weight: bold; white-space: nowrap; }
+    .rh-titel .rh-bereich { font-weight: normal; color: var(--muted); }
+    .rh-titel a.rh-link, .rh-titel a.rh-link:visited { color: inherit; text-decoration: none; }
+    body:not(.print) .rh-titel a.rh-link:hover { text-decoration: underline; }
+    a.rh-link, a.rh-link:visited { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+    a.rh-link:hover { color: var(--ac); text-decoration-thickness: 2px; }
+    .rh-nav { font-size: 14px; line-height: 18px; }
+    .rh-nav .rh-kopf { font-weight: bold; margin: 0 0 4px; white-space: nowrap; }
+    .rh-nav ul { list-style: none; margin: 0 0 12px; padding: 0; }
+    .rh-nav li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rh-nav li.rh-aktiv { font-weight: bold; }
+    .rh-leiste { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 14px; }
+    .rh-leiste select { font: inherit; font-size: 14px; height: 28px; border: 1px solid #9A9A9A; border-radius: 3px;
+      background: #FFFFFF; color: var(--text); max-width: 260px; }
+    .dk-leiste .dk-leiste-titel { margin-right: 18px; }
+    .rh-vlinie { position: absolute; width: 0; border-left: 1px solid var(--linie); }`);
+
+  /* ---------- Hilfen ---------- */
+  const mio = (v, nk = 1) => zahl(v / 1000, nk);
+  const monat = m => MONATE[((m % 12) + 12) % 12];
+  const jahr = m => 2024 + Math.floor(m / 12);
+  function zeitraum(m0, m1) {
+    if (m0 === m1) return `${monat(m0)} ${jahr(m0)}`;
+    return jahr(m0) === jahr(m1) ? `${monat(m0)}–${monat(m1)} ${jahr(m1)}` : `${monat(m0)} ${jahr(m0)} – ${monat(m1)} ${jahr(m1)}`;
+  }
+  function link(parent, text, stem, attrs = {}) {
+    if (!stem) return el("span", attrs, parent, text);
+    return el("a", { class: "rh-link", href: stem + ".html", ...attrs }, parent, text);
+  }
+  const tip = () => document.querySelector(".dk-tooltip");
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const t = tip();
+      t.textContent = "";
+      zeilenFn().filter(Boolean).forEach((z, i) => el(i === 0 ? "b" : "div", {}, t, z));
+      t.style.display = "block";
+      const r = t.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      t.style.left = x + "px"; t.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip().style.display = "none"; });
+  }
+  const bereich = id => (R.bereiche || []).find(b => b.id === id) || {};
+  const aktuellerBereich = () => bereich(R.bereich);
+
+  /* ---------- Kopf: Brotkrume „Bereich › Seite“, Untertitel, Stand, Legende ---------- */
+  function kopf(box, o) {
+    box.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, box);
+    const t = el("div", { class: "rh-titel" }, l);
+    const b = aktuellerBereich();
+    const ziel = R.ist_start ? (R.bereich === "cockpit" ? null : R.startmenue) : b.start;
+    const bs = el("span", { class: "rh-bereich" }, t);
+    link(bs, b.name || "Controlling-Cockpit", ziel, { id: "rh-krume" });
+    t.appendChild(document.createTextNode(" › "));
+    el("span", {}, t, o.titel || R.titel || "");
+    el("div", { class: "dk-untertitel", style: "margin-top:3px;white-space:nowrap" }, l, o.untertitel || "");
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, box);
+    el("div", { class: "dk-quelle", id: "rh-stand" }, r, "Stand " + (R.stand || ""));
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    (o.legende || ["ist", "plan", "vj", "fc"]).forEach(k => {
+      const [farbe, text, rand] = LEGENDE[k];
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rand ? "outline:1px solid " + rand + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+    // Platzprüfung: Titel und Untertitel dürfen Stand und Legende nicht berühren
+    const frei = box.clientWidth - Math.max(r.querySelector("#rh-stand").offsetWidth, lg.offsetWidth) - 16;
+    if (t.offsetWidth > frei || l.querySelector(".dk-untertitel").offsetWidth > box.clientWidth - lg.offsetWidth - 16)
+      console.error("Rahmen: Titel oder Untertitel zu lang für den Kopf");
+  }
+
+  /* ---------- Navigation ---------- */
+  function navLeiste() {
+    if (DK.PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    if (!leiste) return;
+    const nav = el("nav", { class: "rh-leiste", "aria-label": "Cockpit-Navigation" });
+    leiste.insertBefore(nav, leiste.children[1] || null);
+    if (R.bereich !== "cockpit") link(nav, "Startmenü", R.startmenue);
+    const b = aktuellerBereich();
+    if (!R.ist_start && b.start) link(nav, "Start-Cockpit " + b.name, b.start);
+    const sel = el("select", { "aria-label": "Seite wählen" }, nav);
+    const gruppe = (label, liste) => {
+      const g = el("optgroup", { label }, sel);
+      liste.forEach(s => { const op = el("option", { value: s.stem }, g, s.titel); if (s.stem === R.stem) op.selected = true; });
+    };
+    gruppe(b.name || "Cockpit", (R.seiten || []).filter(s => s.art === "V"));
+    gruppe("Start-Cockpits", (R.bereiche || []).filter(x => x.start && x.id !== R.bereich)
+      .map(x => ({ stem: x.start, titel: x.name })));
+    sel.addEventListener("change", () => { if (sel.value !== R.stem) location.href = sel.value + ".html"; });
+  }
+  function navSpalte(box, o = {}) {
+    box.textContent = "";
+    box.classList.add("rh-nav");
+    const b = aktuellerBereich();
+    el("div", { class: "rh-kopf", id: "rh-nav-kopf" }, box, o.titel || "Analysen " + (b.name || ""));
+    const ul = el("ul", { id: "rh-nav-liste" }, box);
+    (R.seiten || []).filter(s => s.art === "V" && s.stem !== R.stem).forEach(s => {
+      const li = el("li", { title: s.caption }, ul);
+      link(li, s.titel, s.stem);
+    });
+    el("div", { class: "rh-kopf" }, box, "Weitere Bereiche");
+    const ul2 = el("ul", { id: "rh-nav-bereiche" }, box);
+    (R.bereiche || []).filter(x => x.id !== R.bereich && x.id !== "cockpit")
+      .forEach(x => link(el("li", {}, ul2), x.name, x.start));
+    link(el("li", {}, ul2), "Startmenü", R.startmenue);
+    if (box.scrollHeight > box.clientHeight + 1) console.error("Rahmen: Navigation passt nicht in die Spalte");
+    box.querySelectorAll("li").forEach(li => { if (li.scrollWidth > li.clientWidth + 1) console.error("Rahmen: Navigationseintrag gekürzt: " + li.textContent); });
+  }
+
+  /* ---------- Seite ---------- */
+  function seite(o = {}) {
+    DK.init({ titel: R.caption || R.titel || document.title });
+    navLeiste();
+    const spalte = o.navigation === "spalte";
+    const W = spalte ? 992 - NAV_B - 20 : 992;
+    const k = DK.box("kopf", 16, 10, 992, 46);
+    kopf(k, o);
+    DK.haarlinie(62);
+    const filter = DK.box("filter", 16, 68, W, 46, "dk-filter");
+    filter.style.justifyContent = "flex-start";
+    if (o.filterLinie !== false) DK.haarlinie(122, 16, spalte ? 1024 - 16 - W : 16);
+    let nav = null;
+    if (spalte) {
+      el("div", { class: "rh-vlinie", style: `left:${16 + W + 10}px;top:68px;height:574px` }, document.getElementById("seite"));
+      nav = DK.box("navigation", 16 + W + 20, 68, NAV_B, 574);
+      navSpalte(nav, o.nav || {});
+    }
+    return { kopf: k, filter, nav, inhalt: { x: 16, y: 130, b: W, h: 512 }, kopfNeu: oo => kopf(k, { ...o, ...oo }) };
+  }
+
+  /* ---------- Bullet-Chart (Start-Cockpits): Ist anthrazit, Vorjahr grau, Plan als Strich ----------
+     o.zeilen: [{key, label, einheit, ist, plan, vj, fmt(v), richtung, prozent?, hinweis?}] – prozent: true für
+     Quoten (Δ in %-Pkt.), sonst Δ in % des Vergleichswerts. o.auswahl, o.onClick(key), o.tooltip(z) optional. */
+  function bullet(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 20;
+    const rh = Math.floor((o.hoehe - kopfH) / n);
+    const svg = sv("svg", { width: W, height: kopfH + rh * n, role: "img", "aria-label": o.aria || "Bullet-Charts" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => Math.max(tw(z.label, 14, true), tw(z.einheit || ""))))) + 14;
+    const sp = o.spalten || [["Ist", 74], ["ΔPL", 96], ["ΔVJ", 96]];
+    const rw = sp.reduce((s, x) => s + x[1], 0) + 8;
+    const bw = W - lw - rw;
+    const dTxt = (z, ref) => {
+      if (ref == null || z.ist == null) return ["–", "neutral"];
+      const d = z.prozent ? (z.ist - ref) * 100 : (z.ist - ref) / Math.abs(ref) * 100;
+      return [delta(d, 1, z.prozent ? NBSP + "%-Pkt." : NBSP + "%"), wirkung(d, z.richtung ?? 1, 1)];
+    };
+    const kopf = sv("g", { id: "bu-kopf" }, svg);
+    let x0 = W - rw + 8;
+    sp.forEach(([t, w]) => { sv("text", { x: x0 + w, y: 13, "text-anchor": "end", class: "muted" }, kopf, t); x0 += w; });
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, yc = y + rh / 2, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (blass ? " dk-blass" : ""), id: "bu-" + z.key }, svg);
+      sv("text", { x: 0, y: yc - 8, dy: "0.35em", style: "font-weight:bold" }, g, z.label);
+      if (z.einheit) sv("text", { x: 0, y: yc + 9, dy: "0.35em", class: "muted" }, g, z.einheit);
+      const werte = [z.ist, z.plan, z.vj].filter(v => v != null);
+      const lo = Math.min(0, ...werte), hi = Math.max(...werte) * 1.08 || 1;
+      const sx = v => lw + (v - lo) / (hi - lo) * bw;
+      const bh = Math.min(24, rh * 0.62);
+      if (z.vj != null) sv("rect", { x: Math.min(sx(0), sx(z.vj)), y: yc - bh / 2, width: Math.abs(sx(z.vj) - sx(0)), height: bh, fill: FARBE.vj }, g);
+      if (z.ist != null) sv("rect", { x: Math.min(sx(0), sx(z.ist)), y: yc - bh / 6, width: Math.abs(sx(z.ist) - sx(0)), height: bh / 3, fill: FARBE.ist }, g);
+      if (z.plan != null) sv("line", { x1: sx(z.plan), x2: sx(z.plan), y1: yc - bh * 0.5 - 3, y2: yc + bh * 0.5 + 3, stroke: "#1A1A1A", "stroke-width": 2.5 }, g);
+      sv("line", { x1: sx(0), x2: sx(0), y1: yc - bh / 2 - 4, y2: yc + bh / 2 + 4, stroke: "#8C8C8C", "stroke-width": 1 }, g);
+      let x = W - rw + 8;
+      const zellen = [[z.ist == null ? "–" : z.fmt(z.ist), "font-weight:bold"]];
+      [z.plan, z.vj].forEach(ref => { const [t, kl] = dTxt(z, ref); zellen.push([t, `fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]}`]); });
+      zellen.forEach(([t, st], c) => { x += sp[c][1]; sv("text", { x, y: yc, dy: "0.35em", "text-anchor": "end", style: st }, g, t); });
+      if (tw(z.fmt(z.ist ?? 0), 14, true) > sp[0][1] - 6) console.error("Bullet: Wert zu breit: " + z.label);
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      tooltip(hit, () => (o.tooltip ? o.tooltip(z) : [z.label + (z.einheit ? ", " + z.einheit : ""),
+        `Ist ${z.ist == null ? "–" : z.fmt(z.ist)} · Plan ${z.plan == null ? "–" : z.fmt(z.plan)} · Vorjahr ${z.vj == null ? "–" : z.fmt(z.vj)}`,
+        `ΔPL ${dTxt(z, z.plan)[0]} · ΔVJ ${dTxt(z, z.vj)[0]}`, z.hinweis, o.onClick ? "Klick hebt hervor" : ""]));
+    });
+    return svg;
+  }
+
+  return { seite, kopf, navSpalte, bullet, tooltip, link, mio, monat, jahr, zeitraum, daten: R, NAV_B, LEGENDE };
+})();
+/* RAHMEN-ENDE */
+/* PROJEKT-HELFER-ANFANG */
+/* Gemeinsame Bausteine der Projektseiten (Abb. 3.150–3.158) – Quelle: quellen/kap3/_cockpit/bereich_projekte_helfer.js,
+   in die Seiten kopiert mit bereich_projekte_einsetzen.py; in der Seite nicht ändern. Erwartet DK und RAHMEN.
+   PJH.tabelle(ziel, {...}) – Tabelle mit Gruppenkopf, Abweichungs- und Anteilsbalken, gefärbten Kennzahlen
+   PJH.bullet(ziel, {...}) – Bullet-Charts mit Abweichung in %, %-Pkt. oder Einheiten
+   PJH.datum(t) · PJH.param(name) · PJH.seite(stem, projekt) · PJH.legende(ziel, eintraege) · PJH.passt(texte, breite) */
+const PJH = (() => {
+  "use strict";
+  const { el, sv, tw, zahl, delta, wirkung, FARBE, NBSP } = DK;
+  el("style", {}, document.head, `
+    table.pj-tab { table-layout: fixed; width: auto; }
+    .pj-tab th { overflow: hidden; }
+    .pj-tab th.pj-gruppe { text-align: center; border-bottom: none; padding-bottom: 1px; color: var(--text); }
+    .pj-tab th.pj-gruppe span { display: block; border-bottom: 1px solid #9A9A9A; margin: 0 3px; padding-bottom: 1px; }
+    .pj-tab th.pj-gruppe.pj-leer span { border-bottom: none; }
+    .pj-tab th.pj-links, .pj-tab td.pj-links { text-align: left; }
+    .pj-tab th.pj-mitte { text-align: center; }
+    .pj-tab td { overflow: hidden; text-overflow: ellipsis; }
+    .pj-tab tr.pj-fett td { font-weight: bold; }
+    .pj-tab tr.pj-linie td { border-top: 1px solid #9A9A9A; }
+    .pj-tab tr.pj-markiert td { background: #EFEFEF; }
+    .pj-leg { display: flex; gap: 14px; font-size: 14px; color: var(--muted); align-items: center; }
+    .pj-leg span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+    .pj-info { font-size: 14px; }
+    .pj-info td { padding: 1px 10px 1px 0; vertical-align: top; white-space: nowrap; }
+    .pj-info td:first-child { color: var(--muted); }`);
+
+  const zwei = n => String(n).padStart(2, "0");
+  const dat = t => new Date(Date.UTC(2024, 0, 1 + t));
+  const datum = t => { const d = dat(t); return `${zwei(d.getUTCDate())}.${zwei(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`; };
+  const param = n => new URLSearchParams(location.search).get(n);
+  const seite = (stem, projekt) => stem + ".html" + (projekt ? "?projekt=" + encodeURIComponent(projekt) : "");
+  const passt = (texte, b) => texte.find(t => tw(t) <= b) || texte[texte.length - 1];
+  const farbe = kl => (kl === "neutral" ? "var(--text)" : FARBE[kl]);
+
+  /* Legende innerhalb eines Visuals: [{form: "kreis" | "ring" | "rechteck" | "rahmen" | "strich", farbe, text}] */
+  function legende(ziel, eintraege) {
+    const lg = el("div", { class: "pj-leg" }, ziel);
+    eintraege.forEach(e => {
+      const s = el("span", {}, lg);
+      const svg = sv("svg", { width: 14, height: 14 }, s);
+      const f = e.farbe || "var(--ac)";
+      if (e.form === "kreis") sv("circle", { cx: 7, cy: 7, r: 6, fill: f }, svg);
+      else if (e.form === "ring") sv("circle", { cx: 7, cy: 7, r: 5.5, fill: "#FFFFFF", stroke: f, "stroke-width": 1.2 }, svg);
+      else if (e.form === "rahmen") sv("rect", { x: 1.5, y: 1.5, width: 11, height: 11, fill: "#FFFFFF", stroke: f, "stroke-width": 1 }, svg);
+      else if (e.form === "strich") sv("line", { x1: 7, x2: 7, y1: 0, y2: 14, stroke: f, "stroke-width": 2.5 }, svg);
+      else sv("rect", { x: 1, y: 1, width: 12, height: 12, fill: f }, svg);
+      s.appendChild(document.createTextNode(e.text));
+    });
+    return lg;
+  }
+
+  /* Tabelle. o.spalten: [{key, titel, breite, typ, fmt, richtung, nk, basis, id, textBreite}] – erste Spalte = Zeilentitel.
+     typ: (leer) Zahl · "text" · "farbzahl" (Zahl, gefärbt nach Wirkung von Wert − basis) · "delta" (Abweichungsbalken
+     an der Nulllinie) · "anteil" (Balken ab Null, 0…1). o.gruppen: [{titel, n}] zweite Kopfzeile über n Spalten.
+     o.zeilen: [{key, label, werte, summe, trenner, fett, linie, einzug, fest}]. */
+  function tabelle(ziel, o) {
+    ziel.textContent = "";
+    const zh = o.zeilenhoehe || 20, H = zh - 4;
+    const t = el("table", { class: "dk-matrix pj-tab" }, ziel);
+    const cg = el("colgroup", {}, t);
+    o.spalten.forEach(s => el("col", { style: `width:${s.breite}px` }, cg));
+    const th = el("thead", {}, t);
+    if (o.gruppen) {
+      const gr = el("tr", {}, th);
+      o.gruppen.forEach(g => {
+        const c = el("th", { colspan: g.n, class: "pj-gruppe" + (g.titel ? "" : " pj-leer") }, gr);
+        el("span", g.id ? { id: g.id } : {}, c, g.titel || NBSP);
+      });
+    }
+    const kopf = el("tr", {}, th);
+    o.spalten.forEach((s, j) => {
+      const cls = j === 0 || s.typ === "text" ? "pj-links" : s.typ === "delta" || s.typ === "anteil" ? "pj-mitte" : "";
+      const c = el("th", { class: cls, ...(s.id ? { id: s.id } : {}) }, kopf, s.titel);
+      if (tw(s.titel) > s.breite - (j === 0 ? 4 : 10)) console.error("Tabelle: Spaltentitel zu breit: " + s.titel);
+      if (o.onSort && !DK.PRINT && s.sortierbar !== false) {
+        c.classList.add("dk-sortierbar");
+        c.title = "Klick sortiert";
+        c.addEventListener("click", () => o.onSort(s.key));
+        if (o.sortierung && o.sortierung.key === s.key) c.appendChild(document.createTextNode(o.sortierung.ab ? " ▾" : " ▴"));
+      }
+    });
+    const tb = el("tbody", {}, t);
+    const spanne = {};
+    o.spalten.filter(s => s.typ === "delta").forEach(s => {
+      const w = o.zeilen.filter(z => !z.summe && z.werte[s.key] != null).map(z => z.werte[s.key]);
+      spanne[s.key] = { neg: Math.max(0, ...w.map(v => -v)), pos: Math.max(0, ...w) };
+    });
+    const hoehe = `height:${zh}px;`;
+    o.zeilen.forEach(z => {
+      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key && !o.ohneBlass;
+      if (z.trenner && tb.lastChild) tb.lastChild.classList.add("dk-trenner");
+      const kl = [z.summe ? "dk-summe" : o.onClick && !z.fest ? "dk-zeile" : "pj-zeile", blass ? "dk-blass" : "", z.fett ? "pj-fett" : "",
+                  z.linie ? "pj-linie" : "", o.markieren && o.auswahl === z.key ? "pj-markiert" : ""].filter(Boolean).join(" ");
+      const tr = el("tr", { class: kl, ...(z.id ? { id: z.id } : {}) }, tb);
+      o.spalten.forEach((s, j) => {
+        if (j === 0) {
+          const td = el("td", { style: hoehe + (z.einzug ? "padding-left:14px" : "") }, tr, z.label);
+          if (tw(z.label, 14, z.fett || z.summe) > s.breite - (z.einzug ? 14 : 0) - 6) console.error("Tabelle: Zeilentitel zu breit: " + z.label);
+          return;
+        }
+        const v = z.werte[s.key];
+        if (s.typ === "text") {
+          el("td", { class: "pj-links", style: hoehe }, tr, v == null ? "–" : v);
+          if (v != null && tw(v, 14, z.fett || z.summe) > s.breite - 14) console.error("Tabelle: Text zu breit: " + v);
+          return;
+        }
+        if (s.typ === "farbzahl") {
+          const td = el("td", { style: hoehe }, tr);
+          const k = v == null ? "neutral" : wirkung(v - (s.basis || 0), s.richtung, s.nk ?? 1);
+          el("span", { style: `color:${farbe(k)}` }, td, v == null ? "–" : s.fmt(v));
+          return;
+        }
+        if (s.typ !== "delta" && s.typ !== "anteil") {
+          el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v));
+          if (v != null && tw(s.fmt(v), 14, z.fett || z.summe) > s.breite - 12) console.error("Tabelle: Zahl zu breit: " + s.titel + " " + s.fmt(v));
+          return;
+        }
+        const td = el("td", { class: "dk-dbalken", style: hoehe }, tr);
+        const W = s.breite - 8, svg = sv("svg", { width: W, height: H, style: "display:block" }, td);
+        const fett = z.summe || z.fett ? "bold" : "normal";
+        if (s.typ === "anteil") {
+          const txtW = s.textBreite || 48, pw = W - txtW - 2;
+          sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end", style: `font-size:14px;font-family:var(--schrift);font-weight:${fett}` }, svg,
+             v == null ? "–" : zahl(v * 100, s.nk ?? 0) + NBSP + "%");
+          if (v != null) sv("rect", { x: txtW, y: (H - 10) / 2, width: Math.max(v > 0 ? 1 : 0, Math.min(1, v) * pw), height: 10, fill: FARBE.ist }, svg);
+          sv("line", { x1: txtW, x2: txtW, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+          return;
+        }
+        const txtW = s.textBreite || 50, sp = spanne[s.key];
+        const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
+        const kls = v == null ? "neutral" : wirkung(v, z.richtung ?? s.richtung, s.nk ?? 0);
+        const txt = v == null ? "–" : s.fmt ? s.fmt(v) : delta(v, s.nk ?? 0);
+        sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
+                     style: `font-size:14px;font-family:var(--schrift);fill:${farbe(kls)};font-weight:${fett}` }, svg, txt);
+        if (tw(txt, 14, fett === "bold") > txtW - 4) console.error("Tabelle: Abweichung zu breit: " + s.titel + " " + txt);
+        if (!z.summe && v != null && !z.ohneBalken) {
+          const bw = Math.abs(v) * k;
+          sv("rect", { x: v >= 0 ? mitte : mitte - bw, y: (H - 10) / 2, width: bw, height: 10, fill: FARBE[kls] }, svg);
+        }
+        sv("line", { x1: mitte, x2: mitte, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+      });
+      if (!z.summe && !z.fest && o.onClick) tr.addEventListener("click", ev => o.onClick(z.key, ev, tr));
+      if (!z.summe && !z.fest && o.onKontext) tr.addEventListener("contextmenu", ev => { ev.preventDefault(); o.onKontext(z.key, ev, tr); });
+      if (o.tooltip) { const tt = o.tooltip(z); if (tt) RAHMEN.tooltip(tr, () => o.tooltip(z)); }
+    });
+    return t;
+  }
+
+  /* Bullet-Charts wie RAHMEN.bullet, zusätzlich z.modus: "pp" (%-Pkt.), "rel" (%), "abs" (Einheiten, z.dnk, z.dsuffix);
+     o.spalten: [["Ist", 74], ["ΔPL", 104], ["ΔVJ", 104]]. */
+  function bullet(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 20;
+    const rh = Math.floor((o.hoehe - kopfH) / n);
+    const svg = sv("svg", { width: W, height: kopfH + rh * n, role: "img", "aria-label": o.aria || "Bullet-Charts" }, ziel);
+    const lw = o.labelBreite, sp = o.spalten;
+    const rw = sp.reduce((s, x) => s + x[1], 0) + 8, bw = W - lw - rw;
+    const dTxt = (z, ref) => {
+      if (ref == null || z.ist == null) return ["–", "neutral"];
+      const m = z.modus || "rel";
+      const d = m === "pp" ? (z.ist - ref) * 100 : m === "abs" ? z.ist - ref : (z.ist - ref) / Math.abs(ref) * 100;
+      const nk = m === "abs" ? z.dnk ?? 1 : 1;
+      return [delta(d, nk, m === "pp" ? NBSP + "%-Pkt." : m === "abs" ? (z.dsuffix || "") : NBSP + "%"), wirkung(d, z.richtung ?? 1, nk)];
+    };
+    const kopf = sv("g", { id: (o.id || "bu") + "-kopf" }, svg);
+    let x0 = W - rw + 8;
+    sp.forEach(([t, w]) => { sv("text", { x: x0 + w, y: 13, "text-anchor": "end", class: "muted" }, kopf, t); x0 += w; });
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, yc = y + rh / 2, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (blass ? " dk-blass" : ""), id: (o.id || "bu") + "-" + z.key }, svg);
+      sv("text", { x: 0, y: yc - 8, dy: "0.35em", style: "font-weight:bold" }, g, z.label);
+      if (z.einheit) sv("text", { x: 0, y: yc + 9, dy: "0.35em", class: "muted" }, g, z.einheit);
+      if (Math.max(tw(z.label, 14, true), tw(z.einheit || "")) > lw - 8) console.error("Bullet: Beschriftung zu breit: " + z.label);
+      const werte = [z.ist, z.plan, z.vj].filter(v => v != null);
+      const lo = Math.min(0, ...werte), hi = Math.max(...werte, 1e-9) * 1.08;
+      const sx = v => lw + (v - lo) / (hi - lo) * bw;
+      const bh = Math.min(24, rh * 0.62);
+      if (z.vj != null) sv("rect", { x: Math.min(sx(0), sx(z.vj)), y: yc - bh / 2, width: Math.abs(sx(z.vj) - sx(0)), height: bh, fill: FARBE.vj }, g);
+      if (z.ist != null) sv("rect", { x: Math.min(sx(0), sx(z.ist)), y: yc - bh / 6, width: Math.abs(sx(z.ist) - sx(0)), height: bh / 3, fill: FARBE.ist }, g);
+      if (z.plan != null) sv("line", { x1: sx(z.plan), x2: sx(z.plan), y1: yc - bh * 0.5 - 3, y2: yc + bh * 0.5 + 3, stroke: "#1A1A1A", "stroke-width": 2.5 }, g);
+      sv("line", { x1: sx(0), x2: sx(0), y1: yc - bh / 2 - 4, y2: yc + bh / 2 + 4, stroke: "#8C8C8C", "stroke-width": 1 }, g);
+      let x = W - rw + 8;
+      const zellen = [[z.ist == null ? "–" : z.fmt(z.ist), "font-weight:bold"]];
+      [z.plan, z.vj].forEach(ref => { const [t, kl] = dTxt(z, ref); zellen.push([t, `fill:${farbe(kl)}`]); });
+      zellen.forEach(([t, st], c) => {
+        x += sp[c][1];
+        sv("text", { x, y: yc, dy: "0.35em", "text-anchor": "end", style: st }, g, t);
+        if (tw(t, 14, c === 0) > sp[c][1] - 6) console.error("Bullet: Wert zu breit: " + z.label + " " + t);
+      });
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      RAHMEN.tooltip(hit, () => [z.label + (z.einheit ? ", " + z.einheit : ""),
+        `Ist ${z.ist == null ? "–" : z.fmt(z.ist)} · ${z.planName || "Plan"} ${z.plan == null ? "–" : z.fmt(z.plan)} · Vorjahr ${z.vj == null ? "–" : z.fmt(z.vj)}`,
+        `${sp[1][0]} ${dTxt(z, z.plan)[0]} · ${sp[2][0]} ${dTxt(z, z.vj)[0]}`, z.hinweis, o.onClick ? "Klick hebt hervor" : ""]);
+    });
+    return svg;
+  }
+
+  return { tabelle, bullet, legende, datum, dat, param, seite, passt, farbe };
+})();
+/* PROJEKT-HELFER-ENDE */
+/* Abb. 3.155 „Projekttermine“ (6. Auflage, Kap. 3.9) – Dashboard 1024 × 646 px.
+   Oben die 2027 laufenden Objektprojekte mit Montagestunden (Soll der erbrachten Leistung, Ist), Beginn und Ende
+   (Plan, Ist/Forecast, Abweichung in Tagen); unten der Terminplan des gewählten Projekts als Gantt-Diagramm in der
+   Notation der Projektroadmap (Abb. 3.3): Plan umrandet, Ist anthrazit, Forecast grau, Überschreitung rot.
+   Daten: projekttermine.json aus daten_projekttermine.py. Klick auf eine Projektzeile zeigt deren Terminplan und
+   hebt sie hervor, Klick auf einen Vorgang hebt ihn hervor, Esc hebt auf; Projekt auch per URL ?projekt=P2605. */
+(() => {
+  "use strict";
+  const { zahl, delta, NBSP, el, sv, tw, FARBE } = DK;
+  const NL = DATA.nl, PLN = DATA.pl, PJ = DATA.projekte, ST = DATA.stichtag;
+  const STATUS = { "in Arbeit": "Umsetzung", "abgeschlossen": "erledigt" };
+  const MON = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+  const start = PJH.param("projekt");
+  const S = { nl: "alle", pl: "alle", projekt: PJ.some(p => p.id === start) ? start : DATA.standard, auswahl: null, vorgang: null };
+  addEventListener("keydown", e => { if (e.key === "Escape" && (S.auswahl || S.vorgang != null)) { S.auswahl = null; S.vorgang = null; zeichnen(); } });
+  const i0 = v => zahl(v, 0);
+  const P = () => PJ.find(p => p.id === S.projekt);
+  const zeilen = () => PJ.filter(p => p.laufend && (S.nl === "alle" || p.nl === +S.nl) && (S.pl === "alle" || p.pl === S.pl))
+    .sort((a, b) => (a.status === b.status ? a.bp - b.bp : a.status === "in Arbeit" ? -1 : 1));
+
+  /* ---------- Layout ---------- */
+  const L = RAHMEN.seite({ legende: ["ist", "plan", "fc", "gut", "schlecht"], untertitel: "Laufende Objektprojekte · Stand der Termine zum 30.06.2027" });
+  const dd = (label, key, opt, breite) => DK.schnitt(L.filter, label, "dropdown", { breite, optionen: [["alle", "Alle"], ...opt], wert: "alle",
+    onChange: v => { S[key] = v; S.auswahl = null; S.vorgang = null; const r = zeilen(); if (r.length && !r.some(p => p.id === S.projekt)) S.projekt = r[0].id; zeichnen(); } });
+  dd("Niederlassung", "nl", NL.map((n, i) => [String(i), n]), 160);
+  dd("Projektleiter", "pl", PLN.map(n => [n, n]), 160);
+  const info = el("div", { class: "dk-schnitt", style: "color:var(--muted)" }, L.filter);
+  el("label", {}, info, "Terminplan");
+  const infoText = el("div", { style: "height:30px;line-height:30px;color:var(--text);white-space:nowrap" }, info);
+  const bTab = DK.box("v-projekte", 16, 130, 992, 257);
+  DK.haarlinie(395);
+  const bGantt = DK.box("v-terminplan", 16, 403, 992, 239);
+
+  const SPALTEN = [
+    { key: "name", titel: "Projekt", breite: 206, id: "sp-projekt" }, { key: "status", titel: "Status", breite: 88, typ: "text" },
+    { key: "hs", titel: "Soll", breite: 62, fmt: i0, id: "sp-hsoll" }, { key: "hi", titel: "Ist", breite: 62, fmt: i0 },
+    { key: "hd", titel: "ΔSoll", breite: 86, typ: "delta", richtung: -1, nk: 0, textBreite: 46, fmt: v => delta(v, 0, NBSP + "%"), id: "sp-hdelta" },
+    { key: "bp", titel: "Plan", breite: 86, typ: "text" }, { key: "bi", titel: "Ist", breite: 86, typ: "text" },
+    { key: "bd", titel: "ΔPL", breite: 52, typ: "farbzahl", richtung: -1, nk: 0, fmt: v => delta(v, 0) },
+    { key: "ep", titel: "Plan", breite: 86, typ: "text" }, { key: "ef", titel: "Ist/FC", breite: 86, typ: "text", id: "sp-ende" },
+    { key: "ed", titel: "ΔPL", breite: 92, typ: "delta", richtung: -1, nk: 0, textBreite: 44, id: "sp-edelta" },
+  ];
+  const GRUPPEN = [{ titel: "", n: 2 }, { titel: "Montagestunden", n: 3, id: "gr-stunden" }, { titel: "Beginn", n: 3 }, { titel: "Ende", n: 3, id: "gr-ende" }];
+
+  function botschaftTab(r) {
+    if (!r.length) return "keine laufenden Projekte in dieser Auswahl";
+    const a = S.auswahl && r.find(p => p.id === S.auswahl);
+    if (a) return `${a.name}: Ende ${PJH.datum(a.ef)} statt ${PJH.datum(a.ep)} (${delta(a.verzug, 0)} Tage), Montagestunden ${delta((a.h_ist / a.h_soll - 1) * 100, 0, NBSP + "%")} zum Soll`;
+    const spaet = r.filter(p => p.verzug > 0), max = r.slice().sort((x, y) => y.verzug - x.verzug)[0];
+    const hs = r.reduce((s, p) => s + p.h_soll, 0), hi = r.reduce((s, p) => s + p.h_ist, 0);
+    return PJH.passt([
+      `${spaet.length} von ${r.length} Projekten enden später als geplant, am stärksten ${max.name} (${delta(max.verzug, 0)} Tage); Montagestunden ${delta((hi / hs - 1) * 100, 1, NBSP + "%")} zum Soll`,
+      `${spaet.length} von ${r.length} Projekten enden später als geplant, am stärksten ${max.name} (${delta(max.verzug, 0)} Tage)`], 992);
+  }
+
+  /* ---------- Gantt ---------- */
+  const ersterMonat = t => { const d = PJH.dat(t); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1) / 864e5 - Date.UTC(2024, 0, 1) / 864e5; };
+  const naechsterMonat = t => { const d = PJH.dat(t); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1) / 864e5 - Date.UTC(2024, 0, 1) / 864e5; };
+  function gantt(ziel, W, H, p) {
+    const T = p.termine, n = T.length, kopf = 30, rh = Math.floor((H - kopf) / n);
+    const svg = sv("svg", { width: W, height: kopf + rh * n, role: "img", "aria-label": "Terminplan " + p.name }, ziel);
+    const SP = [["Vorgang", 202, "start"], ["Tage", 44, "end"], ["Fertig", 56, "end"], ["Beginn", 86, "end"], ["Ende", 86, "end"]];
+    const x0 = SP.reduce((s, c) => s + c[1], 0) + 14, x1 = W - 4;
+    const t0 = ersterMonat(Math.min(...T.map(t => Math.min(t.plan_von, t.ist_von)))), t1 = naechsterMonat(Math.max(...T.map(t => Math.max(t.plan_bis, t.fc_bis)), ST));
+    const X = t => x0 + (t - t0) / (t1 - t0) * (x1 - x0);
+    let xs = 0;
+    const kg = sv("g", { id: "gt-kopf" }, svg);
+    SP.forEach(([t, w, a]) => { sv("text", { x: a === "end" ? xs + w - 6 : xs, y: 25, "text-anchor": a, class: "muted" }, kg, t); xs += w; });
+    // Monatsachse
+    const ag = sv("g", { id: "gt-achse" }, svg);
+    let m = t0, k = 0;
+    const mw = (x1 - x0) / ((t1 - t0) / 30.44);
+    while (m < t1 - 1) {
+      const nm = naechsterMonat(m), d = PJH.dat(m), xa = X(m), xb = X(nm);
+      if (d.getUTCMonth() === 0 || k === 0) {
+        sv("text", { x: xa + 3, y: 11 }, ag, String(d.getUTCFullYear()));
+        if (k > 0) sv("line", { x1: Math.round(xa) + 0.5, x2: Math.round(xa) + 0.5, y1: 0, y2: kopf + rh * n, stroke: "#D9D9D9", "stroke-width": 1 }, svg);
+      }
+      if (mw >= 26 || d.getUTCMonth() % 2 === 0) sv("text", { x: (xa + xb) / 2, y: 25, "text-anchor": "middle", class: "muted" }, ag, MON[d.getUTCMonth()]);
+      m = nm; k++;
+    }
+    sv("line", { x1: 0, x2: W, y1: kopf - 1.5, y2: kopf - 1.5, stroke: "#3A3F44", "stroke-width": 1 }, svg);
+    T.forEach((t, i) => {
+      const y = kopf + i * rh, cy = y + rh / 2, blass = S.vorgang != null && S.vorgang !== i;
+      const g = sv("g", { class: "dk-klick" + (blass ? " dk-blass" : ""), id: "gt-" + i }, svg);
+      sv("line", { x1: 0, x2: W, y1: y + rh - 0.5, y2: y + rh - 0.5, stroke: "#EFEFEF", "stroke-width": 1 }, g);
+      const fett = t.ebene === 0 && T[i + 1] && T[i + 1].ebene === 1;
+      sv("text", { x: t.ebene ? 14 : 0, y: cy, dy: "0.35em", style: fett ? "font-weight:bold" : "" }, g, t.vorgang);
+      let xx = SP[0][1];
+      [[String(p.status === "abgeschlossen" ? t.arbeitstage_fc : t.arbeitstage_plan)], [zahl(t.fertig * 100, 0) + NBSP + "%"],
+       [PJH.datum(t.ist_von)], [PJH.datum(t.fc_bis)]].forEach(([v], c) => { xx += SP[c + 1][1]; sv("text", { x: xx - 6, y: cy, dy: "0.35em", "text-anchor": "end" }, g, v); });
+      const ob = y + 3, ub = y + rh - 3, xp0 = X(t.plan_von), xp1 = X(t.plan_bis);
+      sv("rect", { x: xp0 + 0.5, y: ob + 0.5, width: Math.max(1, xp1 - xp0 - 1), height: ub - ob - 1, fill: "#FFFFFF", stroke: "var(--ac)", "stroke-width": 1 }, g);
+      const b = cy - 2, h = 4, istBis = Math.min(t.fc_bis, ST);
+      if (t.ist_von < ST) sv("rect", { x: X(t.ist_von), y: b, width: Math.max(1, X(istBis) - X(t.ist_von)), height: h, fill: FARBE.ist }, g);
+      if (t.fc_bis > ST) { const v0 = Math.max(ST, t.ist_von); sv("rect", { x: X(v0), y: b, width: Math.max(1, X(t.fc_bis) - X(v0)), height: h, fill: FARBE.fc }, g); }
+      if (t.fc_bis > t.plan_bis) { const v0 = Math.max(t.plan_bis, t.ist_von); sv("rect", { x: X(v0), y: b, width: Math.max(1, X(t.fc_bis) - X(v0)), height: h, fill: FARBE.schlecht }, g); }
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      hit.addEventListener("click", () => { S.vorgang = S.vorgang === i ? null : i; zeichnen(); });
+      const dEnde = t.fc_bis - t.plan_bis;
+      RAHMEN.tooltip(hit, () => [t.vorgang, `Plan ${PJH.datum(t.plan_von)}–${PJH.datum(t.plan_bis)} (${t.arbeitstage_plan} Arbeitstage)`,
+        `${p.status === "abgeschlossen" ? "Ist" : "Ist/Forecast"} ${PJH.datum(t.ist_von)}–${PJH.datum(t.fc_bis)} (${t.arbeitstage_fc} Arbeitstage)`,
+        `Ende ${delta(dEnde, 0)} Tage zum Plan · ${zahl(t.fertig * 100, 0)} % fertig`, "Klick hebt hervor"]);
+    });
+    if (ST > t0 && ST < t1) {
+      const xs2 = Math.round(X(ST)) + 0.5;
+      sv("line", { x1: xs2, x2: xs2, y1: 14, y2: kopf + rh * n, stroke: "#1A1A1A", "stroke-width": 1, "stroke-dasharray": "3 2" }, svg);
+      const lw = tw("Stichtag", 14, true), lx = xs2 + 4 + lw <= W ? xs2 + 4 : xs2 - 4 - lw;
+      const mk = sv("g", { id: "gt-stichtag" }, svg);
+      sv("rect", { x: lx - 2, y: 0, width: lw + 4, height: 14, fill: "#FFFFFF" }, mk);
+      sv("text", { x: lx, y: 11, style: "font-weight:bold" }, mk, "Stichtag");
+    }
+  }
+  function botschaftGantt(p) {
+    if (p.status === "abgeschlossen") return `abgenommen am ${PJH.datum(p.ef)}, ${delta(p.verzug, 0)} Tage zum Plan (${PJH.datum(p.ep)})`;
+    const T = p.termine, lfd = T.filter(t => t.fertig > 0 && t.fertig < 1 && !(t.ebene === 0 && T[T.indexOf(t) + 1] && T[T.indexOf(t) + 1].ebene === 1));
+    const a = lfd.length ? lfd[lfd.length - 1] : T.find(t => t.fertig === 0);
+    const was = !a ? "" : a.fertig > 0 ? `${a.vorgang} läuft (${zahl(a.fertig * 100, 0)}${NBSP}% fertig); ` : `nächster Vorgang ${a.vorgang}; `;
+    return PJH.passt([`${was}Abnahme laut Forecast ${PJH.datum(p.ef)} statt ${PJH.datum(p.ep)} (${delta(p.verzug, 0)} Tage)`,
+                      `Abnahme laut Forecast ${PJH.datum(p.ef)} statt ${PJH.datum(p.ep)} (${delta(p.verzug, 0)} Tage)`], 992);
+  }
+
+  /* ---------- Zeichnen ---------- */
+  function zeichnen() {
+    const r = zeilen(), p = P();
+    infoText.textContent = `${p.id} ${p.name} – Klick auf ein Projekt wechselt`;
+    let v = DK.visual(bTab, { titel: "Termine und Montagestunden", einheit: "laufende Projekte, Stunden, ΔPL in Tagen", botschaft: botschaftTab(r) });
+    PJH.tabelle(v.flaeche, { spalten: SPALTEN, gruppen: GRUPPEN, zeilenhoehe: 19, auswahl: S.auswahl,
+      zeilen: r.map((x, i) => ({ key: x.id, label: x.name, trenner: i > 0 && r[i - 1].status !== x.status,
+        werte: { status: STATUS[x.status], hs: x.h_soll, hi: x.h_ist, hd: (x.h_ist / x.h_soll - 1) * 100, bp: PJH.datum(x.bp), bi: PJH.datum(x.bi),
+                 bd: x.bi - x.bp, ep: PJH.datum(x.ep), ef: PJH.datum(x.ef), ed: x.verzug } })),
+      onClick: k => { if (S.auswahl === k) S.auswahl = null; else { S.auswahl = k; S.projekt = k; } S.vorgang = null; zeichnen(); },
+      tooltip: z => { const x = PJ.find(q => q.id === z.key); return [`${x.id} ${x.name}`, `${STATUS[x.status]} · Niederlassung ${NL[x.nl]} · ${x.pl}`,
+        `Montagestunden: Plan gesamt ${i0(x.h_plan)}, Soll der erbrachten Leistung ${i0(x.h_soll)}, Ist ${i0(x.h_ist)}`,
+        `Fertigstellung ${zahl(x.fg * 100, 0)} % (Plan ${zahl(x.fgp * 100, 0)} %)`, "Klick zeigt den Terminplan und hebt hervor"]; } });
+    v = DK.visual(bGantt, { titel: `Terminplan ${p.name}`, einheit: "Dauer in Arbeitstagen, Beginn und Ende laut Ist/Forecast", botschaft: botschaftGantt(p) });
+    gantt(v.flaeche, v.breite, v.hoehe, p);
+    if (DK._ebenenNeu) DK._ebenenNeu();
+  }
+
+  DK.ebenen({
+    regeln: [
+      { nr: 1, ziel: "v-projekte", anker: "links", versatz: [620, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage über beiden Visuals",
+        text: "Oben steht, wie viele Projekte später enden und welches am stärksten; unten, welcher Vorgang läuft und wann die Abnahme zu erwarten ist. Das Original zeigte nur Zahlen und Balken." },
+      { nr: 2, ziel: "kopf-legende", anker: "links", versatz: [-6, -2], regel: "UNIFY – Semantische Notation", titel: "Gantt wie die Projektroadmap",
+        text: "Plantermine sind umrandete Balken, der Ist-Verlauf ist anthrazit, der Forecast grau, die Überschreitung des Plan-Endes rot – dieselbe Notation wie in der strategischen Projektroadmap (Abb. 3.3). Das Original nutzte Gelb für offene und Grau für erledigte Tage." },
+      { nr: 3, ziel: "sp-edelta", versatz: [-20, -4], regel: "EXPRESS – Passende Darstellung", titel: "Abweichungsbalken neben den Zahlen",
+        text: "Die Terminabweichung steht als Zahl mit Balken an der Nulllinie, später ist rot. Im Original überdeckten rote und grüne Balken die Zahlen, und die Abweichung war bei Verspätung negativ." },
+      { nr: 4, ziel: "sp-hdelta", versatz: [-20, -4], regel: "CHECK – Visuelle Integrität", titel: "Stunden gegen das Soll",
+        text: "Die Ist-Stunden werden mit dem Soll der erbrachten Leistung verglichen (Planstunden × Fertigstellungsgrad), nicht mit den bis zum Stichtag geplanten Stunden – sonst sähe ein verspätetes Projekt sparsam aus. Das Original färbte ΔPL% auf einer Rot-Gelb-Grün-Skala." },
+      { nr: 5, ziel: "gt-achse", versatz: [0, -6], regel: "CHECK – Visuelle Integrität", titel: "Lineare Zeitachse mit Jahren",
+        text: "Die Achse ist monatsgenau und linear, jedes Jahr ist beschriftet; der Stichtag ist eine benannte Linie. Das Original zeigte Monate doppelt („Mai, Mai, Jul, Jul“), Daten ohne Jahr und ein Raster aus Tagesstrichen." },
+      { nr: 6, ziel: "gt-kopf", anker: "links", versatz: [130, -4], regel: "CONDENSE – Informationsdichte", titel: "Vorgänge mit Dauer und Fortschritt",
+        text: "Je Vorgang stehen Dauer in Arbeitstagen, Fertigstellung, Beginn und Ende als Zahl neben dem Balken; Details im Tooltip. Die Bauabschnitte der Montage sind eingerückt. Die Vorgänge passen zu Objektprojekten eines Beschlagherstellers (Aufmaß, Fertigung, Montage, Inbetriebnahme) statt zum Hochbau des Originals." },
+      { nr: 7, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Füllfarben und Stempel",
+        text: "Hinterlegte Zeilen, graue Prozentkästen, Zellrahmen, das Pluszeichen vor jedem Projekt und der Stempel entfallen. Die Filter Sparte, Status und Monat/Jahr entfallen; der Stand steht im Kopf." },
+    ],
+    nachbauIntro: "Seitengröße benutzerdefiniert 1024 × 646 px. Schrift Arial: Beschriftungen 10,5 pt, Visualtitel 12 pt, Berichtstitel 16,5 pt. Ein Gantt-Diagramm ist kein Standard-Visual; es entsteht wie in Abb. 3.3 aus zwei deckungsgleichen gestapelten Balkendiagrammen. Datenmodell: Dimension Projekt, Tabelle Vorgang (Projekt, Vorgang, Ebene, Plan-Beginn/-Ende, Ist-Beginn, Ende Forecast, Fertig %) wie in der CSV-Datei.",
+    nachbau: [
+      { id: "A", ziel: "filter", titel: "Datenschnitte", visual: "Datenschnitt (Dropdown)", felder: "Projekt[Niederlassung], Projekt[Projektleiter]" },
+      { id: "B", ziel: "sp-projekt", anker: "links", versatz: [90, -4], titel: "Termine und Montagestunden", visual: "Tabelle",
+        felder: "Projekt, Status, Stunden Soll, Stunden Ist, ΔSoll %, Beginn Plan/Ist, Δ Tage, Ende Plan/Forecast, Δ Tage",
+        format: "Datenbalken für ΔSoll % und Δ Tage Ende (Farbe nach Wirkung: positiv #C62828, negativ #00806B); Status als Sortierspalte",
+        hinweis: "Stunden Soll = [Planstunden gesamt] × [Fertigstellungsgrad]. Klick auf eine Zeile filtert den Terminplan (Interaktion „Filtern“)." },
+      { id: "C", ziel: "gt-achse", versatz: [0, -6], titel: "Terminplan – Plan", visual: "Gestapeltes Balkendiagramm",
+        felder: "Y-Achse: Vorgang; X-Achse: Datum; Werte: Offset bis Plan-Beginn (ohne Füllung), Plan-Dauer", format: "Plan weiß mit Rahmen #3A3F44; X-Konstantenlinie „Stichtag“ gestrichelt" },
+      { id: "D", ziel: "gt-stichtag", anker: "links", versatz: [-4, -2], titel: "Terminplan – Ist und Forecast", visual: "Zweites gestapeltes Balkendiagramm, deckungsgleich, dünne Balken",
+        felder: "Werte: Offset, Ist (bis Stichtag), Forecast (Stichtag bis Ende), Überschreitung (Plan-Ende bis Ende Forecast)", format: "Ist #3A3F44, Forecast #8F8F8F, Überschreitung #C62828; Hintergrund transparent" },
+      { id: "E", ziel: "gt-kopf", anker: "links", versatz: [130, -4], titel: "Vorgangsliste", visual: "Tabelle links neben dem Gantt", felder: "Vorgang, Arbeitstage = NETWORKDAYS(Beginn; Ende; 1; Feiertage), Fertig %, Beginn, Ende",
+        hinweis: "Zeilenhöhe und Sortierung wie im Balkendiagramm, damit die Zeilen fluchten." },
+    ],
+    theme: DK.thema(),
+    csv: { name: "projekttermine_daten.csv", text: () => {
+      const z = ["Projekt_Nr;Projekt;Vorgang;Ebene;Plan_Beginn;Plan_Ende;Ist_Beginn;Ende_Forecast_bzw_Ist;Arbeitstage_Plan;Arbeitstage_Forecast;Fertig_Prozent;Montagestunden_Soll;Montagestunden_Ist"];
+      PJ.forEach(p => { z.push([p.id, p.name, "Projekt gesamt", 0, PJH.datum(p.bp), PJH.datum(p.ep), PJH.datum(p.bi), PJH.datum(p.ef), "", "", Math.round(p.fg * 100), p.h_soll, p.h_ist].join(";"));
+        p.termine.forEach(t => z.push([p.id, p.name, t.vorgang, t.ebene + 1, PJH.datum(t.plan_von), PJH.datum(t.plan_bis), PJH.datum(t.ist_von), PJH.datum(t.fc_bis),
+          t.arbeitstage_plan, t.arbeitstage_fc, Math.round(t.fertig * 100), "", ""].join(";"))); });
+      return z.join("\r\n"); } },
+    tabellen: () => {
+      const p = P();
+      return [
+        { titel: "Termine und Montagestunden (laufende Projekte)", kopf: ["Projekt", "Status", "Std. Soll", "Std. Ist", "ΔSoll", "Beginn Plan", "Beginn Ist", "Δ Tage", "Ende Plan", "Ende Ist/FC", "Δ Tage"],
+          zeilen: zeilen().map(x => [x.name, STATUS[x.status], i0(x.h_soll), i0(x.h_ist), delta((x.h_ist / x.h_soll - 1) * 100, 1) + " %", PJH.datum(x.bp), PJH.datum(x.bi),
+            delta(x.bi - x.bp, 0), PJH.datum(x.ep), PJH.datum(x.ef), delta(x.verzug, 0)]) },
+        { titel: `Terminplan ${p.id} ${p.name}`, kopf: ["Vorgang", "Plan Beginn", "Plan Ende", "Ist Beginn", "Ende Ist/FC", "Arbeitstage Plan", "Fertig"],
+          zeilen: p.termine.map(t => [(t.ebene ? "  " : "") + t.vorgang, PJH.datum(t.plan_von), PJH.datum(t.plan_bis), PJH.datum(t.ist_von), PJH.datum(t.fc_bis), String(t.arbeitstage_plan), zahl(t.fertig * 100, 0) + " %"]) },
+      ];
+    },
+  });
+  zeichnen();
+})();
+
+</script>
+</body>
+</html>

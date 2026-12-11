@@ -237,7 +237,7 @@ const RAHMEN = (() => {
   function kenn(o) {
     const out = S.sicht === "wert" ? o.wert * 1000 : o.gut;              // € bzw. Stück
     o.ap = o.fs ? out / o.fs : 0; o.mp = o.ms ? out / o.ms : 0;
-    o.matp = o.mat ? (S.sicht === "wert" ? o.wert / o.mat : o.gut / (o.mat * 1000)) : 0;
+    o.matp = o.mat ? (S.sicht === "wert" ? o.wert / o.mat : o.gut / o.mat) : 0;
     o.gutq = o.brutto ? o.gut / o.brutto : 0;
     return o;
   }
@@ -263,8 +263,8 @@ const RAHMEN = (() => {
   /* Einheiten der Sicht */
   const EH = () => (S.sicht === "wert"
     ? { ap: "€ je Fertigungsstunde", mp: "€ je Maschinenstunde", matp: "€ je € Material", apK: "€/h", mpK: "€/h", matpK: "€/€", fap: v => zahl(v, 1), fmp: v => zahl(v, 0), fmat: v => zahl(v, 2) }
-    : { ap: "Stück je Fertigungsstunde", mp: "Stück je Maschinenstunde", matp: "Stück je € Material", apK: "St./h", mpK: "St./h", matpK: "St./€",
-        fap: v => zahl(v, v >= 100 ? 0 : 1), fmp: v => zahl(v, v >= 100 ? 0 : 1), fmat: v => zahl(v, v >= 10 ? 1 : 2) });
+    : { ap: "Stück je Fertigungsstunde", mp: "Stück je Maschinenstunde", matp: "Stück je Tsd. € Material", apK: "St./h", mpK: "St./h", matpK: "St./T€",
+        fap: v => zahl(v, v >= 100 ? 0 : 1), fmp: v => zahl(v, v >= 100 ? 0 : 1), fmat: v => zahl(v, v >= 100 ? 0 : 1) });
 
   /* ---------- Layout ---------- */
   const L = RAHMEN.seite({ legende: ["ist", "plan", "vj", "fc", "gut", "schlecht"], untertitel: "Produktion gesamt · Januar–Juni 2027 kumuliert" });
@@ -295,7 +295,7 @@ const RAHMEN = (() => {
     const i = summe(f.arts, "ist", H1), p = summe(f.arts, "plan", PL), v = summe(f.arts, "ist", VJ), e = EH();
     const pk = DATA.produktivitaet[S.werk];
     return { i, p, v, zeilen: [
-      { key: "prod", label: "Produktivität", einheit: "%, produktive / Sollstunden" + (f.teil ? " (Werk)" : ""), ist: pk.ist, plan: pk.plan, vj: pk.vj, fmt: pc, prozent: true, richtung: 1,
+      { key: "prod", label: "Produktivität", einheit: "%, produktive / Sollstunden", ist: pk.ist, plan: pk.plan, vj: pk.vj, fmt: pc, prozent: true, richtung: 1,
         hinweis: "Fertigungskostenstellen; gilt für " + (S.werk === "alle" ? "beide Werke" : WERKE[+S.werk]) + ", nicht je Produktgruppe" },
       { key: "ap", label: "Arbeitsproduktivität", einheit: e.ap, ist: i.ap, plan: p.ap, vj: v.ap, fmt: e.fap, richtung: 1,
         hinweis: `${S.sicht === "wert" ? "Produktionswert " + zahl(i.wert, 0) + " Tsd. €" : "Gutmenge " + zahl(i.gut, 0) + " Stück"} / ${zahl(i.fs, 0)} Fertigungsstunden` },
@@ -434,7 +434,7 @@ const RAHMEN = (() => {
     RAHMEN.bullet(v.flaeche, { breite: v.breite, hoehe: v.hoehe, zeilen: k.zeilen, labelBreite: 196, spalten: [["Ist", 58], ["ΔPL", 82], ["ΔVJ", 82]],
       auswahl: S.auswahl && S.auswahl.typ === "kz" ? S.auswahl.key : null, onClick: key => waehlen("kz", key) });
     const d = kumuliert(f);
-    v = DK.visual(bKu, { titel: "Produktion kumuliert", einheit: d.eh.t, botschaft: passt([`Juni ${dProz(d.ist[5], d.plan[5])}, Jahr ${dProz(d.ist[11], d.plan[11])} zum Plan`, `Juni ${dProz(d.ist[5], d.plan[5])} zum Plan`], W2) });
+    v = DK.visual(bKu, { titel: "Kum. Produktion", einheit: d.eh.t, botschaft: passt([`Juni ${dProz(d.ist[5], d.plan[5])}, Jahr ${dProz(d.ist[11], d.plan[11])} zum Plan`, `Juni ${dProz(d.ist[5], d.plan[5])} zum Plan`], W2) });
     kumDiagramm(v.flaeche, v.breite, v.hoehe, d);
     const r = monate(f), ap = r[0];
     v = DK.visual(bMo, { titel: "Verlauf je Monat", einheit: "Ist, Vorjahr", botschaft: passt([`Arbeit Juni ${dProz(ap.ist[5], ap.vj[5])} zum Vorjahr`, `Juni ${dProz(ap.ist[5], ap.vj[5])} zum Vorjahr`], W3) });
@@ -464,22 +464,22 @@ const RAHMEN = (() => {
         text: "Die Botschaft verbindet die Kennzahlen: Die Mitarbeiter sind stärker ausgelastet als geplant (Produktivität 68,3 %), aber je Fertigungsstunde entsteht weniger Wert als im Plan – es wurden mehr Stunden für die Menge gebraucht. Das Original zeigte Linien und eine Tabelle ohne Aussage." },
       { nr: 2, ziel: "kopf-legende", anker: "links", versatz: [-6, -2], regel: "UNIFY – Semantische Notation", titel: "Plan als Rahmen, Vorjahr als Strich",
         text: "Ist anthrazit, Forecast grau, Plan als Rahmen bzw. Strich, Vorjahr hellgrau; Abweichungen nach Wirkung. Im Original war der Plan blau und Ist schwarz, die Produktivitätslinien blau und rot ohne Bedeutung der Farbe, die Gutmengenquote lag auf einer Rot-Gelb-Grün-Skala." },
-      { nr: 3, ziel: "bu-ap", anker: "links", versatz: [196, -14], regel: "EXPRESS – Passende Darstellung", titel: "Kennzahlen mit Vergleich",
+      { nr: 3, ziel: "bu-ap", anker: "links", versatz: [252, -10], regel: "EXPRESS – Passende Darstellung", titel: "Kennzahlen mit Vergleich",
         text: "Arbeits-, Maschinen- und Materialproduktivität stehen als Bullet-Charts mit Plan und Vorjahr und der Abweichung in Prozent. Im Original gab es nur den Verlauf ohne Vergleichswert; ob 1,75 € je Stunde gut oder schlecht ist, blieb offen." },
-      { nr: 4, ziel: "mo-ap", versatz: [-60, 0], regel: "EXPRESS – Passende Darstellung", titel: "Drei kleine Diagramme statt zweier Achsen",
+      { nr: 4, ziel: "mo-ap", anker: "links", versatz: [118, 0], regel: "EXPRESS – Passende Darstellung", titel: "Drei kleine Diagramme statt zweier Achsen",
         text: "Jede Produktivität hat ihr eigenes kleines Säulendiagramm mit dem Vorjahr als Strich und den Werten von Januar und Juni. Das Original legte Arbeits- und Maschinenproduktivität auf eine Achse und die Materialproduktivität auf eine zweite, die bei 12,20 begann und den Rückgang überzeichnete; Legende und Monatsachse überdeckten sich." },
-      { nr: 5, ziel: "ku-werte", versatz: [10, 30], regel: "CHECK – Visuelle Integrität", titel: "Forecast statt stehender Ist-Säule",
+      { nr: 5, ziel: "ku-saeulen", anker: "links", versatz: [40, 40], regel: "CHECK – Visuelle Integrität", titel: "Forecast statt stehender Ist-Säule",
         text: "Die kumulierte Produktion läuft nach Juni als Forecast (grau) weiter. Im Original blieb die Ist-Säule von Juli bis Dezember auf dem Juniwert stehen. Die Werte je Stunde waren dort um den Faktor 1.000 zu klein (73.301 € / 46.739 h = 1,57 € je Stunde)." },
-      { nr: 6, ziel: "sp-wert", versatz: [4, -20], regel: "CHECK – Visuelle Integrität", titel: "Konstante Preise",
+      { nr: 6, ziel: "sp-wert", anker: "links", versatz: [30, 0], regel: "CHECK – Visuelle Integrität", titel: "Konstante Preise",
         text: "Der Produktionswert ist die Gutmenge zu Planpreisen 2027; so zeigt die Produktivität Mengen- und Zeiteffekte, keine Preisänderungen. Die Stunden stammen aus dem Cockpit-Modell (produktive Stunden der Fertigung, Lauf- und Rüstzeit der Anlagen) und sind verursachungsgerecht auf die Artikel verteilt." },
-      { nr: 7, ziel: "filter", versatz: [-330, 14], regel: "STRUCTURE – Inhalte ordnen", titel: "Wertmäßig oder mengenmäßig",
+      { nr: 7, ziel: "filter", versatz: [-66, 14], regel: "STRUCTURE – Inhalte ordnen", titel: "Wertmäßig oder mengenmäßig",
         text: "Der Umschalter „Sicht“ aus dem Original bleibt und wirkt auf Kennzahlen, Verlauf, kumulierte Produktion und Matrix. Die Matrix zeigt Produktgruppen, über den Datenschnitt Produktgruppe Artikelgruppen und Artikel; die Spalten folgen der Rechnung von der Menge über Einsatzgrößen zur Produktivität." },
       { nr: 8, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Gitter und Farbskala",
         text: "Gitternetzlinien, Achsenskalen, Diagrammrahmen, die farbig gefüllte Spalte GM % und der Stempel entfallen; Werte sind direkt beschriftet. Die Abweichung der Menge zum Plan ist ein Balken an der Nulllinie statt eines roten oder grünen Kästchens." },
     ],
     nachbauIntro: "Seitengröße benutzerdefiniert 1024 × 646 px. Schrift Arial: Beschriftungen 10,5 pt, Visualtitel 12 pt, Berichtstitel 16,5 pt. Datenmodell: Faktentabelle Produktion (Szenario, Artikel, Monat, Produktionsmenge, Gutmenge, Produktionswert, Fertigungsstunden, Maschinenstunden, Materialkosten) wie in der CSV-Datei, Dimension Artikel (Werk, Produktgruppe, Artikelgruppe).",
     nachbau: [
-      { id: "A", ziel: "filter", versatz: [-330, 14], titel: "Datenschnitte Werk, Produktgruppe, Sicht", visual: "Datenschnitt (Kacheln), Datenschnitt (Dropdown), Feldparameter als Kacheln",
+      { id: "A", ziel: "filter", versatz: [-66, 14], titel: "Datenschnitte Werk, Produktgruppe, Sicht", visual: "Datenschnitt (Kacheln), Datenschnitt (Dropdown), Feldparameter als Kacheln",
         felder: "Werk; Produktgruppe; Sicht = Feldparameter mit den Measures wertmäßig bzw. mengenmäßig", hinweis: "Arbeitsproduktivität wertmäßig = DIVIDE([Produktionswert], [Fertigungsstunden]); mengenmäßig = DIVIDE([Gutmenge], [Fertigungsstunden])." },
       { id: "B", ziel: "v-kennzahlen", versatz: [0, 0], titel: "Produktivitätskennzahlen", visual: "Gruppiertes Balkendiagramm je Kennzahl mit Fehlerbalken",
         felder: "Vorjahr (#C9C9C9, breit), Ist (#3A3F44, Überlappung 100 %), Fehlerbalken Plan; Tabelle rechts: Ist, ΔPL, ΔVJ", format: "Abweichungen nach Wirkung #00806B / #C62828",

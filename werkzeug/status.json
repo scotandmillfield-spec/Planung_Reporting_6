@@ -2379,6 +2379,43 @@
    ],
    "alt": "Cockpitseite Betriebswirtschaftliche Analyse der Leitung: links die BWA Januar bis Juni 2027 nach Kostenarten von der Gesamtleistung (132.000 Tsd. €) über das Rohergebnis bis zum Betriebsergebnis (4.858 Tsd. €) mit Vorjahr, Plan, Ist, Abweichungen nach Wirkung und Anteil an der Gesamtleistung; rechts das Betriebsergebnis je Monat und kumuliert mit Plan, Vorjahr und Forecast. Aussage: Das Betriebsergebnis liegt 6.147 Tsd. € unter Plan, vor allem wegen fehlender Gesamtleistung, Leiharbeit und Material."
   },
+  "3.90": {
+   "status": "pruefung",
+   "datei": "Finanz-Kennzahlen-Analyse",
+   "kommentare": [
+    "Neun Kennzahlen des Originals als kleine Vielfache (Säulen 2024–2027) in den Gruppen Cashflow, Bilanzstruktur, Liquidität; graue Schaltflächen durch Verweise im Visualtitel ersetzt.",
+    "Jahre auf 2024–2027 verschoben; Datenschnitt Zeitraum Januar–Juni (Ist, wie Start-Cockpit) oder Gesamtjahr (2027 = Hochrechnung) ergänzt.",
+    "Plan nur 2027 als Rahmen (das Modell führt eine Planbilanz erst ab 2027); Planlinie über alle Jahre und gelbe Vorschau entfallen.",
+    "Werte aus dem Modell statt Original (Cashflow 271–331 Mio. € und Working Capital 925 Mio. € passten nicht zu 128 Mio. € Umsatz): Cashflow H1 4,7 Mio. €, EK-Quote 46,4 %, Liquidität 1. Grades 7,3 % (Plan 70,2 %).",
+    "Achsen beginnen bei null (Original: EK-Quote ab 31 %, Anlagendeckung ab 110 %). Anlagendeckung = Anlagendeckung II nach Modelldefinition.",
+    "Frage: Cashflow „überschlägig“ = Jahresüberschuss + Abschreibungen + Zuführung Pensionsrückstellungen – so im Text gemeint?"
+   ],
+   "alt": "Cockpitseite mit neun kleinen Säulendiagrammen der Jahre 2024 bis 2027 in drei Spalten: Cashflow, dynamischer Verschuldungsgrad und Kapitalrückflussquote; Eigenkapitalquote, Anlagendeckung II und Working Capital; Liquidität 1. bis 3. Grades. Für 2027 steht der Plan als weißer Rahmen neben dem Ist, rechts über jedem Diagramm die Abweichung zum Plan. Die Liquidität 1. Grades bricht auf 7,3 % ein, der Cashflow liegt mit 4,7 Mio. € deutlich unter Plan."
+  },
+  "3.92": {
+   "status": "pruefung",
+   "datei": "Working-Capital-Management-Analyse",
+   "kommentare": [
+    "Sieben Diagramme des Originals (betr. Umlaufvermögen, Vorräte, Erzeugnis- und Materialumschlagszeit, Forderungen, Debitorenziel, flüssige Mittel) übernommen, um Net Working Capital und Cash-to-Cash-Cycle zu einem 3 × 3-Raster ergänzt.",
+    "Betriebliches Umlaufvermögen = Vorräte + Forderungen LuL (wie im betriebsnotwendigen Vermögen des ROI); Werte aus dem Modell statt Original (Forderungen 803 Mio. €, Umlaufvermögen 1.905 Mio. € widersprachen dem Umsatz).",
+    "Abweichungen nach Wirkung: Anstieg von Beständen, Forderungen und Umschlagszeiten ungünstig, bei liquiden Mitteln günstig.",
+    "Datenschnitt Januar–Juni / Gesamtjahr wie Abb. 3.90; Plan nur 2027 als Rahmen, gelbe Vorschau → grau (Hochrechnung).",
+    "Verweise auf Cash-to-Cash-Cycle (3.93), Bestandsmanagement (3.134) und Forderungsanalyse (3.122) statt der vier grauen Schaltflächen; Cash-Flow-Analyse über die Navigation erreichbar."
+   ],
+   "alt": "Cockpitseite mit neun kleinen Säulendiagrammen 2024 bis 2027 in drei Spalten: Working Capital (betriebliches Umlaufvermögen, Net Working Capital, Cash-to-Cash-Cycle), Bestände (Vorräte, Erzeugnis- und Materialumschlagszeit) sowie Forderungen (Forderungen, Debitorenziel, liquide Mittel). 2027 steht jeweils neben dem Plan; die Abweichungen sind fast durchweg rot: Forderungen und Vorräte steigen, der Cash-to-Cash-Cycle verlängert sich auf 56,6 Tage, die liquiden Mittel sinken auf 1,9 Mio. €."
+  },
+  "3.95": {
+   "status": "pruefung",
+   "datei": "Gewinn-_und_Verlustrechnung",
+   "kommentare": [
+    "GuV (Gesamtkostenverfahren) aus dem Modell: Umsatz 128,0 / Gesamtleistung 132,0 / Betriebsergebnis 4,9 / Jahresüberschuss 3,1 Mio. € (Jan–Jun 2027); Originalwerte (Umsatz 805 Mio. €, Steuern 2 Mio. € auf 226 Mio. € Ergebnis) nicht übernommen.",
+    "Gesamtleistung wie im Start-Cockpit vor Erlösschmälerungen; Skonti/Boni als eigene Zeile danach (HGB-Umsatzerlöse = Umsatz − Erlösschmälerungen). Neue Zeile Erlösschmälerungen, Personalaufwand ohne Leiharbeit (diese in sonstigen Aufwendungen).",
+    "Abgestimmt gerundet: jede Summe folgt aus ihren Zeilen; Rundungsdifferenz ≤ 0,1 Mio. € an einer Einzelposition (z. B. Ertragsteuern) bzw. am Ergebnis nach Steuern.",
+    "Spalten ΔVJ%, ΩPL% und %Gesamtleistung sowie Rot-Gelb-Grün-Zellen entfallen; Abweichungen als Balken nach Wirkung (Aufwand negativ), Anteil an der Gesamtleistung im Tooltip.",
+    "Rechte Diagramme zeigen die per Klick gewählte Zeile (ohne Auswahl Gesamtleistung) je Monat und kumuliert; Datenschnitt Juni / Januar–Juni / Gesamtjahr (Hochrechnung). Schaltfläche „Geschäftsberichte“ entfällt."
+   ],
+   "alt": "Cockpitseite mit der Gewinn- und Verlustrechnung Januar bis Juni 2027 als Tabelle von Umsatz bis Jahresüberschuss mit Ist, Plan, Vorjahr und Abweichungsbalken; rechts die Gesamtleistung je Monat und kumuliert mit Plan, Vorjahr und Forecast. Das Betriebsergebnis liegt mit 4,9 Mio. € um 6,1 Mio. € unter Plan, vor allem wegen geringeren Umsatzes und höherer sonstiger Aufwendungen und Materialkosten."
+  },
   "3.97": {
    "status": "pruefung",
    "datei": "Strategische_Planung_-_Start-Cockpit",
@@ -2457,6 +2494,19 @@
     "Quellenhinweis: Notiz zu Folie 1025 nennt Bea und Haas (2017), die Caption Bea und Haas 2013, S. 129 – Auflage prüfen."
    ],
    "alt": "Wertkette nach Porter: Oben vier Unterstützungstätigkeiten – Unternehmensinfrastruktur, Personalmanagement, Technologieentwicklung und Beschaffung – mit Beispielen, darunter die fünf primären Tätigkeiten Eingangslogistik, Produktion, Auslieferungslogistik, Marketing und Vertrieb sowie Dienstleistung und Service mit ihren Aktivitäten. Rechts schließt ein Pfeil mit der Marge die Kette ab."
+  },
+  "3.102": {
+   "status": "pruefung",
+   "datei": "Unternehmensanalyse",
+   "kommentare": [
+    "Aufbau: links das Stärken-Schwächen-Profil mit allen 21 Kriterien des Originals (elf Bereiche, Absatz mit elf Unterkriterien), Lage, S/W, Profil 1–10 gegen einen wählbaren Vergleich, Gewicht und Punkten; rechts die Wettbewerbsstärke gegenüber Vorjahr, Ziel 2030 und den Wettbewerbern A, B, C sowie je Business Unit – statt Punktraster mit ampelgefärbten Wettbewerberspalten.",
+    "Bewertung je Business Unit, Unternehmen = umsatzgewichteter Durchschnitt; Finanzen (Umsatzrendite), Lieferbereitschaft (Liefertreue) und Marktanteil (relativer Marktanteil) aus dem Cockpit-Modell abgeleitet.",
+    "Wettbewerbsstärke 6,56 statt 7,03 (Vorjahr 6,95, Ziel 2030 7,92; Wettbewerber A 6,56 · B 6,76 · C 5,76, Ø 6,36): „Gute Liefertreue“ (10) widerspricht dem Modell (85,1 %, Vorjahr 91,6 %) → 5 Punkte; Finanzen aus der Umsatzrendite 5,0 %. Die Gewichte des Originals ergaben 101 % (hier Finanzen 7 % statt 8 %).",
+    "Widerspruch im Original behoben: Vertriebsorganisation stand bei Punkt 10, der Punktwert entsprach 5 – hier 8 („3 Länder, 7 Standorte“).",
+    "Das Original zeigte „gew. PZ SGE 1“ bei Filter „Alle“; hier wahlweise Unternehmen oder eine der sechs Business Units. Die Werte je Business Unit sind die Achsenwerte der McKinsey-Matrix (Abb. 3.105).",
+    "Auswahlfeld „Bewertung“ (Ist, Plan, Wettbewerber A/B/C) → Datenschnitt „Vergleich“; „Plan“ als „Ziel 2030“ gedeutet. Wettbewerber sind für alle Business Units gleich bewertet (Annahme)."
+   ],
+   "alt": "Unternehmensanalyse zum 30.06.2027. Links das Stärken-Schwächen-Profil mit 21 Kriterien von Beschaffung bis Unternehmenskultur, je mit Lage, Kennzeichnung als Stärke oder Schwäche, eigener Bewertung von 1 bis 10 gegenüber dem Durchschnitt der Wettbewerber, Gewicht und Punktwert; Rückstand besteht vor allem bei Online-Vertrieb, After-Sales und Beschwerdemanagement. Rechts die Wettbewerbsstärke von 6,56 Punkten im Vergleich mit Vorjahr (6,95), Ziel 2030 (7,92) und den Wettbewerbern A, B und C sowie je Business Unit."
   },
   "3.108": {
    "status": "pruefung",
@@ -2616,6 +2666,31 @@
    ],
    "alt": "Kostenstellenbericht der flexiblen Plankostenrechnung für die Fertigungskostenstellen Januar–Juni 2027: links eine Matrix je Kostenart mit Plankosten variabel und fix, Soll, Ist und Verbrauchsabweichung als Balken (Gesamtkosten nach ILV 39,3 Mio. € bei Soll 39,2 Mio. €; Leiharbeit deutlich über, Löhne unter Soll), darunter verrechnete Plankosten, Überdeckung 510 Tsd. €, Belegungszeit und Kostensatz. Rechts Deckungsgrad 101,3 %, Verbrauchsabweichung +0,2 % und Beschäftigungsgrad 108,5 % als Bullet-Charts sowie die Personalkosten je Monat 2027 als Säulen gegen Soll bzw. Plan und Vorjahr."
   },
+  "3.128": {
+   "status": "pruefung",
+   "datei": "Produktivitaet",
+   "kommentare": [
+    "Produktivität der Fertigungsmitarbeiter (68,3 %, Anker) ergänzt; Arbeits-, Maschinen- und Materialproduktivität als Bullet-Charts mit Plan und Vorjahr statt Linien ohne Vergleich.",
+    "Linien mit zwei Achsen (Materialproduktivität ab 12,20 abgeschnitten) → drei kleine Säulendiagramme Januar–Juni mit Vorjahr als Strich; kumulierte Produktion läuft nach Juni als Forecast weiter (im Original blieb die Ist-Säule stehen).",
+    "Produktionswert = Gutmenge × Plan-Nettopreis 2027 (konstante Preise); Stunden aus dem Modell (produktive Stunden Fertigung, Lauf- + Rüstzeit) verursachungsgerecht auf Artikel verteilt. Original rechnete €/h um Faktor 1.000 zu klein (73.301 € / 46.739 h = 1,57).",
+    "Umschalter wertmäßig/mengenmäßig bleibt und wirkt auf alle Visuals (mengenmäßig: Stück je Stunde bzw. Stück je Tsd. € Material).",
+    "Tabelle: Produktgruppen, Artikel über Datenschnitt Produktgruppe; Plan-Menge nur im Tooltip, ΔPL als Abweichungsbalken; Spalten MST + RST = Maschinenstunden (Lauf- + Rüstzeit); Filter Region entfällt (Produktion ohne Regionsbezug).",
+    "Botschaft: Produktivität über Plan, aber Arbeitsproduktivität −7,5 % (mehr Stunden für die Menge, Leiharbeit/Störungen) – bitte fachlich bestätigen, dass beide Sichten nebeneinander gewünscht sind."
+   ],
+   "alt": "Produktivitätsanalyse der Fertigung Januar–Juni 2027 mit Datenschnitten Werk, Produktgruppe und Sicht: links Bullet-Charts für Produktivität (68,3 %), Arbeitsproduktivität (228 € je Fertigungsstunde, 7,5 % unter Plan), Maschinen- und Materialproduktivität, in der Mitte die kumulierte Produktion gegen Plan, rechts der Monatsverlauf der drei Produktivitäten gegen das Vorjahr. Darunter eine Matrix je Produktgruppe mit Menge, Abweichung zum Plan, Gutmenge, Produktionswert, Fertigungs- und Maschinenstunden, Material und den drei Produktivitäten."
+  },
+  "3.129": {
+   "status": "pruefung",
+   "datei": "Gesamtanlageneffektivitaet",
+   "kommentare": [
+    "Tachoartige Balken und Liniengrafik „GAE = VG x LG x QR“ → Bullet-Charts für OEE, Verfügbarkeit, Leistungsgrad, Qualitätsrate (Ist, Plan, Vorjahr) und ein Wasserfall „Von der Plankapazität zur OEE“ (Rüst-, Stör-, Leerzeit → Laufzeit = Verfügbarkeit → Leistungsverlust → Sollzeit → Qualitätsverlust → Gutzeit = OEE), jeweils mit ΔPL.",
+    "Vier Monatsdiagramme Plan/Ist mit Durchschnittslinie → kleine Vielfache auf einer Skala 0–100 %, Plan als Rahmen, Ist anthrazit, Juli–Dezember nur Plan (im Original Ist = 0 % bzw. konstante 94 %).",
+    "Werte aus den Anlagenzeiten des Cockpit-Modells: OEE 46,3 % (Anker), Verfügbarkeit 62,3 % (Original 65 %), Leistungsgrad 75,2 % (80 %), Qualitätsrate 98,7 % (89 %) – die Qualitätsrate folgt der Produktionsfehlerquote 1,6 %, 89 % wäre damit unvereinbar.",
+    "Datenschnitte Werk › Anlagengruppe › Anlage (abhängig); Firma, BU, Produktionsbereich, Kostenstelle, Anlagetyp und frei wählbarer Datumsbereich entfallen (Zeitraum fest Januar–Juni 2027).",
+    "Qualitätsrate je Anlage = Qualitätsrate des Unternehmens im Monat (Vereinfachung des Modells, im Tooltip genannt)."
+   ],
+   "alt": "Gesamtanlageneffektivität Januar–Juni 2027 mit Datenschnitten Werk, Anlagengruppe und Anlage: oben links Bullet-Charts für OEE (46,3 %, Plan 46,9 %), Verfügbarkeit (62,3 %), Leistungsgrad (75,2 %) und Qualitätsrate (98,7 %), darunter ein waagerechter Wasserfall von der Plankapazität über Rüst-, Stör- und Leerzeit, Leistungs- und Qualitätsverlust zur Gutzeit, die der OEE entspricht. Rechts vier kleine Säulendiagramme mit den Monatswerten 2027 von OEE und Teilgraden gegen Plan; die OEE sinkt im 2. Quartal."
+  },
   "3.138": {
    "status": "pruefung",
    "datei": "Einkauf_Start-Cockpit",
@@ -2702,7 +2777,8 @@
     "Risikoindex: Ø je laufendes Projekt netto 31,4 (brutto 43,7) = Mittel der Projektwerte aus Abb. 3.157. Der Originalwert 214,3 passte nicht zu den Projektwerten (max. 98); Plan- und Vorjahreswert gibt es nicht („–“).",
     "DB-Diagramm: DB I der Business Unit Objektprojekte kumuliert in T€ (Ist/Forecast vor Plan, Vorjahr als Strich) statt Säulen-Linien-Mix ohne Einheit; Werte = DB-Rechnung der Leitung.",
     "Navigation als Linkliste zu Abb. 3.151–3.158; „Leistung & Qualität“ und „Cash-Pooling“ haben keine eigene Abbildung und entfallen, Reiter „Operativ/Strategisch/Planung“ ebenso.",
-    "Navigationstitel von Abb. 3.152 für die 200-px-Spalte auf „Übersicht mit Kontextmenü“ gekürzt (nur in den Projektseiten; Wunsch: in seiten.json übernehmen)."
+    "Navigationstitel von Abb. 3.152 für die 200-px-Spalte auf „Übersicht mit Kontextmenü“ gekürzt (nur in den Projektseiten; Wunsch: in seiten.json übernehmen).",
+    "Neu gebaut nach Aktualisierung der gemeinsamen Projekt-Hilfsfunktionen (Wirkungsfarbe je Zeile, Zeilenklassen); Inhalt und Zahlen unverändert."
    ],
    "alt": "Start-Cockpit des Projekt-Controllings für Januar bis Juni 2027: fünf Bullet-Charts für DB-I-Quote (4,7 % statt 12,0 % im Plan), Produktivität der Montage (70,7 %), durchschnittlichen Terminverzug (31,8 Tage), Fakturierungsgrad (53,1 %) und Risikoindex netto (31,4) mit Abweichungen zu Plan und Vorjahr. Darunter der kumulierte DB I der Objektprojekte 2027 als Säulen gegen Plan und Vorjahr: 524 T€ bis Juni statt 1.296 T€, Forecast Dezember 1.167 T€ gegenüber 2.417 T€ im Plan. Rechts eine Linkliste zu den Analyseseiten und den übrigen Bereichen."
   },
@@ -2715,7 +2791,8 @@
     "Status in den Begriffen der Abb. 3.3–3.5: „Umsetzung“ (Modell: in Arbeit) und „erledigt“ (abgeschlossen); Projektnummern, Kunde, Verantwortliche und Termine im Tooltip.",
     "„CF FC“ des Originals ist hier der kumulierte Projekt-Cashflow bis zum Stichtag (Zahlungen inkl. Anzahlung − Einzelkosten); Risikoindex = Summe Ausmaß × Eintritt netto.",
     "Modellbefund: 16 von 20 Projekten haben einen negativen DB II laut Forecast, weil die Business Unit Objektprojekte ihre Gemeinkosten nicht deckt (DB III Jan–Jun 2027: −831 T€). Bitte prüfen, ob das so gewollt ist.",
-    "Filter Kunde, Branche, Sparte, Monat, Jahr ersetzt durch Datenschnitte Niederlassung, Projektleiter, Gebäudetyp, Auftraggeber, Status; Summenzeile ergänzt, Spalten sortierbar."
+    "Filter Kunde, Branche, Sparte, Monat, Jahr ersetzt durch Datenschnitte Niederlassung, Projektleiter, Gebäudetyp, Auftraggeber, Status; Summenzeile ergänzt, Spalten sortierbar.",
+    "Neu gebaut nach Aktualisierung der gemeinsamen Projekt-Hilfsfunktionen (Wirkungsfarbe je Zeile, Zeilenklassen); Inhalt und Zahlen unverändert."
    ],
    "alt": "Tabelle der 20 Objektprojekte zum 30.06.2027, gruppiert nach Status (sieben in Umsetzung, 13 erledigt), mit Gesamtwert, DB II laut Forecast, CPI, SPI, Fertigstellung, Terminverzug in Tagen, Fakturierung, kumuliertem Cashflow und Risikoindex. Abweichungsbalken zeigen, dass 16 Projekte ihre Gemeinkosten nicht decken; den größten Verzug in Umsetzung hat der Schulcampus Nord mit 60 Tagen bei CPI 0,90 und SPI 0,85. Die Summenzeile nennt 68,9 Mio. € Gesamtwert, DB II −3,2 Mio. €, CPI 0,95 und SPI 0,98."
   },
@@ -2726,7 +2803,8 @@
     "Gleiche Tabelle und gleicher Code wie Abb. 3.151; zusätzlich das Kontextmenü als Inhalt der Abbildung: im Druck geöffnet am Projekt Schulcampus Nord (Zeile grau markiert), in der HTML-Fassung per Klick oder Rechtsklick auf jede Zeile, Esc schließt.",
     "Zwei Ebenen schattierter Schaltflächen ersetzt durch eine neutrale, gegliederte Liste (weiß, dünner Rahmen, ohne Schatten): Einzelprojekt-Controlling (Abb. 3.153–3.157, das Projekt wird per ?projekt= mitgegeben), Multiprojekt-Controlling (Abb. 3.158, Start-Cockpit), Strategisches Controlling (Abb. 3.4 und 3.5).",
     "„Leistung/Qualität“ und „Projektplanung“ haben keine eigene Abbildung und entfallen.",
-    "Frage an den Autor: Sollen die Absprünge ins strategische Controlling (Abb. 3.4/3.5, anderer Datensatz) im Menü bleiben?"
+    "Frage an den Autor: Sollen die Absprünge ins strategische Controlling (Abb. 3.4/3.5, anderer Datensatz) im Menü bleiben?",
+    "Neu gebaut nach Aktualisierung der gemeinsamen Projekt-Hilfsfunktionen (Wirkungsfarbe je Zeile, Zeilenklassen); Inhalt und Zahlen unverändert."
    ],
    "alt": "Die Projektübersicht aus Abb. 3.151 mit geöffnetem Kontextmenü am Projekt Schulcampus Nord, dessen Zeile grau markiert ist. Das Menü nennt Projekt und Status und bietet als gegliederte Liste die Absprünge zum Einzelprojekt-Controlling (Projektinformationen, Erfolg, Termine, Finanzen, Risiken), zum Multiprojekt-Controlling (Ressourcen, Start-Cockpit) und zum strategischen Controlling (Projektportfolio, Roadmap)."
   },
@@ -2739,7 +2817,8 @@
     "Projektinformationen in vier Blöcken (Auftrag, Kunde und Objekt, Verantwortliche, Termine Plan/Forecast/Ist mit Laufzeit in Tagen). Firma „BI-Consult“, Sparte, Telefonnummern und E-Mail-Adressen entfallen; Namen frei erfunden.",
     "Kommentar und Maßnahmen getrennt: Kommentar in Sätzen mit Verfasserin und Datum, Maßnahmen als Tabelle mit Ticket, verantwortlicher Stelle, Termin und Status (im Original „Wer/Wann“ im Fließtext, Tickets als lose Liste). Texte werden im Bereichsmodul aus der Lage des Projekts erzeugt (CPI, Verzug, überfällige Rechnungen, größtes Risiko).",
     "Die Personenwertung „Der Projektleiter ist zu unerfahren“ und die Symbole (Lautsprecher, Papierkorb, Bearbeiten) wurden nicht übernommen.",
-    "Frage an den Autor: Soll die Erfassung von Kommentaren (Schreibfunktion) in der HTML-Fassung angedeutet werden?"
+    "Frage an den Autor: Soll die Erfassung von Kommentaren (Schreibfunktion) in der HTML-Fassung angedeutet werden?",
+    "Neu gebaut nach Aktualisierung der gemeinsamen Projekt-Hilfsfunktionen (Wirkungsfarbe je Zeile, Zeilenklassen); Inhalt und Zahlen unverändert."
    ],
    "alt": "Steckbrief des Projekts P2605 Schulcampus Nord zum 30.06.2027: eine Kennzahlenzeile (69 % fertig, CPI 0,90, SPI 0,85, 60 Tage Verzug, DB II laut Forecast −399 T€), darunter Stammdaten zu Auftrag, Kunde und Objekt, Verantwortlichen und Terminen (Laufzeit 475 statt 422 Tage). Unten links der Kommentar des Projektcontrollings zu Ursachen der Kostenüberschreitung, rechts vier Maßnahmen mit Ticket, verantwortlicher Stelle, Termin und Status."
   },
@@ -2755,6 +2834,31 @@
     "Originalwerte (Auftrag 1.200 T€, DB 2 FC −244, SPI 0,64, CPI 0,75) durch Modellwerte ersetzt."
    ],
    "alt": "Projekterfolgsrechnung des Projekts Schulcampus Nord zum 30.06.2027 mit den Spalten Auftrag, Nachträge, Plan gesamt, Ist, Rest und Forecast vom Umsatz bis zum Ergebnis nach kalkulatorischen Zinsen; Abweichungsbalken zeigen Mehrkosten bei Material und Fremdleistungen, der DB II fällt laut Forecast auf −399 T€ statt 160 T€ im Plan. Rechts eine Kostenbrücke vom Plan (4.832 T€) zum Forecast (5.391 T€) und die Earned-Value-Analyse mit Planwert 3.530, Fertigstellungswert 3.016 und Istkosten 3.356 T€, SPI 0,85 und CPI 0,90."
+  },
+  "3.155": {
+   "status": "pruefung",
+   "datei": "Projekttermine",
+   "kommentare": [
+    "Oben die neun 2027 laufenden Objektprojekte des Cockpit-Modells (Original: elf Hochbauprojekte der NL Köln) mit Montagestunden, Beginn und Ende laut Plan und Ist/Forecast; Ø Terminverzug 31,8 Tage wie im Start-Cockpit.",
+    "Stunden: Ist gegen das Soll der erbrachten Leistung (Planstunden × Fertigstellungsgrad) statt gegen die bis zum Stichtag geplanten Stunden; ΔSoll % und ΔPL Ende als Abweichungsbalken nach Wirkung, Verzug positiv (Original: negativ, Rot-Gelb-Grün-Zellen, Balken über den Zahlen).",
+    "Gantt wie Abb. 3.3 (Exemplarische Roadmap): Plan umrandet, Ist anthrazit, Forecast grau, Überschreitung des Plan-Endes rot, benannte Stichtag-Linie, lineare Monatsachse mit Jahren; Daten mit Jahr. Gelb/Grau-Tagesraster und doppelte Monatsnamen des Originals entfallen.",
+    "Vorgänge an Objektprojekte eines Beschlagherstellers angepasst (Aufmaß und Ausführungsplanung, Fertigung und Beschaffung, Vormontage, Montage mit drei Bauabschnitten, Inbetriebnahme, Abnahme) statt Rohbau/Gebäudehülle; Termine anteilig aus Plan- bzw. Forecast-Dauer, Dauer in Arbeitstagen ohne Feiertage.",
+    "Klick auf eine Projektzeile zeigt deren Terminplan (Standard P2605 Schulcampus Nord, per Absprung aus Abb. 3.152 auch jedes andere Projekt); Datenschnitte Niederlassung und Projektleiter, Sparte/Status/Monat entfallen.",
+    "Hinweis Modell: Bei jungen Projekten (Klinik West, Hotel Altstadt) liegen die Ist-Stunden fast 40 % unter Soll, weil das Modell die Montagestunden nach Leistungsanteil verteilt – bitte prüfen, ob so gewollt."
+   ],
+   "alt": "Oben eine Tabelle der neun 2027 laufenden Objektprojekte mit Montagestunden (Soll, Ist, Abweichung) sowie Beginn und Ende laut Plan und Ist/Forecast; sieben Projekte enden später als geplant, am stärksten das Klinikum Ost mit 65 Tagen. Unten der Terminplan des Schulcampus Nord als Gantt-Diagramm mit neun Vorgängen: Plan als umrandete Balken, Ist anthrazit bis zum Stichtag, Forecast grau, Überschreitungen rot; der zweite Bauabschnitt läuft, die Abnahme ist für den 28.12.2027 statt den 29.10.2027 zu erwarten."
+  },
+  "3.159": {
+   "status": "pruefung",
+   "datei": "Personal_Start_Cockpit",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: sieben Kernkennzahlen als Bullet-Charts (Ist, Plan bzw. Ziel, Vorjahr) statt vier Bullet-Charts mit eigenen Achsen und drei Textzeilen; Rahmen, Navigationsspalte und Wirkungsfarben wie im Start-Cockpit Leitung.",
+    "Anker übernommen: FTE 1.154,4 (Besetzungsquote 99,8 %), Chargeable ratio 78,3 %, Fremdeinsatzquote 16,5 %, Krankenquote 6,5 %. Abweichend vom Original aus dem Modell: Fluktuationsquote 2,1 % (Original 2,4 %), Mehrarbeitsquote 8,7 % (Plan 6,5 %; Original 10,9 % / 8 %), Fremdeinsatz Plan 13,0 % statt „(15,7 %)“, Krankenquote Plan 5,0 %.",
+    "„Δ Personalkosten 162 T€“ ersetzt durch die Zeile Personalkosten (34,9 Mio. € Januar–Juni, +1,4 % zum Plan, ohne Leiharbeit).",
+    "Chargeable-ratio-Diagramm mit Doppelachse (Stunden ab 18.000 und Prozentlinie) ersetzt durch Monatssäulen in % mit Plan, Vorjahr, Forecast Juli–Dezember und Abweichungszeile.",
+    "Neun Navigationsschaltflächen und die Reiter Operativ/Strategisch/Planung ersetzt durch die Linkliste der 18 Personalanalysen und der übrigen Bereiche; „Kommentare und Maßnahmen“ entfällt. Datenschnitt Bereich (Chargeable ratio nur für Bereiche mit Fertigung, sonst Fertigung gesamt)."
+   ],
+   "alt": "Start-Cockpit des Personalbereichs: oben sieben Bullet-Charts für Chargeable ratio, FTE mit Besetzungsquote, Kranken-, Mehrarbeits-, Fremdeinsatz- und Fluktuationsquote sowie Personalkosten mit Abweichungen zu Plan und Vorjahr, darunter die Chargeable ratio der Fertigung je Monat 2027 mit Plan, Vorjahr und Forecast; rechts die Navigation zu den Personalanalysen. Aussage: Hohe Auslastung der Fertigung wird mit mehr Fremdeinsatz, Mehrarbeit und höheren Personalkosten als geplant erkauft."
   },
   "3.160": {
    "status": "pruefung",

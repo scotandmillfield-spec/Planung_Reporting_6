@@ -966,7 +966,7 @@ const PJH = (() => {
         }
         const txtW = s.textBreite || 50, sp = spanne[s.key];
         const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
-        const kls = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 0);
+        const kls = v == null ? "neutral" : wirkung(v, z.richtung ?? s.richtung, s.nk ?? 0);
         const txt = v == null ? "–" : s.fmt ? s.fmt(v) : delta(v, s.nk ?? 0);
         sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
                      style: `font-size:14px;font-family:var(--schrift);fill:${farbe(kls)};font-weight:${fett}` }, svg, txt);
@@ -1194,11 +1194,11 @@ const PJH = (() => {
 
   /* ---------- Lernplattform ---------- */
   const regeln = [
-    { nr: 1, ziel: "v-uebersicht", anker: "links", versatz: [600, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage über der Tabelle",
+    { nr: 1, ziel: "v-uebersicht", anker: "links", versatz: [624, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage über der Tabelle",
       text: "Unter dem Titel steht, wie viele Projekte ihre Gemeinkosten nicht decken und welches laufende Projekt am weitesten hinter dem Plan liegt; nach einem Klick beschreibt der Satz das gewählte Projekt. Das Original ließ die Deutung von 21 Zeilen mit je neun gefärbten Zellen dem Leser." },
     { nr: 2, ziel: "gr-erfolg", versatz: [0, -3], regel: "UNIFY – Semantische Notation", titel: "Farbe nur für die Wirkung",
       text: "CPI und SPI unter 1,00 sind rot, darüber blaugrün; der Terminverzug ist rot, ein früheres Ende blaugrün. Das Original färbte jede Zelle auf einer Rot-Gelb-Grün-Skala – auch Fertigstellungs- und Fakturierungsgrad, die keine Abweichung sind – und zeigte Verzug als negative Zahl." },
-    { nr: 3, ziel: "gr-termin", versatz: [2, -3], regel: "EXPRESS – Passende Darstellung", titel: "Abweichungsbalken an der Nulllinie",
+    { nr: 3, ziel: "gr-termin", versatz: [18, -3], regel: "EXPRESS – Passende Darstellung", titel: "Abweichungsbalken an der Nulllinie",
       text: "DB II laut Forecast und Terminverzug sind Balken an einer sichtbaren Nulllinie mit einem Maßstab je Spalte; Fertigstellung und Fakturierung sind Balken ab Null. Im Original verdeckten die Balken des Terminverzugs die Zahlen, und die Rahmen des Fertigstellungsgrads hatten keinen erkennbaren Maßstab." },
     { nr: 4, ziel: "gr-leistung", versatz: [0, -3], regel: "STRUCTURE – Inhalte ordnen", titel: "Gruppen wie im Projekt-Controlling",
       text: "Die Spalten folgen den Sichten des Einzelprojekt-Controllings: Erfolg, Leistung, Termin, Finanzen, Risiko – in dieser Reihenfolge stehen auch die Analyseseiten. Die Projekte sind nach Status gruppiert (Umsetzung vor erledigt), jeder Spaltenkopf sortiert neu." },
@@ -1220,7 +1220,7 @@ const PJH = (() => {
       felder: "Projekt, Status, Gesamtwert, DB II Forecast, CPI, SPI, Fertigstellungsgrad, Terminverzug, Fakturierungsgrad, Cashflow kumuliert, Risikoindex netto",
       format: "Datenbalken: DB II und Terminverzug (positiv/negativ, Achse sichtbar; Farben #00806B / #C62828 nach Wirkung), Fertigstellung und Fakturierung (Minimum 0, Maximum 1, #3A3F44); CPI und SPI mit bedingter Schriftfarbe (< 1 #C62828, > 1 #00806B); Gesamtzeile ein",
       hinweis: "CPI = DIVIDE([Fertigstellungswert]; [Istkosten]), SPI = DIVIDE([Fertigstellungswert]; [Planwert]); Fertigstellungswert = Fertigstellungsgrad × Plankosten. Gruppenüberschriften über Textfelder oder eine Matrix mit Spaltengruppen." },
-    { id: "D", ziel: "v-uebersicht", anker: "links", versatz: [600, 0], titel: "Kernaussage", visual: "Textfeld mit dynamischem Wert",
+    { id: "D", ziel: "v-uebersicht", anker: "links", versatz: [624, 0], titel: "Kernaussage", visual: "Textfeld mit dynamischem Wert",
       felder: "Text-Measure aus COUNTROWS(FILTER(Projekt; [DB II Forecast] < 0)) und TOPN(1; laufende Projekte; [Terminverzug])", format: "10,5 pt, #4D4D4D" },
   ];
   if (MENUE) nachbau.push({ id: "E", ziel: "pj-menue", versatz: [0, 2], titel: "Kontextmenü", visual: "Drillthrough (Rechtsklick › Drillthrough) bzw. Schaltflächen mit Aktion „Drillthrough“",

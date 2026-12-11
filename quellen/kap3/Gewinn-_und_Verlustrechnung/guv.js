@@ -249,7 +249,8 @@ const LB = (() => {
        typ (leer) Zahl über fmt · "text" · "delta" Abweichung mit Balken nach Wirkung · "dtext" Abweichung als Zahl ·
        "wf" Wasserfallbalken (o.wf = {min, max}; Zeile z.wf = {von, bis, bestand})
      o.zeilen: [{key, label, art: "p" | "u" | "s" | "g" | "b" | "leer", werte, richtung, fest, id}] – richtung der Zeile
-       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett. o.gruppen: [{titel, spalten, id}] zweite Kopfzeile. */
+       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken. o.gruppen: [{titel, spalten, id}]
+       zweite Kopfzeile. o.spanne: {skala: {neg, pos}} gemeinsamer Maßstab der Abweichungsbalken über mehrere Tabellen. */
   function tabelle(ziel, o) {
     ziel.textContent = "";
     const zh = o.zeilenhoehe || 21, H = zh - 3;
@@ -278,6 +279,7 @@ const LB = (() => {
       const sp = spanne[k] || (spanne[k] = { neg: 0, pos: 0 });
       sp.neg = Math.max(sp.neg, ...w.map(v => -v)); sp.pos = Math.max(sp.pos, ...w);
     });
+    if (o.spanne) Object.assign(spanne, o.spanne);      // gemeinsamer Maßstab mehrerer Tabellen: {skala: {neg, pos}}
     const hoehe = `height:${zh}px`;
     o.zeilen.forEach(z => {
       if (z.art === "leer") { el("td", { colspan: o.spalten.length, style: `height:${z.hoehe || 8}px` }, el("tr", { class: "lb-leerzeile" }, tb)); return; }
@@ -361,11 +363,13 @@ const LB = (() => {
       const zeigen = alleEt || (o.etiketten || []).includes(i) || o.auswahl === i;
       if (zeigen && s.wert != null) {
         const tops = [s.wert, s.plan, s.vj].filter(v => v != null);
-        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule, damit er nicht über dem Planrahmen steht
+        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule (nicht über dem Planrahmen). Reicht er
+        // über den eigenen Platz hinaus, rückt er nach links und steht dann über allen Marken der Spalte.
         const bt = tw(o.fmt(s.wert));
-        const y = paar ? (s.wert >= 0 ? sy(Math.max(s.wert, s.vj ?? 0)) - 5 : sy(s.wert) + 14)
-                       : (s.wert >= 0 ? sy(Math.max(...tops, 0)) - 5 : sy(Math.min(...tops, 0)) + 14);
-        const xt = paar ? Math.min(xi, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        let xt = paar ? Math.min(xi, slot * (i + 1) - bt - 1, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        const ueber = paar && xt < xi - 1;
+        const top = paar && !ueber ? Math.max(s.wert, s.vj ?? -Infinity) : Math.max(...tops, 0);
+        const y = s.wert >= 0 ? sy(top) - (top === s.vj ? 7 : 5) : sy(Math.min(...tops, 0)) + 14;
         sv("text", { x: xt, y, "text-anchor": "start",
                      style: "paint-order:stroke;stroke:#FFFFFF;stroke-width:3px" + (s.fett ? ";font-weight:bold" : "") }, g, o.fmt(s.wert));
       }
@@ -426,6 +430,9 @@ const LB = (() => {
                  materialaufwand_rhb: "Aufwand RHB", sonstige_ertraege: "Sonst. betr. Erträge", aktivierte_eigenleistung: "Akt. Eigenleistungen",
                  bezogene_leistungen: "Bezogene Leistungen" };
   const kurz = k => KURZ[k] || NAME[k];
+  // Bezeichnungen in der Tabelle (sonst gekürzt); CSV und Tooltip nennen die vollen Namen
+  const TABNAME = { erloesschmaelerungen: "Erlösschmälerungen", sonstige_aufwendungen: "Sonstige betr. Aufwendungen",
+                    steuern_ee: "Ertragsteuern" };
   const ZR = { monat: "Juni 2027", kum: "Januar–Juni 2027", jahr: "Gesamtjahr 2027" };
   const S = { zr: "kum", auswahl: null };        // auswahl: {typ: "zeile" | "monat", key}
   addEventListener("keydown", e => { if (e.key === "Escape" && S.auswahl) { S.auswahl = null; zeichnen(); } });
@@ -433,7 +440,9 @@ const LB = (() => {
   const f1 = v => zahl(v, 1), r1 = v => Math.round(v * 10) / 10;
   const zeile = () => (S.auswahl && S.auswahl.typ === "zeile" ? S.auswahl.key : "gesamtleistung");
   const istName = () => (S.zr === "jahr" ? "Hochrechnung" : "Ist");
-  const kum = w => w.reduce((o, v) => (o.push(r1((o.length ? o[o.length - 1] : 0) + v)), o), []);
+  // Kumuliert aus den ungerundeten Monatswerten; Juni und Dezember zeigen exakt die Werte der Tabelle
+  const kum = w => w.reduce((o, v) => (o.push((o.length ? o[o.length - 1] : 0) + v), o), []).map(r1);
+  const mitTabelle = (reihe, k, sk, stellen) => { const r = reihe.slice(); stellen.forEach(([i, zr]) => { r[i] = Z[zr][sk][k]; }); return r; };
 
   const L = RAHMEN.seite({ legende: ["ist", "plan", "vj", "fc", "gut", "schlecht"], untertitel: "Unternehmen · Januar–Juni 2027" });
   DK.schnitt(L.filter, "Zeitraum", "knoepfe", { optionen: [["monat", "Juni"], ["kum", "Januar–Juni"], ["jahr", "Gesamtjahr"]], wert: S.zr,
@@ -449,7 +458,7 @@ const LB = (() => {
 
   function zeilen() {
     const z = Z[S.zr];
-    return SCHEMA.map(([key, label, art]) => ({ key, label, art,
+    return SCHEMA.map(([key, label, art]) => ({ key, label: TABNAME[key] || label, voll: label, art,
       werte: { ist: z.ist[key], plan: z.plan[key], vj: z.vj[key], dpl: r1(z.ist[key] - z.plan[key]), dvj: r1(z.ist[key] - z.vj[key]) } }));
   }
   function botschaftTab(zl) {
@@ -478,16 +487,16 @@ const LB = (() => {
                 { key: "plan", titel: "Plan", breite: 56, fmt: f1 }, { key: "vj", titel: "Vorjahr", breite: 62, fmt: f1 },
                 { key: "dpl", titel: "ΔPL", breite: 107, typ: "delta", skala: "d", id: "sp-dpl" }, { key: "dvj", titel: "ΔVJ", breite: 107, typ: "delta", skala: "d" }],
       zeilen: zl,
-      tooltip: z => [z.label + ", " + ZR[S.zr], `${istName()} ${f1(z.werte.ist)} · Plan ${f1(z.werte.plan)} · Vorjahr ${f1(z.werte.vj)} Mio. €`,
+      tooltip: z => [z.voll + ", " + ZR[S.zr], `${istName()} ${f1(z.werte.ist)} · Plan ${f1(z.werte.plan)} · Vorjahr ${f1(z.werte.vj)} Mio. €`,
         `ΔPL ${delta(z.werte.dpl, 1)} · ΔVJ ${delta(z.werte.dvj, 1)}`,
         `${zahl(Math.abs(z.werte.ist) / Z[S.zr].ist.gesamtleistung * 100, 1)}${NBSP}% der Gesamtleistung`, "Klick zeigt die Zeile je Monat"] });
-    const ist = R.ist[k].map(r1), plan = R.plan[k].map(r1), vj = R.vj[k].map(r1);
+    const [ist, plan, vj] = ["ist", "plan", "vj"].map(sk => mitTabelle(R[sk][k].map(r1), k, sk, [[5, "monat"]]));
     const mi = S.auswahl && S.auswahl.typ === "monat" ? S.auswahl.key : null, m = mi == null ? 5 : mi;
     v = DK.visual(bMon, { titel: `${kurz(k)} je Monat`, einheit: "Mio. €",
       botschaft: LB.passt([`${RAHMEN.monat(m)}: ${f1(ist[m])} Mio. € – Plan ${f1(plan[m])}, Vorjahr ${f1(vj[m])}`, `${RAHMEN.monat(m)}: ${f1(ist[m])} (Plan ${f1(plan[m])})`], CB) });
     LB.monate(v.flaeche, { breite: v.breite, hoehe: v.hoehe, ist, plan, vj, fmt: f1, etiketten: [5, 11], fett: 5, auswahl: mi, id: "mon",
       onClick: i => waehlen("monat", i), tooltip: monatsTip(k, ist, plan, vj) });
-    const ki = kum(ist), kp = kum(plan), kv = kum(vj);
+    const [ki, kp, kv] = ["ist", "plan", "vj"].map(sk => mitTabelle(kum(R[sk][k]), k, sk, [[5, "kum"], [11, "jahr"]]));
     v = DK.visual(bKum, { titel: `${kurz(k)} kumuliert`, einheit: "Mio. €",
       botschaft: mi == null
         ? LB.passt([`Hochrechnung Jahr ${f1(ki[11])} Mio. € – Plan ${f1(kp[11])}, Vorjahr ${f1(kv[11])}`, `Hochrechnung ${f1(ki[11])} (Plan ${f1(kp[11])})`], CB)

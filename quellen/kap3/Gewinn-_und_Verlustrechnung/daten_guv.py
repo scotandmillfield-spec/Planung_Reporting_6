@@ -20,7 +20,7 @@ M = G["modell"]()
 B = runpy.run_path(os.path.join(HIER, "..", "_cockpit", "bereich_leitung_b.py"))
 g = B["guv"](M, G)
 daten = {"rahmen": G["rahmen_daten"](STEM), "schema": g["schema"], "zeitraum": g["zeitraum"],
-         "reihen": {sk: {k: [round(v, 2) for v in r] for k, r in g["reihen"][sk].items()} for sk in g["reihen"]}}
+         "reihen": g["reihen"]}
 json.dump(daten, open(os.path.join(HIER, "guv.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
 d = lambda v: str(v).replace(".", ",")

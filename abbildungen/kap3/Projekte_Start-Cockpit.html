@@ -856,8 +856,6 @@ const PJH = (() => {
     .pj-tab tr.pj-fett td { font-weight: bold; }
     .pj-tab tr.pj-linie td { border-top: 1px solid #9A9A9A; }
     .pj-tab tr.pj-markiert td { background: #EFEFEF; }
-    .pj-tab tr.pj-fest { cursor: default; }
-    .pj-tab tr.pj-fest:hover td { background: none; }
     .pj-leg { display: flex; gap: 14px; font-size: 14px; color: var(--muted); align-items: center; }
     .pj-leg span { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
     .pj-info { font-size: 14px; }
@@ -927,10 +925,10 @@ const PJH = (() => {
     });
     const hoehe = `height:${zh}px;`;
     o.zeilen.forEach(z => {
-      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key && !o.markieren;
+      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key && !o.ohneBlass;
       if (z.trenner && tb.lastChild) tb.lastChild.classList.add("dk-trenner");
-      const kl = [z.summe ? "dk-summe" : "dk-zeile", blass ? "dk-blass" : "", z.fett ? "pj-fett" : "", z.linie ? "pj-linie" : "",
-                  o.markieren && o.auswahl === z.key ? "pj-markiert" : "", z.fest || !o.onClick ? "pj-fest" : ""].filter(Boolean).join(" ");
+      const kl = [z.summe ? "dk-summe" : o.onClick && !z.fest ? "dk-zeile" : "pj-zeile", blass ? "dk-blass" : "", z.fett ? "pj-fett" : "",
+                  z.linie ? "pj-linie" : "", o.markieren && o.auswahl === z.key ? "pj-markiert" : ""].filter(Boolean).join(" ");
       const tr = el("tr", { class: kl, ...(z.id ? { id: z.id } : {}) }, tb);
       o.spalten.forEach((s, j) => {
         if (j === 0) {
@@ -968,7 +966,7 @@ const PJH = (() => {
         }
         const txtW = s.textBreite || 50, sp = spanne[s.key];
         const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
-        const kls = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 0);
+        const kls = v == null ? "neutral" : wirkung(v, z.richtung ?? s.richtung, s.nk ?? 0);
         const txt = v == null ? "–" : s.fmt ? s.fmt(v) : delta(v, s.nk ?? 0);
         sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
                      style: `font-size:14px;font-family:var(--schrift);fill:${farbe(kls)};font-weight:${fett}` }, svg, txt);
@@ -1185,7 +1183,7 @@ const PJH = (() => {
   const csvZahl = v => String(v).replace(".", ",");
   DK.ebenen({
     regeln: [
-      { nr: 1, ziel: "v-kennzahlen", anker: "links", versatz: [560, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
+      { nr: 1, ziel: "v-kennzahlen", anker: "links", versatz: [644, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
         text: "Unter jedem Titel steht die Kernaussage: DB-I-Quote weit unter Plan, Projekte enden im Schnitt einen Monat zu spät, der DB I bleibt bis Dezember unter der Hälfte des Plans. Die Sätze werden aus den Daten berechnet und folgen dem Datenschnitt. Das Original zeigte nur rot oder grün gefärbte Werte." },
       { nr: 2, ziel: "kopf-legende", anker: "links", versatz: [-6, -2], regel: "UNIFY – Semantische Notation", titel: "Szenarien und Wirkung einheitlich",
         text: "Ist anthrazit, Plan als Strich bzw. Rahmen, Vorjahr hellgrau, Forecast grau; Abweichungen blaugrün (günstig) oder rot (ungünstig) nach ihrer Wirkung – ein höherer Terminverzug ist rot. Das Original nutzte Blau für den Plan, Orange für den Forecast und eine rote Linie unbekannter Bedeutung über jedem Balken." },

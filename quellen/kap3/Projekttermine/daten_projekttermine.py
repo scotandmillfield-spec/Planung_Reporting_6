@@ -1,6 +1,6 @@
 """Daten für Abb. 3.155 „Projekttermine“ (Kap. 3.9, Cockpit Projekte).
 
-Für die 2027 laufenden Objektprojekte: Montagestunden (Soll der erbrachten Leistung, Ist), Beginn und Ende laut Plan
+Für alle Objektprojekte (Tabelle: die 2027 laufenden, Terminplan: jedes Projekt, auch per Absprung): Montagestunden (Soll der erbrachten Leistung, Ist), Beginn und Ende laut Plan
 und Ist/Forecast sowie der Terminplan mit neun Vorgängen (Plan, Ist/Forecast, Fertigstellung) aus dem Bereichsmodul
 Projekte (../_cockpit/bereich_projekte.py). Ausgabe: projekttermine.json und projekttermine.csv.
 """
@@ -17,14 +17,12 @@ B = runpy.run_path(os.path.join(HIER, "..", "_cockpit", "bereich_projekte.py"))
 PJ = B["projekte"](G, M)
 projekte = []
 for p in PJ["projekte"]:
-    if not p["laufend_2027"]:
-        continue
     x = B["kurz"](p)
     x.update({"h_soll": round(p["stunden"]["soll"]), "h_ist": round(p["stunden"]["ist"]),
               "h_plan": round(p["stunden"]["plan"]), "termine": p["termine"]})
     projekte.append(x)
 daten = {"rahmen": B["rahmen"](G, STEM), "standard": "P2605", "stichtag": M["zeit"]["stichtag_tag"],
-         "nl": PJ["stamm"]["niederlassungen"], "pl": sorted({x["pl"] for x in projekte}, key=lambda n: n.split()[-1]),
+         "nl": PJ["stamm"]["niederlassungen"], "pl": sorted({x["pl"] for x in projekte if x["laufend"]}, key=lambda n: n.split()[-1]),
          "gt": PJ["stamm"]["gebaeudetypen"], "projekte": projekte}
 json.dump(daten, open(os.path.join(HIER, "projekttermine.json"), "w", encoding="utf-8"), ensure_ascii=False,
           separators=(",", ":"))
@@ -40,7 +38,8 @@ with open(os.path.join(HIER, "projekttermine.csv"), "w", newline="", encoding="u
             w.writerow([x["id"], x["name"], t["vorgang"], t["ebene"] + 1, dat(t["plan_von"]), dat(t["plan_bis"]),
                         dat(t["ist_von"]), dat(t["fc_bis"]), t["arbeitstage_plan"], t["arbeitstage_fc"],
                         round(t["fertig"] * 100), "", ""])
-print(f"{len(projekte)} Projekte 2027 laufend; Ø Terminverzug {sum(x['verzug'] for x in projekte) / len(projekte):.1f} Tage "
-      f"(Anker 31,8); Montagestunden Soll {sum(x['h_soll'] for x in projekte):,} / Ist {sum(x['h_ist'] for x in projekte):,}")
+lauf = [x for x in projekte if x["laufend"]]
+print(f"{len(lauf)} Projekte 2027 laufend; Ø Terminverzug {sum(x['verzug'] for x in lauf) / len(lauf):.1f} Tage "
+      f"(Anker 31,8); Montagestunden Soll {sum(x['h_soll'] for x in lauf):,} / Ist {sum(x['h_ist'] for x in lauf):,}")
 p = next(x for x in projekte if x["id"] == "P2605")
 print("P2605:", dat(p["bp"]), dat(p["ep"]), dat(p["bi"]), dat(p["ef"]), [(t["vorgang"][:12], round(t["fertig"] * 100)) for t in p["termine"]])

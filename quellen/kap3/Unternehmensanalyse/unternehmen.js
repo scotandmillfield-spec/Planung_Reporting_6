@@ -424,7 +424,7 @@ const PROFIL = (() => {
         text: "Die Sätze nennen die Wettbewerbsstärke, den Abstand zum gewählten Vergleich und wo Vorsprung und Rückstand am größten sind (gewichtet). Das Original zeigte nur „Wettbewerbsstärke 7,03“ in Grün." },
       { nr: 2, ziel: "gr-absatz", anker: "links", versatz: [230, 5], regel: "EXPRESS – Passende Darstellung", titel: "Stärken-Schwächen-Profil",
         text: "Die eigene Bewertung (Punkt) und der Vergleich (Kreis) stehen auf einer Skala; die Verbindung ist blaugrün, wo das Unternehmen vorn liegt, und rot, wo es zurückliegt. Im Original lag nur der eigene Punkt im Raster, die Wettbewerber standen als rot, gelb und grün gefärbte Punktwerte daneben." },
-      { nr: 3, ziel: "vg-wb", anker: "links", versatz: [330, 1], regel: "UNIFY – Semantische Notation", titel: "Eine Notation für alle Vergleiche",
+      { nr: 3, ziel: "vg-wb", anker: "links", versatz: [352, 1], regel: "UNIFY – Semantische Notation", titel: "Eine Notation für alle Vergleiche",
         text: "Ist anthrazit, Vorjahr hellgrau, Ziel 2030 wie ein Planwert weiß mit Kontur, Wettbewerber mittelgrau; Balken auf dem Maßstab 0–10. Rot und Blaugrün bleiben den Abweichungen vorbehalten – im Original färbte eine Ampelskala die Wettbewerberwerte je Zeile." },
       { nr: 4, ziel: "kr-summe", anker: "links", versatz: [230, 5], regel: "CHECK – Visuelle Integrität", titel: "Gewichte ergeben 100 %",
         text: "Die Gewichte summieren sich zu 100 % (im Original zu 101 %), Punkte = Gewicht × Bewertung. Finanzen, Lieferbereitschaft und Marktanteil sind aus dem Datenmodell abgeleitet: Liefertreue 85 % statt „gute Liefertreue“ mit Bewertung 10. Die Wettbewerbsstärke sinkt dadurch von 7,03 auf 6,56." },

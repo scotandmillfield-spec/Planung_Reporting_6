@@ -249,7 +249,8 @@ const LB = (() => {
        typ (leer) Zahl über fmt · "text" · "delta" Abweichung mit Balken nach Wirkung · "dtext" Abweichung als Zahl ·
        "wf" Wasserfallbalken (o.wf = {min, max}; Zeile z.wf = {von, bis, bestand})
      o.zeilen: [{key, label, art: "p" | "u" | "s" | "g" | "b" | "leer", werte, richtung, fest, id}] – richtung der Zeile
-       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett. o.gruppen: [{titel, spalten, id}] zweite Kopfzeile. */
+       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken. o.gruppen: [{titel, spalten, id}]
+       zweite Kopfzeile. o.spanne: {skala: {neg, pos}} gemeinsamer Maßstab der Abweichungsbalken über mehrere Tabellen. */
   function tabelle(ziel, o) {
     ziel.textContent = "";
     const zh = o.zeilenhoehe || 21, H = zh - 3;
@@ -278,6 +279,7 @@ const LB = (() => {
       const sp = spanne[k] || (spanne[k] = { neg: 0, pos: 0 });
       sp.neg = Math.max(sp.neg, ...w.map(v => -v)); sp.pos = Math.max(sp.pos, ...w);
     });
+    if (o.spanne) Object.assign(spanne, o.spanne);      // gemeinsamer Maßstab mehrerer Tabellen: {skala: {neg, pos}}
     const hoehe = `height:${zh}px`;
     o.zeilen.forEach(z => {
       if (z.art === "leer") { el("td", { colspan: o.spalten.length, style: `height:${z.hoehe || 8}px` }, el("tr", { class: "lb-leerzeile" }, tb)); return; }
@@ -361,11 +363,13 @@ const LB = (() => {
       const zeigen = alleEt || (o.etiketten || []).includes(i) || o.auswahl === i;
       if (zeigen && s.wert != null) {
         const tops = [s.wert, s.plan, s.vj].filter(v => v != null);
-        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule, damit er nicht über dem Planrahmen steht
+        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule (nicht über dem Planrahmen). Reicht er
+        // über den eigenen Platz hinaus, rückt er nach links und steht dann über allen Marken der Spalte.
         const bt = tw(o.fmt(s.wert));
-        const y = paar ? (s.wert >= 0 ? sy(Math.max(s.wert, s.vj ?? 0)) - 5 : sy(s.wert) + 14)
-                       : (s.wert >= 0 ? sy(Math.max(...tops, 0)) - 5 : sy(Math.min(...tops, 0)) + 14);
-        const xt = paar ? Math.min(xi, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        let xt = paar ? Math.min(xi, slot * (i + 1) - bt - 1, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        const ueber = paar && xt < xi - 1;
+        const top = paar && !ueber ? Math.max(s.wert, s.vj ?? -Infinity) : Math.max(...tops, 0);
+        const y = s.wert >= 0 ? sy(top) - (top === s.vj ? 7 : 5) : sy(Math.min(...tops, 0)) + 14;
         sv("text", { x: xt, y, "text-anchor": "start",
                      style: "paint-order:stroke;stroke:#FFFFFF;stroke-width:3px" + (s.fett ? ";font-weight:bold" : "") }, g, o.fmt(s.wert));
       }

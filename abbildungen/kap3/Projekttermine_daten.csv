@@ -1,0 +1,201 @@
+﻿Projekt_Nr;Projekt;Vorgang;Ebene;Plan_Beginn;Plan_Ende;Ist_Beginn;Ende_Forecast_bzw_Ist;Arbeitstage_Plan;Arbeitstage_Forecast;Fertig_Prozent;Montagestunden_Soll;Montagestunden_Ist
+P2401;Pflegezentrum Am Stadtpark;Projekt gesamt;0;02.01.2024;28.09.2024;03.01.2024;29.09.2024;;;100;46795;45349
+P2401;Pflegezentrum Am Stadtpark;Aufmaß und Ausführungsplanung;1;02.01.2024;03.02.2024;03.01.2024;04.02.2024;24;23;100;;
+P2401;Pflegezentrum Am Stadtpark;Fertigung und Beschaffung;1;24.01.2024;08.04.2024;25.01.2024;09.04.2024;52;52;100;;
+P2401;Pflegezentrum Am Stadtpark;Vormontage;1;12.03.2024;24.04.2024;13.03.2024;25.04.2024;30;30;100;;
+P2401;Pflegezentrum Am Stadtpark;Montage;1;08.04.2024;06.09.2024;09.04.2024;07.09.2024;107;106;100;;
+P2401;Pflegezentrum Am Stadtpark;Bauabschnitt 1 (EG);2;08.04.2024;12.06.2024;09.04.2024;13.06.2024;45;45;100;;
+P2401;Pflegezentrum Am Stadtpark;Bauabschnitt 2 (OG);2;21.05.2024;31.07.2024;22.05.2024;01.08.2024;52;52;100;;
+P2401;Pflegezentrum Am Stadtpark;Bauabschnitt 3 (DG);2;04.07.2024;06.09.2024;05.07.2024;07.09.2024;47;46;100;;
+P2401;Pflegezentrum Am Stadtpark;Inbetriebnahme;1;01.09.2024;20.09.2024;02.09.2024;21.09.2024;15;15;100;;
+P2401;Pflegezentrum Am Stadtpark;Abnahme;1;20.09.2024;28.09.2024;21.09.2024;29.09.2024;6;5;100;;
+P2402;Klinik Nord, Bettenhaus B;Projekt gesamt;0;02.03.2024;29.04.2025;05.03.2024;24.05.2025;;;100;39930;38941
+P2402;Klinik Nord, Bettenhaus B;Aufmaß und Ausführungsplanung;1;02.03.2024;22.04.2024;05.03.2024;27.04.2024;34;37;100;;
+P2402;Klinik Nord, Bettenhaus B;Fertigung und Beschaffung;1;05.04.2024;01.08.2024;10.04.2024;12.08.2024;82;86;100;;
+P2402;Klinik Nord, Bettenhaus B;Vormontage;1;20.06.2024;27.08.2024;29.06.2024;08.09.2024;49;50;100;;
+P2402;Klinik Nord, Bettenhaus B;Montage;1;01.08.2024;26.03.2025;12.08.2024;18.04.2025;166;175;100;;
+P2402;Klinik Nord, Bettenhaus B;Bauabschnitt 1 (EG);2;01.08.2024;11.11.2024;12.08.2024;27.11.2024;72;77;100;;
+P2402;Klinik Nord, Bettenhaus B;Bauabschnitt 2 (OG);2;08.10.2024;26.01.2025;22.10.2024;15.02.2025;76;81;100;;
+P2402;Klinik Nord, Bettenhaus B;Bauabschnitt 3 (DG);2;15.12.2024;26.03.2025;02.01.2025;18.04.2025;70;76;100;;
+P2402;Klinik Nord, Bettenhaus B;Inbetriebnahme;1;18.03.2025;16.04.2025;09.04.2025;11.05.2025;22;20;100;;
+P2402;Klinik Nord, Bettenhaus B;Abnahme;1;16.04.2025;29.04.2025;11.05.2025;24.05.2025;8;10;100;;
+P2403;Wohnanlage Hafenkante;Projekt gesamt;0;02.05.2024;27.12.2024;01.05.2024;05.01.2025;;;100;14028;14106
+P2403;Wohnanlage Hafenkante;Aufmaß und Ausführungsplanung;1;02.05.2024;31.05.2024;01.05.2024;31.05.2024;20;20;100;;
+P2403;Wohnanlage Hafenkante;Fertigung und Beschaffung;1;21.05.2024;27.07.2024;21.05.2024;30.07.2024;49;51;100;;
+P2403;Wohnanlage Hafenkante;Vormontage;1;03.07.2024;10.08.2024;05.07.2024;14.08.2024;28;29;100;;
+P2403;Wohnanlage Hafenkante;Montage;1;27.07.2024;08.12.2024;30.07.2024;16.12.2024;94;99;100;;
+P2403;Wohnanlage Hafenkante;Bauabschnitt 1 (EG);2;27.07.2024;22.09.2024;30.07.2024;27.09.2024;40;44;100;;
+P2403;Wohnanlage Hafenkante;Bauabschnitt 2 (OG);2;03.09.2024;04.11.2024;07.09.2024;11.11.2024;44;45;100;;
+P2403;Wohnanlage Hafenkante;Bauabschnitt 3 (DG);2;12.10.2024;08.12.2024;17.10.2024;16.12.2024;40;43;100;;
+P2403;Wohnanlage Hafenkante;Inbetriebnahme;1;03.12.2024;20.12.2024;11.12.2024;29.12.2024;14;11;100;;
+P2403;Wohnanlage Hafenkante;Abnahme;1;20.12.2024;27.12.2024;29.12.2024;05.01.2025;4;4;100;;
+P2404;Seniorenresidenz Lindenhof;Projekt gesamt;0;02.07.2024;27.04.2025;05.07.2024;21.04.2025;;;100;21326;21025
+P2404;Seniorenresidenz Lindenhof;Aufmaß und Ausführungsplanung;1;02.07.2024;07.08.2024;05.07.2024;09.08.2024;27;26;100;;
+P2404;Seniorenresidenz Lindenhof;Fertigung und Beschaffung;1;26.07.2024;18.10.2024;28.07.2024;17.10.2024;60;58;100;;
+P2404;Seniorenresidenz Lindenhof;Vormontage;1;18.09.2024;05.11.2024;18.09.2024;04.11.2024;34;33;100;;
+P2404;Seniorenresidenz Lindenhof;Montage;1;18.10.2024;03.04.2025;17.10.2024;29.03.2025;117;114;100;;
+P2404;Seniorenresidenz Lindenhof;Bauabschnitt 1 (EG);2;18.10.2024;28.12.2024;17.10.2024;26.12.2024;49;49;100;;
+P2404;Seniorenresidenz Lindenhof;Bauabschnitt 2 (OG);2;04.12.2024;20.02.2025;03.12.2024;16.02.2025;54;51;100;;
+P2404;Seniorenresidenz Lindenhof;Bauabschnitt 3 (DG);2;21.01.2025;03.04.2025;18.01.2025;29.03.2025;53;50;100;;
+P2404;Seniorenresidenz Lindenhof;Inbetriebnahme;1;28.03.2025;18.04.2025;23.03.2025;12.04.2025;15;15;100;;
+P2404;Seniorenresidenz Lindenhof;Abnahme;1;18.04.2025;27.04.2025;12.04.2025;21.04.2025;4;4;100;;
+P2405;Schulzentrum West;Projekt gesamt;0;02.09.2024;28.08.2025;01.09.2024;28.09.2025;;;100;26330;25198
+P2405;Schulzentrum West;Aufmaß und Ausführungsplanung;1;02.09.2024;15.10.2024;01.09.2024;18.10.2024;31;34;100;;
+P2405;Schulzentrum West;Fertigung und Beschaffung;1;01.10.2024;10.01.2025;02.10.2024;20.01.2025;70;75;100;;
+P2405;Schulzentrum West;Vormontage;1;05.12.2024;31.01.2025;12.12.2024;13.02.2025;39;43;100;;
+P2405;Schulzentrum West;Montage;1;10.01.2025;30.07.2025;20.01.2025;28.08.2025;139;154;100;;
+P2405;Schulzentrum West;Bauabschnitt 1 (EG);2;10.01.2025;06.04.2025;20.01.2025;24.04.2025;61;67;100;;
+P2405;Schulzentrum West;Bauabschnitt 2 (OG);2;08.03.2025;10.06.2025;24.03.2025;04.07.2025;62;70;100;;
+P2405;Schulzentrum West;Bauabschnitt 3 (DG);2;05.05.2025;30.07.2025;26.05.2025;28.08.2025;61;67;100;;
+P2405;Schulzentrum West;Inbetriebnahme;1;23.07.2025;17.08.2025;20.08.2025;16.09.2025;18;20;100;;
+P2405;Schulzentrum West;Abnahme;1;17.08.2025;28.08.2025;16.09.2025;28.09.2025;9;9;100;;
+P2501;Hotel am Markt;Projekt gesamt;0;02.01.2025;26.09.2025;09.01.2025;03.10.2025;;;100;17809;16778
+P2501;Hotel am Markt;Aufmaß und Ausführungsplanung;1;02.01.2025;03.02.2025;09.01.2025;10.02.2025;23;23;100;;
+P2501;Hotel am Markt;Fertigung und Beschaffung;1;23.01.2025;08.04.2025;30.01.2025;15.04.2025;54;54;100;;
+P2501;Hotel am Markt;Vormontage;1;12.03.2025;24.04.2025;19.03.2025;01.05.2025;30;29;100;;
+P2501;Hotel am Markt;Montage;1;08.04.2025;05.09.2025;15.04.2025;12.09.2025;104;104;100;;
+P2501;Hotel am Markt;Bauabschnitt 1 (EG);2;08.04.2025;11.06.2025;15.04.2025;18.06.2025;42;42;100;;
+P2501;Hotel am Markt;Bauabschnitt 2 (OG);2;21.05.2025;29.07.2025;28.05.2025;05.08.2025;48;48;100;;
+P2501;Hotel am Markt;Bauabschnitt 3 (DG);2;03.07.2025;05.09.2025;10.07.2025;12.09.2025;47;47;100;;
+P2501;Hotel am Markt;Inbetriebnahme;1;30.08.2025;18.09.2025;06.09.2025;25.09.2025;14;14;100;;
+P2501;Hotel am Markt;Abnahme;1;18.09.2025;26.09.2025;25.09.2025;03.10.2025;7;6;100;;
+P2502;Klinik Süd, Station 3;Projekt gesamt;0;02.03.2025;25.01.2026;09.03.2025;23.02.2026;;;100;25802;25450
+P2502;Klinik Süd, Station 3;Aufmaß und Ausführungsplanung;1;02.03.2025;10.04.2025;09.03.2025;20.04.2025;29;29;100;;
+P2502;Klinik Süd, Station 3;Fertigung und Beschaffung;1;28.03.2025;28.06.2025;06.04.2025;13.07.2025;61;65;100;;
+P2502;Klinik Süd, Station 3;Vormontage;1;27.05.2025;18.07.2025;08.06.2025;03.08.2025;37;39;100;;
+P2502;Klinik Süd, Station 3;Montage;1;28.06.2025;30.12.2025;13.07.2025;26.01.2026;129;137;100;;
+P2502;Klinik Süd, Station 3;Bauabschnitt 1 (EG);2;28.06.2025;15.09.2025;13.07.2025;06.10.2025;56;60;100;;
+P2502;Klinik Süd, Station 3;Bauabschnitt 2 (OG);2;20.08.2025;14.11.2025;08.09.2025;08.12.2025;62;65;100;;
+P2502;Klinik Süd, Station 3;Bauabschnitt 3 (DG);2;12.10.2025;30.12.2025;03.11.2025;26.01.2026;55;58;100;;
+P2502;Klinik Süd, Station 3;Inbetriebnahme;1;23.12.2025;15.01.2026;19.01.2026;12.02.2026;15;19;100;;
+P2502;Klinik Süd, Station 3;Abnahme;1;15.01.2026;25.01.2026;12.02.2026;23.02.2026;7;8;100;;
+P2503;Bürohaus Mitte;Projekt gesamt;0;02.05.2025;25.11.2025;02.05.2025;21.11.2025;;;100;11527;11006
+P2503;Bürohaus Mitte;Aufmaß und Ausführungsplanung;1;02.05.2025;27.05.2025;02.05.2025;26.05.2025;18;17;100;;
+P2503;Bürohaus Mitte;Fertigung und Beschaffung;1;19.05.2025;16.07.2025;18.05.2025;14.07.2025;41;39;100;;
+P2503;Bürohaus Mitte;Vormontage;1;25.06.2025;28.07.2025;24.06.2025;26.07.2025;24;24;100;;
+P2503;Bürohaus Mitte;Montage;1;16.07.2025;08.11.2025;14.07.2025;05.11.2025;82;82;100;;
+P2503;Bürohaus Mitte;Bauabschnitt 1 (EG);2;16.07.2025;03.09.2025;14.07.2025;01.09.2025;36;36;100;;
+P2503;Bürohaus Mitte;Bauabschnitt 2 (OG);2;18.08.2025;10.10.2025;16.08.2025;07.10.2025;39;36;100;;
+P2503;Bürohaus Mitte;Bauabschnitt 3 (DG);2;20.09.2025;08.11.2025;17.09.2025;05.11.2025;34;35;100;;
+P2503;Bürohaus Mitte;Inbetriebnahme;1;04.11.2025;19.11.2025;01.11.2025;15.11.2025;12;10;100;;
+P2503;Bürohaus Mitte;Abnahme;1;19.11.2025;25.11.2025;15.11.2025;21.11.2025;5;5;100;;
+P2504;Pflegeheim Sonnenhang;Projekt gesamt;0;02.06.2025;29.03.2026;06.06.2025;30.03.2026;;;100;23852;22711
+P2504;Pflegeheim Sonnenhang;Aufmaß und Ausführungsplanung;1;02.06.2025;08.07.2025;06.06.2025;12.07.2025;26;25;100;;
+P2504;Pflegeheim Sonnenhang;Fertigung und Beschaffung;1;26.06.2025;18.09.2025;30.06.2025;21.09.2025;61;60;100;;
+P2504;Pflegeheim Sonnenhang;Vormontage;1;19.08.2025;06.10.2025;22.08.2025;09.10.2025;34;34;100;;
+P2504;Pflegeheim Sonnenhang;Montage;1;18.09.2025;05.03.2026;21.09.2025;06.03.2026;117;116;100;;
+P2504;Pflegeheim Sonnenhang;Bauabschnitt 1 (EG);2;18.09.2025;29.11.2025;21.09.2025;01.12.2025;51;50;100;;
+P2504;Pflegeheim Sonnenhang;Bauabschnitt 2 (OG);2;05.11.2025;22.01.2026;07.11.2025;24.01.2026;54;53;100;;
+P2504;Pflegeheim Sonnenhang;Bauabschnitt 3 (DG);2;23.12.2025;05.03.2026;25.12.2025;06.03.2026;50;49;100;;
+P2504;Pflegeheim Sonnenhang;Inbetriebnahme;1;27.02.2026;20.03.2026;28.02.2026;21.03.2026;16;15;100;;
+P2504;Pflegeheim Sonnenhang;Abnahme;1;20.03.2026;29.03.2026;21.03.2026;30.03.2026;6;6;100;;
+P2505;Wohnquartier Feldmark;Projekt gesamt;0;02.09.2025;27.05.2026;01.09.2025;27.06.2026;;;100;23968;23109
+P2505;Wohnquartier Feldmark;Aufmaß und Ausführungsplanung;1;02.09.2025;04.10.2025;01.09.2025;07.10.2025;23;26;100;;
+P2505;Wohnquartier Feldmark;Fertigung und Beschaffung;1;23.09.2025;07.12.2025;25.09.2025;18.12.2025;53;60;100;;
+P2505;Wohnquartier Feldmark;Vormontage;1;10.11.2025;23.12.2025;18.11.2025;05.01.2026;32;32;100;;
+P2505;Wohnquartier Feldmark;Montage;1;07.12.2025;06.05.2026;18.12.2025;03.06.2026;102;112;100;;
+P2505;Wohnquartier Feldmark;Bauabschnitt 1 (EG);2;07.12.2025;09.02.2026;18.12.2025;27.02.2026;43;49;100;;
+P2505;Wohnquartier Feldmark;Bauabschnitt 2 (OG);2;19.01.2026;29.03.2026;03.02.2026;22.04.2026;50;55;100;;
+P2505;Wohnquartier Feldmark;Bauabschnitt 3 (DG);2;03.03.2026;06.05.2026;23.03.2026;03.06.2026;44;48;100;;
+P2505;Wohnquartier Feldmark;Inbetriebnahme;1;30.04.2026;19.05.2026;28.05.2026;18.06.2026;12;16;100;;
+P2505;Wohnquartier Feldmark;Abnahme;1;19.05.2026;27.05.2026;18.06.2026;27.06.2026;6;7;100;;
+P2601;Klinikum Ost, Neubau;Projekt gesamt;0;02.01.2026;25.04.2027;03.01.2026;29.06.2027;;;100;46461;44201
+P2601;Klinikum Ost, Neubau;Aufmaß und Ausführungsplanung;1;02.01.2026;28.02.2026;03.01.2026;09.03.2026;41;46;100;;
+P2601;Klinikum Ost, Neubau;Fertigung und Beschaffung;1;09.02.2026;23.06.2026;15.02.2026;17.07.2026;92;105;100;;
+P2601;Klinikum Ost, Neubau;Vormontage;1;06.05.2026;22.07.2026;24.05.2026;19.08.2026;54;62;100;;
+P2601;Klinikum Ost, Neubau;Montage;1;23.06.2026;18.03.2027;17.07.2026;17.05.2027;191;211;100;;
+P2601;Klinikum Ost, Neubau;Bauabschnitt 1 (EG);2;23.06.2026;16.10.2026;17.07.2026;24.11.2026;84;93;100;;
+P2601;Klinikum Ost, Neubau;Bauabschnitt 2 (OG);2;08.09.2026;10.01.2027;12.10.2026;02.03.2027;87;100;100;;
+P2601;Klinikum Ost, Neubau;Bauabschnitt 3 (DG);2;23.11.2026;18.03.2027;07.01.2027;17.05.2027;82;89;100;;
+P2601;Klinikum Ost, Neubau;Inbetriebnahme;1;08.03.2027;11.04.2027;06.05.2027;13.06.2027;23;25;100;;
+P2601;Klinikum Ost, Neubau;Abnahme;1;11.04.2027;25.04.2027;13.06.2027;29.06.2027;10;12;100;;
+P2602;Seniorenzentrum Talblick;Projekt gesamt;0;02.03.2026;28.12.2026;02.03.2026;25.12.2026;;;100;21666;22172
+P2602;Seniorenzentrum Talblick;Aufmaß und Ausführungsplanung;1;02.03.2026;07.04.2026;02.03.2026;07.04.2026;25;25;100;;
+P2602;Seniorenzentrum Talblick;Fertigung und Beschaffung;1;26.03.2026;18.06.2026;26.03.2026;17.06.2026;56;55;100;;
+P2602;Seniorenzentrum Talblick;Vormontage;1;19.05.2026;06.07.2026;18.05.2026;05.07.2026;34;34;100;;
+P2602;Seniorenzentrum Talblick;Montage;1;18.06.2026;04.12.2026;17.06.2026;01.12.2026;122;120;100;;
+P2602;Seniorenzentrum Talblick;Bauabschnitt 1 (EG);2;18.06.2026;30.08.2026;17.06.2026;28.08.2026;52;53;100;;
+P2602;Seniorenzentrum Talblick;Bauabschnitt 2 (OG);2;06.08.2026;23.10.2026;04.08.2026;20.10.2026;57;56;100;;
+P2602;Seniorenzentrum Talblick;Bauabschnitt 3 (DG);2;23.09.2026;04.12.2026;21.09.2026;01.12.2026;53;52;100;;
+P2602;Seniorenzentrum Talblick;Inbetriebnahme;1;28.11.2026;19.12.2026;25.11.2026;16.12.2026;15;16;100;;
+P2602;Seniorenzentrum Talblick;Abnahme;1;19.12.2026;28.12.2026;16.12.2026;25.12.2026;5;7;100;;
+P2603;Hotel Seeblick;Projekt gesamt;0;02.05.2026;26.01.2027;09.05.2026;21.02.2027;;;100;14260;14512
+P2603;Hotel Seeblick;Aufmaß und Ausführungsplanung;1;02.05.2026;03.06.2026;09.05.2026;13.06.2026;21;23;100;;
+P2603;Hotel Seeblick;Fertigung und Beschaffung;1;24.05.2026;07.08.2026;01.06.2026;21.08.2026;54;60;100;;
+P2603;Hotel Seeblick;Vormontage;1;11.07.2026;23.08.2026;23.07.2026;07.09.2026;30;33;100;;
+P2603;Hotel Seeblick;Montage;1;07.08.2026;04.01.2027;21.08.2026;29.01.2027;105;114;100;;
+P2603;Hotel Seeblick;Bauabschnitt 1 (EG);2;07.08.2026;10.10.2026;21.08.2026;29.10.2026;46;50;100;;
+P2603;Hotel Seeblick;Bauabschnitt 2 (OG);2;19.09.2026;28.11.2026;06.10.2026;20.12.2026;50;54;100;;
+P2603;Hotel Seeblick;Bauabschnitt 3 (DG);2;01.11.2026;04.01.2027;21.11.2026;29.01.2027;44;48;100;;
+P2603;Hotel Seeblick;Inbetriebnahme;1;30.12.2026;18.01.2027;23.01.2027;12.02.2027;13;15;100;;
+P2603;Hotel Seeblick;Abnahme;1;18.01.2027;26.01.2027;12.02.2027;21.02.2027;7;6;100;;
+P2604;Verwaltungsgebäude Kreishaus;Projekt gesamt;0;02.07.2026;26.06.2027;02.07.2026;01.08.2027;;;98;19666;19153
+P2604;Verwaltungsgebäude Kreishaus;Aufmaß und Ausführungsplanung;1;02.07.2026;14.08.2026;02.07.2026;18.08.2026;32;34;100;;
+P2604;Verwaltungsgebäude Kreishaus;Fertigung und Beschaffung;1;31.07.2026;08.11.2026;03.08.2026;21.11.2026;71;80;100;;
+P2604;Verwaltungsgebäude Kreishaus;Vormontage;1;03.10.2026;30.11.2026;13.10.2026;15.12.2026;41;46;100;;
+P2604;Verwaltungsgebäude Kreishaus;Montage;1;08.11.2026;28.05.2027;21.11.2026;30.06.2027;139;152;100;;
+P2604;Verwaltungsgebäude Kreishaus;Bauabschnitt 1 (EG);2;08.11.2026;02.02.2027;21.11.2026;24.02.2027;60;66;100;;
+P2604;Verwaltungsgebäude Kreishaus;Bauabschnitt 2 (OG);2;05.01.2027;08.04.2027;23.01.2027;06.05.2027;66;71;100;;
+P2604;Verwaltungsgebäude Kreishaus;Bauabschnitt 3 (DG);2;03.03.2027;28.05.2027;28.03.2027;30.06.2027;59;65;100;;
+P2604;Verwaltungsgebäude Kreishaus;Inbetriebnahme;1;21.05.2027;15.06.2027;22.06.2027;20.07.2027;18;21;27;;
+P2604;Verwaltungsgebäude Kreishaus;Abnahme;1;15.06.2027;26.06.2027;20.07.2027;01.08.2027;9;9;0;;
+P2605;Schulcampus Nord;Projekt gesamt;0;02.09.2026;29.10.2027;09.09.2026;28.12.2027;;;69;18121;17323
+P2605;Schulcampus Nord;Aufmaß und Ausführungsplanung;1;02.09.2026;23.10.2026;09.09.2026;05.11.2026;38;42;100;;
+P2605;Schulcampus Nord;Fertigung und Beschaffung;1;06.10.2026;01.02.2027;17.10.2026;27.02.2027;83;93;100;;
+P2605;Schulcampus Nord;Vormontage;1;21.12.2026;26.02.2027;11.01.2027;28.03.2027;48;54;100;;
+P2605;Schulcampus Nord;Montage;1;01.02.2027;25.09.2027;27.02.2027;20.11.2027;166;186;46;;
+P2605;Schulcampus Nord;Bauabschnitt 1 (EG);2;01.02.2027;13.05.2027;27.02.2027;21.06.2027;71;77;100;;
+P2605;Schulcampus Nord;Bauabschnitt 2 (OG);2;09.04.2027;28.07.2027;14.05.2027;14.09.2027;77;87;38;;
+P2605;Schulcampus Nord;Bauabschnitt 3 (DG);2;16.06.2027;25.09.2027;29.07.2027;20.11.2027;73;82;0;;
+P2605;Schulcampus Nord;Inbetriebnahme;1;17.09.2027;16.10.2027;11.11.2027;14.12.2027;21;24;0;;
+P2605;Schulcampus Nord;Abnahme;1;16.10.2027;29.10.2027;14.12.2027;28.12.2027;10;11;0;;
+P2701;Pflegezentrum Rosengarten;Projekt gesamt;0;02.01.2027;29.11.2027;04.01.2027;06.01.2028;;;50;8998;8015
+P2701;Pflegezentrum Rosengarten;Aufmaß und Ausführungsplanung;1;02.01.2027;11.02.2027;04.01.2027;17.02.2027;29;33;100;;
+P2701;Pflegezentrum Rosengarten;Fertigung und Beschaffung;1;28.01.2027;01.05.2027;02.02.2027;16.05.2027;65;71;100;;
+P2701;Pflegezentrum Rosengarten;Vormontage;1;29.03.2027;21.05.2027;09.04.2027;07.06.2027;37;40;100;;
+P2701;Pflegezentrum Rosengarten;Montage;1;01.05.2027;03.11.2027;16.05.2027;08.12.2027;131;147;22;;
+P2701;Pflegezentrum Rosengarten;Bauabschnitt 1 (EG);2;01.05.2027;20.07.2027;16.05.2027;12.08.2027;55;63;51;;
+P2701;Pflegezentrum Rosengarten;Bauabschnitt 2 (OG);2;23.06.2027;17.09.2027;14.07.2027;17.10.2027;63;68;0;;
+P2701;Pflegezentrum Rosengarten;Bauabschnitt 3 (DG);2;15.08.2027;03.11.2027;11.09.2027;08.12.2027;58;63;0;;
+P2701;Pflegezentrum Rosengarten;Inbetriebnahme;1;27.10.2027;19.11.2027;30.11.2027;26.12.2027;18;19;0;;
+P2701;Pflegezentrum Rosengarten;Abnahme;1;19.11.2027;29.11.2027;26.12.2027;06.01.2028;7;9;0;;
+P2702;Ärztehaus am Ring;Projekt gesamt;0;02.02.2027;26.09.2027;02.02.2027;26.10.2027;;;58;6645;6137
+P2702;Ärztehaus am Ring;Aufmaß und Ausführungsplanung;1;02.02.2027;02.03.2027;02.02.2027;06.03.2027;21;24;100;;
+P2702;Ärztehaus am Ring;Fertigung und Beschaffung;1;21.02.2027;28.04.2027;23.02.2027;09.05.2027;46;51;100;;
+P2702;Ärztehaus am Ring;Vormontage;1;04.04.2027;12.05.2027;12.04.2027;25.05.2027;27;30;100;;
+P2702;Ärztehaus am Ring;Montage;1;28.04.2027;07.09.2027;09.05.2027;05.10.2027;93;106;35;;
+P2702;Ärztehaus am Ring;Bauabschnitt 1 (EG);2;28.04.2027;24.06.2027;09.05.2027;12.07.2027;40;45;82;;
+P2702;Ärztehaus am Ring;Bauabschnitt 2 (OG);2;05.06.2027;05.08.2027;20.06.2027;28.08.2027;44;50;14;;
+P2702;Ärztehaus am Ring;Bauabschnitt 3 (DG);2;12.07.2027;07.09.2027;02.08.2027;05.10.2027;42;47;0;;
+P2702;Ärztehaus am Ring;Inbetriebnahme;1;02.09.2027;19.09.2027;29.09.2027;18.10.2027;12;14;0;;
+P2702;Ärztehaus am Ring;Abnahme;1;19.09.2027;26.09.2027;18.10.2027;26.10.2027;5;7;0;;
+P2703;Wohnanlage Parkterrassen;Projekt gesamt;0;02.03.2027;25.12.2027;09.03.2027;21.12.2027;;;35;5385;4179
+P2703;Wohnanlage Parkterrassen;Aufmaß und Ausführungsplanung;1;02.03.2027;07.04.2027;09.03.2027;12.04.2027;25;23;100;;
+P2703;Wohnanlage Parkterrassen;Fertigung und Beschaffung;1;26.03.2027;17.06.2027;01.04.2027;20.06.2027;56;55;100;;
+P2703;Wohnanlage Parkterrassen;Vormontage;1;18.05.2027;05.07.2027;23.05.2027;08.07.2027;35;34;84;;
+P2703;Wohnanlage Parkterrassen;Montage;1;17.06.2027;01.12.2027;20.06.2027;28.11.2027;120;115;6;;
+P2703;Wohnanlage Parkterrassen;Bauabschnitt 1 (EG);2;17.06.2027;28.08.2027;20.06.2027;28.08.2027;52;50;14;;
+P2703;Wohnanlage Parkterrassen;Bauabschnitt 2 (OG);2;04.08.2027;20.10.2027;05.08.2027;19.10.2027;56;54;0;;
+P2703;Wohnanlage Parkterrassen;Bauabschnitt 3 (DG);2;21.09.2027;01.12.2027;20.09.2027;28.11.2027;52;50;0;;
+P2703;Wohnanlage Parkterrassen;Inbetriebnahme;1;25.11.2027;16.12.2027;22.11.2027;12.12.2027;16;15;0;;
+P2703;Wohnanlage Parkterrassen;Abnahme;1;16.12.2027;25.12.2027;12.12.2027;21.12.2027;7;7;0;;
+P2704;Klinik West, OP-Trakt;Projekt gesamt;0;02.04.2027;27.06.2028;04.04.2027;06.08.2028;;;10;3509;2131
+P2704;Klinik West, OP-Trakt;Aufmaß und Ausführungsplanung;1;02.04.2027;26.05.2027;04.04.2027;02.06.2027;37;41;100;;
+P2704;Klinik West, OP-Trakt;Fertigung und Beschaffung;1;08.05.2027;12.09.2027;13.05.2027;27.09.2027;89;97;35;;
+P2704;Klinik West, OP-Trakt;Vormontage;1;29.07.2027;09.10.2027;09.08.2027;27.10.2027;52;58;0;;
+P2704;Klinik West, OP-Trakt;Montage;1;12.09.2027;22.05.2028;27.09.2027;28.06.2028;178;193;0;;
+P2704;Klinik West, OP-Trakt;Bauabschnitt 1 (EG);2;12.09.2027;29.12.2027;27.09.2027;23.01.2028;78;85;0;;
+P2704;Klinik West, OP-Trakt;Bauabschnitt 2 (OG);2;23.11.2027;20.03.2028;15.12.2027;20.04.2028;85;90;0;;
+P2704;Klinik West, OP-Trakt;Bauabschnitt 3 (DG);2;03.02.2028;22.05.2028;02.03.2028;28.06.2028;75;80;0;;
+P2704;Klinik West, OP-Trakt;Inbetriebnahme;1;13.05.2028;13.06.2028;18.06.2028;22.07.2028;20;25;0;;
+P2704;Klinik West, OP-Trakt;Abnahme;1;13.06.2028;27.06.2028;22.07.2028;06.08.2028;11;10;0;;
+P2705;Hotel Altstadt;Projekt gesamt;0;02.06.2027;27.01.2028;07.06.2027;22.01.2028;;;5;636;395
+P2705;Hotel Altstadt;Aufmaß und Ausführungsplanung;1;02.06.2027;01.07.2027;07.06.2027;04.07.2027;22;20;84;;
+P2705;Hotel Altstadt;Fertigung und Beschaffung;1;21.06.2027;27.08.2027;25.06.2027;28.08.2027;50;46;7;;
+P2705;Hotel Altstadt;Vormontage;1;03.08.2027;10.09.2027;06.08.2027;11.09.2027;29;26;0;;
+P2705;Hotel Altstadt;Montage;1;27.08.2027;08.01.2028;28.08.2027;04.01.2028;96;92;0;;
+P2705;Hotel Altstadt;Bauabschnitt 1 (EG);2;27.08.2027;23.10.2027;28.08.2027;22.10.2027;41;40;0;;
+P2705;Hotel Altstadt;Bauabschnitt 2 (OG);2;04.10.2027;05.12.2027;04.10.2027;03.12.2027;45;45;0;;
+P2705;Hotel Altstadt;Bauabschnitt 3 (DG);2;12.11.2027;08.01.2028;10.11.2027;04.01.2028;41;40;0;;
+P2705;Hotel Altstadt;Inbetriebnahme;1;03.01.2028;20.01.2028;30.12.2027;15.01.2028;14;12;0;;
+P2705;Hotel Altstadt;Abnahme;1;20.01.2028;27.01.2028;15.01.2028;22.01.2028;6;5;0;;

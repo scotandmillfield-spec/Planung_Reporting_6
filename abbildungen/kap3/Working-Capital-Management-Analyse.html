@@ -996,11 +996,13 @@ const LB = (() => {
       const zeigen = alleEt || (o.etiketten || []).includes(i) || o.auswahl === i;
       if (zeigen && s.wert != null) {
         const tops = [s.wert, s.plan, s.vj].filter(v => v != null);
-        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule, damit er nicht über dem Planrahmen steht
+        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule (nicht über dem Planrahmen). Reicht er
+        // über den eigenen Platz hinaus, rückt er nach links und steht dann über allen Marken der Spalte.
         const bt = tw(o.fmt(s.wert));
-        const y = paar ? (s.wert >= 0 ? sy(Math.max(s.wert, s.vj ?? 0)) - 5 : sy(s.wert) + 14)
-                       : (s.wert >= 0 ? sy(Math.max(...tops, 0)) - 5 : sy(Math.min(...tops, 0)) + 14);
-        const xt = paar ? Math.min(xi, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        let xt = paar ? Math.min(xi, slot * (i + 1) - bt - 1, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        const ueber = paar && xt < xi - 1;
+        const top = paar && !ueber ? Math.max(s.wert, s.vj ?? -Infinity) : Math.max(...tops, 0);
+        const y = s.wert >= 0 ? sy(top) - (top === s.vj ? 7 : 5) : sy(Math.min(...tops, 0)) + 14;
         sv("text", { x: xt, y, "text-anchor": "start",
                      style: "paint-order:stroke;stroke:#FFFFFF;stroke-width:3px" + (s.fett ? ";font-weight:bold" : "") }, g, o.fmt(s.wert));
       }
@@ -1137,7 +1139,7 @@ const LB = (() => {
 
   DK.ebenen({
     regeln: [
-      { nr: 1, ziel: "v-ford", anker: "links", versatz: [215, -2], regel: "SAY – Botschaft vermitteln", titel: "Aussage je Gruppe, Abweichung je Kennzahl",
+      { nr: 1, ziel: "m-liquide_mittel", versatz: [-230, 30], regel: "SAY – Botschaft vermitteln", titel: "Aussage je Gruppe, Abweichung je Kennzahl",
         text: "Unter jedem Gruppentitel steht ein berechneter Satz, etwa das Debitorenziel gegenüber dem Plan; rechts neben jeder Kennzahl die Abweichung zum Plan. Das Original zeigte sieben Diagramme ohne Aussage." },
       { nr: 2, ziel: "kopf-legende", anker: "links", versatz: [-6, -2], regel: "UNIFY – Semantische Notation", titel: "Wirkung statt Vorzeichen",
         text: "Mehr Vorräte und Forderungen und längere Umschlagszeiten binden Kapital: Ein Anstieg ist rot, ein Rückgang blaugrün; bei den liquiden Mitteln umgekehrt. Ist anthrazit, Hochrechnung grau (im Original gelb), Plan als Rahmen (im Original blaue Linie)." },
@@ -1145,7 +1147,7 @@ const LB = (() => {
         text: "Net Working Capital und Cash-to-Cash-Cycle fassen Bestände, Forderungen und Lieferantenkredit zusammen und füllen die leeren Felder des Originals. Die Bestandteile des Cash-to-Cash-Cycle zeigt die verlinkte Seite." },
       { nr: 4, ziel: "m-debitorenziel", versatz: [-150, 44], regel: "CHECK – Visuelle Integrität", titel: "Eine Zahlenbasis, Achsen ab null",
         text: "Debitorenziel 39,6 Tage und Cash-to-Cash-Cycle 56,6 Tage sind dieselben Werte wie auf den übrigen Cockpitseiten. Im Original lagen die Forderungen (803 Mio. €) über dem Umsatz des Start-Cockpits (128 Mio. €)." },
-      { nr: 5, ziel: "v-wc", anker: "links", versatz: [215, -2], regel: "STRUCTURE – Inhalte ordnen", titel: "Bestandsgröße oben, Umschlagszeiten darunter",
+      { nr: 5, ziel: "m-betr_umlaufvermoegen", versatz: [-90, 22], regel: "STRUCTURE – Inhalte ordnen", titel: "Bestandsgröße oben, Umschlagszeiten darunter",
         text: "Jede Spalte beginnt mit der Bestandsgröße in Mio. € und zeigt darunter die zugehörigen Kennzahlen. Der Verweis im Titel ersetzt die grauen Schaltflächen des Originals." },
       { nr: 6, ziel: "m-vorraete", versatz: [-150, 44], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Achsen, Gitter, Rahmen",
         text: "Werte stehen an den Säulen; Wertachsen, Gitternetzlinien, Diagrammrahmen und die je Diagramm wiederholte Legende entfallen." },
@@ -1160,7 +1162,7 @@ const LB = (() => {
         hinweis: "Umschlagszeiten als Measures: DIVIDE(AVERAGEX(Monate, Bestand), Bezugsgröße) × Kalendertage." },
       { id: "C", ziel: "m-forderungen_lul", versatz: [-150, 44], titel: "Abweichung zum Plan", visual: "Karte bzw. Untertitel des Visuals", felder: "Measure ΔPL = Ist − Plan",
         format: "Bedingte Schriftfarbe nach Wirkung: Anstieg #C62828, Rückgang #00806B (liquide Mittel umgekehrt)" },
-      { id: "D", ziel: "v-bestand", anker: "links", versatz: [215, -2], titel: "Verweis zur Detailseite", visual: "Schaltfläche (Aktion: Seitennavigation)",
+      { id: "D", ziel: "v-bestand", anker: "links", versatz: [160, -2], titel: "Verweis zur Detailseite", visual: "Schaltfläche (Aktion: Seitennavigation)",
         felder: "Ziel: Cash-to-Cash-Cycle, Bestandsmanagement, Forderungsanalyse", format: "Text 10,5 pt, unterstrichen, ohne Füllung" },
     ],
     theme: DK.thema(),

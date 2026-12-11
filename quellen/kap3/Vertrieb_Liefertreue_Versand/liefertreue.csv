@@ -1,0 +1,1377 @@
+﻿Auftrag;Kunde;Region;Kundengruppe;Produktgruppe;Artikel;Menge;Betrag_TEUR;Auftragseingang;Wunschtermin;Bestaetigter_Termin;Lieferdatum;Lieferzeit_Tage;Verzug_Tage
+12569;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;82;12,2;03.06.2026;20.06.2026;22.06.2026;01.07.2026;28;9
+13220;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;284;13,0;11.06.2026;24.06.2026;27.06.2026;01.07.2026;20;4
+51980;Kunde 182;Schweiz;Fachhandel;Steuerungsmodule;LT25 Lastsensor;177;5,6;02.06.2026;15.06.2026;20.06.2026;02.07.2026;30;12
+55747;Kunde 194;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;4484;15,9;21.06.2026;27.06.2026;30.06.2026;02.07.2026;11;2
+12467;Kunde 109;Schweiz;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1191;23,3;09.06.2026;23.06.2026;26.06.2026;03.07.2026;24;7
+27560;Kunde 127;Mitte;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;367;8,9;10.06.2026;21.06.2026;26.06.2026;03.07.2026;23;7
+47628;Kunde 171;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;78;15,6;09.06.2026;29.06.2026;02.07.2026;03.07.2026;24;1
+5559;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2490;23,8;17.06.2026;22.06.2026;28.06.2026;06.07.2026;19;8
+28864;Kunde 130;Ost;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;493;25,0;09.06.2026;01.07.2026;01.07.2026;06.07.2026;27;5
+34303;Kunde 140;Ost;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;717;11,9;14.06.2026;01.07.2026;01.07.2026;06.07.2026;22;5
+24793;Kunde 123;Nord;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;488;30,9;03.06.2026;25.06.2026;26.06.2026;07.07.2026;34;11
+28777;Kunde 129;Österreich;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;217;13,8;08.06.2026;01.07.2026;03.07.2026;07.07.2026;29;4
+33483;Kunde 138;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1639;9,1;24.06.2026;06.07.2026;08.07.2026;09.07.2026;15;1
+100;Kunde 101;West;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;2546;104,4;22.06.2026;09.07.2026;09.07.2026;10.07.2026;18;1
+52362;Kunde 183;Süd;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;5405;19,1;04.07.2026;07.07.2026;07.07.2026;13.07.2026;9;6
+24656;Kunde 123;Nord;Fachhandel;Nachrüstsätze;SE21 Nachrüstsatz Auszug;444;14,8;03.07.2026;05.07.2026;08.07.2026;14.07.2026;11;6
+26310;Kunde 126;Mitte;Möbelindustrie;Tischantriebe;AT15 Handschalter mit Display;447;15,0;15.06.2026;28.06.2026;03.07.2026;14.07.2026;29;11
+31760;Kunde 135;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1288;7,4;14.06.2026;28.06.2026;03.07.2026;14.07.2026;30;11
+57688;Kunde 199;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;516;3,1;19.06.2026;07.07.2026;08.07.2026;14.07.2026;25;6
+18446;Kunde 114;Schweiz;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2196;12,5;01.07.2026;12.07.2026;17.07.2026;20.07.2026;19;3
+50898;Kunde 179;West;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;50;4,5;25.06.2026;04.07.2026;09.07.2026;21.07.2026;26;12
+55612;Kunde 194;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;87;7,1;02.07.2026;11.07.2026;13.07.2026;21.07.2026;19;8
+20311;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3994;15,4;27.06.2026;05.07.2026;11.07.2026;22.07.2026;25;11
+50465;Kunde 178;Schweiz;Objektkunden;Tischantriebe;AT12 Hubsäule kompakt;95;10,4;20.06.2026;07.07.2026;12.07.2026;23.07.2026;33;11
+21153;Kunde 117;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;115;12,5;30.06.2026;16.07.2026;22.07.2026;27.07.2026;27;5
+408;Kunde 101;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;796;98,6;25.06.2026;17.07.2026;18.07.2026;29.07.2026;34;11
+31291;Kunde 134;Süd;Fachhandel;Linearmodule;LT41 Linearachse 600 mm;32;8,2;05.07.2026;17.07.2026;17.07.2026;29.07.2026;24;12
+24546;Kunde 123;Nord;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;166;26,0;07.07.2026;23.07.2026;23.07.2026;03.08.2026;27;11
+35716;Kunde 142;Ost;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;121;13,1;20.07.2026;22.07.2026;23.07.2026;03.08.2026;14;11
+13324;Kunde 109;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1214;18,1;16.07.2026;28.07.2026;30.07.2026;04.08.2026;19;5
+35717;Kunde 142;Ost;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;121;13,1;22.07.2026;24.07.2026;27.07.2026;04.08.2026;13;8
+46147;Kunde 167;Ost;Objektkunden;Steuerungsmodule;LT22 App-Modul;284;12,5;10.07.2026;27.07.2026;27.07.2026;04.08.2026;25;8
+53499;Kunde 187;Süd;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;1075;8,2;12.07.2026;21.07.2026;24.07.2026;04.08.2026;23;11
+6186;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;192;31,0;11.07.2026;28.07.2026;30.07.2026;05.08.2026;25;6
+7118;Kunde 105;Mitte;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1050;20,6;14.07.2026;27.07.2026;29.07.2026;05.08.2026;22;7
+13787;Kunde 110;West;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;1553;5,2;26.07.2026;31.07.2026;05.08.2026;07.08.2026;12;2
+51981;Kunde 182;Schweiz;Fachhandel;Steuerungsmodule;LT25 Lastsensor;162;5,1;22.07.2026;28.07.2026;02.08.2026;07.08.2026;16;5
+12360;Kunde 109;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT23 Sesselantrieb;431;25,2;22.07.2026;03.08.2026;08.08.2026;10.08.2026;19;2
+27363;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;168;11,1;07.07.2026;27.07.2026;01.08.2026;10.08.2026;34;9
+29707;Kunde 131;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;183;11,3;07.07.2026;26.07.2026;31.07.2026;10.08.2026;34;10
+30204;Kunde 132;Mitte;Fachhandel;Schubkastenführungen;LT15 Rollschubführung;1495;9,5;21.07.2026;30.07.2026;03.08.2026;10.08.2026;20;7
+55495;Kunde 194;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;112;12,5;24.07.2026;30.07.2026;31.07.2026;10.08.2026;17;10
+9520;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT45 Türdämpfer elektrisch;616;13,3;23.07.2026;09.08.2026;09.08.2026;12.08.2026;20;3
+17610;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;477;10,0;28.07.2026;04.08.2026;06.08.2026;12.08.2026;15;6
+29999;Kunde 132;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1703;10,2;14.07.2026;27.07.2026;31.07.2026;12.08.2026;29;12
+35191;Kunde 141;Nord;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1064;9,9;15.07.2026;28.07.2026;02.08.2026;12.08.2026;28;10
+38352;Kunde 148;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1179;8,1;22.07.2026;04.08.2026;05.08.2026;12.08.2026;21;7
+18215;Kunde 114;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;476;12,5;09.07.2026;28.07.2026;03.08.2026;13.08.2026;35;10
+22331;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;216;18,4;14.07.2026;28.07.2026;01.08.2026;13.08.2026;30;12
+33652;Kunde 138;West;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;171;10,1;23.07.2026;08.08.2026;12.08.2026;13.08.2026;21;1
+54779;Kunde 191;Süd;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;99;7,7;17.07.2026;04.08.2026;04.08.2026;13.08.2026;27;9
+25155;Kunde 124;Süd;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;75;11,9;10.07.2026;03.08.2026;03.08.2026;14.08.2026;35;11
+33485;Kunde 138;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1430;7,9;23.07.2026;07.08.2026;07.08.2026;14.08.2026;22;7
+49218;Kunde 176;West;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;181;11,4;13.07.2026;01.08.2026;07.08.2026;14.08.2026;32;7
+49422;Kunde 176;West;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;119;15,7;22.07.2026;10.08.2026;13.08.2026;14.08.2026;23;1
+42076;Kunde 157;Schweiz;Fachhandel;Tischantriebe;AT15 Handschalter mit Display;271;9,4;24.07.2026;11.08.2026;14.08.2026;17.08.2026;24;3
+42796;Kunde 159;Ost;Objektkunden;Tischantriebe;AT13 Steuerbox Basis;180;9,8;21.07.2026;04.08.2026;10.08.2026;17.08.2026;27;7
+57352;Kunde 198;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;191;9,7;09.08.2026;15.08.2026;16.08.2026;17.08.2026;8;1
+18214;Kunde 114;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;477;12,6;27.07.2026;12.08.2026;16.08.2026;18.08.2026;22;2
+54544;Kunde 191;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;36;6,2;18.07.2026;12.08.2026;12.08.2026;18.08.2026;31;6
+23829;Kunde 122;Schweiz;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;103;17,1;26.07.2026;10.08.2026;13.08.2026;19.08.2026;24;6
+28047;Kunde 128;Österreich;Fachhandel;Tischantriebe;AT15 Handschalter mit Display;394;14,2;20.07.2026;10.08.2026;11.08.2026;19.08.2026;30;8
+21156;Kunde 117;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;123;13,4;21.07.2026;09.08.2026;14.08.2026;20.08.2026;30;6
+26119;Kunde 125;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;356;21,1;18.07.2026;08.08.2026;13.08.2026;20.08.2026;33;7
+5414;Kunde 103;Österreich;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;226;21,9;25.07.2026;16.08.2026;18.08.2026;21.08.2026;27;3
+24795;Kunde 123;Nord;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;439;27,8;18.07.2026;07.08.2026;12.08.2026;21.08.2026;34;9
+41725;Kunde 155;Süd;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;86;6,8;24.07.2026;10.08.2026;16.08.2026;21.08.2026;28;5
+10379;Kunde 107;Nord;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;487;10,9;01.08.2026;13.08.2026;15.08.2026;24.08.2026;23;9
+13018;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;242;16,4;28.07.2026;11.08.2026;17.08.2026;24.08.2026;27;7
+28404;Kunde 129;Österreich;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4281;11,0;04.08.2026;22.08.2026;22.08.2026;24.08.2026;20;2
+29264;Kunde 131;West;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;73;7,8;09.08.2026;14.08.2026;15.08.2026;24.08.2026;15;9
+32841;Kunde 137;Schweiz;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;125;7,9;29.07.2026;13.08.2026;15.08.2026;24.08.2026;26;9
+51289;Kunde 181;Mitte;Objektkunden;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;90;10,7;05.08.2026;16.08.2026;22.08.2026;24.08.2026;19;2
+51928;Kunde 182;Schweiz;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;150;9,3;21.07.2026;11.08.2026;15.08.2026;24.08.2026;34;9
+561;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1997;24,7;29.07.2026;09.08.2026;14.08.2026;25.08.2026;27;11
+31013;Kunde 134;Süd;Fachhandel;Bett- und Sesselantriebe;AT25 Funk-Handsender;381;11,0;23.07.2026;13.08.2026;18.08.2026;25.08.2026;33;7
+8029;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;6730;8,5;12.08.2026;19.08.2026;23.08.2026;26.08.2026;14;3
+44438;Kunde 163;Süd;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;194;14,8;07.08.2026;21.08.2026;23.08.2026;26.08.2026;19;3
+52107;Kunde 182;Schweiz;Fachhandel;Ersatzteile;SE13 Führungsschiene;1373;11,8;08.08.2026;17.08.2026;18.08.2026;26.08.2026;18;8
+6034;Kunde 104;Ost;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;219;24,2;03.08.2026;17.08.2026;23.08.2026;27.08.2026;24;4
+21009;Kunde 117;Süd;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1166;14,3;09.08.2026;18.08.2026;22.08.2026;27.08.2026;18;5
+8145;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;492;28,4;08.08.2026;27.08.2026;27.08.2026;28.08.2026;20;1
+28608;Kunde 129;Österreich;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;111;12,6;05.08.2026;17.08.2026;22.08.2026;28.08.2026;23;6
+52432;Kunde 183;Süd;Öffentliche Auftraggeber;Nachrüstsätze;SE23 Nachrüstsatz Bett;58;7,8;15.08.2026;18.08.2026;18.08.2026;28.08.2026;13;10
+54321;Kunde 190;Süd;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;19;7,2;08.08.2026;20.08.2026;25.08.2026;28.08.2026;20;3
+8144;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;492;28,4;26.07.2026;15.08.2026;19.08.2026;31.08.2026;36;12
+21738;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;196;20,5;12.08.2026;29.08.2026;30.08.2026;31.08.2026;19;1
+27211;Kunde 127;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;50;8,9;06.08.2026;27.08.2026;28.08.2026;31.08.2026;25;3
+43208;Kunde 160;Österreich;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;96;12,8;07.08.2026;22.08.2026;25.08.2026;31.08.2026;24;6
+53044;Kunde 185;Ost;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;220;11,6;07.08.2026;25.08.2026;28.08.2026;31.08.2026;24;3
+23376;Kunde 121;West;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;53;8,1;30.07.2026;24.08.2026;25.08.2026;01.09.2026;33;7
+32986;Kunde 137;Schweiz;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;887;8,7;09.08.2026;23.08.2026;25.08.2026;01.09.2026;23;7
+4315;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;3011;20,6;08.08.2026;18.08.2026;23.08.2026;02.09.2026;25;10
+45907;Kunde 166;West;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;144;9,5;04.08.2026;23.08.2026;26.08.2026;02.09.2026;29;7
+7231;Kunde 105;Mitte;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;4254;28,3;22.08.2026;31.08.2026;02.09.2026;03.09.2026;12;1
+32440;Kunde 136;Mitte;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;174;19,1;04.08.2026;26.08.2026;28.08.2026;03.09.2026;30;6
+6705;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2113;26,2;05.08.2026;23.08.2026;23.08.2026;04.09.2026;30;12
+13225;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;299;13,7;06.08.2026;26.08.2026;29.08.2026;04.09.2026;29;6
+15126;Kunde 111;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2297;8,1;18.08.2026;23.08.2026;28.08.2026;04.09.2026;17;7
+26941;Kunde 127;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;2018;11,7;20.08.2026;28.08.2026;31.08.2026;04.09.2026;15;4
+39226;Kunde 150;Süd;Objektkunden;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;83;13,8;10.08.2026;28.08.2026;01.09.2026;04.09.2026;25;3
+15721;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1564;14,7;10.08.2026;26.08.2026;27.08.2026;07.09.2026;28;11
+52976;Kunde 184;Mitte;Öffentliche Auftraggeber;Linearmodule;LT40 Linearachse 300 mm;48;9,4;19.08.2026;27.08.2026;01.09.2026;07.09.2026;19;6
+1481;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;12889;76,0;14.08.2026;27.08.2026;02.09.2026;08.09.2026;25;6
+20823;Kunde 117;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;107;19,4;14.08.2026;30.08.2026;01.09.2026;08.09.2026;25;7
+38609;Kunde 149;West;Fachhandel;Öffnungsantriebe;AT41 Öffnungsantrieb breit;249;9,6;12.08.2026;28.08.2026;02.09.2026;08.09.2026;27;6
+19906;Kunde 115;Ost;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;130;18,2;11.08.2026;31.08.2026;01.09.2026;09.09.2026;29;8
+33123;Kunde 137;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;154;11,7;09.08.2026;26.08.2026;28.08.2026;09.09.2026;31;12
+56114;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;812;28,4;21.08.2026;27.08.2026;29.08.2026;09.09.2026;19;11
+7018;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;6640;22,1;19.08.2026;31.08.2026;05.09.2026;10.09.2026;22;5
+26313;Kunde 126;Mitte;Möbelindustrie;Tischantriebe;AT15 Handschalter mit Display;297;10,0;13.08.2026;06.09.2026;06.09.2026;10.09.2026;28;4
+50335;Kunde 178;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;119;7,6;23.08.2026;04.09.2026;09.09.2026;10.09.2026;18;1
+50732;Kunde 179;West;Öffentliche Auftraggeber;Steuerungsmodule;LT25 Lastsensor;322;10,5;20.08.2026;02.09.2026;04.09.2026;11.09.2026;22;7
+7750;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;6248;22,7;21.08.2026;02.09.2026;02.09.2026;14.09.2026;24;12
+43210;Kunde 160;Österreich;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;122;16,2;15.08.2026;30.08.2026;05.09.2026;14.09.2026;30;9
+39435;Kunde 150;Süd;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;161;18,0;02.09.2026;07.09.2026;12.09.2026;15.09.2026;13;3
+5899;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT15 Handschalter mit Display;403;13,4;21.08.2026;08.09.2026;10.09.2026;16.09.2026;26;6
+14673;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2918;16,0;24.08.2026;05.09.2026;07.09.2026;16.09.2026;23;9
+48922;Kunde 175;Mitte;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;98;13,2;13.08.2026;04.09.2026;07.09.2026;16.09.2026;34;9
+50336;Kunde 178;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;118;7,5;18.08.2026;06.09.2026;08.09.2026;16.09.2026;29;8
+10177;Kunde 107;Nord;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;116;17,6;18.08.2026;04.09.2026;05.09.2026;17.09.2026;30;12
+14505;Kunde 110;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;3025;15,6;04.09.2026;13.09.2026;16.09.2026;18.09.2026;14;2
+20924;Kunde 117;Süd;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;128;20,4;23.08.2026;10.09.2026;11.09.2026;18.09.2026;26;7
+27818;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;3668;26,5;28.08.2026;11.09.2026;13.09.2026;18.09.2026;21;5
+40764;Kunde 153;Mitte;Objektkunden;Ersatzteile;SE15 Scharnierarm;1269;4,4;05.09.2026;13.09.2026;13.09.2026;18.09.2026;13;5
+18217;Kunde 114;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;464;12,2;27.08.2026;13.09.2026;16.09.2026;21.09.2026;25;5
+50469;Kunde 178;Schweiz;Objektkunden;Tischantriebe;AT12 Hubsäule kompakt;76;8,3;25.08.2026;11.09.2026;15.09.2026;21.09.2026;27;6
+57996;Kunde 199;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;1808;7,7;04.09.2026;11.09.2026;13.09.2026;21.09.2026;17;8
+8266;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2028;23,6;03.09.2026;15.09.2026;20.09.2026;22.09.2026;19;2
+17160;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1525;10,0;27.08.2026;06.09.2026;12.09.2026;22.09.2026;26;10
+43506;Kunde 161;Süd;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;614;10,2;01.09.2026;07.09.2026;12.09.2026;22.09.2026;21;10
+11382;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;690;13,4;01.09.2026;11.09.2026;15.09.2026;23.09.2026;22;8
+50021;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;280;12,6;04.09.2026;15.09.2026;16.09.2026;23.09.2026;19;7
+53857;Kunde 187;Süd;Fachhandel;Schubkastenführungen;LT15 Rollschubführung;2074;13,0;06.09.2026;15.09.2026;19.09.2026;23.09.2026;17;4
+1177;Kunde 101;West;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;438;80,4;30.08.2026;18.09.2026;20.09.2026;24.09.2026;25;4
+33577;Kunde 138;West;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;6785;9,3;03.09.2026;10.09.2026;13.09.2026;24.09.2026;21;11
+2883;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;561;90,9;25.08.2026;13.09.2026;14.09.2026;25.09.2026;31;11
+9821;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;517;28,6;06.09.2026;18.09.2026;24.09.2026;25.09.2026;19;1
+32085;Kunde 135;Österreich;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;235;14,4;26.08.2026;21.09.2026;21.09.2026;25.09.2026;30;4
+12047;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1072;15,9;08.09.2026;19.09.2026;20.09.2026;28.09.2026;20;8
+43275;Kunde 160;Österreich;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;43;11,2;01.09.2026;12.09.2026;16.09.2026;28.09.2026;27;12
+53284;Kunde 185;Ost;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1038;10,6;06.09.2026;13.09.2026;16.09.2026;28.09.2026;22;12
+21740;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;195;20,4;02.09.2026;24.09.2026;26.09.2026;29.09.2026;27;3
+42593;Kunde 159;Ost;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;122;9,8;30.08.2026;21.09.2026;23.09.2026;29.09.2026;30;6
+48635;Kunde 174;West;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;244;22,2;09.09.2026;21.09.2026;26.09.2026;29.09.2026;20;3
+55187;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;173;7,8;23.09.2026;25.09.2026;27.09.2026;29.09.2026;6;2
+16022;Kunde 112;Nord;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;316;9,2;05.09.2026;19.09.2026;20.09.2026;30.09.2026;25;10
+21837;Kunde 118;Ost;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1250;8,6;12.09.2026;20.09.2026;25.09.2026;30.09.2026;18;5
+5421;Kunde 103;Österreich;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;269;26,0;15.09.2026;27.09.2026;01.10.2026;02.10.2026;17;1
+19103;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4174;10,0;07.09.2026;21.09.2026;22.09.2026;02.10.2026;25;10
+40416;Kunde 152;Süd;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;88;11,4;25.08.2026;15.09.2026;20.09.2026;02.10.2026;38;12
+50471;Kunde 178;Schweiz;Objektkunden;Tischantriebe;AT12 Hubsäule kompakt;78;8,5;29.08.2026;17.09.2026;21.09.2026;02.10.2026;34;11
+33655;Kunde 138;West;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;139;8,2;09.09.2026;24.09.2026;27.09.2026;05.10.2026;26;8
+35974;Kunde 143;West;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;92;11,8;13.09.2026;30.09.2026;01.10.2026;05.10.2026;22;4
+9691;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1552;23,5;10.09.2026;28.09.2026;28.09.2026;07.10.2026;27;9
+44953;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;180;10,8;14.09.2026;26.09.2026;01.10.2026;07.10.2026;23;6
+49549;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;87;7,8;18.09.2026;28.09.2026;29.09.2026;07.10.2026;19;8
+50175;Kunde 178;Schweiz;Objektkunden;Nachrüstsätze;SE20 Nachrüstsatz Klappe;195;11,1;20.09.2026;23.09.2026;26.09.2026;07.10.2026;17;11
+1788;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1222;24,8;24.09.2026;03.10.2026;03.10.2026;08.10.2026;14;5
+23833;Kunde 122;Schweiz;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;156;25,9;12.09.2026;26.09.2026;30.09.2026;08.10.2026;26;8
+44684;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;590;12,2;08.09.2026;24.09.2026;26.09.2026;08.10.2026;30;12
+51181;Kunde 180;Süd;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;359;7,3;27.09.2026;02.10.2026;07.10.2026;08.10.2026;11;1
+32441;Kunde 136;Mitte;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;152;16,7;11.09.2026;27.09.2026;02.10.2026;09.10.2026;28;7
+45867;Kunde 166;West;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;139;8,5;08.09.2026;25.09.2026;28.09.2026;09.10.2026;31;11
+48858;Kunde 175;Mitte;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;34;13,3;23.09.2026;02.10.2026;03.10.2026;09.10.2026;16;6
+49067;Kunde 175;Mitte;Objektkunden;Steuerungsmodule;LT22 App-Modul;217;9,7;16.09.2026;21.09.2026;27.09.2026;09.10.2026;23;12
+54218;Kunde 188;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT34 Muschelgriff;1998;7,3;26.09.2026;02.10.2026;08.10.2026;09.10.2026;13;1
+51147;Kunde 180;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1451;7,8;23.09.2026;01.10.2026;02.10.2026;13.10.2026;20;11
+44150;Kunde 163;Süd;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;349;8,4;12.09.2026;30.09.2026;06.10.2026;14.10.2026;32;8
+14675;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2352;12,9;19.09.2026;04.10.2026;05.10.2026;15.10.2026;26;10
+19909;Kunde 115;Ost;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;117;16,4;19.09.2026;03.10.2026;06.10.2026;15.10.2026;26;9
+6593;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;7481;26,9;27.09.2026;10.10.2026;10.10.2026;16.10.2026;19;6
+27470;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;112;17,9;23.09.2026;08.10.2026;14.10.2026;19.10.2026;26;5
+38356;Kunde 148;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1303;9,0;20.09.2026;07.10.2026;08.10.2026;19.10.2026;29;11
+9408;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;210;21,5;23.09.2026;11.10.2026;17.10.2026;20.10.2026;27;3
+11180;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;104;13,5;20.09.2026;15.10.2026;15.10.2026;20.10.2026;30;5
+15826;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;113;22,7;02.10.2026;15.10.2026;19.10.2026;20.10.2026;18;1
+24918;Kunde 124;Süd;Fachhandel;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4364;11,3;20.09.2026;02.10.2026;08.10.2026;20.10.2026;30;12
+41664;Kunde 155;Süd;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;53;10,4;20.09.2026;11.10.2026;12.10.2026;20.10.2026;30;8
+18772;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2182;7,5;28.09.2026;10.10.2026;15.10.2026;22.10.2026;24;7
+23957;Kunde 122;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1240;20,6;29.09.2026;13.10.2026;18.10.2026;22.10.2026;23;4
+57946;Kunde 199;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;138;11,0;25.09.2026;18.10.2026;21.10.2026;22.10.2026;27;1
+7123;Kunde 105;Mitte;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1278;25,1;27.09.2026;06.10.2026;11.10.2026;23.10.2026;26;12
+41530;Kunde 155;Süd;Fachhandel;Linearmodule;LT45 Hubmodul Spiegelschrank;50;11,9;09.10.2026;15.10.2026;21.10.2026;23.10.2026;14;2
+46613;Kunde 169;Österreich;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;98;12,9;25.09.2026;05.10.2026;11.10.2026;23.10.2026;28;12
+17414;Kunde 113;Schweiz;Küchenindustrie;Öffnungsantriebe;AT42 Sensortaster;607;9,2;22.09.2026;10.10.2026;15.10.2026;26.10.2026;34;11
+27821;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;2797;20,2;15.10.2026;19.10.2026;25.10.2026;26.10.2026;11;1
+6594;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;7481;26,9;06.10.2026;17.10.2026;22.10.2026;27.10.2026;21;5
+38611;Kunde 149;West;Fachhandel;Öffnungsantriebe;AT41 Öffnungsantrieb breit;226;8,7;30.09.2026;25.10.2026;26.10.2026;27.10.2026;27;1
+10077;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;18748;24,1;07.10.2026;13.10.2026;19.10.2026;28.10.2026;21;9
+16614;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;685;8,3;02.10.2026;18.10.2026;20.10.2026;28.10.2026;26;8
+43276;Kunde 160;Österreich;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;58;15,1;05.10.2026;20.10.2026;22.10.2026;28.10.2026;23;6
+5901;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT15 Handschalter mit Display;428;14,3;28.09.2026;18.10.2026;20.10.2026;29.10.2026;31;9
+33403;Kunde 138;West;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;2071;14,9;12.10.2026;22.10.2026;25.10.2026;29.10.2026;17;4
+53741;Kunde 187;Süd;Fachhandel;Klappenantriebe;AT33 Oberschranklift;92;13,8;06.10.2026;23.10.2026;26.10.2026;29.10.2026;23;3
+56936;Kunde 197;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;81;1,6;06.10.2026;11.10.2026;17.10.2026;29.10.2026;23;12
+1027;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;478;35,1;03.10.2026;23.10.2026;24.10.2026;30.10.2026;27;6
+4469;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;211;36,9;29.09.2026;14.10.2026;19.10.2026;30.10.2026;31;11
+17313;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4080;10,0;06.10.2026;22.10.2026;23.10.2026;30.10.2026;24;7
+18355;Kunde 114;Schweiz;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;136;9,6;06.10.2026;26.10.2026;26.10.2026;30.10.2026;24;4
+5424;Kunde 103;Österreich;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;247;23,9;10.10.2026;28.10.2026;29.10.2026;02.11.2026;23;4
+22234;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;635;15,7;06.10.2026;19.10.2026;22.10.2026;02.11.2026;27;11
+42018;Kunde 157;Schweiz;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;387;8,6;18.10.2026;31.10.2026;31.10.2026;03.11.2026;16;3
+54093;Kunde 188;Schweiz;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;337;7,9;04.10.2026;26.10.2026;26.10.2026;03.11.2026;30;8
+3044;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;192;37,6;08.10.2026;24.10.2026;26.10.2026;04.11.2026;27;9
+29203;Kunde 130;Ost;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;150;26,0;09.10.2026;24.10.2026;26.10.2026;04.11.2026;26;9
+40653;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;393;11,6;09.10.2026;27.10.2026;28.10.2026;05.11.2026;27;8
+17229;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2792;10,8;18.10.2026;04.11.2026;05.11.2026;06.11.2026;19;1
+55217;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;28;8,9;18.10.2026;02.11.2026;05.11.2026;06.11.2026;19;1
+44533;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT24 Positionssensor;437;11,5;19.10.2026;31.10.2026;03.11.2026;09.11.2026;21;6
+53808;Kunde 187;Süd;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;395;9,7;04.10.2026;22.10.2026;28.10.2026;09.11.2026;36;12
+4623;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;3347;30,5;21.10.2026;28.10.2026;31.10.2026;10.11.2026;20;10
+16913;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1842;12,9;16.10.2026;02.11.2026;03.11.2026;10.11.2026;25;7
+17694;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2362;8,4;25.10.2026;02.11.2026;03.11.2026;10.11.2026;16;7
+52836;Kunde 184;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;542;24,2;27.10.2026;02.11.2026;07.11.2026;10.11.2026;14;3
+54368;Kunde 190;Süd;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;186;14,4;14.10.2026;31.10.2026;31.10.2026;10.11.2026;27;10
+55118;Kunde 192;Nord;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;72;14,4;15.10.2026;08.11.2026;08.11.2026;10.11.2026;26;2
+4037;Kunde 103;Österreich;Möbelindustrie;Linearmodule;LT41 Linearachse 600 mm;109;25,3;22.10.2026;08.11.2026;09.11.2026;11.11.2026;20;2
+38476;Kunde 149;West;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;779;7,7;12.10.2026;27.10.2026;30.10.2026;11.11.2026;30;12
+57257;Kunde 198;Nord;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;93;8,2;16.10.2026;31.10.2026;03.11.2026;12.11.2026;27;9
+10385;Kunde 107;Nord;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;687;15,4;20.10.2026;02.11.2026;06.11.2026;13.11.2026;24;7
+20929;Kunde 117;Süd;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;164;26,2;10.10.2026;01.11.2026;01.11.2026;13.11.2026;34;12
+25819;Kunde 125;Süd;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;773;18,6;25.10.2026;07.11.2026;11.11.2026;13.11.2026;19;2
+32712;Kunde 137;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1393;9,6;18.10.2026;29.10.2026;03.11.2026;13.11.2026;26;10
+40739;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;64;7,6;15.10.2026;30.10.2026;03.11.2026;13.11.2026;29;10
+14882;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;367;22,2;27.10.2026;14.11.2026;15.11.2026;16.11.2026;20;1
+34060;Kunde 139;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT35 Möbelverbinder;7820;11,5;02.11.2026;09.11.2026;12.11.2026;16.11.2026;14;4
+50023;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;252;11,3;01.11.2026;10.11.2026;14.11.2026;17.11.2026;16;3
+20418;Kunde 116;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;932;11,4;30.10.2026;11.11.2026;17.11.2026;18.11.2026;19;1
+12475;Kunde 109;Schweiz;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1230;24,1;29.10.2026;10.11.2026;11.11.2026;19.11.2026;21;8
+51148;Kunde 180;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1708;9,1;28.10.2026;06.11.2026;12.11.2026;19.11.2026;22;7
+26513;Kunde 126;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;6002;15,0;23.10.2026;02.11.2026;08.11.2026;20.11.2026;28;12
+12051;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1079;16,0;31.10.2026;07.11.2026;12.11.2026;23.11.2026;23;11
+15036;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1310;16,0;23.10.2026;09.11.2026;11.11.2026;23.11.2026;31;12
+25967;Kunde 125;Süd;Möbelindustrie;Linearmodule;LT43 Hubmodul Waschtisch;27;9,7;31.10.2026;08.11.2026;14.11.2026;23.11.2026;23;9
+33405;Kunde 138;West;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1104;7,9;02.11.2026;10.11.2026;16.11.2026;23.11.2026;21;7
+39439;Kunde 150;Süd;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;134;15,0;16.11.2026;18.11.2026;20.11.2026;24.11.2026;8;4
+43750;Kunde 161;Süd;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;194;12,7;28.10.2026;15.11.2026;15.11.2026;24.11.2026;27;9
+56835;Kunde 197;West;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;132;7,7;30.10.2026;18.11.2026;23.11.2026;24.11.2026;25;1
+18357;Kunde 114;Schweiz;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;112;7,9;25.10.2026;15.11.2026;17.11.2026;25.11.2026;31;8
+27822;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;3754;27,1;03.11.2026;16.11.2026;16.11.2026;25.11.2026;22;9
+48544;Kunde 174;West;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;97;8,1;15.11.2026;17.11.2026;20.11.2026;25.11.2026;10;5
+38110;Kunde 148;Schweiz;Fachhandel;Ersatzteile;SE11 Getriebeeinheit;298;10,3;13.11.2026;19.11.2026;20.11.2026;26.11.2026;13;6
+7023;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;6389;21,2;14.11.2026;22.11.2026;25.11.2026;30.11.2026;16;5
+39288;Kunde 150;Süd;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;114;7,3;02.11.2026;24.11.2026;27.11.2026;30.11.2026;28;3
+55018;Kunde 192;Nord;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;88;5,3;02.11.2026;16.11.2026;18.11.2026;30.11.2026;28;12
+55243;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;17;6,1;12.11.2026;28.11.2026;30.11.2026;02.12.2026;20;2
+3492;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;702;54,0;05.11.2026;28.11.2026;28.11.2026;03.12.2026;28;5
+9829;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;403;22,3;08.11.2026;26.11.2026;30.11.2026;03.12.2026;25;3
+39159;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;55;9,7;10.11.2026;27.11.2026;28.11.2026;03.12.2026;23;5
+1032;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;596;43,8;10.11.2026;25.11.2026;29.11.2026;04.12.2026;24;5
+13027;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;220;15,0;13.11.2026;28.11.2026;30.11.2026;04.12.2026;21;4
+25345;Kunde 124;Süd;Fachhandel;Steuerungsmodule;LT24 Positionssensor;590;14,7;16.11.2026;23.11.2026;26.11.2026;07.12.2026;21;11
+32932;Kunde 137;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3647;14,8;14.11.2026;26.11.2026;30.11.2026;07.12.2026;23;7
+37064;Kunde 145;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1256;9,0;09.11.2026;23.11.2026;26.11.2026;08.12.2026;29;12
+11749;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT32 Faltklappenantrieb;239;16,5;08.11.2026;27.11.2026;29.11.2026;09.12.2026;31;10
+6712;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1543;19,1;18.11.2026;04.12.2026;04.12.2026;10.12.2026;22;6
+45652;Kunde 165;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;4223;14,9;27.11.2026;29.11.2026;04.12.2026;10.12.2026;13;6
+50126;Kunde 178;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;24;4,7;16.11.2026;06.12.2026;07.12.2026;10.12.2026;24;3
+5177;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1022;20,6;28.11.2026;09.12.2026;09.12.2026;11.12.2026;13;2
+49822;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;40;12,8;21.11.2026;03.12.2026;05.12.2026;14.12.2026;23;9
+4627;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2719;24,8;27.11.2026;09.12.2026;12.12.2026;16.12.2026;19;4
+50903;Kunde 179;West;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;55;4,9;06.12.2026;12.12.2026;15.12.2026;16.12.2026;10;1
+1644;Kunde 101;West;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;13834;49,6;28.11.2026;09.12.2026;11.12.2026;17.12.2026;19;6
+20625;Kunde 117;Süd;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1108;17,7;23.11.2026;10.12.2026;12.12.2026;17.12.2026;24;5
+34516;Kunde 140;Ost;Fachhandel;Öffnungsantriebe;AT43 Drehtürantrieb;151;12,5;28.11.2026;11.12.2026;16.12.2026;17.12.2026;19;1
+50401;Kunde 178;Schweiz;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;105;8,3;25.11.2026;12.12.2026;17.12.2026;18.12.2026;23;1
+33584;Kunde 138;West;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;5558;7,6;28.11.2026;16.12.2026;17.12.2026;21.12.2026;23;4
+6044;Kunde 104;Ost;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;311;34,3;27.11.2026;15.12.2026;19.12.2026;23.12.2026;26;4
+38888;Kunde 149;West;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;425;3,1;03.12.2026;13.12.2026;13.12.2026;23.12.2026;20;10
+27474;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;139;22,2;20.11.2026;15.12.2026;16.12.2026;28.12.2026;38;12
+7495;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2055;10,6;30.11.2026;12.12.2026;17.12.2026;29.12.2026;29;12
+20117;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1997;13,1;12.12.2026;21.12.2026;25.12.2026;29.12.2026;17;4
+20219;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;5932;20,9;16.12.2026;24.12.2026;26.12.2026;29.12.2026;13;3
+24557;Kunde 123;Nord;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;138;21,6;26.11.2026;16.12.2026;17.12.2026;29.12.2026;33;12
+33229;Kunde 137;Schweiz;Fachhandel;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;358;11,3;28.11.2026;24.12.2026;24.12.2026;29.12.2026;31;5
+35977;Kunde 143;West;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;75;9,6;02.12.2026;23.12.2026;23.12.2026;29.12.2026;27;6
+45408;Kunde 165;Mitte;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;32;11,3;03.12.2026;18.12.2026;18.12.2026;29.12.2026;26;11
+49961;Kunde 177;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;849;9,6;09.12.2026;13.12.2026;17.12.2026;29.12.2026;20;12
+6713;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1623;20,7;10.12.2026;24.12.2026;26.12.2026;04.01.2027;25;9
+20830;Kunde 117;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;79;14,8;10.12.2026;30.12.2026;31.12.2026;04.01.2027;25;4
+24074;Kunde 122;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1975;14,0;23.12.2026;30.12.2026;03.01.2027;04.01.2027;12;1
+26029;Kunde 125;Süd;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;52;12,0;15.12.2026;24.12.2026;28.12.2026;04.01.2027;20;7
+30362;Kunde 132;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;78;14,7;11.12.2026;27.12.2026;02.01.2027;04.01.2027;24;2
+36805;Kunde 144;Mitte;Fachhandel;Ersatzteile;SE14 Dämpfereinheit;2096;23,2;23.12.2026;27.12.2026;30.12.2026;04.01.2027;12;5
+54455;Kunde 190;Süd;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;8;2,1;16.12.2026;26.12.2026;27.12.2026;04.01.2027;19;8
+271;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;4268;71,0;16.12.2026;22.12.2026;27.12.2026;05.01.2027;20;9
+2322;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;5763;22,3;06.12.2026;22.12.2026;23.12.2026;05.01.2027;30;13
+15231;Kunde 111;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;3651;9,2;12.12.2026;24.12.2026;30.12.2026;05.01.2027;24;6
+23966;Kunde 122;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1609;27,6;10.12.2026;20.12.2026;21.12.2026;05.01.2027;26;15
+32652;Kunde 137;Schweiz;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;74;12,0;07.12.2026;26.12.2026;29.12.2026;05.01.2027;29;7
+38163;Kunde 148;Schweiz;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;110;9,7;13.12.2026;24.12.2026;29.12.2026;05.01.2027;23;7
+40109;Kunde 152;Süd;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;154;4,6;03.12.2026;25.12.2026;26.12.2026;05.01.2027;33;10
+43754;Kunde 161;Süd;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;129;8,7;02.12.2026;17.12.2026;22.12.2026;05.01.2027;34;14
+44791;Kunde 164;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;270;14,4;16.12.2026;25.12.2026;25.12.2026;05.01.2027;20;11
+47743;Kunde 171;Schweiz;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;76;13,8;27.11.2026;20.12.2026;24.12.2026;05.01.2027;39;12
+4631;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2851;26,8;22.12.2026;29.12.2026;03.01.2027;06.01.2027;15;3
+19519;Kunde 115;Ost;Küchenindustrie;Klappenantriebe;AT32 Faltklappenantrieb;177;13,7;04.12.2026;18.12.2026;22.12.2026;06.01.2027;33;15
+25619;Kunde 124;Süd;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;107;9,5;19.12.2026;29.12.2026;02.01.2027;06.01.2027;18;4
+29779;Kunde 131;West;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;498;6,7;15.12.2026;25.12.2026;27.12.2026;06.01.2027;22;10
+37334;Kunde 146;Süd;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;109;3,4;13.12.2026;30.12.2026;05.01.2027;06.01.2027;24;1
+37649;Kunde 147;West;Objektkunden;Steuerungsmodule;LT21 Funkgateway;272;16,6;07.12.2026;26.12.2026;26.12.2026;06.01.2027;30;11
+53343;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;411;8,7;11.12.2026;26.12.2026;29.12.2026;06.01.2027;26;8
+15040;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;932;11,7;13.12.2026;21.12.2026;25.12.2026;07.01.2027;25;13
+19416;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;4687;18,9;17.12.2026;27.12.2026;29.12.2026;07.01.2027;21;9
+21945;Kunde 118;Ost;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;83;13,9;04.12.2026;19.12.2026;24.12.2026;07.01.2027;34;14
+23265;Kunde 121;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;83;10,7;14.12.2026;03.01.2027;05.01.2027;07.01.2027;24;2
+33345;Kunde 138;West;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;280;8,7;17.12.2026;06.01.2027;06.01.2027;07.01.2027;21;1
+35476;Kunde 142;Ost;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;585;7,9;13.12.2026;25.12.2026;29.12.2026;07.01.2027;25;9
+42991;Kunde 159;Ost;Objektkunden;Steuerungsmodule;LT22 App-Modul;99;4,6;19.12.2026;25.12.2026;31.12.2026;07.01.2027;19;7
+50553;Kunde 179;West;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;20;8,1;19.12.2026;28.12.2026;03.01.2027;07.01.2027;19;4
+54936;Kunde 191;Süd;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;14;5,5;01.12.2026;16.12.2026;21.12.2026;07.01.2027;37;17
+7382;Kunde 105;Mitte;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;220;31,9;08.12.2026;29.12.2026;03.01.2027;08.01.2027;31;5
+17809;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;642;10,5;14.12.2026;21.12.2026;26.12.2026;08.01.2027;25;13
+44689;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;539;11,5;14.12.2026;23.12.2026;27.12.2026;08.01.2027;25;12
+45552;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT25 Lastsensor;313;10,5;14.12.2026;28.12.2026;31.12.2026;08.01.2027;25;8
+8157;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;434;25,8;20.12.2026;02.01.2027;08.01.2027;11.01.2027;22;3
+35840;Kunde 143;West;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1576;11,3;06.12.2026;24.12.2026;24.12.2026;11.01.2027;36;18
+40788;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;172;11,3;19.12.2026;05.01.2027;09.01.2027;11.01.2027;23;2
+3190;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;546;20,3;13.12.2026;01.01.2027;03.01.2027;12.01.2027;30;9
+9833;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;408;23,3;06.12.2026;22.12.2026;27.12.2026;12.01.2027;37;16
+13984;Kunde 110;West;Möbelindustrie;Linearmodule;LT43 Hubmodul Waschtisch;43;14,7;13.12.2026;25.12.2026;28.12.2026;12.01.2027;30;15
+22988;Kunde 120;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;176;27,4;12.12.2026;25.12.2026;30.12.2026;12.01.2027;31;13
+46911;Kunde 169;Österreich;Fachhandel;Ersatzteile;SE10 Motoreinheit;168;7,5;30.12.2026;10.01.2027;11.01.2027;12.01.2027;13;1
+47844;Kunde 172;Österreich;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;75;12,8;15.12.2026;01.01.2027;05.01.2027;12.01.2027;28;7
+50229;Kunde 178;Schweiz;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;74;13,3;11.12.2026;26.12.2026;31.12.2026;12.01.2027;32;12
+5179;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1393;28,9;08.12.2026;20.12.2026;26.12.2026;13.01.2027;36;18
+13397;Kunde 109;Schweiz;Möbelindustrie;Steuerungsmodule;LT21 Funkgateway;189;9,8;12.12.2026;29.12.2026;01.01.2027;13.01.2027;32;12
+27949;Kunde 128;Österreich;Fachhandel;Klappenantriebe;AT32 Faltklappenantrieb;271;22,8;18.12.2026;01.01.2027;04.01.2027;13.01.2027;26;9
+27950;Kunde 128;Österreich;Fachhandel;Klappenantriebe;AT32 Faltklappenantrieb;270;22,8;14.12.2026;09.01.2027;10.01.2027;13.01.2027;30;3
+33770;Kunde 138;West;Möbelindustrie;Linearmodule;LT43 Hubmodul Waschtisch;8;3,0;11.12.2026;24.12.2026;26.12.2026;13.01.2027;33;18
+37650;Kunde 147;West;Objektkunden;Steuerungsmodule;LT21 Funkgateway;271;16,5;17.12.2026;05.01.2027;05.01.2027;13.01.2027;27;8
+42849;Kunde 159;Ost;Objektkunden;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;34;5,9;20.12.2026;10.01.2027;12.01.2027;13.01.2027;24;1
+45723;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;131;8,0;14.12.2026;01.01.2027;03.01.2027;13.01.2027;30;10
+51151;Kunde 180;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1470;8,1;23.12.2026;06.01.2027;07.01.2027;13.01.2027;21;6
+52606;Kunde 183;Süd;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;583;12,4;14.12.2026;31.12.2026;02.01.2027;13.01.2027;30;11
+55137;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;264;3,1;31.12.2026;09.01.2027;10.01.2027;13.01.2027;13;3
+34784;Kunde 141;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3161;11,4;18.12.2026;01.01.2027;04.01.2027;14.01.2027;27;10
+39545;Kunde 150;Süd;Objektkunden;Ersatzteile;SE10 Motoreinheit;292;13,5;05.01.2027;07.01.2027;09.01.2027;14.01.2027;9;5
+47907;Kunde 172;Österreich;Fachhandel;Ersatzteile;SE11 Getriebeeinheit;194;7,2;21.12.2026;27.12.2026;31.12.2026;14.01.2027;24;14
+51471;Kunde 181;Mitte;Objektkunden;Nachrüstsätze;SE21 Nachrüstsatz Auszug;339;12,3;17.12.2026;28.12.2026;29.12.2026;14.01.2027;28;16
+54391;Kunde 190;Süd;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;37;7,3;11.12.2026;25.12.2026;28.12.2026;14.01.2027;34;17
+56377;Kunde 196;Nord;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;46;5,0;16.12.2026;05.01.2027;09.01.2027;14.01.2027;29;5
+2055;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;8784;31,1;21.12.2026;30.12.2026;01.01.2027;15.01.2027;25;14
+11851;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;47;7,5;04.12.2026;29.12.2026;29.12.2026;15.01.2027;42;17
+14885;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;257;16,0;19.12.2026;05.01.2027;10.01.2027;15.01.2027;27;5
+22341;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;206;18,1;13.12.2026;29.12.2026;31.12.2026;15.01.2027;33;15
+30010;Kunde 132;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1544;9,6;14.12.2026;28.12.2026;30.12.2026;15.01.2027;32;16
+35574;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1337;9,8;26.12.2026;08.01.2027;12.01.2027;15.01.2027;20;3
+39443;Kunde 150;Süd;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;106;12,3;03.01.2027;08.01.2027;12.01.2027;15.01.2027;12;3
+40047;Kunde 152;Süd;Objektkunden;Nachrüstsätze;SE21 Nachrüstsatz Auszug;243;8,6;07.01.2027;09.01.2027;11.01.2027;15.01.2027;8;4
+40224;Kunde 152;Süd;Objektkunden;Steuerungsmodule;LT21 Funkgateway;236;14,0;27.12.2026;03.01.2027;07.01.2027;15.01.2027;19;8
+48863;Kunde 175;Mitte;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;36;14,6;15.12.2026;23.12.2026;28.12.2026;15.01.2027;31;18
+54412;Kunde 190;Süd;Objektkunden;Ersatzteile;SE11 Getriebeeinheit;331;12,1;10.01.2027;12.01.2027;14.01.2027;15.01.2027;5;1
+425;Kunde 101;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;732;93,4;22.12.2026;12.01.2027;12.01.2027;18.01.2027;27;6
+8377;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;777;15,9;27.12.2026;07.01.2027;13.01.2027;18.01.2027;22;5
+21267;Kunde 118;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2551;9,9;06.01.2027;15.01.2027;17.01.2027;18.01.2027;12;1
+27951;Kunde 128;Österreich;Fachhandel;Klappenantriebe;AT32 Faltklappenantrieb;270;22,8;14.12.2026;07.01.2027;08.01.2027;18.01.2027;35;10
+54602;Kunde 191;Süd;Objektkunden;Steuerungsmodule;LT22 App-Modul;250;11,3;29.12.2026;13.01.2027;15.01.2027;18.01.2027;20;3
+1495;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;11171;67,8;16.12.2026;02.01.2027;04.01.2027;19.01.2027;34;15
+4197;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;740;42,8;12.12.2026;29.12.2026;03.01.2027;19.01.2027;38;16
+21369;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;161;12,8;16.12.2026;05.01.2027;10.01.2027;19.01.2027;34;9
+22544;Kunde 119;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;10147;14,9;24.12.2026;10.01.2027;12.01.2027;19.01.2027;26;7
+28878;Kunde 130;Ost;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;485;25,5;16.12.2026;02.01.2027;07.01.2027;19.01.2027;34;12
+29717;Kunde 131;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;219;13,9;19.12.2026;04.01.2027;06.01.2027;19.01.2027;31;13
+37147;Kunde 145;Schweiz;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;726;13,1;22.12.2026;31.12.2026;03.01.2027;19.01.2027;28;16
+43753;Kunde 161;Süd;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;130;8,8;27.12.2026;15.01.2027;16.01.2027;19.01.2027;23;3
+51046;Kunde 179;West;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;40;11,0;01.01.2027;10.01.2027;14.01.2027;19.01.2027;18;5
+57362;Kunde 198;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;174;9,1;05.01.2027;10.01.2027;14.01.2027;19.01.2027;14;5
+57452;Kunde 198;Nord;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;23;8,3;28.12.2026;09.01.2027;11.01.2027;19.01.2027;22;8
+9529;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT45 Türdämpfer elektrisch;562;12,5;15.12.2026;03.01.2027;06.01.2027;20.01.2027;36;14
+14682;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2686;15,1;28.12.2026;08.01.2027;13.01.2027;20.01.2027;23;7
+15527;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1225;8,9;21.12.2026;28.12.2026;03.01.2027;20.01.2027;30;17
+23101;Kunde 120;Süd;Möbelindustrie;Steuerungsmodule;LT23 Kollisionssensor;742;14,3;28.12.2026;11.01.2027;11.01.2027;20.01.2027;23;9
+23200;Kunde 121;West;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2516;9,4;15.12.2026;30.12.2026;03.01.2027;20.01.2027;36;17
+31629;Kunde 135;Österreich;Fachhandel;Steuerungsmodule;LT22 App-Modul;178;7,8;01.01.2027;10.01.2027;16.01.2027;20.01.2027;19;4
+34166;Kunde 139;Mitte;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;153;12,5;15.12.2026;29.12.2026;03.01.2027;20.01.2027;36;17
+40422;Kunde 152;Süd;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;62;8,3;19.12.2026;05.01.2027;08.01.2027;20.01.2027;32;12
+51184;Kunde 180;Süd;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;348;7,4;23.12.2026;28.12.2026;03.01.2027;20.01.2027;28;17
+51676;Kunde 181;Mitte;Objektkunden;Nachrüstsätze;SE23 Nachrüstsatz Bett;53;7,3;10.01.2027;12.01.2027;14.01.2027;20.01.2027;10;6
+55020;Kunde 192;Nord;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;83;5,2;20.12.2026;02.01.2027;08.01.2027;20.01.2027;31;12
+4887;Kunde 103;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;340;27,4;01.01.2027;11.01.2027;13.01.2027;21.01.2027;20;8
+13792;Kunde 110;West;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2041;7,0;22.12.2026;03.01.2027;05.01.2027;21.01.2027;30;16
+14262;Kunde 110;West;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;135;7,6;25.12.2026;13.01.2027;17.01.2027;21.01.2027;27;4
+27826;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;3314;24,8;29.12.2026;12.01.2027;14.01.2027;21.01.2027;23;7
+37541;Kunde 147;West;Objektkunden;Tischantriebe;AT13 Steuerbox Basis;513;28,4;16.12.2026;05.01.2027;11.01.2027;21.01.2027;36;10
+38616;Kunde 149;West;Fachhandel;Öffnungsantriebe;AT41 Öffnungsantrieb breit;374;15,0;20.12.2026;07.01.2027;09.01.2027;21.01.2027;32;12
+39778;Kunde 151;Ost;Küchenindustrie;Klappenantriebe;AT30 Klappenantrieb leicht;218;9,0;19.12.2026;04.01.2027;07.01.2027;21.01.2027;33;14
+40160;Kunde 152;Süd;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;128;8,2;25.12.2026;15.01.2027;17.01.2027;21.01.2027;27;4
+41419;Kunde 154;Österreich;Objektkunden;Tischantriebe;AT12 Hubsäule kompakt;67;7,5;16.12.2026;07.01.2027;07.01.2027;21.01.2027;36;14
+42172;Kunde 157;Schweiz;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;169;11,2;13.12.2026;07.01.2027;07.01.2027;21.01.2027;39;14
+52230;Kunde 183;Süd;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;223;10,3;25.12.2026;05.01.2027;05.01.2027;21.01.2027;27;16
+55402;Kunde 194;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;204;12,6;26.12.2026;05.01.2027;07.01.2027;21.01.2027;26;14
+56124;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;639;23,1;07.01.2027;10.01.2027;14.01.2027;21.01.2027;14;7
+36467;Kunde 144;Mitte;Fachhandel;Öffnungsantriebe;AT42 Sensortaster;1227;20,4;27.12.2026;12.01.2027;14.01.2027;22.01.2027;26;8
+119;Kunde 101;West;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;1877;79,3;29.12.2026;14.01.2027;14.01.2027;25.01.2027;27;11
+882;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;5622;122,7;29.12.2026;16.01.2027;18.01.2027;25.01.2027;27;7
+10185;Kunde 107;Nord;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;106;16,5;16.12.2026;06.01.2027;07.01.2027;25.01.2027;40;18
+17619;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;427;9,2;09.01.2027;16.01.2027;20.01.2027;25.01.2027;16;5
+17986;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1044;7,6;02.01.2027;15.01.2027;16.01.2027;25.01.2027;23;9
+25346;Kunde 124;Süd;Fachhandel;Steuerungsmodule;LT24 Positionssensor;295;7,6;03.01.2027;17.01.2027;19.01.2027;25.01.2027;22;6
+30279;Kunde 132;Mitte;Fachhandel;Nachrüstsätze;SE21 Nachrüstsatz Auszug;341;12,4;05.01.2027;10.01.2027;16.01.2027;25.01.2027;20;9
+33962;Kunde 139;Mitte;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;497;9,0;30.12.2026;06.01.2027;11.01.2027;25.01.2027;26;14
+34721;Kunde 140;Ost;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;108;9,4;03.01.2027;15.01.2027;19.01.2027;25.01.2027;22;6
+35475;Kunde 142;Ost;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;585;7,9;10.01.2027;20.01.2027;21.01.2027;25.01.2027;15;4
+42081;Kunde 157;Schweiz;Fachhandel;Tischantriebe;AT15 Handschalter mit Display;246;8,9;13.12.2026;07.01.2027;07.01.2027;25.01.2027;43;18
+43032;Kunde 159;Ost;Objektkunden;Linearmodule;LT45 Hubmodul Spiegelschrank;22;5,5;12.01.2027;19.01.2027;23.01.2027;25.01.2027;13;2
+43217;Kunde 160;Österreich;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;99;13,6;14.12.2026;05.01.2027;08.01.2027;25.01.2027;42;17
+10624;Kunde 107;Nord;Möbelindustrie;Linearmodule;LT41 Linearachse 600 mm;60;14,1;09.01.2027;22.01.2027;25.01.2027;26.01.2027;17;1
+18225;Kunde 114;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;482;13,1;15.12.2026;04.01.2027;09.01.2027;26.01.2027;42;17
+21844;Kunde 118;Ost;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1891;13,5;05.01.2027;14.01.2027;18.01.2027;26.01.2027;21;8
+37752;Kunde 147;West;Objektkunden;Ersatzteile;SE15 Scharnierarm;4226;15,3;31.12.2026;05.01.2027;08.01.2027;26.01.2027;26;18
+39905;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;2173;5,3;28.12.2026;07.01.2027;11.01.2027;26.01.2027;29;15
+41169;Kunde 154;Österreich;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;100;8,1;24.12.2026;07.01.2027;12.01.2027;26.01.2027;33;14
+42334;Kunde 157;Schweiz;Fachhandel;Linearmodule;LT43 Hubmodul Waschtisch;32;12,4;27.12.2026;10.01.2027;14.01.2027;26.01.2027;30;12
+48474;Kunde 174;West;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;43;12,0;31.12.2026;17.01.2027;19.01.2027;26.01.2027;26;7
+57949;Kunde 199;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;84;6,9;26.12.2026;07.01.2027;12.01.2027;26.01.2027;31;14
+9142;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;597;17,7;23.12.2026;11.01.2027;16.01.2027;27.01.2027;35;11
+14585;Kunde 110;West;Möbelindustrie;Linearmodule;LT41 Linearachse 600 mm;56;13,0;07.01.2027;21.01.2027;22.01.2027;27.01.2027;20;5
+17620;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;427;9,2;04.01.2027;13.01.2027;16.01.2027;27.01.2027;23;11
+19307;Kunde 115;Ost;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;569;22,0;27.12.2026;15.01.2027;16.01.2027;27.01.2027;31;11
+24229;Kunde 123;Nord;Fachhandel;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;127;14,9;03.01.2027;21.01.2027;22.01.2027;27.01.2027;24;5
+35028;Kunde 141;Nord;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;457;17,3;17.12.2026;06.01.2027;11.01.2027;27.01.2027;41;16
+35636;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;1277;5,5;10.01.2027;18.01.2027;22.01.2027;27.01.2027;17;5
+38220;Kunde 148;Schweiz;Fachhandel;Nachrüstsätze;SE22 Nachrüstsatz Öffner;221;11,1;29.12.2026;08.01.2027;09.01.2027;27.01.2027;29;18
+44537;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT24 Positionssensor;533;14,5;30.12.2026;09.01.2027;12.01.2027;27.01.2027;28;15
+47489;Kunde 171;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;241;7,4;16.12.2026;08.01.2027;09.01.2027;27.01.2027;42;18
+53370;Kunde 186;West;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;239;8,8;01.01.2027;08.01.2027;13.01.2027;27.01.2027;26;14
+3609;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;461;14,0;28.12.2026;14.01.2027;18.01.2027;28.01.2027;31;10
+13579;Kunde 110;West;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;168;16,3;31.12.2026;23.01.2027;23.01.2027;28.01.2027;28;5
+40286;Kunde 152;Süd;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;65;12,7;07.01.2027;14.01.2027;17.01.2027;28.01.2027;21;11
+53396;Kunde 186;West;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;14;3,9;24.12.2026;05.01.2027;11.01.2027;28.01.2027;35;17
+1797;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1326;27,7;05.01.2027;21.01.2027;24.01.2027;29.01.2027;24;5
+15526;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1226;8,9;05.01.2027;18.01.2027;22.01.2027;29.01.2027;24;7
+41669;Kunde 155;Süd;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;58;11,8;24.12.2026;13.01.2027;15.01.2027;29.01.2027;36;14
+43073;Kunde 159;Ost;Objektkunden;Linearmodule;LT42 Teleskopachse;34;11,2;16.01.2027;24.01.2027;26.01.2027;29.01.2027;13;3
+53453;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;98;4,5;31.12.2026;09.01.2027;14.01.2027;29.01.2027;29;15
+53504;Kunde 187;Süd;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;926;7,3;29.12.2026;17.01.2027;18.01.2027;29.01.2027;31;11
+7028;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;7380;25,3;13.01.2027;24.01.2027;26.01.2027;01.02.2027;19;6
+8378;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;789;16,1;02.01.2027;13.01.2027;15.01.2027;01.02.2027;30;17
+13680;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;709;10,9;04.01.2027;16.01.2027;16.01.2027;01.02.2027;28;16
+22343;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;223;19,6;02.01.2027;14.01.2027;20.01.2027;01.02.2027;30;12
+22991;Kunde 120;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;170;26,5;24.12.2026;17.01.2027;21.01.2027;01.02.2027;39;11
+29780;Kunde 131;West;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;469;6,3;28.12.2026;13.01.2027;14.01.2027;01.02.2027;35;18
+31304;Kunde 134;Süd;Fachhandel;Linearmodule;LT41 Linearachse 600 mm;31;8,2;05.01.2027;16.01.2027;22.01.2027;01.02.2027;27;10
+39066;Kunde 150;Süd;Objektkunden;Steuerungsmodule;LT24 Positionssensor;302;8,2;08.01.2027;23.01.2027;23.01.2027;01.02.2027;24;9
+45778;Kunde 166;West;Objektkunden;Tischantriebe;AT15 Handschalter mit Display;353;12,7;31.12.2026;22.01.2027;24.01.2027;01.02.2027;32;8
+48645;Kunde 174;West;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;264;24,8;13.01.2027;31.01.2027;31.01.2027;01.02.2027;19;1
+7029;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;7380;25,3;05.01.2027;15.01.2027;21.01.2027;02.02.2027;28;12
+9698;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1037;16,2;18.01.2027;28.01.2027;30.01.2027;02.02.2027;15;3
+11854;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;64;10,2;28.12.2026;15.01.2027;17.01.2027;02.02.2027;36;16
+18362;Kunde 114;Schweiz;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;105;7,6;28.12.2026;22.01.2027;22.01.2027;02.02.2027;36;11
+18714;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2301;9,0;11.01.2027;29.01.2027;30.01.2027;02.02.2027;22;3
+19013;Kunde 114;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;266;13,1;05.01.2027;25.01.2027;31.01.2027;02.02.2027;28;2
+22547;Kunde 119;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;10226;15,0;14.01.2027;28.01.2027;31.01.2027;02.02.2027;19;2
+40537;Kunde 152;Süd;Objektkunden;Tischantriebe;AT12 Hubsäule kompakt;69;7,6;02.01.2027;23.01.2027;27.01.2027;02.02.2027;31;6
+40898;Kunde 154;Österreich;Objektkunden;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;30;5,0;31.12.2026;17.01.2027;23.01.2027;02.02.2027;33;10
+41534;Kunde 155;Süd;Fachhandel;Linearmodule;LT45 Hubmodul Spiegelschrank;36;8,9;15.01.2027;24.01.2027;28.01.2027;02.02.2027;18;5
+49071;Kunde 175;Mitte;Objektkunden;Steuerungsmodule;LT22 App-Modul;196;9,1;03.01.2027;18.01.2027;20.01.2027;02.02.2027;30;13
+52523;Kunde 183;Süd;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;23;9,3;02.01.2027;14.01.2027;15.01.2027;02.02.2027;31;18
+55021;Kunde 192;Nord;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;87;5,4;24.12.2026;16.01.2027;16.01.2027;02.02.2027;40;17
+10727;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;222;23,7;06.01.2027;21.01.2027;26.01.2027;03.02.2027;28;8
+12928;Kunde 109;Schweiz;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;97;7,6;13.01.2027;27.01.2027;28.01.2027;03.02.2027;21;6
+27829;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;2846;21,3;16.01.2027;24.01.2027;30.01.2027;03.02.2027;18;4
+29565;Kunde 131;West;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;79;15,7;11.01.2027;24.01.2027;30.01.2027;03.02.2027;23;4
+39698;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2395;8,5;13.01.2027;28.01.2027;29.01.2027;03.02.2027;21;5
+45871;Kunde 166;West;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;127;8,1;28.12.2026;16.01.2027;19.01.2027;03.02.2027;37;15
+48866;Kunde 175;Mitte;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;24;9,7;01.01.2027;13.01.2027;18.01.2027;03.02.2027;33;16
+50477;Kunde 178;Schweiz;Objektkunden;Tischantriebe;AT12 Hubsäule kompakt;126;14,3;07.01.2027;25.01.2027;30.01.2027;03.02.2027;27;4
+52844;Kunde 184;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;451;20,8;10.01.2027;21.01.2027;21.01.2027;03.02.2027;24;13
+3907;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;310;33,5;03.01.2027;21.01.2027;24.01.2027;04.02.2027;32;11
+9039;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT15 Rollschubführung;4811;27,4;19.01.2027;02.02.2027;03.02.2027;04.02.2027;16;1
+13336;Kunde 109;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1495;23,0;15.01.2027;24.01.2027;29.01.2027;04.02.2027;20;6
+15432;Kunde 111;Süd;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;106;8,6;09.01.2027;28.01.2027;28.01.2027;04.02.2027;26;7
+23586;Kunde 121;West;Möbelindustrie;Linearmodule;LT40 Linearachse 300 mm;92;17,2;04.01.2027;16.01.2027;17.01.2027;04.02.2027;31;18
+23841;Kunde 122;Schweiz;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;97;16,6;28.12.2026;17.01.2027;22.01.2027;04.02.2027;38;13
+24671;Kunde 123;Nord;Fachhandel;Nachrüstsätze;SE21 Nachrüstsatz Auszug;486;16,8;16.01.2027;19.01.2027;25.01.2027;04.02.2027;19;10
+25825;Kunde 125;Süd;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;633;15,8;11.01.2027;24.01.2027;24.01.2027;04.02.2027;24;11
+27724;Kunde 128;Österreich;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;289;16,1;05.01.2027;29.01.2027;02.02.2027;04.02.2027;30;2
+33233;Kunde 137;Schweiz;Fachhandel;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;302;9,9;02.01.2027;23.01.2027;23.01.2027;04.02.2027;33;12
+35841;Kunde 143;West;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1540;11,0;31.12.2026;13.01.2027;17.01.2027;04.02.2027;35;18
+38839;Kunde 149;West;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;118;2,7;10.01.2027;19.01.2027;23.01.2027;04.02.2027;25;12
+55293;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;30;8,3;01.01.2027;21.01.2027;21.01.2027;04.02.2027;34;14
+57574;Kunde 198;Nord;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;35;11,3;15.01.2027;26.01.2027;01.02.2027;04.02.2027;20;3
+57950;Kunde 199;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;96;7,9;30.12.2026;19.01.2027;24.01.2027;04.02.2027;36;11
+2210;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT30 Klappenantrieb leicht;1072;44,3;04.01.2027;25.01.2027;31.01.2027;05.02.2027;32;5
+11550;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;12097;15,6;20.01.2027;30.01.2027;03.02.2027;05.02.2027;16;2
+16328;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;1548;9,1;15.01.2027;31.01.2027;31.01.2027;05.02.2027;21;5
+22241;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;445;11,4;20.01.2027;31.01.2027;02.02.2027;05.02.2027;16;3
+22643;Kunde 119;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2386;9,2;05.01.2027;20.01.2027;21.01.2027;05.02.2027;31;15
+28784;Kunde 129;Österreich;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;210;13,9;31.12.2026;21.01.2027;24.01.2027;05.02.2027;36;12
+40723;Kunde 153;Mitte;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;36;7,2;08.01.2027;18.01.2027;22.01.2027;05.02.2027;28;14
+45917;Kunde 166;West;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;150;10,2;02.01.2027;26.01.2027;30.01.2027;05.02.2027;34;6
+2058;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;10565;37,4;11.01.2027;24.01.2027;28.01.2027;08.02.2027;28;11
+3345;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;400;55,6;08.01.2027;24.01.2027;30.01.2027;08.02.2027;31;9
+3347;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;399;55,5;02.01.2027;19.01.2027;23.01.2027;08.02.2027;37;16
+4634;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2899;27,2;19.01.2027;02.02.2027;05.02.2027;08.02.2027;20;3
+13581;Kunde 110;West;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;158;15,3;01.01.2027;23.01.2027;28.01.2027;08.02.2027;38;11
+33295;Kunde 138;West;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;765;9,8;10.01.2027;18.01.2027;23.01.2027;08.02.2027;29;16
+35300;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;942;5,7;14.01.2027;23.01.2027;28.01.2027;08.02.2027;25;11
+35392;Kunde 142;Ost;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;213;13,8;27.12.2026;20.01.2027;24.01.2027;08.02.2027;43;15
+40659;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;420;12,8;02.01.2027;19.01.2027;24.01.2027;08.02.2027;37;15
+45726;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;125;7,7;06.01.2027;18.01.2027;22.01.2027;08.02.2027;33;17
+46913;Kunde 169;Österreich;Fachhandel;Ersatzteile;SE10 Motoreinheit;230;10,3;23.01.2027;01.02.2027;06.02.2027;08.02.2027;16;2
+46914;Kunde 169;Österreich;Fachhandel;Ersatzteile;SE10 Motoreinheit;229;10,3;21.01.2027;23.01.2027;25.01.2027;08.02.2027;18;14
+48644;Kunde 174;West;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;264;24,8;11.01.2027;30.01.2027;30.01.2027;08.02.2027;28;9
+55313;Kunde 193;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;58;5,4;14.01.2027;26.01.2027;26.01.2027;08.02.2027;25;13
+55965;Kunde 195;Nord;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;404;18,5;17.01.2027;22.01.2027;25.01.2027;08.02.2027;22;14
+7942;Kunde 105;Mitte;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;910;26,0;14.01.2027;28.01.2027;29.01.2027;09.02.2027;26;11
+10831;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;6079;14,6;19.01.2027;27.01.2027;01.02.2027;09.02.2027;21;8
+15834;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;100;20,7;12.01.2027;29.01.2027;04.02.2027;09.02.2027;28;5
+18227;Kunde 114;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;463;12,5;01.01.2027;26.01.2027;28.01.2027;09.02.2027;39;12
+26232;Kunde 125;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3273;13,4;19.01.2027;31.01.2027;31.01.2027;09.02.2027;21;9
+27632;Kunde 127;Mitte;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;118;7,9;16.01.2027;07.02.2027;07.02.2027;09.02.2027;24;2
+31463;Kunde 135;Österreich;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;55;9,0;11.01.2027;27.01.2027;31.01.2027;09.02.2027;29;9
+32853;Kunde 137;Schweiz;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;119;7,8;31.12.2026;22.01.2027;25.01.2027;09.02.2027;40;15
+34316;Kunde 140;Ost;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;489;8,4;18.01.2027;30.01.2027;02.02.2027;09.02.2027;22;7
+45049;Kunde 164;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;167;14,3;21.01.2027;25.01.2027;26.01.2027;09.02.2027;19;14
+45725;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;126;7,7;11.01.2027;23.01.2027;26.01.2027;09.02.2027;29;14
+45777;Kunde 166;West;Objektkunden;Tischantriebe;AT15 Handschalter mit Display;353;12,7;04.01.2027;17.01.2027;23.01.2027;09.02.2027;36;17
+52285;Kunde 183;Süd;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;23;8,4;06.01.2027;18.01.2027;22.01.2027;09.02.2027;34;18
+52915;Kunde 184;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;202;12,4;21.01.2027;30.01.2027;03.02.2027;09.02.2027;19;6
+54005;Kunde 188;Schweiz;Fachhandel;Nachrüstsätze;SE20 Nachrüstsatz Klappe;144;8,0;15.01.2027;25.01.2027;25.01.2027;09.02.2027;25;15
+54350;Kunde 190;Süd;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;184;12,7;15.01.2027;31.01.2027;03.02.2027;09.02.2027;25;6
+55193;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;218;10,2;18.01.2027;27.01.2027;29.01.2027;09.02.2027;22;11
+1037;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;539;40,8;02.01.2027;25.01.2027;25.01.2027;10.02.2027;39;16
+7844;Kunde 105;Mitte;Möbelindustrie;Linearmodule;LT44 Hubmodul WC;26;8,1;15.01.2027;31.01.2027;04.02.2027;10.02.2027;26;6
+15731;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1453;14,1;11.01.2027;22.01.2027;28.01.2027;10.02.2027;30;13
+20935;Kunde 117;Süd;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;131;21,6;03.01.2027;22.01.2027;23.01.2027;10.02.2027;38;18
+22444;Kunde 119;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;807;18,3;07.01.2027;27.01.2027;28.01.2027;10.02.2027;34;13
+40110;Kunde 152;Süd;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;200;5,9;14.01.2027;02.02.2027;02.02.2027;10.02.2027;27;8
+40837;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;151;10,6;18.01.2027;06.02.2027;07.02.2027;10.02.2027;23;3
+42274;Kunde 157;Schweiz;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;1121;8,7;04.01.2027;21.01.2027;23.01.2027;10.02.2027;37;18
+49773;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;17;6,9;17.01.2027;05.02.2027;05.02.2027;10.02.2027;24;5
+52524;Kunde 183;Süd;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;23;9,3;16.01.2027;27.01.2027;28.01.2027;10.02.2027;25;13
+55864;Kunde 195;Nord;Öffentliche Auftraggeber;Ersatzteile;SE11 Getriebeeinheit;379;14,1;29.01.2027;03.02.2027;09.02.2027;10.02.2027;12;1
+5038;Kunde 103;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;4735;25,8;12.01.2027;02.02.2027;02.02.2027;11.02.2027;30;9
+6605;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;5588;20,7;10.01.2027;26.01.2027;28.01.2027;11.02.2027;32;14
+19520;Kunde 115;Ost;Küchenindustrie;Klappenantriebe;AT32 Faltklappenantrieb;179;13,8;11.01.2027;29.01.2027;03.02.2027;11.02.2027;31;8
+25167;Kunde 124;Süd;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;103;16,9;06.01.2027;20.01.2027;26.01.2027;11.02.2027;36;16
+31631;Kunde 135;Österreich;Fachhandel;Steuerungsmodule;LT22 App-Modul;185;8,2;11.01.2027;30.01.2027;01.02.2027;11.02.2027;31;10
+41335;Kunde 154;Österreich;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;168;11,7;13.01.2027;31.01.2027;31.01.2027;11.02.2027;29;11
+44248;Kunde 163;Süd;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;2465;14,7;24.01.2027;05.02.2027;10.02.2027;11.02.2027;18;1
+46617;Kunde 169;Österreich;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;71;9,6;10.01.2027;25.01.2027;30.01.2027;11.02.2027;32;12
+52377;Kunde 183;Süd;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;4345;15,9;28.01.2027;04.02.2027;08.02.2027;11.02.2027;14;3
+55093;Kunde 192;Nord;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;476;3,5;19.01.2027;29.01.2027;03.02.2027;11.02.2027;23;8
+56684;Kunde 196;Nord;Fachhandel;Öffnungsantriebe;AT41 Öffnungsantrieb breit;155;6,2;08.01.2027;25.01.2027;27.01.2027;11.02.2027;34;15
+57520;Kunde 198;Nord;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;714;14,9;17.01.2027;01.02.2027;03.02.2027;11.02.2027;25;8
+1039;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;539;40,8;11.01.2027;05.02.2027;06.02.2027;12.02.2027;32;6
+8741;Kunde 106;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2761;14,8;20.01.2027;03.02.2027;06.02.2027;12.02.2027;23;6
+12714;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;261;25,3;17.01.2027;10.02.2027;10.02.2027;12.02.2027;26;2
+13681;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;709;10,9;14.01.2027;30.01.2027;01.02.2027;12.02.2027;29;11
+21750;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;205;22,2;17.01.2027;03.02.2027;06.02.2027;12.02.2027;26;6
+28058;Kunde 128;Österreich;Fachhandel;Tischantriebe;AT15 Handschalter mit Display;251;9,4;15.01.2027;04.02.2027;06.02.2027;12.02.2027;28;6
+42809;Kunde 159;Ost;Objektkunden;Tischantriebe;AT13 Steuerbox Basis;212;11,9;18.01.2027;06.02.2027;07.02.2027;12.02.2027;25;5
+42950;Kunde 159;Ost;Objektkunden;Nachrüstsätze;SE24 Nachrüstsatz Sessel;103;8,8;18.01.2027;25.01.2027;30.01.2027;12.02.2027;25;13
+44348;Kunde 163;Süd;Fachhandel;Ersatzteile;SE10 Motoreinheit;588;25,9;25.01.2027;08.02.2027;08.02.2027;12.02.2027;18;4
+48088;Kunde 172;Österreich;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;83;5,7;30.12.2026;22.01.2027;26.01.2027;12.02.2027;44;17
+52708;Kunde 184;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT25 Lastsensor;374;12,6;25.01.2027;06.02.2027;06.02.2027;12.02.2027;18;6
+54097;Kunde 188;Schweiz;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;615;14,9;16.01.2027;09.02.2027;10.02.2027;12.02.2027;27;2
+122;Kunde 101;West;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;2116;89,4;19.01.2027;03.02.2027;04.02.2027;15.02.2027;27;11
+1650;Kunde 101;West;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;14740;54,5;21.01.2027;06.02.2027;09.02.2027;15.02.2027;25;6
+4481;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;210;37,8;15.01.2027;29.01.2027;03.02.2027;15.02.2027;31;12
+4633;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2899;27,2;17.01.2027;27.01.2027;02.02.2027;15.02.2027;29;13
+4889;Kunde 103;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;363;29,2;24.01.2027;08.02.2027;11.02.2027;15.02.2027;22;4
+6052;Kunde 104;Ost;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;278;31,6;16.01.2027;06.02.2027;06.02.2027;15.02.2027;30;9
+10625;Kunde 107;Nord;Möbelindustrie;Linearmodule;LT41 Linearachse 600 mm;64;15,1;24.01.2027;05.02.2027;09.02.2027;15.02.2027;22;6
+11085;Kunde 108;Mitte;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;224;23,2;20.01.2027;05.02.2027;08.02.2027;15.02.2027;26;7
+18713;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2302;9,0;29.01.2027;13.02.2027;13.02.2027;15.02.2027;17;2
+20629;Kunde 117;Süd;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1223;20,2;19.01.2027;27.01.2027;01.02.2027;15.02.2027;27;14
+26950;Kunde 127;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1422;8,6;12.01.2027;27.01.2027;30.01.2027;15.02.2027;34;16
+29208;Kunde 130;Ost;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;131;23,5;12.01.2027;29.01.2027;01.02.2027;15.02.2027;34;14
+29719;Kunde 131;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;279;17,8;11.01.2027;03.02.2027;04.02.2027;15.02.2027;35;11
+40623;Kunde 152;Süd;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;142;9,8;02.01.2027;26.01.2027;28.01.2027;15.02.2027;44;18
+49434;Kunde 176;West;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;130;17,7;12.01.2027;07.02.2027;09.02.2027;15.02.2027;34;6
+52116;Kunde 182;Schweiz;Fachhandel;Ersatzteile;SE13 Führungsschiene;915;8,1;05.02.2027;10.02.2027;12.02.2027;15.02.2027;10;3
+6050;Kunde 104;Ost;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;279;31,7;23.01.2027;08.02.2027;14.02.2027;16.02.2027;24;2
+6461;Kunde 104;Ost;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;97;22,2;23.01.2027;06.02.2027;11.02.2027;16.02.2027;24;5
+10084;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;15397;20,3;27.01.2027;12.02.2027;12.02.2027;16.02.2027;20;4
+14516;Kunde 110;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2756;14,6;19.01.2027;09.02.2027;09.02.2027;16.02.2027;28;7
+17422;Kunde 113;Schweiz;Küchenindustrie;Öffnungsantriebe;AT42 Sensortaster;768;12,0;17.01.2027;10.02.2027;11.02.2027;16.02.2027;30;5
+20424;Kunde 116;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1092;13,8;16.01.2027;30.01.2027;04.02.2027;16.02.2027;31;12
+20731;Kunde 117;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;8444;11,8;20.01.2027;10.02.2027;10.02.2027;16.02.2027;27;6
+25349;Kunde 124;Süd;Fachhandel;Steuerungsmodule;LT24 Positionssensor;397;10,3;17.01.2027;03.02.2027;04.02.2027;16.02.2027;30;12
+31402;Kunde 134;Süd;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2055;8,8;27.01.2027;14.02.2027;14.02.2027;16.02.2027;20;2
+33133;Kunde 137;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;148;11,6;13.01.2027;05.02.2027;05.02.2027;16.02.2027;34;11
+34622;Kunde 140;Ost;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;175;19,0;14.01.2027;08.02.2027;09.02.2027;16.02.2027;33;7
+34927;Kunde 141;Nord;Küchenindustrie;Öffnungsantriebe;AT45 Türdämpfer elektrisch;428;9,9;21.01.2027;14.02.2027;15.02.2027;16.02.2027;26;1
+37950;Kunde 148;Schweiz;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;140;15,4;03.02.2027;05.02.2027;10.02.2027;16.02.2027;13;6
+38426;Kunde 149;West;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;50;8,1;04.01.2027;29.01.2027;29.01.2027;16.02.2027;43;18
+43511;Kunde 161;Süd;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;557;9,6;16.01.2027;29.01.2027;31.01.2027;16.02.2027;31;16
+50803;Kunde 179;West;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;103;8,8;31.01.2027;04.02.2027;10.02.2027;16.02.2027;16;6
+51525;Kunde 181;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;136;9,6;17.01.2027;06.02.2027;08.02.2027;16.02.2027;30;8
+53318;Kunde 186;West;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;100;8,5;06.02.2027;09.02.2027;11.02.2027;16.02.2027;10;5
+55194;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;217;10,1;23.01.2027;26.01.2027;29.01.2027;16.02.2027;24;18
+56125;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;758;27,4;26.01.2027;05.02.2027;07.02.2027;16.02.2027;21;9
+57042;Kunde 197;West;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;18;3,6;14.01.2027;03.02.2027;07.02.2027;16.02.2027;33;9
+3498;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;619;49,1;22.01.2027;05.02.2027;11.02.2027;17.02.2027;26;6
+12160;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT15 Rollschubführung;3166;17,7;19.01.2027;03.02.2027;09.02.2027;17.02.2027;29;8
+18460;Kunde 114;Schweiz;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2189;12,8;18.01.2027;08.02.2027;08.02.2027;17.02.2027;30;9
+21751;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;204;22,1;21.01.2027;11.02.2027;13.02.2027;17.02.2027;27;4
+27723;Kunde 128;Österreich;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;290;16,1;16.01.2027;12.02.2027;13.02.2027;17.02.2027;32;4
+31554;Kunde 135;Österreich;Fachhandel;Klappenantriebe;AT33 Oberschranklift;86;13,0;11.01.2027;27.01.2027;01.02.2027;17.02.2027;37;16
+39162;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;48;8,8;15.01.2027;30.01.2027;03.02.2027;17.02.2027;33;14
+39547;Kunde 150;Süd;Objektkunden;Ersatzteile;SE10 Motoreinheit;343;15,9;30.01.2027;01.02.2027;07.02.2027;17.02.2027;18;10
+52842;Kunde 184;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;452;20,9;07.02.2027;12.02.2027;14.02.2027;17.02.2027;10;3
+55619;Kunde 194;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;93;7,9;26.01.2027;03.02.2027;06.02.2027;17.02.2027;22;11
+9040;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT15 Rollschubführung;4810;27,4;19.01.2027;31.01.2027;05.02.2027;18.02.2027;30;13
+13398;Kunde 109;Schweiz;Möbelindustrie;Steuerungsmodule;LT21 Funkgateway;178;9,3;20.01.2027;04.02.2027;08.02.2027;18.02.2027;29;10
+16032;Kunde 112;Nord;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;309;9,3;31.01.2027;09.02.2027;15.02.2027;18.02.2027;18;3
+17755;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;831;4,7;23.01.2027;31.01.2027;05.02.2027;18.02.2027;26;13
+22138;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;343;15,1;02.02.2027;13.02.2027;17.02.2027;18.02.2027;16;1
+23385;Kunde 121;West;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;82;13,0;07.01.2027;30.01.2027;04.02.2027;18.02.2027;42;14
+26725;Kunde 126;Mitte;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;106;20,3;06.01.2027;29.01.2027;31.01.2027;18.02.2027;43;18
+27375;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;184;12,6;15.01.2027;10.02.2027;10.02.2027;18.02.2027;34;8
+29920;Kunde 132;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;2697;7,5;18.01.2027;01.02.2027;07.02.2027;18.02.2027;31;11
+32715;Kunde 137;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1306;9,3;27.01.2027;05.02.2027;11.02.2027;18.02.2027;22;7
+39234;Kunde 150;Süd;Objektkunden;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;81;13,9;19.01.2027;13.02.2027;14.02.2027;18.02.2027;30;4
+39699;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2395;8,5;05.02.2027;15.02.2027;17.02.2027;18.02.2027;13;1
+46425;Kunde 167;Ost;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;429;13,0;16.01.2027;03.02.2027;08.02.2027;18.02.2027;33;10
+48549;Kunde 174;West;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;87;7,5;18.01.2027;26.01.2027;01.02.2027;18.02.2027;31;17
+49009;Kunde 175;Mitte;Objektkunden;Linearmodule;LT42 Teleskopachse;32;10,5;24.01.2027;04.02.2027;06.02.2027;18.02.2027;25;12
+56940;Kunde 197;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;76;1,6;28.01.2027;13.02.2027;14.02.2027;18.02.2027;21;4
+2898;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;329;54,9;09.01.2027;04.02.2027;06.02.2027;19.02.2027;41;13
+4329;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;3331;23,4;19.01.2027;07.02.2027;09.02.2027;19.02.2027;31;10
+5432;Kunde 103;Österreich;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;300;29,9;06.01.2027;31.01.2027;02.02.2027;19.02.2027;44;17
+8581;Kunde 106;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2625;10,0;05.02.2027;16.02.2027;17.02.2027;19.02.2027;14;2
+13479;Kunde 110;West;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;204;9,7;16.01.2027;06.02.2027;09.02.2027;19.02.2027;34;10
+14515;Kunde 110;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2757;14,6;21.01.2027;27.01.2027;02.02.2027;19.02.2027;29;17
+15732;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1452;14,1;30.01.2027;15.02.2027;18.02.2027;19.02.2027;20;1
+15936;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1673;16,0;28.01.2027;05.02.2027;09.02.2027;19.02.2027;22;10
+16235;Kunde 112;Nord;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;236;11,7;18.01.2027;10.02.2027;15.02.2027;19.02.2027;32;4
+17810;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;658;10,8;24.01.2027;01.02.2027;06.02.2027;19.02.2027;26;13
+24232;Kunde 123;Nord;Fachhandel;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;162;19,0;19.01.2027;05.02.2027;08.02.2027;19.02.2027;31;11
+25622;Kunde 124;Süd;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;130;11,5;25.01.2027;10.02.2027;10.02.2027;19.02.2027;25;9
+27376;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;183;12,6;12.01.2027;09.02.2027;09.02.2027;19.02.2027;38;10
+29413;Kunde 131;West;Fachhandel;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;459;15,3;07.01.2027;31.01.2027;03.02.2027;19.02.2027;43;16
+32250;Kunde 136;Mitte;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;68;14,0;13.01.2027;06.02.2027;07.02.2027;19.02.2027;37;12
+37206;Kunde 145;Schweiz;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;454;4,8;14.01.2027;01.02.2027;01.02.2027;19.02.2027;36;18
+38617;Kunde 149;West;Fachhandel;Öffnungsantriebe;AT41 Öffnungsantrieb breit;219;8,8;21.01.2027;13.02.2027;13.02.2027;19.02.2027;29;6
+47543;Kunde 171;Schweiz;Objektkunden;Linearmodule;LT42 Teleskopachse;24;7,9;25.01.2027;10.02.2027;13.02.2027;19.02.2027;25;6
+50179;Kunde 178;Schweiz;Objektkunden;Nachrüstsätze;SE20 Nachrüstsatz Klappe;178;10,5;24.01.2027;03.02.2027;06.02.2027;19.02.2027;26;13
+56991;Kunde 197;West;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;610;7,4;28.01.2027;13.02.2027;14.02.2027;19.02.2027;22;5
+58103;Kunde 200;West;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;193;10,1;27.01.2027;16.02.2027;16.02.2027;19.02.2027;23;3
+3195;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;661;24,5;27.01.2027;13.02.2027;18.02.2027;22.02.2027;26;4
+11086;Kunde 108;Mitte;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;224;23,2;23.01.2027;10.02.2027;15.02.2027;22.02.2027;30;7
+13337;Kunde 109;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1495;23,0;25.01.2027;10.02.2027;14.02.2027;22.02.2027;28;8
+15234;Kunde 111;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;3720;9,4;03.02.2027;15.02.2027;18.02.2027;22.02.2027;19;4
+17622;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;534;11,5;23.01.2027;04.02.2027;04.02.2027;22.02.2027;30;18
+22240;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;445;11,4;01.02.2027;12.02.2027;15.02.2027;22.02.2027;21;7
+34621;Kunde 140;Ost;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;176;19,1;09.01.2027;06.02.2027;06.02.2027;22.02.2027;44;16
+44539;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT24 Positionssensor;341;9,3;02.02.2027;08.02.2027;14.02.2027;22.02.2027;20;8
+52115;Kunde 182;Schweiz;Fachhandel;Ersatzteile;SE13 Führungsschiene;916;8,1;10.02.2027;18.02.2027;21.02.2027;22.02.2027;12;1
+54371;Kunde 190;Süd;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;116;9,3;25.01.2027;16.02.2027;19.02.2027;22.02.2027;28;3
+54435;Kunde 190;Süd;Objektkunden;Steuerungsmodule;LT23 Kollisionssensor;306;6,3;20.01.2027;04.02.2027;05.02.2027;22.02.2027;33;17
+54604;Kunde 191;Süd;Objektkunden;Steuerungsmodule;LT22 App-Modul;175;7,9;31.01.2027;11.02.2027;15.02.2027;22.02.2027;22;7
+57899;Kunde 199;Schweiz;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;34;7,0;19.01.2027;09.02.2027;14.02.2027;22.02.2027;34;8
+13133;Kunde 109;Schweiz;Möbelindustrie;Linearmodule;LT42 Teleskopachse;65;18,0;28.01.2027;12.02.2027;14.02.2027;23.02.2027;26;9
+20527;Kunde 116;Nord;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;107;11,9;29.01.2027;18.02.2027;20.02.2027;23.02.2027;25;3
+22139;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;342;15,0;29.01.2027;10.02.2027;10.02.2027;23.02.2027;25;13
+24812;Kunde 123;Nord;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;473;31,0;25.01.2027;13.02.2027;16.02.2027;23.02.2027;29;7
+26419;Kunde 126;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2230;9,1;02.02.2027;15.02.2027;18.02.2027;23.02.2027;21;5
+37652;Kunde 147;West;Objektkunden;Steuerungsmodule;LT21 Funkgateway;336;20,5;19.01.2027;05.02.2027;05.02.2027;23.02.2027;35;18
+40425;Kunde 152;Süd;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;57;7,7;17.01.2027;12.02.2027;12.02.2027;23.02.2027;37;11
+51209;Kunde 180;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1223;8,8;08.02.2027;20.02.2027;20.02.2027;23.02.2027;15;3
+55762;Kunde 194;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;3893;14,3;11.02.2027;17.02.2027;20.02.2027;23.02.2027;12;3
+56318;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE20 Nachrüstsatz Klappe;151;8,9;28.01.2027;03.02.2027;08.02.2027;23.02.2027;26;15
+2325;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;5449;21,1;03.02.2027;20.02.2027;21.02.2027;24.02.2027;21;3
+7499;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1820;9,6;27.01.2027;09.02.2027;09.02.2027;24.02.2027;28;15
+12713;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;262;25,4;18.01.2027;03.02.2027;08.02.2027;24.02.2027;37;16
+13030;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;183;12,8;26.01.2027;16.02.2027;21.02.2027;24.02.2027;29;3
+16429;Kunde 112;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3100;11,1;10.02.2027;16.02.2027;22.02.2027;24.02.2027;14;2
+16818;Kunde 112;Nord;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;95;9,7;21.01.2027;08.02.2027;13.02.2027;24.02.2027;34;11
+19310;Kunde 115;Ost;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;549;21,2;25.01.2027;09.02.2027;14.02.2027;24.02.2027;30;10
+19622;Kunde 115;Ost;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;648;8,2;27.01.2027;10.02.2027;14.02.2027;24.02.2027;28;10
+21269;Kunde 118;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3116;12,1;01.02.2027;18.02.2027;20.02.2027;24.02.2027;23;4
+21845;Kunde 118;Ost;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1282;9,1;02.02.2027;09.02.2027;15.02.2027;24.02.2027;22;9
+25266;Kunde 124;Süd;Fachhandel;Zinkdruckgussbeschläge;LT35 Möbelverbinder;6478;9,6;20.01.2027;08.02.2027;08.02.2027;24.02.2027;35;16
+27828;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;2846;21,3;16.01.2027;31.01.2027;06.02.2027;24.02.2027;39;18
+35249;Kunde 141;Nord;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1442;10,4;10.02.2027;18.02.2027;23.02.2027;24.02.2027;14;1
+36212;Kunde 143;West;Fachhandel;Steuerungsmodule;LT21 Funkgateway;170;10,0;03.02.2027;11.02.2027;17.02.2027;24.02.2027;21;7
+36579;Kunde 144;Mitte;Fachhandel;Klappenantriebe;AT30 Klappenantrieb leicht;307;13,9;31.01.2027;20.02.2027;22.02.2027;24.02.2027;24;2
+43119;Kunde 160;Österreich;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;190;12,4;02.02.2027;20.02.2027;21.02.2027;24.02.2027;22;3
+48756;Kunde 174;West;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;217;25,5;11.02.2027;17.02.2027;21.02.2027;24.02.2027;13;3
+51472;Kunde 181;Mitte;Objektkunden;Nachrüstsätze;SE21 Nachrüstsatz Auszug;383;13,9;05.02.2027;17.02.2027;19.02.2027;24.02.2027;19;5
+51779;Kunde 182;Schweiz;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;496;5,2;07.02.2027;17.02.2027;21.02.2027;24.02.2027;17;3
+51830;Kunde 182;Schweiz;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;28;2,5;26.01.2027;12.02.2027;13.02.2027;24.02.2027;29;11
+53916;Kunde 188;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;148;11,5;20.01.2027;08.02.2027;08.02.2027;24.02.2027;35;16
+123;Kunde 101;West;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;2116;89,4;27.01.2027;09.02.2027;14.02.2027;25.02.2027;29;11
+276;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;5035;83,7;29.01.2027;15.02.2027;17.02.2027;25.02.2027;27;8
+1190;Kunde 101;West;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;416;78,7;29.01.2027;16.02.2027;21.02.2027;25.02.2027;27;4
+2753;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2517;23,8;28.01.2027;07.02.2027;12.02.2027;25.02.2027;28;13
+4331;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;3330;23,4;05.02.2027;19.02.2027;21.02.2027;25.02.2027;20;4
+8159;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;390;23,2;23.01.2027;08.02.2027;12.02.2027;25.02.2027;33;13
+8481;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;99;19,5;26.01.2027;17.02.2027;20.02.2027;25.02.2027;30;5
+14264;Kunde 110;West;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;147;8,3;18.01.2027;01.02.2027;07.02.2027;25.02.2027;38;18
+19716;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;2174;14,9;26.01.2027;03.02.2027;08.02.2027;25.02.2027;30;17
+20425;Kunde 116;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1092;13,8;29.01.2027;11.02.2027;14.02.2027;25.02.2027;27;11
+26030;Kunde 125;Süd;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;64;14,8;23.01.2027;11.02.2027;11.02.2027;25.02.2027;33;14
+26233;Kunde 125;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3273;13,4;26.01.2027;07.02.2027;09.02.2027;25.02.2027;30;16
+28681;Kunde 129;Österreich;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;304;6,9;09.02.2027;20.02.2027;20.02.2027;25.02.2027;16;5
+30364;Kunde 132;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;44;8,3;24.01.2027;11.02.2027;17.02.2027;25.02.2027;32;8
+35637;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;1220;5,3;09.02.2027;16.02.2027;21.02.2027;25.02.2027;16;4
+39291;Kunde 150;Süd;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;96;6,4;04.02.2027;17.02.2027;23.02.2027;25.02.2027;21;2
+41171;Kunde 154;Österreich;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;96;7,8;18.01.2027;09.02.2027;11.02.2027;25.02.2027;38;14
+43664;Kunde 161;Süd;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;447;10,1;27.01.2027;12.02.2027;14.02.2027;25.02.2027;29;11
+51728;Kunde 182;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT34 Muschelgriff;1979;7,8;03.02.2027;17.02.2027;17.02.2027;25.02.2027;22;8
+53373;Kunde 186;West;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;384;14,1;15.02.2027;20.02.2027;20.02.2027;25.02.2027;10;5
+1802;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1322;27,6;01.02.2027;17.02.2027;21.02.2027;26.02.2027;25;5
+5805;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;18496;26,1;04.02.2027;21.02.2027;25.02.2027;26.02.2027;22;1
+12262;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1466;13,3;22.01.2027;06.02.2027;12.02.2027;26.02.2027;35;14
+17322;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;3349;8,4;02.02.2027;14.02.2027;20.02.2027;26.02.2027;24;6
+24988;Kunde 124;Süd;Fachhandel;Linearmodule;LT40 Linearachse 300 mm;73;14,2;07.02.2027;19.02.2027;22.02.2027;26.02.2027;19;4
+30363;Kunde 132;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;45;8,5;30.01.2027;18.02.2027;22.02.2027;26.02.2027;27;4
+32158;Kunde 135;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4903;13,1;31.01.2027;17.02.2027;19.02.2027;26.02.2027;26;7
+32766;Kunde 137;Schweiz;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;209;4,7;09.02.2027;18.02.2027;23.02.2027;26.02.2027;17;3
+36469;Kunde 144;Mitte;Fachhandel;Öffnungsantriebe;AT42 Sensortaster;1517;25,2;24.01.2027;12.02.2027;13.02.2027;26.02.2027;33;13
+42850;Kunde 159;Ost;Objektkunden;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;49;8,5;24.01.2027;15.02.2027;17.02.2027;26.02.2027;33;9
+51100;Kunde 179;West;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;92;10,7;10.02.2027;19.02.2027;24.02.2027;26.02.2027;16;2
+6718;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2026;25,9;04.02.2027;15.02.2027;19.02.2027;01.03.2027;25;10
+7632;Kunde 105;Mitte;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;4938;27,8;02.02.2027;19.02.2027;20.02.2027;01.03.2027;27;9
+12718;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;332;32,2;05.02.2027;20.02.2027;24.02.2027;01.03.2027;24;5
+22708;Kunde 120;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2294;13,1;09.02.2027;24.02.2027;27.02.2027;01.03.2027;20;2
+29271;Kunde 131;West;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;104;11,5;18.02.2027;22.02.2027;23.02.2027;01.03.2027;11;6
+39165;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;47;8,6;24.01.2027;14.02.2027;19.02.2027;01.03.2027;36;10
+48759;Kunde 174;West;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;184;21,6;17.02.2027;20.02.2027;25.02.2027;01.03.2027;12;4
+57265;Kunde 198;Nord;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;122;11,1;04.02.2027;14.02.2027;17.02.2027;01.03.2027;25;12
+23486;Kunde 121;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;321;24,5;24.01.2027;09.02.2027;12.02.2027;02.03.2027;37;18
+24673;Kunde 123;Nord;Fachhandel;Nachrüstsätze;SE21 Nachrüstsatz Auszug;516;17,8;16.02.2027;22.02.2027;24.02.2027;02.03.2027;14;6
+24817;Kunde 123;Nord;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;505;33,1;25.01.2027;13.02.2027;15.02.2027;02.03.2027;36;15
+26522;Kunde 126;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;5494;14,2;26.01.2027;08.02.2027;14.02.2027;02.03.2027;35;16
+37439;Kunde 146;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1065;7,9;09.02.2027;17.02.2027;19.02.2027;02.03.2027;21;11
+44795;Kunde 164;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;279;14,9;14.02.2027;16.02.2027;22.02.2027;02.03.2027;16;8
+55314;Kunde 193;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;64;6,0;04.02.2027;18.02.2027;21.02.2027;02.03.2027;26;9
+10995;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1732;9,1;11.02.2027;24.02.2027;24.02.2027;03.03.2027;20;7
+22803;Kunde 120;Süd;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1111;24,1;10.02.2027;16.02.2027;20.02.2027;03.03.2027;21;11
+33663;Kunde 138;West;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;141;8,6;28.01.2027;19.02.2027;19.02.2027;03.03.2027;34;12
+34521;Kunde 140;Ost;Fachhandel;Öffnungsantriebe;AT43 Drehtürantrieb;173;14,8;23.01.2027;18.02.2027;18.02.2027;03.03.2027;39;13
+34522;Kunde 140;Ost;Fachhandel;Öffnungsantriebe;AT43 Drehtürantrieb;173;14,8;01.02.2027;22.02.2027;24.02.2027;03.03.2027;30;7
+40288;Kunde 152;Süd;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;48;9,4;10.02.2027;26.02.2027;28.02.2027;03.03.2027;21;3
+40840;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;120;8,4;28.01.2027;19.02.2027;23.02.2027;03.03.2027;34;8
+52916;Kunde 184;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;198;12,2;09.02.2027;21.02.2027;21.02.2027;03.03.2027;22;10
+55509;Kunde 194;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;132;15,3;22.02.2027;28.02.2027;01.03.2027;03.03.2027;9;2
+13135;Kunde 109;Schweiz;Möbelindustrie;Linearmodule;LT42 Teleskopachse;91;25,2;06.02.2027;18.02.2027;18.02.2027;04.03.2027;26;14
+14090;Kunde 110;West;Möbelindustrie;Bett- und Sesselantriebe;AT23 Sesselantrieb;479;28,9;09.02.2027;21.02.2027;27.02.2027;04.03.2027;23;5
+31557;Kunde 135;Österreich;Fachhandel;Klappenantriebe;AT33 Oberschranklift;72;10,9;31.01.2027;24.02.2027;26.02.2027;04.03.2027;32;6
+34429;Kunde 140;Ost;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;568;7,5;04.02.2027;20.02.2027;21.02.2027;04.03.2027;28;11
+44160;Kunde 163;Süd;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;386;9,6;02.02.2027;15.02.2027;20.02.2027;04.03.2027;30;12
+49164;Kunde 175;Mitte;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;486;15,0;08.02.2027;27.02.2027;27.02.2027;04.03.2027;24;5
+4484;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;222;40,0;30.01.2027;19.02.2027;22.02.2027;05.03.2027;34;11
+21753;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;186;20,2;29.01.2027;15.02.2027;15.02.2027;05.03.2027;35;18
+29001;Kunde 130;Ost;Fachhandel;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;186;21,7;27.01.2027;18.02.2027;19.02.2027;05.03.2027;37;14
+45872;Kunde 166;West;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;95;6,0;03.02.2027;21.02.2027;25.02.2027;05.03.2027;30;8
+48089;Kunde 172;Österreich;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;112;7,7;06.02.2027;21.02.2027;23.02.2027;05.03.2027;27;10
+52379;Kunde 183;Süd;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;5637;20,6;04.02.2027;10.02.2027;15.02.2027;05.03.2027;29;18
+12264;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1534;13,9;07.02.2027;21.02.2027;26.02.2027;08.03.2027;29;10
+13236;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;300;14,2;28.01.2027;16.02.2027;18.02.2027;08.03.2027;39;18
+26322;Kunde 126;Mitte;Möbelindustrie;Tischantriebe;AT15 Handschalter mit Display;218;7,6;08.02.2027;27.02.2027;02.03.2027;08.03.2027;28;6
+28418;Kunde 129;Österreich;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4961;13,2;07.02.2027;20.02.2027;22.02.2027;08.03.2027;29;14
+29415;Kunde 131;West;Fachhandel;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;674;22,4;04.02.2027;28.02.2027;02.03.2027;08.03.2027;32;6
+52233;Kunde 183;Süd;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;169;7,8;10.02.2027;22.02.2027;26.02.2027;08.03.2027;26;10
+52847;Kunde 184;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;472;21,8;06.02.2027;16.02.2027;18.02.2027;08.03.2027;30;18
+3054;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;202;40,7;07.02.2027;27.02.2027;04.03.2027;09.03.2027;30;5
+5436;Kunde 103;Österreich;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;322;32,1;02.02.2027;24.02.2027;28.02.2027;09.03.2027;35;9
+14686;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2869;16,2;11.02.2027;24.02.2027;25.02.2027;09.03.2027;26;12
+22140;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;392;17,2;16.02.2027;26.02.2027;04.03.2027;09.03.2027;21;5
+23969;Kunde 122;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1421;24,4;16.02.2027;28.02.2027;04.03.2027;09.03.2027;21;5
+27955;Kunde 128;Österreich;Fachhandel;Klappenantriebe;AT32 Faltklappenantrieb;275;23,2;14.02.2027;05.03.2027;08.03.2027;09.03.2027;23;1
+32767;Kunde 137;Schweiz;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;204;4,6;17.02.2027;02.03.2027;07.03.2027;09.03.2027;20;2
+34169;Kunde 139;Mitte;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;189;15,5;04.02.2027;22.02.2027;23.02.2027;09.03.2027;33;14
+28882;Kunde 130;Ost;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;399;21,0;02.02.2027;14.02.2027;20.02.2027;10.03.2027;36;18
+31306;Kunde 134;Süd;Fachhandel;Linearmodule;LT41 Linearachse 600 mm;41;10,9;09.02.2027;17.02.2027;23.02.2027;10.03.2027;29;15
+37545;Kunde 147;West;Objektkunden;Tischantriebe;AT13 Steuerbox Basis;397;21,9;31.01.2027;23.02.2027;26.02.2027;10.03.2027;38;12
+38366;Kunde 148;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1612;11,5;25.02.2027;05.03.2027;07.03.2027;10.03.2027;13;3
+45050;Kunde 164;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;186;15,9;22.02.2027;24.02.2027;26.02.2027;10.03.2027;16;12
+50343;Kunde 178;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;142;9,3;28.01.2027;18.02.2027;22.02.2027;10.03.2027;41;16
+5583;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2151;21,2;19.02.2027;04.03.2027;06.03.2027;11.03.2027;20;5
+25169;Kunde 124;Süd;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;105;17,3;12.02.2027;28.02.2027;01.03.2027;11.03.2027;27;10
+39236;Kunde 150;Süd;Objektkunden;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;51;8,8;14.02.2027;04.03.2027;07.03.2027;11.03.2027;25;4
+2062;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;12111;42,9;09.02.2027;27.02.2027;28.02.2027;12.03.2027;31;12
+4636;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;3955;37,1;08.02.2027;24.02.2027;28.02.2027;12.03.2027;32;12
+15836;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;125;25,9;12.02.2027;03.03.2027;08.03.2027;12.03.2027;28;4
+18461;Kunde 114;Schweiz;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2533;14,8;14.02.2027;22.02.2027;28.02.2027;12.03.2027;26;12
+26133;Kunde 125;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;331;20,3;18.02.2027;10.03.2027;11.03.2027;12.03.2027;22;1
+27480;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;131;21,6;06.02.2027;01.03.2027;03.03.2027;12.03.2027;34;9
+37952;Kunde 148;Schweiz;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;129;14,1;05.03.2027;07.03.2027;09.03.2027;12.03.2027;7;3
+39164;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;47;8,6;07.02.2027;19.02.2027;25.02.2027;12.03.2027;33;15
+46978;Kunde 169;Österreich;Fachhandel;Steuerungsmodule;LT21 Funkgateway;220;13,2;23.02.2027;04.03.2027;10.03.2027;12.03.2027;17;2
+49966;Kunde 177;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;997;11,6;20.02.2027;28.02.2027;28.02.2027;12.03.2027;20;12
+54415;Kunde 190;Süd;Objektkunden;Ersatzteile;SE11 Getriebeeinheit;211;7,7;17.02.2027;19.02.2027;23.02.2027;12.03.2027;23;17
+11088;Kunde 108;Mitte;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;248;25,6;12.02.2027;27.02.2027;03.03.2027;15.03.2027;31;12
+19420;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;5915;23,9;17.02.2027;09.03.2027;09.03.2027;15.03.2027;26;6
+22243;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;625;16,0;11.02.2027;27.02.2027;02.03.2027;15.03.2027;32;13
+26633;Kunde 126;Mitte;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;162;13,8;02.03.2027;11.03.2027;12.03.2027;15.03.2027;13;3
+43121;Kunde 160;Österreich;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;190;12,4;05.02.2027;28.02.2027;02.03.2027;15.03.2027;38;13
+45151;Kunde 164;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT45 Hubmodul Spiegelschrank;52;13,1;09.02.2027;20.02.2027;26.02.2027;15.03.2027;34;17
+51101;Kunde 179;West;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;101;11,7;23.02.2027;04.03.2027;06.03.2027;15.03.2027;20;9
+57638;Kunde 198;Nord;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;704;8,0;18.02.2027;26.02.2027;26.02.2027;15.03.2027;25;17
+12162;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT15 Rollschubführung;3423;19,1;23.02.2027;11.03.2027;13.03.2027;16.03.2027;21;3
+12584;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;86;13,2;01.02.2027;26.02.2027;27.02.2027;16.03.2027;43;17
+12930;Kunde 109;Schweiz;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;142;11,1;12.02.2027;25.02.2027;01.03.2027;16.03.2027;32;15
+13682;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;632;9,7;15.02.2027;24.02.2027;27.02.2027;16.03.2027;29;17
+19014;Kunde 114;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;173;8,5;12.02.2027;23.02.2027;01.03.2027;16.03.2027;32;15
+21272;Kunde 118;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3262;12,7;28.02.2027;13.03.2027;13.03.2027;16.03.2027;16;3
+13237;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;300;14,2;17.02.2027;10.03.2027;13.03.2027;17.03.2027;28;4
+21373;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;211;16,8;12.02.2027;26.02.2027;04.03.2027;17.03.2027;33;13
+23320;Kunde 121;West;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1013;10,1;21.02.2027;09.03.2027;09.03.2027;17.03.2027;24;8
+42276;Kunde 157;Schweiz;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;1429;11,1;24.02.2027;02.03.2027;08.03.2027;17.03.2027;21;9
+45832;Kunde 166;West;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;28;10,8;08.02.2027;26.02.2027;27.02.2027;17.03.2027;37;18
+53346;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;634;13,5;27.02.2027;07.03.2027;12.03.2027;17.03.2027;18;5
+4892;Kunde 103;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;253;20,4;22.02.2027;08.03.2027;08.03.2027;18.03.2027;24;10
+33410;Kunde 138;West;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1151;8,5;18.02.2027;01.03.2027;02.03.2027;18.03.2027;28;16
+39907;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;3232;7,9;16.02.2027;02.03.2027;02.03.2027;18.03.2027;30;16
+46160;Kunde 167;Ost;Objektkunden;Steuerungsmodule;LT22 App-Modul;277;12,6;21.02.2027;05.03.2027;08.03.2027;18.03.2027;25;10
+51049;Kunde 179;West;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;31;8,5;03.03.2027;13.03.2027;15.03.2027;18.03.2027;15;3
+51125;Kunde 180;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;8266;11,3;27.02.2027;09.03.2027;14.03.2027;18.03.2027;19;4
+54457;Kunde 190;Süd;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;11;2,9;22.02.2027;08.03.2027;08.03.2027;18.03.2027;24;10
+55508;Kunde 194;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;133;15,4;20.02.2027;26.02.2027;03.03.2027;18.03.2027;26;15
+1804;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1384;28,9;23.02.2027;04.03.2027;06.03.2027;19.03.2027;24;13
+2622;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2984;36,5;14.02.2027;27.02.2027;01.03.2027;19.03.2027;33;18
+5186;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1168;24,3;25.02.2027;04.03.2027;08.03.2027;19.03.2027;22;11
+14517;Kunde 110;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2820;15,0;23.02.2027;03.03.2027;09.03.2027;19.03.2027;24;10
+27125;Kunde 127;Mitte;Fachhandel;Ersatzteile;SE12 Netzteil;318;8,5;03.03.2027;12.03.2027;13.03.2027;19.03.2027;16;6
+30116;Kunde 132;Mitte;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;2318;18,6;16.02.2027;28.02.2027;06.03.2027;19.03.2027;31;13
+49876;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT25 Lastsensor;383;13,0;14.02.2027;27.02.2027;05.03.2027;19.03.2027;33;14
+736;Kunde 101;West;Möbelindustrie;Linearmodule;LT40 Linearachse 300 mm;194;35,9;11.03.2027;15.03.2027;21.03.2027;22.03.2027;11;1
+6340;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;3373;20,5;23.02.2027;09.03.2027;13.03.2027;22.03.2027;27;9
+16331;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;1571;9,3;07.03.2027;13.03.2027;18.03.2027;22.03.2027;15;4
+24672;Kunde 123;Nord;Fachhandel;Nachrüstsätze;SE21 Nachrüstsatz Auszug;517;17,9;06.03.2027;08.03.2027;11.03.2027;22.03.2027;16;11
+29210;Kunde 130;Ost;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;139;24,9;18.02.2027;05.03.2027;10.03.2027;22.03.2027;32;12
+30013;Kunde 132;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;2068;12,8;02.03.2027;11.03.2027;14.03.2027;22.03.2027;20;8
+37951;Kunde 148;Schweiz;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;130;14,3;06.03.2027;17.03.2027;17.03.2027;22.03.2027;16;5
+38840;Kunde 149;West;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;107;2,4;24.02.2027;11.03.2027;15.03.2027;22.03.2027;26;7
+43563;Kunde 161;Süd;Fachhandel;Klappenantriebe;AT30 Klappenantrieb leicht;164;7,3;23.02.2027;15.03.2027;20.03.2027;22.03.2027;27;2
+46228;Kunde 167;Ost;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;46;8,2;19.02.2027;02.03.2027;08.03.2027;22.03.2027;31;14
+54351;Kunde 190;Süd;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;193;13,3;17.02.2027;11.03.2027;14.03.2027;22.03.2027;33;8
+57196;Kunde 197;West;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;626;2,2;19.02.2027;04.03.2027;08.03.2027;22.03.2027;31;14
+1195;Kunde 101;West;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;517;97,8;25.02.2027;14.03.2027;17.03.2027;23.03.2027;26;6
+5582;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;2152;21,2;26.02.2027;11.03.2027;17.03.2027;23.03.2027;25;6
+26804;Kunde 126;Mitte;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;77;8,2;20.02.2027;13.03.2027;14.03.2027;23.03.2027;31;9
+43409;Kunde 161;Süd;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;48;6,4;17.02.2027;03.03.2027;08.03.2027;23.03.2027;34;15
+51526;Kunde 181;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;205;14,5;22.02.2027;20.03.2027;21.03.2027;23.03.2027;29;2
+3613;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;792;24,0;23.02.2027;21.03.2027;21.03.2027;24.03.2027;29;3
+4334;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;3308;23,3;07.03.2027;15.03.2027;21.03.2027;24.03.2027;17;3
+17522;Kunde 113;Schweiz;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;85;12,2;02.03.2027;15.03.2027;20.03.2027;24.03.2027;22;4
+17700;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2285;8,3;26.02.2027;11.03.2027;11.03.2027;24.03.2027;26;13
+27225;Kunde 127;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;70;12,8;23.02.2027;16.03.2027;17.03.2027;24.03.2027;29;7
+37427;Kunde 146;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;18;3,8;19.02.2027;11.03.2027;15.03.2027;24.03.2027;33;9
+888;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;5031;109,8;09.03.2027;21.03.2027;23.03.2027;25.03.2027;16;2
+1501;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;14039;85,2;01.03.2027;09.03.2027;15.03.2027;25.03.2027;24;10
+9284;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT32 Faltklappenantrieb;409;29,7;03.03.2027;18.03.2027;24.03.2027;25.03.2027;22;1
+23267;Kunde 121;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;99;12,7;22.02.2027;19.03.2027;20.03.2027;25.03.2027;31;5
+36473;Kunde 144;Mitte;Fachhandel;Öffnungsantriebe;AT42 Sensortaster;1317;21,9;01.03.2027;15.03.2027;19.03.2027;25.03.2027;24;6
+36879;Kunde 145;Schweiz;Fachhandel;Klappenantriebe;AT33 Oberschranklift;50;7,9;01.03.2027;20.03.2027;21.03.2027;25.03.2027;24;4
+45728;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;147;9,0;27.02.2027;12.03.2027;12.03.2027;25.03.2027;26;13
+47546;Kunde 171;Schweiz;Objektkunden;Linearmodule;LT42 Teleskopachse;24;7,9;12.03.2027;22.03.2027;23.03.2027;25.03.2027;13;2
+55671;Kunde 194;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT40 Linearachse 300 mm;63;12,8;25.02.2027;09.03.2027;14.03.2027;25.03.2027;28;11
+57266;Kunde 198;Nord;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;122;11,1;05.03.2027;11.03.2027;16.03.2027;25.03.2027;20;9
+6206;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;217;36,1;28.02.2027;22.03.2027;26.03.2027;30.03.2027;30;4
+16720;Kunde 112;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3424;13,5;03.03.2027;14.03.2027;15.03.2027;30.03.2027;27;15
+25827;Kunde 125;Süd;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;676;16,8;09.03.2027;23.03.2027;26.03.2027;30.03.2027;21;4
+27055;Kunde 127;Mitte;Fachhandel;Schubkastenführungen;LT15 Rollschubführung;1927;12,3;11.03.2027;21.03.2027;27.03.2027;30.03.2027;19;3
+41173;Kunde 154;Österreich;Objektkunden;Tischantriebe;AT14 Steuerbox Memory;120;9,7;27.02.2027;20.03.2027;22.03.2027;30.03.2027;31;8
+50556;Kunde 179;West;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;23;9,3;27.02.2027;06.03.2027;12.03.2027;30.03.2027;31;18
+51210;Kunde 180;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1434;10,3;09.03.2027;24.03.2027;24.03.2027;30.03.2027;21;6
+57696;Kunde 199;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;433;2,7;05.03.2027;17.03.2027;21.03.2027;30.03.2027;25;9
+2215;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT30 Klappenantrieb leicht;972;40,2;21.02.2027;14.03.2027;19.03.2027;31.03.2027;38;12
+11551;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;14309;18,5;14.03.2027;25.03.2027;28.03.2027;31.03.2027;17;3
+19015;Kunde 114;Schweiz;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;172;8,4;22.02.2027;20.03.2027;20.03.2027;31.03.2027;37;11
+19421;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;5914;23,9;02.03.2027;16.03.2027;22.03.2027;31.03.2027;29;9
+41596;Kunde 155;Süd;Fachhandel;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;2897;8,0;28.02.2027;13.03.2027;14.03.2027;31.03.2027;31;17
+42275;Kunde 157;Schweiz;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;1430;11,1;16.03.2027;25.03.2027;30.03.2027;31.03.2027;15;1
+57798;Kunde 199;Schweiz;Fachhandel;Ersatzteile;SE15 Scharnierarm;2588;9,4;09.03.2027;14.03.2027;19.03.2027;31.03.2027;22;12
+20227;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;5118;18,7;12.03.2027;27.03.2027;31.03.2027;01.04.2027;20;1
+31218;Kunde 134;Süd;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;60;12,0;11.03.2027;31.03.2027;31.03.2027;01.04.2027;21;1
+32253;Kunde 136;Mitte;Fachhandel;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;77;15,8;28.02.2027;22.03.2027;23.03.2027;01.04.2027;32;9
+34320;Kunde 140;Ost;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;533;9,2;03.03.2027;14.03.2027;20.03.2027;01.04.2027;29;12
+45152;Kunde 164;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT45 Hubmodul Spiegelschrank;45;11,4;19.03.2027;23.03.2027;29.03.2027;01.04.2027;13;3
+46428;Kunde 167;Ost;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;446;13,5;04.03.2027;25.03.2027;27.03.2027;01.04.2027;28;5
+3504;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;618;49,0;21.02.2027;14.03.2027;17.03.2027;02.04.2027;40;16
+19423;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;6222;25,1;04.03.2027;20.03.2027;21.03.2027;02.04.2027;29;12
+19720;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1338;9,2;14.03.2027;20.03.2027;26.03.2027;02.04.2027;19;7
+34625;Kunde 140;Ost;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;160;17,3;27.02.2027;11.03.2027;16.03.2027;02.04.2027;34;17
+55315;Kunde 193;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;69;6,4;11.03.2027;22.03.2027;26.03.2027;02.04.2027;22;7
+56129;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;655;23,7;18.03.2027;20.03.2027;22.03.2027;02.04.2027;15;11
+9842;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;456;26,0;28.02.2027;12.03.2027;18.03.2027;05.04.2027;36;18
+20429;Kunde 116;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;651;8,2;04.03.2027;13.03.2027;19.03.2027;05.04.2027;32;17
+32657;Kunde 137;Schweiz;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;66;10,7;10.03.2027;23.03.2027;29.03.2027;05.04.2027;26;7
+33238;Kunde 137;Schweiz;Fachhandel;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;277;9,1;16.03.2027;02.04.2027;03.04.2027;05.04.2027;20;2
+37361;Kunde 146;Süd;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;147;12,1;15.03.2027;27.03.2027;01.04.2027;05.04.2027;21;4
+45253;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;567;11,9;09.03.2027;20.03.2027;24.03.2027;05.04.2027;27;12
+27226;Kunde 127;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;77;14,1;02.03.2027;17.03.2027;22.03.2027;06.04.2027;35;15
+5694;Kunde 104;Ost;Möbelindustrie;Steuerungsmodule;LT23 Kollisionssensor;1158;22,4;13.03.2027;30.03.2027;01.04.2027;07.04.2027;25;6
+15838;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;98;20,3;12.03.2027;26.03.2027;29.03.2027;07.04.2027;26;9
+21274;Kunde 118;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2775;10,8;17.03.2027;01.04.2027;02.04.2027;07.04.2027;21;5
+35792;Kunde 143;West;Fachhandel;Schubkastenführungen;LT15 Rollschubführung;1815;11,5;09.03.2027;23.03.2027;25.03.2027;07.04.2027;29;13
+45412;Kunde 165;Mitte;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;39;14,2;12.03.2027;19.03.2027;25.03.2027;07.04.2027;26;13
+49166;Kunde 175;Mitte;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;378;11,7;26.02.2027;21.03.2027;24.03.2027;07.04.2027;40;14
+49558;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;154;14,4;25.03.2027;29.03.2027;04.04.2027;07.04.2027;13;3
+57368;Kunde 198;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;224;11,7;21.03.2027;25.03.2027;26.03.2027;07.04.2027;17;12
+31307;Kunde 134;Süd;Fachhandel;Linearmodule;LT41 Linearachse 600 mm;32;8,5;11.03.2027;27.03.2027;30.03.2027;08.04.2027;28;9
+14687;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2165;12,2;17.03.2027;26.03.2027;27.03.2027;09.04.2027;23;13
+52528;Kunde 183;Süd;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;30;12,1;21.03.2027;03.04.2027;06.04.2027;09.04.2027;19;3
+53348;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;708;15,0;15.03.2027;26.03.2027;31.03.2027;09.04.2027;25;9
+54224;Kunde 188;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT34 Muschelgriff;1437;5,4;24.03.2027;01.04.2027;04.04.2027;09.04.2027;16;5
+7770;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;7881;29,5;15.03.2027;25.03.2027;27.03.2027;12.04.2027;28;16
+18077;Kunde 113;Schweiz;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;100;8,2;16.03.2027;03.04.2027;08.04.2027;12.04.2027;27;4
+22143;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;381;16,8;15.03.2027;24.03.2027;28.03.2027;12.04.2027;28;15
+49339;Kunde 176;West;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;32;8,6;10.03.2027;26.03.2027;28.03.2027;12.04.2027;33;15
+50028;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;317;14,8;20.03.2027;07.04.2027;07.04.2027;12.04.2027;23;5
+58305;Kunde 200;West;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;5487;7,9;23.03.2027;02.04.2027;07.04.2027;12.04.2027;20;5
+14688;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2164;12,2;09.03.2027;24.03.2027;28.03.2027;13.04.2027;35;16
+16433;Kunde 112;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3166;11,4;23.03.2027;09.04.2027;10.04.2027;13.04.2027;21;3
+31635;Kunde 135;Österreich;Fachhandel;Steuerungsmodule;LT22 App-Modul;216;9,5;13.03.2027;28.03.2027;29.03.2027;13.04.2027;31;15
+52988;Kunde 184;Mitte;Öffentliche Auftraggeber;Linearmodule;LT40 Linearachse 300 mm;43;8,7;16.03.2027;26.03.2027;29.03.2027;13.04.2027;28;15
+3200;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;709;26,3;20.03.2027;05.04.2027;06.04.2027;14.04.2027;25;8
+3912;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;279;30,2;23.03.2027;10.04.2027;12.04.2027;14.04.2027;22;2
+5296;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;954;15,1;26.03.2027;31.03.2027;06.04.2027;14.04.2027;19;8
+28884;Kunde 130;Ost;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;447;23,5;20.03.2027;05.04.2027;07.04.2027;14.04.2027;25;7
+55867;Kunde 195;Nord;Öffentliche Auftraggeber;Ersatzteile;SE11 Getriebeeinheit;374;13,9;03.04.2027;05.04.2027;06.04.2027;14.04.2027;11;8
+6827;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;3519;20,2;13.03.2027;28.03.2027;01.04.2027;15.04.2027;33;14
+7946;Kunde 105;Mitte;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;922;26,3;24.03.2027;03.04.2027;04.04.2027;15.04.2027;22;11
+44899;Kunde 164;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE13 Führungsschiene;1338;12,3;28.03.2027;30.03.2027;31.03.2027;15.04.2027;18;15
+50989;Kunde 179;West;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;215;10,0;29.03.2027;07.04.2027;12.04.2027;15.04.2027;17;3
+6209;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;188;31,3;15.03.2027;03.04.2027;09.04.2027;16.04.2027;32;7
+49438;Kunde 176;West;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;131;17,9;17.03.2027;05.04.2027;11.04.2027;16.04.2027;30;5
+53349;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;708;15,0;23.03.2027;09.04.2027;10.04.2027;16.04.2027;24;6
+7769;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;7882;29,5;25.03.2027;03.04.2027;04.04.2027;19.04.2027;25;15
+30931;Kunde 134;Süd;Fachhandel;Steuerungsmodule;LT22 App-Modul;187;8,4;17.03.2027;26.03.2027;01.04.2027;19.04.2027;33;18
+38685;Kunde 149;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;126;7,9;17.03.2027;01.04.2027;07.04.2027;19.04.2027;33;12
+38892;Kunde 149;West;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;411;3,1;17.03.2027;29.03.2027;04.04.2027;19.04.2027;33;15
+40290;Kunde 152;Süd;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;41;8,0;30.03.2027;11.04.2027;14.04.2027;19.04.2027;20;5
+42026;Kunde 157;Schweiz;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;354;8,1;27.03.2027;02.04.2027;07.04.2027;19.04.2027;23;12
+44542;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT24 Positionssensor;360;9,8;31.03.2027;06.04.2027;10.04.2027;19.04.2027;19;9
+54607;Kunde 191;Süd;Objektkunden;Steuerungsmodule;LT22 App-Modul;297;13,4;28.03.2027;12.04.2027;16.04.2027;19.04.2027;22;3
+24141;Kunde 122;Schweiz;Möbelindustrie;Steuerungsmodule;LT21 Funkgateway;242;14,1;02.04.2027;17.04.2027;18.04.2027;20.04.2027;18;2
+49826;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;35;11,6;27.03.2027;05.04.2027;08.04.2027;20.04.2027;24;12
+57952;Kunde 199;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;89;7,3;22.03.2027;10.04.2027;14.04.2027;20.04.2027;29;6
+281;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;5863;97,5;23.03.2027;08.04.2027;10.04.2027;21.04.2027;29;11
+584;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1832;23,4;03.04.2027;13.04.2027;19.04.2027;21.04.2027;18;2
+1808;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1509;31,5;23.03.2027;05.04.2027;07.04.2027;21.04.2027;29;14
+9288;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT32 Faltklappenantrieb;326;23,7;24.03.2027;14.04.2027;16.04.2027;21.04.2027;28;5
+23206;Kunde 121;West;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2241;8,4;05.04.2027;11.04.2027;16.04.2027;21.04.2027;16;5
+40842;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;147;10,3;21.03.2027;13.04.2027;15.04.2027;21.04.2027;31;6
+43223;Kunde 160;Österreich;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;126;17,3;25.03.2027;15.04.2027;18.04.2027;21.04.2027;27;3
+16036;Kunde 112;Nord;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;400;12,0;26.03.2027;04.04.2027;08.04.2027;22.04.2027;27;14
+17936;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1538;15,0;29.03.2027;09.04.2027;11.04.2027;22.04.2027;24;11
+22449;Kunde 119;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;757;17,2;04.04.2027;18.04.2027;21.04.2027;22.04.2027;18;1
+23487;Kunde 121;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;305;23,3;14.03.2027;01.04.2027;04.04.2027;22.04.2027;39;18
+33499;Kunde 138;West;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1471;8,5;27.03.2027;11.04.2027;11.04.2027;22.04.2027;26;11
+40817;Kunde 153;Mitte;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;61;7,0;17.04.2027;19.04.2027;21.04.2027;22.04.2027;5;1
+54700;Kunde 191;Süd;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;174;11,3;17.03.2027;04.04.2027;07.04.2027;22.04.2027;36;15
+54881;Kunde 191;Süd;Objektkunden;Ersatzteile;SE11 Getriebeeinheit;205;7,5;02.04.2027;06.04.2027;12.04.2027;22.04.2027;20;10
+5695;Kunde 104;Ost;Möbelindustrie;Steuerungsmodule;LT23 Kollisionssensor;1158;22,4;03.04.2027;14.04.2027;15.04.2027;23.04.2027;20;8
+8166;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;356;21,1;16.03.2027;01.04.2027;05.04.2027;23.04.2027;38;18
+17757;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1099;6,2;23.03.2027;02.04.2027;05.04.2027;23.04.2027;31;18
+22040;Kunde 119;Österreich;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;57;9,9;26.03.2027;08.04.2027;13.04.2027;23.04.2027;28;10
+46455;Kunde 168;West;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;47;3,8;31.03.2027;16.04.2027;21.04.2027;23.04.2027;23;2
+8585;Kunde 106;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2581;9,8;29.03.2027;09.04.2027;13.04.2027;26.04.2027;28;13
+10089;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;15520;20,5;29.03.2027;13.04.2027;14.04.2027;26.04.2027;28;12
+11858;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;60;9,6;07.04.2027;23.04.2027;25.04.2027;26.04.2027;19;1
+27127;Kunde 127;Mitte;Fachhandel;Ersatzteile;SE12 Netzteil;282;7,6;06.04.2027;12.04.2027;16.04.2027;26.04.2027;20;10
+33412;Kunde 138;West;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1199;8,9;30.03.2027;08.04.2027;09.04.2027;26.04.2027;27;17
+33590;Kunde 138;West;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;5617;7,9;01.04.2027;16.04.2027;18.04.2027;26.04.2027;25;8
+46464;Kunde 168;West;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;10;1,7;25.03.2027;17.04.2027;19.04.2027;26.04.2027;32;7
+3351;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;431;60,0;02.04.2027;23.04.2027;23.04.2027;27.04.2027;25;4
+5809;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;14455;20,4;06.04.2027;18.04.2027;22.04.2027;27.04.2027;21;5
+25728;Kunde 125;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2487;14,4;16.04.2027;23.04.2027;26.04.2027;27.04.2027;11;1
+27481;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;142;23,4;05.04.2027;22.04.2027;23.04.2027;27.04.2027;22;4
+36814;Kunde 144;Mitte;Fachhandel;Ersatzteile;SE14 Dämpfereinheit;2116;23,5;07.04.2027;09.04.2027;10.04.2027;27.04.2027;20;17
+17701;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2158;7,9;11.04.2027;22.04.2027;23.04.2027;28.04.2027;17;5
+52120;Kunde 182;Schweiz;Fachhandel;Ersatzteile;SE13 Führungsschiene;1204;10,7;17.04.2027;19.04.2027;23.04.2027;28.04.2027;11;5
+52849;Kunde 184;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;477;22,0;12.04.2027;20.04.2027;24.04.2027;28.04.2027;16;4
+54416;Kunde 190;Süd;Objektkunden;Ersatzteile;SE11 Getriebeeinheit;300;10,9;02.04.2027;13.04.2027;14.04.2027;28.04.2027;26;14
+55197;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;221;10,3;21.04.2027;26.04.2027;27.04.2027;28.04.2027;7;1
+58003;Kunde 199;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;1996;8,8;07.04.2027;23.04.2027;23.04.2027;28.04.2027;21;5
+1044;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;605;45,8;02.04.2027;18.04.2027;22.04.2027;29.04.2027;27;7
+1196;Kunde 101;West;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;388;73,4;07.04.2027;26.04.2027;26.04.2027;29.04.2027;22;3
+5044;Kunde 103;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;4423;24,1;11.04.2027;25.04.2027;26.04.2027;29.04.2027;18;3
+7503;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;2115;11,2;28.03.2027;07.04.2027;13.04.2027;29.04.2027;32;16
+10088;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;15520;20,5;10.04.2027;20.04.2027;21.04.2027;29.04.2027;19;8
+37404;Kunde 146;Süd;Küchenindustrie;Schubkastenführungen;LT15 Rollschubführung;755;4,6;31.03.2027;16.04.2027;19.04.2027;29.04.2027;29;10
+6343;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;3376;20,5;28.03.2027;11.04.2027;14.04.2027;30.04.2027;33;16
+31030;Kunde 134;Süd;Fachhandel;Bett- und Sesselantriebe;AT25 Funk-Handsender;370;11,0;09.04.2027;29.04.2027;29.04.2027;30.04.2027;21;1
+43462;Kunde 161;Süd;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;1084;14,4;02.04.2027;15.04.2027;18.04.2027;30.04.2027;28;12
+45781;Kunde 166;West;Objektkunden;Tischantriebe;AT15 Handschalter mit Display;379;13,6;02.04.2027;17.04.2027;21.04.2027;30.04.2027;28;9
+2476;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;24575;33,1;08.04.2027;28.04.2027;28.04.2027;03.05.2027;25;5
+6212;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;225;37,5;10.04.2027;30.04.2027;01.05.2027;03.05.2027;23;2
+6213;Kunde 104;Ost;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;224;37,3;25.03.2027;21.04.2027;21.04.2027;03.05.2027;39;12
+20839;Kunde 117;Süd;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;102;19,2;29.03.2027;21.04.2027;22.04.2027;03.05.2027;35;11
+23269;Kunde 121;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;112;14,4;30.03.2027;24.04.2027;26.04.2027;03.05.2027;34;7
+33298;Kunde 138;West;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;686;8,8;06.04.2027;19.04.2027;25.04.2027;03.05.2027;27;8
+37552;Kunde 147;West;Objektkunden;Tischantriebe;AT13 Steuerbox Basis;417;23,0;06.04.2027;29.04.2027;30.04.2027;03.05.2027;27;3
+39073;Kunde 150;Süd;Objektkunden;Steuerungsmodule;LT24 Positionssensor;322;8,7;09.04.2027;19.04.2027;24.04.2027;03.05.2027;24;9
+436;Kunde 101;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;955;121,9;25.03.2027;15.04.2027;16.04.2027;04.05.2027;40;18
+5697;Kunde 104;Ost;Möbelindustrie;Steuerungsmodule;LT23 Kollisionssensor;1406;27,3;08.04.2027;21.04.2027;21.04.2027;04.05.2027;26;13
+6470;Kunde 104;Ost;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;93;21,3;10.04.2027;25.04.2027;30.04.2027;04.05.2027;24;4
+7395;Kunde 105;Mitte;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;214;31,0;08.04.2027;02.05.2027;03.05.2027;04.05.2027;26;1
+15942;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1359;13,0;05.04.2027;16.04.2027;19.04.2027;04.05.2027;29;15
+26425;Kunde 126;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2388;9,8;12.04.2027;28.04.2027;03.05.2027;04.05.2027;22;1
+30222;Kunde 132;Mitte;Fachhandel;Schubkastenführungen;LT15 Rollschubführung;1607;10,6;18.04.2027;26.04.2027;30.04.2027;04.05.2027;16;4
+32558;Kunde 136;Mitte;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;1963;15,7;03.04.2027;16.04.2027;18.04.2027;04.05.2027;31;16
+34232;Kunde 139;Mitte;Fachhandel;Steuerungsmodule;LT21 Funkgateway;123;7,5;04.04.2027;12.04.2027;16.04.2027;04.05.2027;30;18
+35483;Kunde 142;Ost;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;602;8,2;30.03.2027;18.04.2027;20.04.2027;04.05.2027;35;14
+36097;Kunde 143;West;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;45;8,2;05.04.2027;27.04.2027;03.05.2027;04.05.2027;29;1
+37381;Kunde 146;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;803;7,9;28.03.2027;14.04.2027;18.04.2027;04.05.2027;37;16
+37429;Kunde 146;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;23;4,8;30.03.2027;17.04.2027;19.04.2027;04.05.2027;35;15
+44456;Kunde 163;Süd;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;213;16,8;30.03.2027;21.04.2027;26.04.2027;04.05.2027;35;8
+49439;Kunde 176;West;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;130;17,7;28.03.2027;23.04.2027;24.04.2027;04.05.2027;37;10
+52613;Kunde 183;Süd;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;484;10,3;18.04.2027;25.04.2027;01.05.2027;04.05.2027;16;3
+54967;Kunde 192;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;603;7,6;06.04.2027;18.04.2027;24.04.2027;04.05.2027;28;10
+587;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2166;27,6;02.04.2027;13.04.2027;17.04.2027;05.05.2027;33;18
+742;Kunde 101;West;Möbelindustrie;Linearmodule;LT40 Linearachse 300 mm;262;48,4;20.04.2027;02.05.2027;03.05.2027;05.05.2027;15;2
+1046;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;583;44,1;09.04.2027;23.04.2027;28.04.2027;05.05.2027;26;7
+5191;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1035;21,5;16.04.2027;27.04.2027;03.05.2027;05.05.2027;19;2
+5192;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1035;21,5;14.04.2027;26.04.2027;27.04.2027;05.05.2027;21;8
+7505;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1948;10,3;09.04.2027;29.04.2027;30.04.2027;05.05.2027;26;5
+8832;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT42 Sensortaster;559;8,3;28.03.2027;18.04.2027;21.04.2027;05.05.2027;38;14
+10997;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1220;6,4;03.04.2027;20.04.2027;22.04.2027;05.05.2027;32;13
+14893;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT31 Klappenantrieb schwer;275;17,2;29.03.2027;12.04.2027;17.04.2027;05.05.2027;37;18
+17870;Kunde 113;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;9676;13,5;18.04.2027;02.05.2027;04.05.2027;05.05.2027;17;1
+20533;Kunde 116;Nord;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;131;14,6;01.04.2027;16.04.2027;20.04.2027;05.05.2027;34;15
+20737;Kunde 117;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;8277;11,6;06.04.2027;17.04.2027;23.04.2027;05.05.2027;29;12
+22553;Kunde 119;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;10189;14,9;03.04.2027;17.04.2027;19.04.2027;05.05.2027;32;16
+27577;Kunde 127;Mitte;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;367;9,2;26.03.2027;19.04.2027;22.04.2027;05.05.2027;40;13
+27635;Kunde 127;Mitte;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;94;6,3;23.03.2027;16.04.2027;18.04.2027;05.05.2027;43;17
+29923;Kunde 132;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4143;11,5;14.04.2027;29.04.2027;03.05.2027;05.05.2027;21;2
+36817;Kunde 144;Mitte;Fachhandel;Ersatzteile;SE14 Dämpfereinheit;2286;25,3;20.04.2027;28.04.2027;04.05.2027;05.05.2027;15;1
+40818;Kunde 153;Mitte;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;57;6,5;21.04.2027;30.04.2027;03.05.2027;05.05.2027;14;2
+44544;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT24 Positionssensor;412;11,2;07.04.2027;22.04.2027;26.04.2027;05.05.2027;28;9
+46009;Kunde 166;West;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;291;8,6;25.03.2027;13.04.2027;18.04.2027;05.05.2027;41;17
+55141;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;367;4,3;22.04.2027;26.04.2027;02.05.2027;05.05.2027;13;3
+57641;Kunde 198;Nord;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;775;8,8;12.04.2027;14.04.2027;19.04.2027;05.05.2027;23;16
+3507;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;638;50,6;30.03.2027;20.04.2027;26.04.2027;07.05.2027;38;11
+7636;Kunde 105;Mitte;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;4294;24,1;19.04.2027;26.04.2027;01.05.2027;07.05.2027;18;6
+12589;Kunde 109;Schweiz;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;118;18,2;27.03.2027;20.04.2027;24.04.2027;07.05.2027;41;13
+16039;Kunde 112;Nord;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;385;11,5;11.04.2027;17.04.2027;23.04.2027;07.05.2027;26;14
+16723;Kunde 112;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3091;12,2;13.04.2027;27.04.2027;02.05.2027;07.05.2027;24;5
+16724;Kunde 112;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3091;12,2;05.04.2027;20.04.2027;20.04.2027;07.05.2027;32;17
+18080;Kunde 113;Schweiz;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;121;9,9;07.04.2027;27.04.2027;28.04.2027;07.05.2027;30;9
+21658;Kunde 118;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3422;12,2;15.04.2027;27.04.2027;30.04.2027;07.05.2027;22;7
+22348;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;163;14,3;07.04.2027;26.04.2027;26.04.2027;07.05.2027;30;11
+22650;Kunde 119;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2093;8,1;11.04.2027;27.04.2027;02.05.2027;07.05.2027;26;5
+22806;Kunde 120;Süd;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1035;22,5;03.04.2027;17.04.2027;20.04.2027;07.05.2027;34;17
+23694;Kunde 121;West;Möbelindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;3032;21,0;16.04.2027;27.04.2027;28.04.2027;07.05.2027;21;9
+32353;Kunde 136;Mitte;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;923;9,9;17.04.2027;01.05.2027;01.05.2027;07.05.2027;20;6
+34628;Kunde 140;Ost;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;147;15,9;07.04.2027;26.04.2027;01.05.2027;07.05.2027;30;6
+39909;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;2717;6,6;10.04.2027;27.04.2027;30.04.2027;07.05.2027;27;7
+51939;Kunde 182;Schweiz;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;208;13,4;10.04.2027;28.04.2027;29.04.2027;07.05.2027;27;8
+52121;Kunde 182;Schweiz;Fachhandel;Ersatzteile;SE13 Führungsschiene;1123;10,0;17.04.2027;24.04.2027;27.04.2027;07.05.2027;20;10
+55226;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;25;8,2;09.04.2027;17.04.2027;22.04.2027;07.05.2027;28;15
+3204;Kunde 102;West;Küchenindustrie;Öffnungsantriebe;AT41 Öffnungsantrieb breit;714;26,5;01.04.2027;23.04.2027;23.04.2027;10.05.2027;39;17
+19629;Kunde 115;Ost;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;801;10,2;12.04.2027;25.04.2027;29.04.2027;10.05.2027;28;11
+21953;Kunde 118;Ost;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;90;15,1;08.04.2027;30.04.2027;02.05.2027;10.05.2027;32;8
+28064;Kunde 128;Österreich;Fachhandel;Tischantriebe;AT15 Handschalter mit Display;252;9,4;31.03.2027;22.04.2027;26.04.2027;10.05.2027;40;14
+28268;Kunde 129;Österreich;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;66;12,0;11.04.2027;27.04.2027;02.05.2027;10.05.2027;29;8
+32161;Kunde 135;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;5416;14,4;11.04.2027;28.04.2027;02.05.2027;10.05.2027;29;8
+35581;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1238;9,0;17.04.2027;07.05.2027;08.05.2027;10.05.2027;23;2
+38167;Kunde 148;Schweiz;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;133;11,7;23.04.2027;04.05.2027;06.05.2027;10.05.2027;17;4
+52530;Kunde 183;Süd;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;24;9,7;17.04.2027;27.04.2027;30.04.2027;10.05.2027;23;10
+57523;Kunde 198;Nord;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;388;8,1;14.04.2027;20.04.2027;26.04.2027;10.05.2027;26;14
+58248;Kunde 200;West;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;83;8,9;04.04.2027;22.04.2027;23.04.2027;10.05.2027;36;17
+9917;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1412;7,6;16.04.2027;27.04.2027;02.05.2027;11.05.2027;25;9
+11193;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;101;13,5;10.04.2027;03.05.2027;08.05.2027;11.05.2027;31;3
+26325;Kunde 126;Mitte;Möbelindustrie;Tischantriebe;AT15 Handschalter mit Display;281;9,8;14.04.2027;03.05.2027;04.05.2027;11.05.2027;27;7
+29273;Kunde 131;West;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;86;9,5;03.05.2027;06.05.2027;09.05.2027;11.05.2027;8;2
+43353;Kunde 160;Österreich;Objektkunden;Steuerungsmodule;LT24 Positionssensor;430;11,4;21.04.2027;30.04.2027;03.05.2027;11.05.2027;20;8
+45413;Kunde 165;Mitte;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;39;14,2;13.04.2027;24.04.2027;30.04.2027;11.05.2027;28;11
+47750;Kunde 171;Schweiz;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;100;18,2;05.04.2027;01.05.2027;01.05.2027;11.05.2027;36;10
+50080;Kunde 178;Schweiz;Objektkunden;Linearmodule;LT42 Teleskopachse;15;4,9;28.04.2027;09.05.2027;09.05.2027;11.05.2027;13;2
+53439;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;123;7,6;21.04.2027;05.05.2027;09.05.2027;11.05.2027;20;2
+6471;Kunde 104;Ost;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;92;21,1;22.04.2027;06.05.2027;06.05.2027;12.05.2027;20;6
+10524;Kunde 107;Nord;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;170;20,4;18.04.2027;07.05.2027;11.05.2027;12.05.2027;24;1
+12267;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1524;13,8;23.04.2027;08.05.2027;08.05.2027;12.05.2027;19;4
+20127;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1902;12,9;16.04.2027;02.05.2027;03.05.2027;12.05.2027;26;9
+22649;Kunde 119;Österreich;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2094;8,1;19.04.2027;08.05.2027;08.05.2027;12.05.2027;23;4
+28422;Kunde 129;Österreich;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4797;12,8;08.04.2027;22.04.2027;25.04.2027;12.05.2027;34;17
+35138;Kunde 141;Nord;Küchenindustrie;Klappenantriebe;AT30 Klappenantrieb leicht;308;13,0;08.04.2027;28.04.2027;03.05.2027;12.05.2027;34;9
+39704;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2389;8,4;13.04.2027;26.04.2027;27.04.2027;12.05.2027;29;15
+44354;Kunde 163;Süd;Fachhandel;Ersatzteile;SE10 Motoreinheit;557;24,5;29.04.2027;07.05.2027;09.05.2027;12.05.2027;13;3
+45961;Kunde 166;West;Objektkunden;Nachrüstsätze;SE23 Nachrüstsatz Bett;108;14,4;17.04.2027;23.04.2027;25.04.2027;12.05.2027;25;17
+48554;Kunde 174;West;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;163;14,1;22.04.2027;25.04.2027;01.05.2027;12.05.2027;20;11
+49619;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;22;8,1;04.04.2027;23.04.2027;25.04.2027;12.05.2027;38;17
+55096;Kunde 192;Nord;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;553;4,0;18.04.2027;30.04.2027;05.05.2027;12.05.2027;24;7
+55411;Kunde 194;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;267;16,5;15.04.2027;03.05.2027;06.05.2027;12.05.2027;27;6
+56234;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;344;18,0;30.04.2027;05.05.2027;08.05.2027;12.05.2027;12;4
+3060;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;227;45,7;03.04.2027;23.04.2027;29.04.2027;13.05.2027;40;14
+7849;Kunde 105;Mitte;Möbelindustrie;Linearmodule;LT44 Hubmodul WC;30;9,3;18.04.2027;02.05.2027;02.05.2027;13.05.2027;25;11
+9290;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT32 Faltklappenantrieb;377;27,4;17.04.2027;08.05.2027;11.05.2027;13.05.2027;26;2
+9704;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1332;20,8;11.04.2027;25.04.2027;27.04.2027;13.05.2027;32;16
+13342;Kunde 109;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1009;15,5;06.04.2027;24.04.2027;26.04.2027;13.05.2027;37;17
+13484;Kunde 110;West;Möbelindustrie;Tischantriebe;AT13 Steuerbox Basis;197;9,3;06.04.2027;28.04.2027;02.05.2027;13.05.2027;37;11
+15534;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1239;9,0;16.04.2027;25.04.2027;28.04.2027;13.05.2027;27;15
+20532;Kunde 116;Nord;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;132;14,7;19.04.2027;08.05.2027;12.05.2027;13.05.2027;24;1
+21023;Kunde 117;Süd;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;690;8,7;17.04.2027;30.04.2027;05.05.2027;13.05.2027;26;8
+22866;Kunde 120;Süd;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;785;13,0;28.04.2027;11.05.2027;11.05.2027;13.05.2027;15;2
+26864;Kunde 126;Mitte;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;191;11,7;20.04.2027;09.05.2027;11.05.2027;13.05.2027;23;2
+51833;Kunde 182;Schweiz;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;35;3,1;23.04.2027;05.05.2027;11.05.2027;13.05.2027;20;2
+4338;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;4228;29,8;21.04.2027;12.05.2027;12.05.2027;14.05.2027;23;2
+7394;Kunde 105;Mitte;Möbelindustrie;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;214;31,0;01.04.2027;27.04.2027;28.04.2027;14.05.2027;43;16
+18233;Kunde 114;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;476;12,9;12.04.2027;05.05.2027;10.05.2027;14.05.2027;32;4
+21758;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;259;28,1;10.04.2027;01.05.2027;04.05.2027;14.05.2027;34;10
+24083;Kunde 122;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;2009;14,2;22.04.2027;07.05.2027;07.05.2027;14.05.2027;22;7
+26808;Kunde 126;Mitte;Möbelindustrie;Tischantriebe;AT12 Hubsäule kompakt;141;14,9;05.04.2027;29.04.2027;30.04.2027;14.05.2027;39;14
+29724;Kunde 131;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;273;17,4;11.04.2027;02.05.2027;02.05.2027;14.05.2027;33;12
+29865;Kunde 131;West;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1545;9,3;28.04.2027;06.05.2027;12.05.2027;14.05.2027;16;2
+31560;Kunde 135;Österreich;Fachhandel;Klappenantriebe;AT33 Oberschranklift;90;13,6;13.04.2027;05.05.2027;07.05.2027;14.05.2027;31;7
+32456;Kunde 136;Mitte;Fachhandel;Tischantriebe;AT12 Hubsäule kompakt;119;13,5;14.04.2027;09.05.2027;09.05.2027;14.05.2027;30;5
+35895;Kunde 143;West;Fachhandel;Ersatzteile;SE15 Scharnierarm;3263;11,4;26.04.2027;06.05.2027;07.05.2027;14.05.2027;18;7
+36479;Kunde 144;Mitte;Fachhandel;Öffnungsantriebe;AT42 Sensortaster;1277;21,2;10.04.2027;25.04.2027;01.05.2027;14.05.2027;34;13
+38058;Kunde 148;Schweiz;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;142;18,8;14.04.2027;02.05.2027;07.05.2027;14.05.2027;30;7
+41287;Kunde 154;Österreich;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;46;8,2;07.04.2027;25.04.2027;30.04.2027;14.05.2027;37;14
+44164;Kunde 163;Süd;Fachhandel;Öffnungsantriebe;AT45 Türdämpfer elektrisch;342;8,5;19.04.2027;08.05.2027;11.05.2027;14.05.2027;25;3
+45155;Kunde 164;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT45 Hubmodul Spiegelschrank;47;11,9;27.04.2027;09.05.2027;13.05.2027;14.05.2027;17;1
+46474;Kunde 168;West;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;86;6,0;15.04.2027;08.05.2027;12.05.2027;14.05.2027;29;2
+47751;Kunde 171;Schweiz;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;99;18,0;14.04.2027;06.05.2027;10.05.2027;14.05.2027;30;4
+50660;Kunde 179;West;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;1220;14,2;27.04.2027;08.05.2027;09.05.2027;14.05.2027;17;5
+52122;Kunde 182;Schweiz;Fachhandel;Ersatzteile;SE13 Führungsschiene;1123;10,0;20.04.2027;29.04.2027;29.04.2027;14.05.2027;24;15
+55125;Kunde 192;Nord;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;61;12,6;06.04.2027;28.04.2027;30.04.2027;14.05.2027;38;14
+55199;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE10 Motoreinheit;227;10,6;19.04.2027;27.04.2027;02.05.2027;14.05.2027;25;12
+56132;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE21 Nachrüstsatz Auszug;650;23,5;22.04.2027;25.04.2027;01.05.2027;14.05.2027;22;13
+2908;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;401;66,9;02.04.2027;26.04.2027;30.04.2027;18.05.2027;46;18
+3763;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;20706;50,6;20.04.2027;02.05.2027;05.05.2027;18.05.2027;28;13
+7850;Kunde 105;Mitte;Möbelindustrie;Linearmodule;LT44 Hubmodul WC;30;9,3;23.04.2027;10.05.2027;11.05.2027;18.05.2027;25;7
+15341;Kunde 111;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1821;10,3;16.04.2027;04.05.2027;06.05.2027;18.05.2027;32;12
+15738;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1470;14,3;29.04.2027;10.05.2027;15.05.2027;18.05.2027;19;3
+20942;Kunde 117;Süd;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;140;23,1;19.04.2027;11.05.2027;12.05.2027;18.05.2027;29;6
+28625;Kunde 129;Österreich;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;158;18,5;21.04.2027;11.05.2027;12.05.2027;18.05.2027;27;6
+31770;Kunde 135;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1368;8,2;22.04.2027;04.05.2027;08.05.2027;18.05.2027;26;10
+31950;Kunde 135;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT35 Möbelverbinder;5623;8,3;19.04.2027;05.05.2027;10.05.2027;18.05.2027;29;8
+31951;Kunde 135;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT35 Möbelverbinder;5623;8,3;18.04.2027;29.04.2027;04.05.2027;18.05.2027;30;14
+35482;Kunde 142;Ost;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;603;8,2;17.04.2027;30.04.2027;03.05.2027;18.05.2027;31;15
+37153;Kunde 145;Schweiz;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;778;14,0;29.04.2027;10.05.2027;14.05.2027;18.05.2027;19;4
+40345;Kunde 152;Süd;Objektkunden;Tischantriebe;AT15 Handschalter mit Display;217;7,9;11.04.2027;30.04.2027;06.05.2027;18.05.2027;37;12
+46456;Kunde 168;West;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;56;4,6;27.04.2027;12.05.2027;16.05.2027;18.05.2027;21;2
+47549;Kunde 171;Schweiz;Objektkunden;Linearmodule;LT42 Teleskopachse;26;8,5;20.04.2027;30.04.2027;03.05.2027;18.05.2027;28;15
+49278;Kunde 176;West;Objektkunden;Tischantriebe;AT15 Handschalter mit Display;199;7,3;22.04.2027;07.05.2027;13.05.2027;18.05.2027;26;5
+52714;Kunde 184;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT25 Lastsensor;436;14,7;21.04.2027;06.05.2027;09.05.2027;18.05.2027;27;9
+54288;Kunde 189;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT34 Muschelgriff;2136;8,6;04.05.2027;14.05.2027;16.05.2027;18.05.2027;14;2
+9993;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;786;9,4;20.04.2027;06.05.2027;06.05.2027;19.05.2027;29;13
+15047;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;970;12,2;23.04.2027;01.05.2027;07.05.2027;19.05.2027;26;12
+16334;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;1557;9,2;18.04.2027;04.05.2027;09.05.2027;19.05.2027;31;10
+18626;Kunde 114;Schweiz;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;486;11,5;20.04.2027;02.05.2027;04.05.2027;19.05.2027;29;15
+20330;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3439;13,8;03.05.2027;14.05.2027;18.05.2027;19.05.2027;16;1
+22451;Kunde 119;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;956;21,7;15.04.2027;28.04.2027;03.05.2027;19.05.2027;34;16
+35640;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;1767;7,6;20.04.2027;26.04.2027;02.05.2027;19.05.2027;29;17
+40726;Kunde 153;Mitte;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;54;10,8;29.04.2027;05.05.2027;11.05.2027;19.05.2027;20;8
+43762;Kunde 161;Süd;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;165;11,2;20.04.2027;07.05.2027;13.05.2027;19.05.2027;29;6
+55174;Kunde 193;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE13 Führungsschiene;820;7,6;08.05.2027;13.05.2027;13.05.2027;19.05.2027;11;6
+56235;Kunde 195;Nord;Öffentliche Auftraggeber;Nachrüstsätze;SE22 Nachrüstsatz Öffner;343;18,0;30.04.2027;08.05.2027;13.05.2027;19.05.2027;19;6
+6722;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1791;22,9;18.04.2027;04.05.2027;08.05.2027;20.05.2027;32;12
+9610;Kunde 107;Nord;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3585;12,4;23.04.2027;07.05.2027;08.05.2027;20.05.2027;27;12
+10938;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;85;16,4;20.04.2027;18.05.2027;18.05.2027;20.05.2027;30;2
+11555;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;12116;15,7;23.04.2027;10.05.2027;14.05.2027;20.05.2027;27;6
+14196;Kunde 110;West;Möbelindustrie;Linearmodule;LT42 Teleskopachse;53;14,7;19.04.2027;30.04.2027;04.05.2027;20.05.2027;31;16
+18293;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;2225;14,7;29.04.2027;11.05.2027;13.05.2027;20.05.2027;21;7
+20331;Kunde 116;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3439;13,8;19.04.2027;26.04.2027;02.05.2027;20.05.2027;31;18
+30017;Kunde 132;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1556;9,6;28.04.2027;12.05.2027;15.05.2027;20.05.2027;22;5
+37338;Kunde 146;Süd;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;374;11,8;25.04.2027;19.05.2027;19.05.2027;20.05.2027;25;1
+39168;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;48;8,8;30.04.2027;16.05.2027;19.05.2027;20.05.2027;20;1
+40967;Kunde 154;Österreich;Objektkunden;Ersatzteile;SE12 Netzteil;312;8,5;25.04.2027;28.04.2027;02.05.2027;20.05.2027;25;18
+41486;Kunde 155;Süd;Fachhandel;Zinkdruckgussbeschläge;LT35 Möbelverbinder;7784;11,8;14.04.2027;30.04.2027;05.05.2027;20.05.2027;36;15
+55248;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;36;13,3;18.04.2027;05.05.2027;08.05.2027;20.05.2027;32;12
+130;Kunde 101;West;Möbelindustrie;Steuerungsmodule;LT22 App-Modul;2621;110,7;04.05.2027;16.05.2027;17.05.2027;21.05.2027;17;4
+3355;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;443;61,6;19.04.2027;10.05.2027;11.05.2027;21.05.2027;32;10
+11296;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;5586;19,0;27.04.2027;08.05.2027;10.05.2027;21.05.2027;24;11
+15535;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1238;9,0;04.05.2027;12.05.2027;15.05.2027;21.05.2027;17;6
+19820;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;9122;12,8;24.04.2027;04.05.2027;09.05.2027;21.05.2027;27;12
+22247;Kunde 119;Österreich;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;565;14,5;26.04.2027;08.05.2027;14.05.2027;21.05.2027;25;7
+31409;Kunde 134;Süd;Fachhandel;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2196;9,4;25.04.2027;03.05.2027;09.05.2027;21.05.2027;26;12
+32354;Kunde 136;Mitte;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;923;9,9;27.04.2027;08.05.2027;10.05.2027;21.05.2027;24;11
+36266;Kunde 143;West;Fachhandel;Linearmodule;LT40 Linearachse 300 mm;73;14,1;17.04.2027;04.05.2027;07.05.2027;21.05.2027;34;14
+36584;Kunde 144;Mitte;Fachhandel;Klappenantriebe;AT30 Klappenantrieb leicht;350;15,8;10.04.2027;03.05.2027;05.05.2027;21.05.2027;41;16
+38842;Kunde 149;West;Fachhandel;Schubkastenführungen;LT12 Vollauszug 70 kg;144;3,2;19.04.2027;03.05.2027;07.05.2027;21.05.2027;32;14
+46825;Kunde 169;Österreich;Fachhandel;Bett- und Sesselantriebe;AT23 Sesselantrieb;213;14,8;16.04.2027;04.05.2027;10.05.2027;21.05.2027;35;11
+49776;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;17;6,9;03.05.2027;17.05.2027;20.05.2027;21.05.2027;18;1
+52041;Kunde 182;Schweiz;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;46;6,2;16.04.2027;13.05.2027;13.05.2027;21.05.2027;35;8
+52288;Kunde 183;Süd;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;28;10,2;28.04.2027;16.05.2027;19.05.2027;21.05.2027;23;2
+53400;Kunde 186;West;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;29;8,0;29.04.2027;11.05.2027;13.05.2027;21.05.2027;22;8
+55225;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;25;8,2;19.04.2027;07.05.2027;08.05.2027;21.05.2027;32;13
+3916;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;373;40,3;16.04.2027;07.05.2027;08.05.2027;24.05.2027;38;16
+3917;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;372;40,2;24.04.2027;18.05.2027;21.05.2027;24.05.2027;30;3
+4896;Kunde 103;Österreich;Möbelindustrie;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;339;27,3;17.04.2027;05.05.2027;08.05.2027;24.05.2027;37;16
+8047;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;6838;8,9;22.04.2027;04.05.2027;08.05.2027;24.05.2027;32;16
+10735;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;226;24,1;18.04.2027;12.05.2027;16.05.2027;24.05.2027;36;8
+13139;Kunde 109;Schweiz;Möbelindustrie;Linearmodule;LT42 Teleskopachse;87;24,1;10.05.2027;22.05.2027;23.05.2027;24.05.2027;14;1
+15438;Kunde 111;Süd;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;115;9,4;23.04.2027;16.05.2027;21.05.2027;24.05.2027;31;3
+18568;Kunde 114;Schweiz;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1296;15,9;25.04.2027;09.05.2027;14.05.2027;24.05.2027;29;10
+23974;Kunde 122;Schweiz;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1487;25,5;09.05.2027;20.05.2027;23.05.2027;24.05.2027;15;1
+25272;Kunde 124;Süd;Fachhandel;Zinkdruckgussbeschläge;LT35 Möbelverbinder;6446;9,5;30.04.2027;17.05.2027;19.05.2027;24.05.2027;24;5
+25354;Kunde 124;Süd;Fachhandel;Steuerungsmodule;LT24 Positionssensor;332;8,6;25.04.2027;08.05.2027;11.05.2027;24.05.2027;29;13
+26424;Kunde 126;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2389;9,8;07.05.2027;19.05.2027;23.05.2027;24.05.2027;17;1
+39703;Kunde 151;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;2389;8,4;02.05.2027;18.05.2027;19.05.2027;24.05.2027;22;5
+40292;Kunde 152;Süd;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;65;12,7;25.04.2027;09.05.2027;10.05.2027;24.05.2027;29;14
+44698;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;491;10,5;26.04.2027;08.05.2027;12.05.2027;24.05.2027;28;12
+46518;Kunde 168;West;Fachhandel;Steuerungsmodule;LT24 Positionssensor;121;3,2;22.04.2027;05.05.2027;07.05.2027;24.05.2027;32;17
+47648;Kunde 171;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;78;16,2;13.04.2027;04.05.2027;10.05.2027;24.05.2027;41;14
+54703;Kunde 191;Süd;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;184;11,9;24.04.2027;16.05.2027;17.05.2027;24.05.2027;30;7
+56994;Kunde 197;West;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;729;8,9;23.04.2027;08.05.2027;08.05.2027;24.05.2027;31;16
+8282;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2165;25,9;07.05.2027;20.05.2027;24.05.2027;25.05.2027;18;1
+16537;Kunde 112;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT25 Funk-Handsender;565;15,5;02.05.2027;17.05.2027;22.05.2027;25.05.2027;23;3
+27483;Kunde 127;Mitte;Fachhandel;Bett- und Sesselantriebe;AT21 Doppelantrieb Pflege;124;20,5;20.04.2027;13.05.2027;17.05.2027;25.05.2027;35;8
+34380;Kunde 140;Ost;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1810;10,7;22.04.2027;07.05.2027;13.05.2027;25.05.2027;33;12
+38483;Kunde 149;West;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1306;13,3;30.04.2027;06.05.2027;12.05.2027;25.05.2027;25;13
+39554;Kunde 150;Süd;Objektkunden;Ersatzteile;SE10 Motoreinheit;453;21,0;13.05.2027;17.05.2027;22.05.2027;25.05.2027;12;3
+41030;Kunde 154;Österreich;Objektkunden;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;63;7,7;02.05.2027;19.05.2027;24.05.2027;25.05.2027;23;1
+49971;Kunde 177;Schweiz;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;903;10,5;29.04.2027;06.05.2027;07.05.2027;25.05.2027;26;18
+54257;Kunde 189;Österreich;Fachhandel;Linearmodule;LT44 Hubmodul WC;27;9,8;21.04.2027;06.05.2027;12.05.2027;25.05.2027;34;13
+8384;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1009;20,6;07.05.2027;24.05.2027;25.05.2027;26.05.2027;19;1
+18079;Kunde 113;Schweiz;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;121;9,9;24.04.2027;14.05.2027;17.05.2027;26.05.2027;32;9
+27730;Kunde 128;Österreich;Fachhandel;Tischantriebe;AT13 Steuerbox Basis;328;18,2;16.04.2027;03.05.2027;09.05.2027;26.05.2027;40;17
+36975;Kunde 145;Schweiz;Fachhandel;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;374;12,8;29.04.2027;16.05.2027;22.05.2027;26.05.2027;27;4
+54011;Kunde 188;Schweiz;Fachhandel;Nachrüstsätze;SE20 Nachrüstsatz Klappe;197;11,0;15.05.2027;19.05.2027;23.05.2027;26.05.2027;11;3
+55264;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT43 Hubmodul Waschtisch;16;6,5;07.05.2027;19.05.2027;25.05.2027;26.05.2027;19;1
+284;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;4437;73,8;22.04.2027;09.05.2027;11.05.2027;27.05.2027;35;16
+895;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;4324;94,4;12.05.2027;22.05.2027;26.05.2027;27.05.2027;15;1
+5298;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;969;15,3;06.05.2027;20.05.2027;23.05.2027;27.05.2027;21;4
+10734;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;226;24,1;03.05.2027;23.05.2027;26.05.2027;27.05.2027;24;1
+13687;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;628;9,7;27.04.2027;13.05.2027;14.05.2027;27.05.2027;30;13
+15941;Kunde 112;Nord;Möbelindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1360;13,0;30.04.2027;12.05.2027;18.05.2027;27.05.2027;27;9
+21597;Kunde 118;Ost;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1034;16,6;25.04.2027;14.05.2027;15.05.2027;27.05.2027;32;12
+34839;Kunde 141;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;821;10,2;07.05.2027;21.05.2027;23.05.2027;27.05.2027;20;4
+39451;Kunde 150;Süd;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;135;15,6;15.05.2027;25.05.2027;25.05.2027;27.05.2027;12;2
+40844;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;157;11,0;24.04.2027;11.05.2027;14.05.2027;27.05.2027;33;13
+45054;Kunde 164;Schweiz;Öffentliche Auftraggeber;Nachrüstsätze;SE24 Nachrüstsatz Sessel;188;16,1;15.05.2027;17.05.2027;20.05.2027;27.05.2027;12;7
+46620;Kunde 169;Österreich;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;80;10,9;21.04.2027;05.05.2027;10.05.2027;27.05.2027;36;17
+47550;Kunde 171;Schweiz;Objektkunden;Linearmodule;LT42 Teleskopachse;25;8,2;03.05.2027;17.05.2027;17.05.2027;27.05.2027;24;10
+50857;Kunde 179;West;Öffentliche Auftraggeber;Ersatzteile;SE11 Getriebeeinheit;180;6,8;19.05.2027;23.05.2027;24.05.2027;27.05.2027;8;3
+51159;Kunde 180;Süd;Küchenindustrie;Zinkdruckgussbeschläge;LT33 Bügelgriff;1628;9,0;13.05.2027;25.05.2027;25.05.2027;27.05.2027;14;2
+51731;Kunde 182;Schweiz;Fachhandel;Zinkdruckgussbeschläge;LT34 Muschelgriff;1968;7,7;01.05.2027;13.05.2027;17.05.2027;27.05.2027;26;10
+53418;Kunde 186;West;Öffentliche Auftraggeber;Ersatzteile;SE14 Dämpfereinheit;1076;12,5;20.05.2027;26.05.2027;26.05.2027;27.05.2027;7;1
+6613;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;7417;27,4;25.04.2027;12.05.2027;14.05.2027;28.05.2027;33;14
+9149;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;665;19,8;23.04.2027;15.05.2027;16.05.2027;28.05.2027;35;12
+13993;Kunde 110;West;Möbelindustrie;Linearmodule;LT43 Hubmodul Waschtisch;44;15,1;28.04.2027;12.05.2027;14.05.2027;28.05.2027;30;14
+14689;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2535;14,3;07.05.2027;24.05.2027;25.05.2027;28.05.2027;21;3
+27834;Kunde 128;Österreich;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;3462;25,9;30.04.2027;16.05.2027;16.05.2027;28.05.2027;28;12
+31863;Kunde 135;Österreich;Fachhandel;Öffnungsantriebe;AT42 Sensortaster;721;11,9;28.04.2027;19.05.2027;25.05.2027;28.05.2027;30;3
+34788;Kunde 141;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3076;11,1;25.04.2027;06.05.2027;12.05.2027;28.05.2027;33;16
+44457;Kunde 163;Süd;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;213;16,8;27.04.2027;18.05.2027;23.05.2027;28.05.2027;31;5
+45256;Kunde 165;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;577;12,2;29.04.2027;09.05.2027;11.05.2027;28.05.2027;29;17
+54702;Kunde 191;Süd;Objektkunden;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;184;11,9;28.04.2027;14.05.2027;20.05.2027;28.05.2027;30;8
+54884;Kunde 191;Süd;Objektkunden;Ersatzteile;SE11 Getriebeeinheit;252;9,2;07.05.2027;10.05.2027;13.05.2027;28.05.2027;21;15
+57460;Kunde 198;Nord;Öffentliche Auftraggeber;Linearmodule;LT44 Hubmodul WC;24;8,7;11.05.2027;24.05.2027;24.05.2027;28.05.2027;17;4
+2630;Kunde 102;West;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;2844;34,8;11.05.2027;21.05.2027;23.05.2027;31.05.2027;20;8
+7773;Kunde 105;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;5896;22,1;12.05.2027;24.05.2027;26.05.2027;31.05.2027;19;5
+10397;Kunde 107;Nord;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;920;21,3;09.05.2027;24.05.2027;28.05.2027;31.05.2027;22;3
+11092;Kunde 108;Mitte;Küchenindustrie;Öffnungsantriebe;AT44 Schiebetürantrieb;214;22,1;06.05.2027;29.05.2027;29.05.2027;31.05.2027;25;2
+11860;Kunde 108;Mitte;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;74;11,8;30.04.2027;20.05.2027;25.05.2027;31.05.2027;31;6
+15737;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1470;14,3;26.04.2027;15.05.2027;15.05.2027;31.05.2027;35;16
+18781;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3923;14,0;16.05.2027;23.05.2027;29.05.2027;31.05.2027;15;2
+20430;Kunde 116;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;734;9,3;06.05.2027;18.05.2027;23.05.2027;31.05.2027;25;8
+24443;Kunde 123;Nord;Fachhandel;Ersatzteile;SE11 Getriebeeinheit;493;17,5;13.05.2027;23.05.2027;24.05.2027;31.05.2027;18;7
+38686;Kunde 149;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;121;7,6;25.04.2027;17.05.2027;17.05.2027;31.05.2027;36;14
+40055;Kunde 152;Süd;Objektkunden;Nachrüstsätze;SE21 Nachrüstsatz Auszug;386;13,6;12.05.2027;19.05.2027;22.05.2027;31.05.2027;19;9
+46773;Kunde 169;Österreich;Fachhandel;Linearmodule;LT41 Linearachse 600 mm;34;9,1;30.04.2027;12.05.2027;14.05.2027;31.05.2027;31;17
+46920;Kunde 169;Österreich;Fachhandel;Ersatzteile;SE10 Motoreinheit;266;12,0;24.05.2027;29.05.2027;30.05.2027;31.05.2027;7;1
+46980;Kunde 169;Österreich;Fachhandel;Steuerungsmodule;LT21 Funkgateway;128;7,7;06.05.2027;22.05.2027;26.05.2027;31.05.2027;25;5
+55410;Kunde 194;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;268;16,6;05.05.2027;13.05.2027;17.05.2027;31.05.2027;26;14
+55571;Kunde 194;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT24 Positionssensor;390;10,5;15.05.2027;27.05.2027;29.05.2027;31.05.2027;16;2
+31640;Kunde 135;Österreich;Fachhandel;Steuerungsmodule;LT22 App-Modul;216;9,5;29.04.2027;09.05.2027;15.05.2027;01.06.2027;33;17
+41087;Kunde 154;Österreich;Objektkunden;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;66;13,4;23.04.2027;14.05.2027;17.05.2027;01.06.2027;39;15
+48874;Kunde 175;Mitte;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;30;12,1;08.05.2027;18.05.2027;18.05.2027;01.06.2027;24;14
+19198;Kunde 115;Ost;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;490;8,1;10.05.2027;25.05.2027;27.05.2027;02.06.2027;23;6
+49441;Kunde 176;West;Objektkunden;Tischantriebe;AT10 Hubsäule zweistufig;126;17,2;10.05.2027;30.05.2027;30.05.2027;02.06.2027;23;3
+6349;Kunde 104;Ost;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;3909;23,8;05.05.2027;17.05.2027;23.05.2027;03.06.2027;29;11
+9151;Kunde 106;Schweiz;Küchenindustrie;Öffnungsantriebe;AT40 Öffnungsantrieb Schubkasten;605;18,0;06.05.2027;23.05.2027;27.05.2027;03.06.2027;28;7
+12383;Kunde 109;Schweiz;Möbelindustrie;Bett- und Sesselantriebe;AT23 Sesselantrieb;494;29,8;03.05.2027;14.05.2027;20.05.2027;03.06.2027;31;14
+13689;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;649;10,0;03.05.2027;16.05.2027;22.05.2027;03.06.2027;31;12
+20739;Kunde 117;Süd;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;9068;12,7;02.05.2027;17.05.2027;19.05.2027;04.06.2027;33;16
+43168;Kunde 160;Österreich;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;206;14,5;25.04.2027;16.05.2027;21.05.2027;04.06.2027;40;14
+46921;Kunde 169;Österreich;Fachhandel;Ersatzteile;SE10 Motoreinheit;271;12,2;19.05.2027;25.05.2027;27.05.2027;04.06.2027;16;8
+52919;Kunde 184;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT21 Funkgateway;129;7,9;09.05.2027;20.05.2027;26.05.2027;04.06.2027;26;9
+55299;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT41 Linearachse 600 mm;50;13,8;08.05.2027;16.05.2027;20.05.2027;04.06.2027;27;15
+1203;Kunde 101;West;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;506;95,7;11.05.2027;03.06.2027;04.06.2027;07.06.2027;27;3
+14691;Kunde 110;West;Möbelindustrie;Schubkastenführungen;LT15 Rollschubführung;2954;16,6;08.05.2027;23.05.2027;25.05.2027;07.06.2027;30;13
+35896;Kunde 143;West;Fachhandel;Ersatzteile;SE15 Scharnierarm;3478;12,1;26.05.2027;29.05.2027;30.05.2027;07.06.2027;12;8
+49828;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;44;14,5;13.05.2027;29.05.2027;31.05.2027;07.06.2027;25;7
+8284;Kunde 106;Schweiz;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1777;21,3;24.05.2027;06.06.2027;06.06.2027;08.06.2027;15;2
+8590;Kunde 106;Schweiz;Küchenindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;3386;12,8;14.05.2027;22.05.2027;28.05.2027;08.06.2027;25;11
+17430;Kunde 113;Schweiz;Küchenindustrie;Öffnungsantriebe;AT42 Sensortaster;595;9,3;13.05.2027;04.06.2027;06.06.2027;08.06.2027;26;2
+57097;Kunde 197;West;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;54;7,5;11.05.2027;30.05.2027;30.05.2027;08.06.2027;28;9
+9706;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1352;21,1;09.05.2027;18.05.2027;24.05.2027;09.06.2027;31;16
+9846;Kunde 107;Nord;Möbelindustrie;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;421;24,0;06.05.2027;21.05.2027;26.05.2027;09.06.2027;34;14
+19723;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1402;9,6;24.05.2027;05.06.2027;05.06.2027;09.06.2027;16;4
+21599;Kunde 118;Ost;Küchenindustrie;Schubkastenführungen;LT11 Vollauszug 50 kg;1058;16,9;16.05.2027;22.05.2027;28.05.2027;09.06.2027;24;12
+21659;Kunde 118;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;3667;13,0;07.05.2027;19.05.2027;23.05.2027;09.06.2027;33;17
+38792;Kunde 149;West;Fachhandel;Schubkastenführungen;LT11 Vollauszug 50 kg;816;14,0;16.05.2027;02.06.2027;04.06.2027;09.06.2027;24;5
+41896;Kunde 156;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;660;8,1;06.05.2027;21.05.2027;22.05.2027;09.06.2027;34;18
+41935;Kunde 156;Nord;Küchenindustrie;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1836;12,1;19.05.2027;26.05.2027;01.06.2027;09.06.2027;21;8
+46497;Kunde 168;West;Fachhandel;Zinkdruckgussbeschläge;LT34 Muschelgriff;2332;9,3;25.05.2027;03.06.2027;06.06.2027;09.06.2027;15;3
+56484;Kunde 196;Nord;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;806;6,1;09.05.2027;22.05.2027;26.05.2027;10.06.2027;32;15
+35139;Kunde 141;Nord;Küchenindustrie;Klappenantriebe;AT30 Klappenantrieb leicht;332;14,0;15.05.2027;09.06.2027;09.06.2027;11.06.2027;27;2
+45839;Kunde 166;West;Objektkunden;Linearmodule;LT43 Hubmodul Waschtisch;20;7,7;29.05.2027;07.06.2027;09.06.2027;11.06.2027;13;2
+49561;Kunde 177;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;81;7,5;15.05.2027;25.05.2027;27.05.2027;11.06.2027;27;15
+52716;Kunde 184;Mitte;Öffentliche Auftraggeber;Steuerungsmodule;LT25 Lastsensor;537;18,1;25.05.2027;03.06.2027;09.06.2027;11.06.2027;17;2
+897;Kunde 101;West;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;5756;125,6;25.05.2027;11.06.2027;13.06.2027;14.06.2027;20;1
+1049;Kunde 101;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;564;42,7;18.05.2027;10.06.2027;11.06.2027;14.06.2027;27;3
+9995;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;680;8,1;31.05.2027;05.06.2027;09.06.2027;14.06.2027;14;5
+38117;Kunde 148;Schweiz;Fachhandel;Ersatzteile;SE11 Getriebeeinheit;226;8,1;31.05.2027;07.06.2027;08.06.2027;14.06.2027;14;6
+49075;Kunde 175;Mitte;Objektkunden;Steuerungsmodule;LT22 App-Modul;229;10,6;28.05.2027;08.06.2027;13.06.2027;14.06.2027;17;1
+7138;Kunde 105;Mitte;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;1131;22,9;03.06.2027;12.06.2027;14.06.2027;15.06.2027;12;1
+18627;Kunde 114;Schweiz;Möbelindustrie;Steuerungsmodule;LT24 Positionssensor;412;9,8;28.05.2027;12.06.2027;12.06.2027;15.06.2027;18;3
+26037;Kunde 125;Süd;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;44;10,2;24.05.2027;11.06.2027;11.06.2027;15.06.2027;22;4
+26958;Kunde 127;Mitte;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1782;10,7;31.05.2027;12.06.2027;14.06.2027;15.06.2027;15;1
+55228;Kunde 193;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT42 Teleskopachse;28;9,2;16.05.2027;30.05.2027;31.05.2027;15.06.2027;30;15
+24824;Kunde 123;Nord;Fachhandel;Klappenantriebe;AT31 Klappenantrieb schwer;531;34,8;07.05.2027;27.05.2027;29.05.2027;16.06.2027;40;18
+26427;Kunde 126;Mitte;Möbelindustrie;Zinkdruckgussbeschläge;LT31 Topfscharnier 165°;2285;9,4;26.05.2027;07.06.2027;07.06.2027;16.06.2027;21;9
+34381;Kunde 140;Ost;Fachhandel;Zinkdruckgussbeschläge;LT33 Bügelgriff;1794;10,6;27.05.2027;07.06.2027;11.06.2027;16.06.2027;20;5
+40293;Kunde 152;Süd;Objektkunden;Linearmodule;LT40 Linearachse 300 mm;75;14,6;16.05.2027;04.06.2027;04.06.2027;16.06.2027;31;12
+40773;Kunde 153;Mitte;Objektkunden;Ersatzteile;SE15 Scharnierarm;1802;6,5;04.06.2027;06.06.2027;07.06.2027;16.06.2027;12;9
+45354;Kunde 165;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE11 Getriebeeinheit;273;10,2;04.06.2027;06.06.2027;10.06.2027;17.06.2027;13;7
+45355;Kunde 165;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE11 Getriebeeinheit;273;10,2;10.06.2027;13.06.2027;13.06.2027;17.06.2027;7;4
+54354;Kunde 190;Süd;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;183;12,6;11.05.2027;26.05.2027;31.05.2027;17.06.2027;37;17
+21956;Kunde 118;Ost;Küchenindustrie;Klappenantriebe;AT35 Hängeschranklift;119;20,0;24.05.2027;10.06.2027;10.06.2027;18.06.2027;25;8
+47753;Kunde 171;Schweiz;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;111;20,2;09.05.2027;28.05.2027;02.06.2027;18.06.2027;40;16
+29784;Kunde 131;West;Fachhandel;Schubkastenführungen;LT10 Vollauszug 30 kg;546;7,3;30.05.2027;13.06.2027;15.06.2027;21.06.2027;22;6
+43293;Kunde 160;Österreich;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;41;11,1;02.06.2027;11.06.2027;15.06.2027;21.06.2027;19;6
+50993;Kunde 179;West;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;235;10,9;01.06.2027;07.06.2027;13.06.2027;21.06.2027;20;8
+441;Kunde 101;West;Möbelindustrie;Tischantriebe;AT10 Hubsäule zweistufig;1148;146,5;22.05.2027;11.06.2027;11.06.2027;22.06.2027;31;11
+3767;Kunde 102;West;Küchenindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;16796;41,1;02.06.2027;15.06.2027;16.06.2027;22.06.2027;20;6
+4492;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;227;40,9;25.05.2027;14.06.2027;18.06.2027;22.06.2027;28;4
+51308;Kunde 181;Mitte;Objektkunden;Bett- und Sesselantriebe;AT20 Doppelantrieb Standard;132;16,3;22.05.2027;08.06.2027;10.06.2027;22.06.2027;31;12
+3358;Kunde 102;West;Küchenindustrie;Klappenantriebe;AT33 Oberschranklift;395;54,9;27.05.2027;10.06.2027;13.06.2027;23.06.2027;27;10
+20433;Kunde 116;Nord;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1109;14,0;31.05.2027;04.06.2027;10.06.2027;23.06.2027;23;13
+21380;Kunde 118;Ost;Küchenindustrie;Öffnungsantriebe;AT43 Drehtürantrieb;228;18,2;03.06.2027;14.06.2027;20.06.2027;23.06.2027;20;3
+46922;Kunde 169;Österreich;Fachhandel;Ersatzteile;SE10 Motoreinheit;271;12,2;08.06.2027;10.06.2027;13.06.2027;23.06.2027;15;10
+57046;Kunde 197;West;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;18;3,6;01.06.2027;16.06.2027;22.06.2027;23.06.2027;22;1
+15842;Kunde 111;Süd;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;105;21,8;25.05.2027;12.06.2027;14.06.2027;24.06.2027;30;10
+19120;Kunde 114;Schweiz;Möbelindustrie;Zinkdruckgussbeschläge;LT30 Topfscharnier 110°;4281;10,5;08.06.2027;20.06.2027;22.06.2027;24.06.2027;16;2
+35990;Kunde 143;West;Fachhandel;Tischantriebe;AT10 Hubsäule zweistufig;98;13,0;20.05.2027;10.06.2027;13.06.2027;24.06.2027;35;11
+38894;Kunde 149;West;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;368;2,8;21.05.2027;02.06.2027;06.06.2027;24.06.2027;34;18
+39453;Kunde 150;Süd;Objektkunden;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;172;19,9;06.06.2027;17.06.2027;18.06.2027;24.06.2027;18;6
+43355;Kunde 160;Österreich;Objektkunden;Steuerungsmodule;LT24 Positionssensor;381;10,1;27.05.2027;05.06.2027;11.06.2027;24.06.2027;28;13
+54482;Kunde 190;Süd;Objektkunden;Linearmodule;LT44 Hubmodul WC;42;14,9;31.05.2027;16.06.2027;17.06.2027;24.06.2027;24;7
+56995;Kunde 197;West;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;597;7,3;28.05.2027;12.06.2027;14.06.2027;24.06.2027;27;10
+39171;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;65;11,9;22.05.2027;06.06.2027;12.06.2027;25.06.2027;34;13
+42282;Kunde 157;Schweiz;Fachhandel;Schubkastenführungen;LT13 Teilauszug 25 kg;1211;9,4;25.05.2027;02.06.2027;07.06.2027;25.06.2027;31;18
+44700;Kunde 164;Schweiz;Öffentliche Auftraggeber;Steuerungsmodule;LT23 Kollisionssensor;598;12,8;04.06.2027;13.06.2027;14.06.2027;25.06.2027;21;11
+8489;Kunde 106;Schweiz;Küchenindustrie;Klappenantriebe;AT34 Arbeitsplattenlift;108;21,3;06.06.2027;25.06.2027;25.06.2027;28.06.2027;22;3
+11462;Kunde 108;Mitte;Küchenindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1177;13,8;25.05.2027;06.06.2027;12.06.2027;28.06.2027;34;16
+22453;Kunde 119;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;943;21,4;04.06.2027;13.06.2027;19.06.2027;28.06.2027;24;9
+49342;Kunde 176;West;Objektkunden;Linearmodule;LT41 Linearachse 600 mm;29;7,8;10.06.2027;20.06.2027;26.06.2027;28.06.2027;18;2
+55871;Kunde 195;Nord;Öffentliche Auftraggeber;Ersatzteile;SE11 Getriebeeinheit;377;14,0;17.06.2027;19.06.2027;21.06.2027;28.06.2027;11;7
+7851;Kunde 105;Mitte;Möbelindustrie;Linearmodule;LT44 Hubmodul WC;27;8,4;31.05.2027;14.06.2027;16.06.2027;29.06.2027;29;13
+19823;Kunde 115;Ost;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;10427;14,6;03.06.2027;21.06.2027;21.06.2027;29.06.2027;26;8
+39170;Kunde 150;Süd;Objektkunden;Tischantriebe;AT11 Hubsäule dreistufig;65;11,9;20.05.2027;11.06.2027;11.06.2027;29.06.2027;40;18
+23594;Kunde 121;West;Möbelindustrie;Linearmodule;LT40 Linearachse 300 mm;116;21,6;03.06.2027;11.06.2027;15.06.2027;30.06.2027;27;15
+38168;Kunde 148;Schweiz;Fachhandel;Steuerungsmodule;LT20 Steuerungsmodul Bussystem;130;11,4;14.06.2027;21.06.2027;24.06.2027;30.06.2027;16;6
+45664;Kunde 165;Mitte;Öffentliche Auftraggeber;Ersatzteile;SE15 Scharnierarm;4868;17,7;13.06.2027;16.06.2027;22.06.2027;30.06.2027;17;8
+4496;Kunde 103;Österreich;Möbelindustrie;Bett- und Sesselantriebe;AT22 Doppelantrieb mit Akku;203;36,7;04.06.2027;22.06.2027;27.06.2027;offen;;3
+5198;Kunde 103;Österreich;Möbelindustrie;Schubkastenführungen;LT12 Vollauszug 70 kg;991;20,7;08.06.2027;24.06.2027;27.06.2027;offen;;3
+5816;Kunde 104;Ost;Möbelindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;19659;27,8;05.06.2027;18.06.2027;21.06.2027;offen;;9
+9996;Kunde 107;Nord;Möbelindustrie;Schubkastenführungen;LT10 Vollauszug 30 kg;1064;12,8;17.06.2027;25.06.2027;29.06.2027;offen;;1
+11299;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT34 Muschelgriff;4136;14,1;12.06.2027;21.06.2027;25.06.2027;offen;;5
+11559;Kunde 108;Mitte;Küchenindustrie;Zinkdruckgussbeschläge;LT35 Möbelverbinder;11581;15,0;10.06.2027;26.06.2027;26.06.2027;offen;;4
+15538;Kunde 111;Süd;Küchenindustrie;Schubkastenführungen;LT13 Teilauszug 25 kg;1167;8,5;10.06.2027;23.06.2027;28.06.2027;offen;;2
+17939;Kunde 113;Schweiz;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;1363;13,3;05.06.2027;22.06.2027;22.06.2027;offen;;8
+20945;Kunde 117;Süd;Möbelindustrie;Tischantriebe;AT11 Hubsäule dreistufig;142;23,5;07.06.2027;27.06.2027;27.06.2027;offen;;3
+23493;Kunde 121;West;Möbelindustrie;Tischantriebe;AT14 Steuerbox Memory;258;19,7;04.06.2027;24.06.2027;26.06.2027;offen;;4
+25919;Kunde 125;Süd;Möbelindustrie;Steuerungsmodule;LT25 Lastsensor;287;8,9;11.06.2027;27.06.2027;29.06.2027;offen;;1
+26040;Kunde 125;Süd;Möbelindustrie;Linearmodule;LT45 Hubmodul Spiegelschrank;34;7,9;12.06.2027;23.06.2027;24.06.2027;offen;;6
+27233;Kunde 127;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;74;13,6;31.05.2027;26.06.2027;26.06.2027;offen;;4
+29729;Kunde 131;West;Fachhandel;Bett- und Sesselantriebe;AT24 Kopfteilantrieb;229;14,6;07.06.2027;23.06.2027;23.06.2027;offen;;7
+30373;Kunde 132;Mitte;Fachhandel;Klappenantriebe;AT35 Hängeschranklift;48;9,1;27.05.2027;15.06.2027;21.06.2027;offen;;9
+31036;Kunde 134;Süd;Fachhandel;Bett- und Sesselantriebe;AT25 Funk-Handsender;381;11,4;28.05.2027;19.06.2027;23.06.2027;offen;;7
+32358;Kunde 136;Mitte;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;836;8,9;02.06.2027;16.06.2027;17.06.2027;offen;;13
+33143;Kunde 137;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;148;11,6;24.05.2027;17.06.2027;18.06.2027;offen;;12
+35586;Kunde 142;Ost;Fachhandel;Zinkdruckgussbeschläge;LT32 Glastürscharnier;1174;8,6;16.06.2027;26.06.2027;28.06.2027;offen;;2
+37383;Kunde 146;Süd;Küchenindustrie;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;825;8,1;17.06.2027;24.06.2027;28.06.2027;offen;;2
+37959;Kunde 148;Schweiz;Fachhandel;Nachrüstsätze;SE25 Nachrüstsatz Waschtisch;132;14,5;09.06.2027;17.06.2027;19.06.2027;offen;;11
+40847;Kunde 153;Mitte;Objektkunden;Bett- und Sesselantriebe;AT23 Sesselantrieb;115;8,1;01.06.2027;22.06.2027;24.06.2027;offen;;6
+47495;Kunde 171;Schweiz;Objektkunden;Bett- und Sesselantriebe;AT25 Funk-Handsender;226;7,0;30.05.2027;17.06.2027;22.06.2027;offen;;8
+49676;Kunde 177;Schweiz;Öffentliche Auftraggeber;Linearmodule;LT40 Linearachse 300 mm;41;8,4;29.05.2027;13.06.2027;15.06.2027;offen;;15
+53304;Kunde 185;Ost;Fachhandel;Schubkastenführungen;LT14 Teilauszug mit Dämpfung;864;9,1;04.06.2027;16.06.2027;18.06.2027;offen;;12
+53459;Kunde 186;West;Öffentliche Auftraggeber;Steuerungsmodule;LT22 App-Modul;160;7,4;02.06.2027;17.06.2027;18.06.2027;offen;;12
+53923;Kunde 188;Schweiz;Fachhandel;Tischantriebe;AT14 Steuerbox Memory;161;12,5;10.06.2027;24.06.2027;29.06.2027;offen;;1

@@ -2606,6 +2606,19 @@
    ],
    "alt": "McKinsey-Matrix der sechs Business Units zum 30.06.2027. Links die Ist-Positionen nach Wettbewerbsstärke und Marktattraktivität mit dem Umsatz als Kreisfläche – vier Einheiten im Feld Investieren, Auszugssysteme und Objektprojekte im Feld Selektiv; rechts die Positionen 2030 mit dem Ziel der Wettbewerbsstärke, alle im Feld Investieren. Unten eine Tabelle mit Umsatz und Rendite gegenüber Plan sowie den Portfoliowerten und der Normstrategie je Business Unit."
   },
+  "3.106": {
+   "status": "pruefung",
+   "datei": "Produktlebenzyklus_und_Erfahrungskurve",
+   "kommentare": [
+    "Elemente des Originals erhalten: Artikeltabelle (Umsatz, Anteil, Trend, Alter, DB-Bezug, Δ BEP), Produktlebenszyklus des gewählten Produkts (Umsatz und Ergebnis, Ist und Plan) und Erfahrungskurve; Filter Business Unit und Produkt (Standard LT20 Steuerungsmodul Bussystem wie im Original). Neu: Umsatz 2027 nach Lebenszyklusphase und Phase je Artikel.",
+    "Umsatz, DB I, Mengen und variable Stückkosten 2024–2027 aus dem Cockpit-Modell (Summe je Business Unit = Modellumsatz, z. B. Hub- und Steuerungsmodule 34,7 Mio. €). Jahre vor 2024 als Anlaufkurve und Stückkosten nach Erfahrungskurve (Lernrate 85 %), Plan 2028–2030 nach Phase; Alter, Phase und Entwicklungskosten im Bereichsmodul festgelegt (LT20: Markteinführung 2022, Original 3,5 Jahre im Jahr 2025).",
+    "Δ BEP neu definiert als DB I seit Markteinführung minus Entwicklungskosten (Original: DB minus Entwicklungskosten eines Jahres, ohne Einheit). Bitte prüfen, ob diese Definition dem Buchtext entspricht.",
+    "Erfahrungskurve mit Bezug zu Jahren und Produkt: Stückkosten LT20 104 € (2022) → 56 € (2024) → 60 € (2027); seit 2025 wieder steigend (Material) und 36 % über der Lernkurve – Original: glatte Kurve 480 → 150 ohne Jahresbezug.",
+    "Die Tabelle zeigt alle 12 Artikel der gewählten Business Unit statt einer Liste mit „…“; der Artikelnummernkreis VT01–VT07 des Originals existiert im Modell nicht.",
+    "Kurztitel im Kopf „Lebenszyklus und Erfahrungskurve“ (seiten.json enthält den Tippfehler „Produktlebenzyklus“ und ist für den Kopf mit Legende zu lang)."
+   ],
+   "alt": "Produktlebenszyklus und Erfahrungskurve zum 30.06.2027 für die Business Unit Hub- und Steuerungsmodule. Links eine Tabelle der zwölf Artikel mit Umsatz 2027, Anteil, Umsatztrend 2024–2027, Alter, Lebenszyklusphase und Abstand zum Break-even der Entwicklung, darunter der Umsatz nach Phasen; zwei Drittel des Umsatzes stammen aus Artikeln in der Wachstumsphase. Rechts für das Steuerungsmodul LT20 der Lebenszyklus mit Umsatzsäulen von 2022 bis zum Plan 2030 und dem kumulierten Ergebnis (Break-even 2025) sowie die Erfahrungskurve, in der die Stückkosten seit 2025 wieder steigen und über der Lernkurve liegen."
+  },
   "3.107": {
    "status": "pruefung",
    "datei": "Kommentare_und_Massnahmen",
@@ -2760,6 +2773,30 @@
    ],
    "alt": "Cockpitseite Vertrieb zu den Konditionen im Produktgeschäft Januar bis Juni 2027: Bullet-Charts für Rabatt-, Skonto- und Boniquote in Prozent vom Listenumsatz mit Plan und Vorjahr sowie ein Wasserfall vom Listenumsatz über Rabatte zum Umsatz und über Skonti und Boni zum Netto-Erlös. Darunter eine Tabelle nach Kundengruppen und Kunden; die Konditionen steigen auf 15,9 Prozent, getrieben von höheren Rabatten der Key Accounts."
   },
+  "3.119": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Verkaeuferanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: Umsatz Januar–Juni 2027 128,0 Mio. € (Plan 132,5, Vorjahr 118,0), DB I 20,4 Mio. € wie Start-Cockpit; Verkäufer = Betreuer des Kunden (14 Verkäufer aus den Stammdaten, Gruppen Key Account und Gebietsverkauf); Hochrechnung 2027 252,5 Mio. € (−4,7 % zum Plan).",
+    "Plan als durchgehende Linie bei 100 ersetzt durch Planstrich je Monat; Juli–Dezember zeigen jetzt den Forecast (grau) statt nur Vorjahreswerte; Kumulation mit Ist/Forecast, Vorjahr und Plan.",
+    "Tabelle: grüne/rote Balken je Spalte mit eigenem Maßstab ersetzt durch ΔVJ und ΔPL in Tsd. € mit einem gemeinsamen Maßstab nach Wirkung; Planvergleich ergänzt; Sparklines als Minisäulen Januar–Juni.",
+    "Filter Monat/Jahr durch Klick auf einen Monat ersetzt; Kennzahl Umsatz | DB I bleibt; Organisation, Produktgruppe und Kundentyp entfallen, Region und Kundengruppe bleiben.",
+    "Hinweis: Wachstum kommt überwiegend aus dem Gebietsverkauf (Objektkunden mit Projekten), Key Accounts nur +1,3 % zum Vorjahr – folgt aus dem Modell."
+   ],
+   "alt": "Cockpitseite Vertrieb zur Verkäuferanalyse: Umsatz je Monat 2027 mit Ist bis Juni, Forecast ab Juli, Vorjahr und Planstrich sowie dieselben Werte kumuliert. Darunter eine Tabelle nach Verkäufergruppen und Verkäufern mit Monats- und Halbjahreswerten, Abweichungen zu Vorjahr und Plan und einem Monatstrend; zwölf von vierzehn Verkäufern liegen im ersten Halbjahr unter Plan."
+  },
+  "3.120": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Liefertreue_Versand",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Kundenaufträge des Produktgeschäfts): Liefertreue Januar–Juni 2027 85,1 % (Ziel 95 %, Vorjahr 91,6 %) wie Start-Cockpit, Ø Lieferzeit 17,7 Tage (Ziel 15); Originalwerte 44,4 % und 23,3 Tage nicht übernommen.",
+    "Bullet-Charts des Originals (schwarz/rot/blau, Lieferzeit grün trotz Zielverfehlung) im Buchstil neu: Ist, Vorjahr, Ziel als Strich, Abweichung nach Wirkung; ergänzt Wunschtermintreue (24,5 %) und Ø Verzug verspäteter Aufträge (9,1 Tage). Abweichungen der Tage-Kennzahlen in % (Rahmen-Bullet).",
+    "Ergänzt: Liefertreue je Monat Juli 2026 bis Juni 2027 mit Ziellinie – Einbruch ab Januar 2027 (Auslastung, Störungen).",
+    "Auftragsliste: statt aller Aufträge mit Verzug/Verfrühung (Vorzeichen) die zwölf größten Verspätungen des gewählten Monats; im Juni inkl. 27 offener überfälliger Aufträge (Verzug bis Stichtag). Alle verspäteten Aufträge in der CSV.",
+    "Filter Kundentyp, Auftrag, Verkäufer und Datum entfallen; Region, Kundengruppe, Produktgruppe bleiben."
+   ],
+   "alt": "Cockpitseite Vertrieb zur Liefertreue im Versand: Bullet-Charts für Liefertreue, Wunschtermintreue, durchschnittliche Lieferzeit und Verzug im ersten Halbjahr 2027 gegen Ziel und Vorjahr sowie die Liefertreue je Monat mit Ziellinie bei 95 Prozent. Darunter die verspäteten Aufträge des Monats mit Terminen, Lieferzeit und Verzug; die Liefertreue fällt auf 85,1 Prozent, im Februar auf 75,8 Prozent."
+  },
   "3.123": {
    "status": "pruefung",
    "datei": "Start-Cockpit_des_operativen_Produktions-Controllings",
@@ -2908,6 +2945,30 @@
     "Filter Firma, Region, Artikelart, Lagerort entfallen; Lagerplätze werden im Modell nicht geführt."
    ],
    "alt": "Bestandsmanagement der Fertigwaren, Stand 30.06.2027: oben links der Bestandswert je Monatsende 2027 als Säulen gegen Plan und Vorjahr (Juni 15,5 Mio. €, 25 % über Plan) mit der Reichweite in Tagen darunter, oben rechts Kapitalbindungskosten, Lagerdauer und Bestandswert gegen Plan und Vorjahr. Unten eine Matrix je Produktgruppe mit Bestand, Wert, Lagerdauer, reserviertem und verfügbarem Bestand, Mindest- und Höchstbestand, der Lücke zum Mindestbestand als Balken sowie Fertigungsaufträgen und Durchlaufzeit; 18 von 60 Artikeln liegen verfügbar unter dem Mindestbestand."
+  },
+  "3.135": {
+   "status": "pruefung",
+   "datei": "Termineinhaltung",
+   "kommentare": [
+    "Vier Balken mit gelben Linien und Achsen −2 bis +2 → kompakte Bullet-Charts Termintreue (35,0 %, Ziel 90 %, Vorjahr 76,5 %), Ø Terminverzug 1,6 Tage (Original 1,7), Ø Δ Fertigungszeit 1,1, Ø Δ Übergangszeit 0,6 Tage – aus den Fertigungsaufträgen des Bereichsmoduls (Einzelsätze, README_produktion_a.md Abschnitt 4).",
+    "Neu: Termintreue je Monat 2027 mit Vorjahr und Ziellinie (Rückgang von 50 % auf 22 %) und Verteilung des Verzugs inkl. überfälliger Aufträge.",
+    "Auftragsliste: die zehn am stärksten verspäteten Aufträge des Filters statt der ersten 20 (im Original passte die Liste mit fast nur termintreuen Aufträgen nicht zu 35 %); Warte- und Transportzeit zu Übergangszeit zusammengefasst, Wunschtermin im Tooltip; überfällige Aufträge mit Verzug bis zum Stichtag.",
+    "Termintreue = Aufträge mit Isttermin ≤ Plantermin / Aufträge mit Plantermin im Zeitraum; nicht rückgemeldete gelten als verspätet. Kostenstelle 3300 hat keine eigenen Fertigungsaufträge (nur Zwischenarbeitsgang) und fehlt im Datenschnitt.",
+    "Filter Anlagennummer, Anlage, Produkt, Auftragsstatus, Auftragstyp entfallen; Datenschnitte Werk, Kostenstelle, Monat des Plantermins."
+   ],
+   "alt": "Termineinhaltung der Fertigungsaufträge mit Plantermin Januar–Juni 2027: oben links Termintreue 35,0 % gegen Ziel 90 % und Vorjahr 76,5 % sowie Ø Terminverzug, Ø Abweichung der Fertigungs- und der Übergangszeit in Tagen, in der Mitte die Termintreue je Monat (Rückgang von 50 % im Januar auf 22 % im Juni), rechts die Verteilung der Aufträge nach Verzugstagen. Unten die zehn am stärksten verspäteten Aufträge mit Artikel, Status, Menge, Terminen, Durchlaufzeit, Verzug als Balken und Abweichungen der Teilzeiten."
+  },
+  "3.136": {
+   "status": "pruefung",
+   "datei": "Qualitaets-Cockpit_-_PFQ_Ausschuss_2_Wahl_und_Reklamation",
+   "kommentare": [
+    "Balken „Produktionsfehlerquote 1,6 %“ (grün, obwohl über Plan) → kompakte Bullet-Charts PFQ 1,59 % (Plan 1,24 %), Ausschuss-, 2.-Wahl- und Reklamationsquote auf einem gemeinsamen Maßstab, Abweichung nach Wirkung.",
+    "Linien „Fehlerhafte Produktionsmengen“ und Säulen „Prod. Menge / Gutmenge PFQ“ (zwei Achsen, Säulenachse ab 950) → kleine Vielfache der vier Quoten je Monat 2027 mit Plan als Rahmen.",
+    "Matrix: Produktgruppen, Artikel über Datenschnitt; Ausschuss-, 2.-Wahl-, Reklamationsquote und PFQ als Zahlen, Abweichung der PFQ zum Plan als Balken statt farbiger Rahmen; Plan-Menge und ΔP% im Tooltip (auf Abb. 3.128 als Spalten).",
+    "Alle Quoten auf die Bruttomenge bezogen (Formel Basismodell); Mengen aus dem Cockpit-Modell, PFQ wie im Start-Cockpit. Zahlen des Originals (z. B. 7.070 Prod.-Menge) durch Modellwerte ersetzt.",
+    "Filter Firma, Kostenstellen entfallen; Datenschnitte Werk und Produktgruppe."
+   ],
+   "alt": "Qualitäts-Cockpit Januar–Juni 2027: oben links Produktionsfehlerquote 1,59 % gegen Plan 1,24 % sowie Ausschuss-, 2.-Wahl- und Reklamationsquote als Bullet-Charts auf einem Maßstab, oben rechts dieselben Quoten je Monat gegen Plan (höchste PFQ im April). Unten eine Matrix der Produktgruppen mit Produktions- und Gutmenge, Ausschuss, 2. Wahl, Reklamationen, Teilquoten, PFQ und deren Abweichung zum Plan als Balken; alle Produktgruppen liegen über Plan."
   },
   "3.138": {
    "status": "pruefung",
@@ -3279,6 +3340,30 @@
     "Annahme: 2027 leihen Oberflächentechnik, Lineartechnik und Lager an die Engpässe Mechanische Bearbeitung (+2,3 FTE) und Antriebsmontage (+1,0 FTE) aus – passt zur hohen Auslastung im Produktionsteil des Modells."
    ],
    "alt": "Cockpitseite Ausleihanalyse: links Zu- und Abgänge durch Ausleihen (je 164 Fälle, 13,8 % der Köpfe), Saldo in FTE und Ø Dauer, rechts die Ausleihstunden je Monat 2027 mit Vorjahreswerten. Darunter eine Tabelle der beteiligten Kostenstellen mit Köpfen, Fällen, Stunden und Saldo in FTE sowie ein Schmetterlingsdiagramm mit Abgängen links und Zugängen rechts je Kostenstelle. Aussage: Die Ausleihen sind um 46 % gestiegen; Mechanische Bearbeitung und Antriebsmontage erhalten Kapazität aus Oberflächentechnik, Lineartechnik und Lager."
+  },
+  "3.167": {
+   "status": "pruefung",
+   "datei": "Personal_Schichtanalyse",
+   "kommentare": [
+    "Neu auf dem Bereichsmodul Personal: Schichtbedarf = Plan-Anwesenheits- + Plan-Fremdstunden, Besetzung = Ist-Anwesenheits- + Fremdstunden der fünf Fertigungskostenstellen, aufgeteilt nach den Köpfen je Schicht; Januar–Juni 2027 +53.764 h (+6,1 %) über Bedarf, 65 Unter- und 689 Überschreitungen (Schichten mit mehr als 10 % Abweichung vom Tagesbedarf). Original: Januar–Dezember 2025, Stand 12-2025 – hier Stand 30.06.2027 mit Forecast Juli–Dezember.",
+    "Gestapelte Säulen (rot/grün/violett) mit blauer Bedarfslinie ersetzt durch gestapelte Besetzung (Ist anthrazit, Forecast grau) mit Bedarf als Rahmen und Abweichungszeile in Tsd. Stunden.",
+    "Tabelle verdichtet: Bedarf, Besetzung, Δ Stunden und Δ je Schicht in % statt Soll/Ist je Schicht in zwölf Spalten (Stunden je Schicht im Tooltip und in „Werte als Tabelle“); Unter-/Überschreitungen je Kostenstelle statt nur für KST 1010.",
+    "Abweichungen neutral (Über- und Unterbesetzung beide unerwünscht), nur die Veränderung der Unter-/Überschreitungen zum Vorjahr nach Wirkung gefärbt.",
+    "Annahme: Mehrstunden fallen vor allem in Spät- und Nachtschicht an (Nacht +12,1 %), passend zu Mehrarbeit und Leiharbeit des Modells. Filter Mitarbeitergruppe entfällt."
+   ],
+   "alt": "Cockpitseite Schichtanalyse der Fertigung: links Unter- und Überschreitungen je Schicht, Besetzung zum Bedarf (+6,1 %) und Mehrstunden mit Vorjahresvergleich; rechts die monatliche Schichtbesetzung 2027, gestapelt nach Früh-, Spät- und Nachtschicht, neben dem Bedarf mit Abweichungszeile. Darunter eine Tabelle der fünf Fertigungskostenstellen mit Bedarf, Besetzung, Abweichung je Schicht und Anzahl der Unter- und Überschreitungen. Aussage: Die Fertigung ist vor allem in Spät- und Nachtschicht über Bedarf besetzt."
+  },
+  "3.168": {
+   "status": "pruefung",
+   "datei": "Personal_Fremdeinsatzanalyse",
+   "kommentare": [
+    "Neu auf den Monatswerten des Basismodells: Fremdeinsatzquote Januar–Juni 2027 16,5 % (Plan 13,0 %, Vorjahr 15,5 %), Fremdstunden 202.541 h (+33,1 % zum Plan), Leiharbeitskosten 7,49 Mio. €. Der Klammerwert „(15,7 %)“ des Originals ist unklar – hier Plan und Vorjahr ausgewiesen.",
+    "Brücke Soll → ΔSoll → Ist und Torte Fremd/Eigen ersetzt durch die Fremdeinsatzquote je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile; Kennzahlen Fremdeinsatz in FTE und Leiharbeitskosten ergänzt.",
+    "Tabelle behält die drei Spaltengruppen des Originals (Gesamtstunden, Fremdstunden, Fremdeinsatzquote – Plan, Ist, Abweichung); Abweichungen als Ist − Plan (Original Soll − Ist mit widersprüchlichen Vorzeichen), nach Wirkung gefärbt statt grün-roter Farbskala.",
+    "„Soll“ = Plan 2027; Gesamtstunden = Anwesenheitsstunden eigener Mitarbeitender + Fremdstunden. Filter Mitarbeitergruppe/Qualifikation entfallen (Fremdstunden im Modell je Kostenstelle).",
+    "Wunsch an das Basismodell: Die Fremdeinsatzquote ist je Halbjahr in allen Monaten und allen Fertigungskostenstellen gleich (16,5 % bzw. 20,6 %); ein Monats- und Kostenstellenprofil würde die Analyse aussagekräftiger machen."
+   ],
+   "alt": "Cockpitseite Fremdeinsatzanalyse: links Fremdeinsatzquote (16,5 %, Plan 13,0 %), Fremdstunden, Fremdeinsatz in FTE und Leiharbeitskosten mit Abweichungen; rechts die Quote je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichung zum Plan. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Gesamt- und Fremdstunden und der Quote, jeweils Plan, Ist und Abweichung. Aussage: Der Fremdeinsatz liegt in allen Monaten 3,5 Prozentpunkte über Plan, vor allem in der Fertigung."
   },
   "3.9.8.a": {
    "status": "pruefung",

@@ -2392,6 +2392,18 @@
    ],
    "alt": "Cockpitseite mit neun kleinen Säulendiagrammen der Jahre 2024 bis 2027 in drei Spalten: Cashflow, dynamischer Verschuldungsgrad und Kapitalrückflussquote; Eigenkapitalquote, Anlagendeckung II und Working Capital; Liquidität 1. bis 3. Grades. Für 2027 steht der Plan als weißer Rahmen neben dem Ist, rechts über jedem Diagramm die Abweichung zum Plan. Die Liquidität 1. Grades bricht auf 7,3 % ein, der Cashflow liegt mit 4,7 Mio. € deutlich unter Plan."
   },
+  "3.91": {
+   "status": "pruefung",
+   "datei": "Cash-Flow-Analyse",
+   "kommentare": [
+    "Kapitalflussrechnung des Modells (indirekt, Gliederung nach DRS 21) als Tabelle mit Brücke: liquide Mittel 21,7 → 1,9 Mio. € (Jan–Jun 2027), Liquiditätsreserve 13,9 Mio. €; Anfangs-/Endbestand = Bilanz, Jahresüberschuss/Abschreibungen = GuV, Summen abgestimmt gerundet.",
+    "Gliederung des Originals (betriebliche Ein-/Auszahlungen, Kapitaldienst und Steuern, betriebsfremde Tätigkeit) ersetzt – das Modell rechnet indirekt; Werte des Originals (Tsd. €, Endbestand im September negativ) nicht übernommen.",
+    "Monatsspalten Jan–Dez und das Kombidiagramm (Säulen, Linie, Trendlinie) ersetzt durch zwei Monatsdiagramme: liquide Mittel am Monatsende und Cashflow aus laufender Geschäftstätigkeit (Ist/Forecast, Plan, Vorjahr); Klick auf einen Monat zeigt dessen Kapitalflussrechnung.",
+    "Kreditlinie 12 Mio. €: Kontokorrent ab Juli (Forecast, bis 5,1 Mio. € im September) im Tooltip und in der Botschaft; „Kreditlinien“-Zeile des Originals als freie Kreditlinie.",
+    "Frage: Ist die Gliederung nach DRS 21 statt der Original-Gliederung im Buchtext so vertretbar?"
+   ],
+   "alt": "Cockpitseite mit der Kapitalflussrechnung Januar bis Juni 2027 als Tabelle, deren rechte Spalte eine Brücke von 21,7 Mio. € liquiden Mitteln am Anfang über die Positionen zu 1,9 Mio. € am Ende und zur Liquiditätsreserve von 13,9 Mio. € zeigt. Rechts liquide Mittel am Monatsende und der Cashflow aus laufender Geschäftstätigkeit je Monat mit Plan und Vorjahr. Hauptursache des Abflusses ist der Forderungsaufbau; ab Juli wird der Kontokorrent beansprucht."
+  },
   "3.92": {
    "status": "pruefung",
    "datei": "Working-Capital-Management-Analyse",
@@ -2403,6 +2415,19 @@
     "Verweise auf Cash-to-Cash-Cycle (3.93), Bestandsmanagement (3.134) und Forderungsanalyse (3.122) statt der vier grauen Schaltflächen; Cash-Flow-Analyse über die Navigation erreichbar."
    ],
    "alt": "Cockpitseite mit neun kleinen Säulendiagrammen 2024 bis 2027 in drei Spalten: Working Capital (betriebliches Umlaufvermögen, Net Working Capital, Cash-to-Cash-Cycle), Bestände (Vorräte, Erzeugnis- und Materialumschlagszeit) sowie Forderungen (Forderungen, Debitorenziel, liquide Mittel). 2027 steht jeweils neben dem Plan; die Abweichungen sind fast durchweg rot: Forderungen und Vorräte steigen, der Cash-to-Cash-Cycle verlängert sich auf 56,6 Tage, die liquiden Mittel sinken auf 1,9 Mio. €."
+  },
+  "3.94": {
+   "status": "pruefung",
+   "datei": "Bilanz",
+   "kommentare": [
+    "Bilanz des Modells in Kontoform (Aktiva links, Passiva rechts, je 11 Zeilen) mit Ist/Forecast, Plan, Vorjahr, ΔPL (Balken, gemeinsamer Maßstab) und ΔVJ; Bilanzsumme 30.06.2027 104,7 Mio. € statt 5,5 Mrd. € im Original; Summen abgestimmt gerundet, Aktiva = Passiva.",
+    "Passiva-Unterzeilen angepasst: Eigenkapital mit gezeichnetem Kapital, Kapitalrücklage, Gewinnrücklagen, Bilanzgewinn (statt Gewinnvortrag und Jahresüberschuss getrennt); Verbindlichkeiten aufgeteilt (Kreditinstitute, LuL, Anzahlungen/Sonstige), Rückstellungen-Aufteilung im Tooltip; Wertpapiere und PRAP führt das Modell nicht.",
+    "Diagramme: 5-Jahres-Entwicklung → Jahresenden 2024–2027 (2027 Forecast mit Plan), Quartalsentwicklung → Q1–Q4 2027 neben dem Plan (Q3/Q4 Forecast statt leer); Blau/Orange → Anthrazit mit weißer Fuge.",
+    "Spalten ΔVJ%, ΩPL% und %Bilanzsumme entfallen (Anteil im Tooltip); Wirkung: Vorräte, Forderungen, Bankverbindlichkeiten Anstieg ungünstig, liquide Mittel und Eigenkapital günstig, übrige ohne Wertung.",
+    "Datenschnitt Stichtag (31.03./30.06./30.09. FC/31.12. FC), Klick auf eine Zeile zeigt die Position in beiden Diagrammen; Schaltfläche „Geschäftsberichte“ entfällt.",
+    "Frage: Wirkungsrichtungen der Bilanzpositionen so gewünscht?"
+   ],
+   "alt": "Cockpitseite zur Bilanz: oben gestapelte Säulen der Bilanzsumme nach Anlage- und Umlaufvermögen zu den Jahresenden 2024 bis 2027 und je Quartal 2027 neben dem Plan, unten die Bilanz zum 30.06.2027 in Kontoform mit Ist, Plan, Vorjahr und Abweichungen. Die Bilanzsumme beträgt 104,7 Mio. €; Forderungen und Vorräte liegen über, die liquiden Mittel mit 1,9 Mio. € um 19,1 Mio. € unter Plan; die Eigenkapitalquote beträgt 46,4 %."
   },
   "3.95": {
    "status": "pruefung",
@@ -2508,6 +2533,43 @@
    ],
    "alt": "Unternehmensanalyse zum 30.06.2027. Links das Stärken-Schwächen-Profil mit 21 Kriterien von Beschaffung bis Unternehmenskultur, je mit Lage, Kennzeichnung als Stärke oder Schwäche, eigener Bewertung von 1 bis 10 gegenüber dem Durchschnitt der Wettbewerber, Gewicht und Punktwert; Rückstand besteht vor allem bei Online-Vertrieb, After-Sales und Beschwerdemanagement. Rechts die Wettbewerbsstärke von 6,56 Punkten im Vergleich mit Vorjahr (6,95), Ziel 2030 (7,92) und den Wettbewerbern A, B und C sowie je Business Unit."
   },
+  "3.103": {
+   "status": "pruefung",
+   "datei": "SWOT-Analyse",
+   "kommentare": [
+    "Aufbau des Originals erhalten (Stärken/Schwächen oben, Chancen/Risiken links, vier Strategiefelder), aber jeder Eintrag ist belegt: Faktoren tragen die Bewertung 1–10 ihrer Quelle (Unternehmens-, Umwelt-, Marktanalyse, strategische Planung), Strategien den Fertigstellungsgrad ihres Projekts aus der Projektroadmap (Abb. 3.3–3.5).",
+    "Inhalte an das Cockpit-Modell angepasst: „Gute Liefertreue ggü. Wettbewerb“ (Stärke) entfällt (Liefertreue 85,1 %); neu z. B. „Zinkpreis +35 %“, „Steigende Zinsen“, „Strengere Kreditvergabe“, „Rendite zu gering“. Texte gekürzt; „Digital GmbH“ → „Digitalanbieter übernehmen“.",
+    "Jedes der 19 Roadmap-Projekte ist genau einer Strategie zugeordnet; zwei Strategien ohne Projekt (Beschwerdemanagement, Zweitlieferanten für Zink) sind mit „–“ markiert. Strategien des Originals ohne Roadmap-Projekt (z. B. LT30, LT51–53, engere Kommunikation mit Subunternehmern, Weiterbildung) entfallen bzw. sind zusammengefasst.",
+    "Interaktion: Datenschnitt Strategietyp; Klick auf einen Faktor zeigt die Strategien, die ihn nutzen bzw. abwehren, Klick auf eine Strategie ihre Faktoren.",
+    "Ankreuzfelder, Symbole, Bildlaufleisten und der große Titel „SWOT-Analyse“ entfallen."
+   ],
+   "alt": "SWOT-Analyse zum 30.06.2027 als Matrix. Oben sieben Stärken und acht Schwächen, links sechs Chancen und acht Risiken, jeweils mit ihrer Bewertung von 1 bis 10 als Zahl und Balken; in den Feldern SO, WO, ST und WT stehen 21 Strategien mit dem Fertigstellungsgrad des zugehörigen Projekts. Die meisten Strategien (WO) sollen Schwächen im Online-Vertrieb und Service mit Chancen beheben; zwei Strategien haben noch kein Projekt."
+  },
+  "3.104": {
+   "status": "pruefung",
+   "datei": "Marktwachstum-Marktanteil-Matrix_BCG-Matrix",
+   "kommentare": [
+    "Aufbau wie im Original: zwei Portfolios (Ist und Ziel) und die Werte als Tabelle; die sechs SGE sind die sechs Business Units des Cockpit-Modells. „Plan“ als „Ziel 2030“ gedeutet; im Ziel-Portfolio zeigt ein Punkt mit Linie die Position 2027.",
+    "Werte aus dem Cockpit-Modell (Marktdaten je Business Unit) und dem Bereichsmodul: Umsatz 2027 = Hochrechnung 252,5 Mio. €, Ziel 2030 289,0 Mio. € (Zielwachstum je Business Unit), Zielmarktanteil = Zielumsatz / Marktvolumen 2030. Die Originalwerte (SGE 1–6, 42,5 bis 5,8 Mio. €; Plan-SGE 2 mit 0,0 Mio. €) passen nicht zum Cockpit und entfallen.",
+    "Darstellung: eine Farbe für alle Einheiten (Ist gefüllt, Ziel weiß mit Kontur) statt sechs Farben mit Legende „SGE 1…6/Series3“; Beschriftung direkt am Kreis; relativer Marktanteil logarithmisch (0,25–4), wie in der BCG-Matrix üblich und im Standardvisual einstellbar.",
+    "Trennlinien: relativer Marktanteil 1,0 und umsatzgewichtetes Ø Marktwachstum (3,1 % bzw. 2,9 %) – im Original ohne erkennbare Grenze beim Wachstum. Ergebnis: Steuerungsmodule, Möbelantriebe, Objektprojekte = Question Marks, Ersatzteile = Star, Auszugssysteme = Cash Cow, Klappenantriebe = Poor Dog; bis 2030 wechselt keine Einheit das Feld (Frage an den Autor: soll ein Feldwechsel, z. B. Steuerungsmodule zum Star, als Ziel gesetzt werden?).",
+    "Feldnamen englisch wie im Original (Question Marks, Stars, Cash Cows, Poor Dogs); Firmenname und Schaltfläche „Produktlebenszyklus“ entfallen, Datenschnitt Geschäftsbereich statt Firma/BU/Jahr."
+   ],
+   "alt": "BCG-Matrix der sechs Business Units zum 30.06.2027. Links die Ist-Positionen 2027 nach relativem Marktanteil (logarithmisch) und Marktwachstum mit dem Umsatz als Kreisfläche: drei Question Marks, Ersatzteile als Star, Auszugssysteme als Cash Cow und Klappenantriebe als Poor Dog. Rechts die Zielpositionen 2030 mit dem Weg von 2027 – keine Einheit wechselt das Feld; unten die Werte als Tabelle mit Umsatz, Marktwachstum und Marktanteilen."
+  },
+  "3.105": {
+   "status": "pruefung",
+   "datei": "Marktattraktivitaet-Wettbewerbsstaerke-Matrix_McKinsey-Matrix",
+   "kommentare": [
+    "Aufbau wie im Original: zwei Portfolios (Ist 2027, 2030) und die Tabelle; die SGE sind die sechs Business Units des Cockpits (Original: fünf SGE). Marktattraktivität = Ergebnis der Marktanalyse (Abb. 3.100), Wettbewerbsstärke = Ergebnis der Unternehmensanalyse (Abb. 3.102) je Business Unit – im Original passten diese Werte nicht zu den Analyseseiten (z. B. SGE 1: 7,03 dort, 8,12 hier).",
+    "„Plan“ als 2030 gedeutet: Wettbewerbsstärke = Ziel 2030, Marktattraktivität = gewähltes Szenario 2030 (neuer Datenschnitt pessimistisch/realistisch/optimistisch).",
+    "ROI je SGE ersetzt durch die Rendite DB III / Umsatz je Business Unit (ROI gibt es im Modell nur für das Unternehmen); Umsatz Januar–Juni Ist mit Abweichung zum Plan (Summe 128,0 Mio. € wie im Start-Cockpit). Original-Widersprüche wie SGE 3 mit 0,0 Mio. € Umsatz entfallen.",
+    "Achsen als Ausschnitt (Wettbewerbsstärke 5–10, Marktattraktivität 4,5–8,4), weil alle Einheiten im mittleren und oberen Bereich liegen; Grenze zum oberen Drittel (6,67) gestrichelt, Ausschnitt im Achsentitel genannt. Bitte prüfen, ob für das Buch die volle Skala 0–10 gewünscht ist.",
+    "Normstrategie (Investieren, Selektiv, Abschöpfen) aus den Dritteln beider Achsen als Spalte; 2027: vier Einheiten investieren, Auszugssysteme und Objektprojekte selektiv; 2030 alle im Feld Investieren.",
+    "Eine Farbe statt fünf, Beschriftung am Kreis, keine Legende, kein Firmenname; Abweichungen als Balken nach Wirkung statt roter/grüner Zellbalken."
+   ],
+   "alt": "McKinsey-Matrix der sechs Business Units zum 30.06.2027. Links die Ist-Positionen nach Wettbewerbsstärke und Marktattraktivität mit dem Umsatz als Kreisfläche – vier Einheiten im Feld Investieren, Auszugssysteme und Objektprojekte im Feld Selektiv; rechts die Positionen 2030 mit dem Ziel der Wettbewerbsstärke, alle im Feld Investieren. Unten eine Tabelle mit Umsatz und Rendite gegenüber Plan sowie den Portfoliowerten und der Normstrategie je Business Unit."
+  },
   "3.108": {
    "status": "pruefung",
    "datei": "Vertrieb_Start-Cockpit",
@@ -2602,6 +2664,42 @@
    ],
    "alt": "Auftragsanalyse des Vertriebs für das Produktgeschäft: Ein Säulendiagramm stellt Auftragseingang und Abgang je Monat von Juli 2026 bis Juni 2027 gegenüber; im Juni liegt der Eingang mit 19,2 Mio. € unter dem Abgang von 21,1 Mio. €. Ein zweites Diagramm zeigt den Auftragsbestand am Monatsende, der Ende Juni 9,6 Mio. € beträgt und rund zehn Arbeitstage reicht. Die aufklappbare Matrix der Produkthierarchie nennt Umsatz, Auftragseingang, Book-to-Bill, Auftragsbestand, durchschnittlichen Monatsumsatz und die Reichweite als Balken; Ersatzteile haben die kürzeste, Tischantriebe die längste Reichweite."
   },
+  "3.115": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Angebotsanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Angebote des Produktgeschäfts, bereich_vertrieb_b.angebote()): Trefferquote Januar–Juni 2027 35,5 % nach 39,5 % (Anzahl), Auftragseingang der gewonnenen Angebote = Auftragseingang 116,6 Mio. €, 1.035 offene Angebote (36,5 Mio. €) am 30.06.2027.",
+    "Torte Hit-/Lostrate (7,1 %/92,9 %) ersetzt durch Trefferquote je Monat gegen den Vorjahresmonat; Liniendiagramm gewonnen/verloren in Rot/Grün und Endbestand auf einer Achse ersetzt durch Eingang nach oben, Entscheidungen nach unten (gewonnen/verloren in Grau), Bestand als Zahlenzeile.",
+    "Je Produkt zwei Zeilen (Anzahl, Umsatz) ersetzt durch Datenschnitt Kennzahl Anzahl | Wert; gelb/grün/rosa gefärbte Hitrate durch Balken, ΔVJ nach Wirkung gefärbt.",
+    "Verlustgründe des Modells (Preis, Lieferzeit, Technik, Rahmenvertrag eines Wettbewerbers, Projekt verschoben) statt „Preis zu hoch, keine Verfügbarkeit, fehlende Funktionen, unbekannt“; Datenschnitte Angebotstyp und Verkäufer entfallen (Verkäufer siehe Abb. 3.119).",
+    "Annahme: Offene Angebote über den Stichtag fortgeschrieben (Basis lieferte im Juni nur ein Viertel des üblichen Bestands, weil Aufträge nach dem Stichtag fehlen) – Regel in README_vertrieb_b.md."
+   ],
+   "alt": "Cockpitseite Vertrieb mit Angebotseingang und entschiedenen Angeboten je Monat von Juli 2026 bis Juni 2027 samt offenen Angeboten am Monatsende, daneben die Trefferquote je Monat im Vergleich zum Vorjahresmonat. Darunter eine aufklappbare Tabelle nach Produktgruppen mit entschiedenen und gewonnenen Angeboten, Trefferquote, Abweichung zum Vorjahr, Bearbeitungsdauer und Verlustgründen für Januar bis Juni 2027; die Trefferquote sinkt von 39,5 auf 35,5 Prozent, häufigster Verlustgrund ist der Preis."
+  },
+  "3.116": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Verkaufschancen",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (bereich_vertrieb_b.verkaufschancen(): jedes Angebot ist eine Chance ab Stufe Angebot, dazu früh ausgeschiedene Chancen): Abschlussquote Januar–Juni 2027 17,0 % (Vorjahr 17,9 %), gewonnene Chancen = Auftragseingang 116,6 Mio. €.",
+    "Stufenreihe des Originals (Aufnahme, Selektion, Projektierung, Verhandlung, Angebot, Auftrag) in Prozessfolge gebracht: Angebot vor Verhandlung – bitte fachlich bestätigen.",
+    "Hitrate-Ampeltabelle, Säulen gewonnen grün/verloren rot und gestapelter Balken der Verweildauer zusammengeführt: weiter/ausgeschieden in Grau, darunter Übergangsquote, ΔVJ (nach Wirkung) und Ø Verweildauer; Auftrag zeigt Abschlussquote und Σ Verweildauer.",
+    "Original-Werte widersprachen sich (700 gewonnene Aufnahmen bei 87 %, 100 % beim Auftrag); Quoten jetzt Übergangsquoten, deren Produkt die Abschlussquote ergibt.",
+    "Ergänzt: offene Chancen am 30.06.2027 je Stufe (Pipeline 2.108 Chancen, gewichtet mit 5–70 %) und Tabelle nach Produktgruppen; Filter Prozessstufe, Orga-Einheit, Verkäufer und Datum entfallen (Zeitraum im Untertitel)."
+   ],
+   "alt": "Cockpitseite Vertrieb mit dem Verkaufstrichter über sechs Prozessstufen von der Aufnahme bis zum Auftrag: je Stufe weitergeführte Chancen nach oben, ausgeschiedene nach unten, darunter Übergangsquote, Abweichung zum Vorjahr und Verweildauer. Rechts die offenen Chancen am Stichtag je Stufe mit gewichtetem Wert, unten eine Tabelle nach Produktgruppen; 17 Prozent der Chancen werden Auftrag, die meisten scheiden in der Verhandlung aus."
+  },
+  "3.117": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Verkaufspreisanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Produktgeschäft, Umsatz Januar–Juni 2027 116,7 Mio. €): VK-Netto 2027 +3,3 % zum Vorjahr bei Zinkpreis +17 bis +35 % – Preiserhöhung deckt den Materialanstieg nicht (Geschichte des Modells).",
+    "Durchschnittspreise über das ganze Sortiment (VK Brutto 12,7 €) ersetzt durch Preisindex mit festen Mengen 2026 (Ø VK-Netto 2026 = 100) für VK-Netto, Listenpreis und Marktpreis; VK-Brutto-Säulen entfallen (Rabatte siehe Abb. 3.118).",
+    "Doppelachse Δ% VK-Netto / Δ% Zink / Zink €/t ersetzt durch gruppierte Säulen Veränderung zum Vorjahresmonat auf einer Achse; Leermonate Juli–Dezember entfallen.",
+    "Tabelle: „EK-Volumen“ des Originals ist Verkaufsumsatz; je Knoten Preis- und Mengeneffekt in Tsd. € (Summe = Δ Umsatz), Preis %, Menge %, Abstand zum Markt; Hierarchie Produktgruppe › Artikelgruppe (Artikelebene in der CSV).",
+    "Annahme: Marktpreise als erfundene Preisbeobachtung des Vertriebs (Wettbewerber geben Zink 2027 weiter: Zinkprodukte +7–9 %, übrige +2,5–4,5 %); Filter Firma/Organisation entfallen."
+   ],
+   "alt": "Cockpitseite Vertrieb mit dem Preisindex des eigenen Netto-Verkaufspreises, des Listenpreises und der Marktpreise von Januar 2026 bis Juni 2027 und der Veränderung von Verkaufspreis und Zinkpreis zum Vorjahresmonat. Darunter zerlegt eine Tabelle nach Produktgruppen die Umsatzveränderung Januar bis Juni 2027 in Preis- und Mengeneffekt; die Preise steigen um 3,3 Prozent, der Zinkpreis um bis zu 35 Prozent, und die eigenen Preise liegen unter dem Markt."
+  },
   "3.123": {
    "status": "pruefung",
    "datei": "Start-Cockpit_des_operativen_Produktions-Controllings",
@@ -2691,6 +2789,54 @@
    ],
    "alt": "Gesamtanlageneffektivität Januar–Juni 2027 mit Datenschnitten Werk, Anlagengruppe und Anlage: oben links Bullet-Charts für OEE (46,3 %, Plan 46,9 %), Verfügbarkeit (62,3 %), Leistungsgrad (75,2 %) und Qualitätsrate (98,7 %), darunter ein waagerechter Wasserfall von der Plankapazität über Rüst-, Stör- und Leerzeit, Leistungs- und Qualitätsverlust zur Gutzeit, die der OEE entspricht. Rechts vier kleine Säulendiagramme mit den Monatswerten 2027 von OEE und Teilgraden gegen Plan; die OEE sinkt im 2. Quartal."
   },
+  "3.130": {
+   "status": "pruefung",
+   "datei": "Anlagenauslastung_-_Nutzzeiten",
+   "kommentare": [
+    "Gestapelte Flächen (Ist, Plan, 2-S, Max addiert, obwohl ineinander enthalten; Ist ab Juli = 0) → Säulen Belegungszeit Ist/Forecast vor Plan, Plan- und Schichtkapazität als Stufenlinien.",
+    "„Auslastungsgrad 58,9 %“ des Originals ist im Modell der Anlagenauslastungsgrad (Belegung / Kalenderzeit); daneben Auslastungsgrad zur Plankapazität 91,6 % und Rüstquote als kompakte Bullet-Charts mit Plan und Vorjahr – beide Bezugsgrößen jetzt benannt.",
+    "Tabelle: Anlagennamen statt „Anlage 1–16“, nach Anlagengruppen gegliedert, Auslastung zur Plankapazität und zur Kalenderzeit als Balken ab null statt Ampelzellen; Kalender-, Schichtkapazität, Auslastung zur Schichtkapazität („2-Schicht-Betrieb“), Lauf- und Störzeit im Tooltip. „Auftragszeit“ = Belegungszeit.",
+    "Zeitraum umschaltbar Juni / Januar–Juni 2027 (Original: Datum 01.06.–30.06.); Filter Kostenstelle, Schicht-, Anlagen-, Wartungstyp entfallen (Wartung auf Abb. 3.131).",
+    "Modell: die meisten Anlagen laufen im 3-Schicht-Betrieb (Original 2-Schicht); Zahlen der Tabelle (z. B. Summe Plankapazität 27.191 h) durch Modellwerte ersetzt."
+   ],
+   "alt": "Anlagenauslastung und Nutzzeiten Januar–Juni 2027: links eine Tabelle der 16 Anlagen nach Anlagengruppen mit Plankapazität, Belegungszeit, Auslastung zur Plankapazität und zur Kalenderzeit als Balken, Rüstzeit und Rüstquote (Summe 92 % bzw. 59 %). Rechts Bullet-Charts für Anlagenauslastungsgrad 58,9 %, Auslastungsgrad 91,6 % und Rüstquote 19,3 % gegen Plan und Vorjahr sowie die Belegungszeit je Monat 2027 als Säulen gegen Plan mit Plan- und Schichtkapazität als Linien."
+  },
+  "3.131": {
+   "status": "pruefung",
+   "datei": "Anlagenauslastung_-_Leerzeiten_und_Instandhaltung",
+   "kommentare": [
+    "Tabelle je Anlage (Namen statt „Anlage 1–16“, nach Gruppen) mit Leerzeit, Störungen, Störzeit, Instandhaltung (Wartung + Inspektion + Reparatur), Δ zum Plan als Abweichungsbalken und Ausfallquote; Rot-Gelb-Grün-Zellen entfallen, Einzelstunden im Tooltip.",
+    "Torte „Wartungstyp“ → Balken (Reinigung, Pflege, Messwerte, Füllstände, Prüfung Anlagenteile, Sonstiges); Wartungstyp-Anteile je Anlage neu im Bereichsmodul (Abschnitt 7 README_produktion_a.md).",
+    "„Störungs- u. Instandhaltungsquote“ heißt hier Ausfallquote = (Störzeit + geplante Instandhaltung) / Schichtkapazität: 13,4 % statt 3,3 % im Original – im Modell hat 2027 viele Störungen (Druckgießzelle 2, Bearbeitungszentrum 1); 3,3 % passten auch im Original nicht zu den Tabellenwerten. Dazu Störungsquote und Leerzeitquote als kompakte Bullet-Charts.",
+    "Annahmen: Reparatur ≈ 45 % der Störzeit, Inspektion ≈ 26 % der geplanten Instandhaltung; „Ersatzteilbedarf (€)“ steht als Instandhaltungskosten auf Abb. 3.132; „h ohne Beschäftigung“ = Leerzeit.",
+    "Zeitraum umschaltbar Juni / Januar–Juni 2027; Filter Kostenstelle, Schicht-, Anlagen-, Wartungstyp entfallen."
+   ],
+   "alt": "Leerzeiten und Instandhaltung der 16 Anlagen Januar–Juni 2027: links eine Tabelle mit Leerzeit, Anzahl Störungen, Störzeit, Instandhaltungsstunden, Abweichung zum Plan als Balken und Ausfallquote (Summe 763 Störungen, 13,4 %); Druckgießzelle 2 und Bearbeitungszentrum 1 fallen mit der meisten Störzeit auf. Rechts Ausfall-, Störungs- und Leerzeitquote gegen Plan und Vorjahr sowie die Wartungs- und Inspektionsstunden nach sechs Wartungstypen."
+  },
+  "3.132": {
+   "status": "pruefung",
+   "datei": "Anlagenauslastung_-_Anlagekosten_zur_Auslastung",
+   "kommentare": [
+    "Tabelle je Anlage mit Anschaffung, AK, Restwert, Anlagenkosten, Kosten je Belegungsstunde und Abweichung zum Plan als Balken, Auslastungsgrad; Nutzungsdauer, Restlaufzeit, kum. Abschreibung, Kostenarten im Tooltip; Ampelfarben entfallen.",
+    "„Kosten pro Auftragszeit 39,77 €/h“ → Kosten je Belegungsstunde 135 €/h (Modell): Anlagenkosten = Abschreibung + Energie + Betriebsstoffe/Werkzeuge + Instandhaltung (Fremd + ILV), aus der Kostenstellenrechnung auf die Anlagen geschlüsselt (Energie nach kW × Laufzeit); Original-Summe 345.357 € passte nicht zu 39,77 €/h × 20.970 h.",
+    "„Betriebskosten/Wartung/Reparaturkosten je Periode“ → Kostenarten Energie, Betriebsstoffe/Werkzeuge, Instandhaltung (Wartung und Reparatur zusammen, Stunden auf Abb. 3.131).",
+    "Restlaufzeit-Diagramm in fünf Klassen in natürlicher Reihenfolge, einfarbig; Anlagen je Klasse im Tooltip.",
+    "Anschaffungsdaten und AK aus den Stammdaten des Cockpit-Modells (Original: andere Beträge, Restwerte teils negativ)."
+   ],
+   "alt": "Anlagenkosten zur Auslastung Januar–Juni 2027: links eine Tabelle der 16 Anlagen mit Anschaffungsdatum, Anschaffungskosten, Restwert, Anlagenkosten, Kosten je Belegungsstunde, Abweichung zum Plan als Balken und Auslastungsgrad (Summe 5,5 Mio. €, 135 €/h); die Pulverbeschichtungsanlage hat die teuerste Stunde. Rechts Kosten je Belegungsstunde, Anlagenkosten und Auslastungsgrad gegen Plan und Vorjahr sowie die Zahl der Anlagen nach Restlaufzeitklassen."
+  },
+  "3.133": {
+   "status": "pruefung",
+   "datei": "Fertigungsmitarbeiter",
+   "kommentare": [
+    "Zwei Balken mit roter Linie → vier Bullet-Charts (Produktivquote, Leistungsgrad, Arbeitsproduktivität, Mehrarbeitsquote) mit Plan und Vorjahr; Stundenlinien über das ganze Jahr mit Forecast und direkter Beschriftung statt Legende.",
+    "Werte aus dem Personal des Cockpit-Modells: Produktivquote 72,1 % (wie Original), Arbeitsproduktivität 228 €/h (Original 52,3 €/h; gleiche Definition wie Abb. 3.128), Leistungsgrad 92,7 % (Original 105,4 %) = Vorgabezeit (Bruttomenge × Plan-Stunden je Stück) / produktive Stunden – neu definiert, bitte bestätigen.",
+    "Matrix nur mit den fünf Fertigungskostenstellen; Arbeitsplatz- und Mitarbeiterzeilen des Originals entfallen (personenbezogene Leistungsdaten, im Modell nicht geführt) – bitte bestätigen.",
+    "Spalten: Plan-/Ist-Produktivquote mit Abweichungsbalken statt Datenbalken und Ampelskala; Fehlzeiten zusammengefasst (Urlaub, Krankheit, Sonstiges im Tooltip); neu Leiharbeit (Fremdeinsatz 20,6 % in der Fertigung); „Std. mit Zuschlag“ = Mehrarbeit.",
+    "Filter Kostenstellengruppe, Mitarbeitergruppe, Berufsgruppe, Arbeitsplatz, Qualifikation, Schicht entfallen; Datenschnitte Werk, Kostenstelle, Zeitraum."
+   ],
+   "alt": "Fertigungsmitarbeiter Januar–Juni 2027: oben links Bullet-Charts für Produktivquote (72,1 %, über Plan), Leistungsgrad (92,7 %, unter Plan), Arbeitsproduktivität (228 € je produktive Stunde) und Mehrarbeitsquote (9,3 %), oben rechts Soll-, Ist-, produktive und indirekte Stunden je Monat 2027 mit Forecast. Unten eine Matrix der fünf Fertigungskostenstellen mit Soll-, Ist-, produktiven und indirekten Stunden, Plan- und Ist-Produktivquote samt Abweichung, Mehrarbeit, Fehlzeiten und Leiharbeit."
+  },
   "3.138": {
    "status": "pruefung",
    "datei": "Einkauf_Start-Cockpit",
@@ -2768,6 +2914,57 @@
    ],
    "alt": "Einkäuferanalyse für 2027: zwei Säulendiagramme zeigen das EK-Volumen je Monat und kumuliert neben Plan und Vorjahr (71,5 Mio. € bis Juni, 2,3 % über Plan). Darunter eine Tabelle der drei Einkäufergruppen mit ihren sechs Einkäufern: Trend, Ist, Plan, Vorjahr, Planabweichung als Balken, Bestellungen, durchschnittlicher Bestellwert, Saving und Saving-Quote. Die größte Planabweichung hat Herr Maier mit +1.280 T€; die Saving-Quoten reichen von 2,5 % bis 3,5 % bei einem Ziel von 3,0 %."
   },
+  "3.144": {
+   "status": "pruefung",
+   "datei": "Einkauf_Einkaufspreisanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: EK-Volumen Januar–Juni 71,5 Mio. € gegenüber 58,9 Mio. € im Vorjahr, zerlegt in Mengeneffekt +6,9 und Preiseffekt +5,7 Mio. € (zum Plan: +0,8 / +0,8 Mio. €); stärkster Preistreiber Zinklegierung +1.969 T€ (+26,6 % je t). Das Original (EK-Volumen 9,3 Mio. €, −9,1 % zum Vorjahr) passte nicht zum übrigen Zahlenwerk.",
+    "Preisentwicklung: Ø EK-Netto-Preis eines wählbaren Artikels je Monat 2027 (Plan als Rahmen, Ist/Forecast, Vorjahr als Strich), für die Zinklegierung zusätzlich der Börsenpreis als Linie im selben Maßstab (€/t). „POG“ (Preisobergrenze) und „Ø Marktpreise“ des Originals sind durch Planpreis und Börsenpreis ersetzt; die Bezeichnung „LME“ entfällt.",
+    "Rechtes Diagramm (Preisveränderung EK-Netto zum Zink mit zweiter Achse) ersetzt durch eine Brücke Vergleichswert → Mengeneffekt → Preiseffekt → Ist; Vergleich per Schalter Vorjahr (wie im Original) oder Plan.",
+    "Tabelle: eine Zeile je Artikel statt drei (Ø EK-Netto, Menge, EK-Volumen) mit Einheit, Menge, ΔMenge %, Ø Preis, ΔPreis %, EK-Volumen Ist/Vergleich, Mengen- und Preiseffekt. Preise nur je Artikel – kein Ø Preis über verschiedene Einheiten (im Original 9,86 € „Gesamt“).",
+    "Wirkung: Preiseffekt und ΔPreis % rot bei Anstieg; Mengeneffekt neutral grau (folgt der Produktion). Frage an den Autor: Ist diese Trennung gewünscht?",
+    "Filter Einkäufer und Lieferantenland bleiben; Produktgruppe, Organisation, Bestelltyp, Region, Monat und Jahr entfallen."
+   ],
+   "alt": "Einkaufspreisanalyse Januar bis Juni 2027: Links der durchschnittliche EK-Netto-Preis der Zinklegierung je Monat 2027 gegen Plan, Vorjahr und Börsenpreis; im Juni 3.934 €/t, 28 % über Plan und 35 % über Vorjahr. Rechts eine Brücke vom EK-Volumen des Vorjahres (58,9 Mio. €) über den Mengeneffekt (+6,9) und den Preiseffekt (+5,7) zum Ist (71,5 Mio. €). Unten die Warengruppen mit aufgeklappten Metallen: Menge, Preis, EK-Volumen und die beiden Effekte je Artikel; den größten Preiseffekt hat die Zinklegierung mit +1.969 T€."
+  },
+  "3.145": {
+   "status": "pruefung",
+   "datei": "Einkauf_Konditionenanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: Verhandlungsbasis 73,8 Mio. €, Saving 2,3 (3,1 %), Skonto 1,0 (1,4 %), Bonus 1,5 (2,0 %), Einsparung gesamt 4,8 Mio. € = 6,5 %, EK-NN 69,0 Mio. €. Die Quoten des Originals (5,8 / 1,3 / 6,6 / 13,7 %) widersprachen der Saving-Quote 3,0 % des Start-Cockpits.",
+    "Säulen „Einsparung in %“ ersetzt durch Bullet-Charts der vier Quoten mit Plan (Saving: Ziel 3 %) und Vorjahr; Abweichungen in %-Pkt., höhere Quote günstig.",
+    "Wasserfall: zeigt nur die Einsparung (Saving + Skonto + Bonus = Einsparung gesamt) ab null; im Original begann er bei der Verhandlungsbasis, die Schritte waren kaum sichtbar und rot gefüllt. Verhandlungsbasis und EK-NN stehen in der Botschaft und im Tooltip.",
+    "Tabelle Warengruppe › Lieferant (statt „Lieferantengr. I“) mit allen Spalten des Originals, Saving % gegen Ziel gefärbt, Einsparung % als Balken; neu: vereinbartes Zahlungsziel. Aussage: 13 von 29 Lieferanten unter dem Saving-Ziel, 9 ohne Skonto.",
+    "Filter: Einkäufer, Lieferantenland, Zeitraum (Juni oder Januar–Juni) statt Datumsfeldern; Organisation, Bestelltyp, Produktgruppe, Region entfallen."
+   ],
+   "alt": "Konditionenanalyse des Einkaufs für Januar bis Juni 2027: Ein Wasserfall zeigt die Einsparung gegenüber der Verhandlungsbasis aus Saving (2,3 Mio. €), Skonto (1,0) und Bonus (1,5), zusammen 4,8 Mio. € oder 6,5 %. Daneben vier Bullet-Charts der Quoten mit Plan und Vorjahr; die Saving-Quote liegt mit 3,1 % knapp über dem Ziel von 3 %. Unten eine Tabelle der Warengruppen mit den Lieferanten der Metalle: Verhandlungsbasis, Saving, EK-Netto, Skonto, Bonus, EK-NN, Einsparung und Zahlungsziel."
+  },
+  "3.146": {
+   "status": "pruefung",
+   "datei": "Einkauf_Lieferantenanalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: 29 Lieferanten mit EK-Volumen Plan/Ist (71,5 Mio. €, wie Start-Cockpit), Bestellungen, Saving-Quote, Liefertreue, Lieferzeit und Reklamationsquote. Original: Summe der Lieferanten 8,6 Mio. €, Diagramme 1,5 Mio. €.",
+    "Linkes Diagramm (EK-Volumen kumuliert) bleibt, jetzt mit Forecast und Plan als Rahmen; das zweite Volumendiagramm des Originals ist durch ein Lieferantenportfolio ersetzt (Liefertreue gegen Reklamationsquote, Kreisfläche = EK-Volumen, Ziellinien 90 % und 10 %).",
+    "Annahme, bitte prüfen: Zielwert Reklamationsquote der Lieferanten 10 % (im Bereichsmodul festgelegt, kein Wert im Original). Ergebnis: kein Lieferant erfüllt beide Ziele – Liefertreue im Modell 73,5 %, Reklamationsquote 17,9 % (Anteil reklamierter Lieferungen).",
+    "Die zweite Tabelle (Artikel eines Lieferanten) ist als Drill-down in die Lieferantentabelle integriert; die zehn größten Lieferanten einzeln, übrige zusammengefasst, alle Spalten sortierbar.",
+    "Spalten „EK-Mengen“ und „Ø EK-Netto“ entfallen (Summen und Durchschnitte über Artikel verschiedener Einheiten); Farbskalen ersetzt durch Schriftfarbe gegen Ziel bzw. Liefertreue-Balken mit Ziellinie.",
+    "Filter: Warengruppe, Einkäufer, Lieferantenland, Monat; Organisation, Bestelltyp, Region, Lieferantengruppe und Jahr entfallen."
+   ],
+   "alt": "Lieferantenanalyse Januar bis Juni 2027: Links das kumulierte EK-Volumen 2027 gegen Plan und Vorjahr (71,5 Mio. € bis Juni, 2,3 % über Plan). Rechts ein Lieferantenportfolio mit Liefertreue auf der waagerechten und Reklamationsquote auf der senkrechten Achse, Kreisfläche nach EK-Volumen; kein Lieferant erreicht zugleich 90 % Liefertreue und höchstens 10 % Reklamationen. Unten die zehn größten Lieferanten mit EK-Volumen Plan und Ist, Bestellungen, Saving-Quote, Liefertreue, Lieferzeit und Reklamationsquote; die fünf größten bündeln 45 % des Volumens."
+  },
+  "3.147": {
+   "status": "pruefung",
+   "datei": "Einkauf_Lageranalyse",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell: RHB-Bestand Ende Juni 7,8 Mio. € (= Bilanzposition RHB), Höchststand April 10,5 Mio. € (+13,4 % zum Plan), Ø Bestand +4,7 % zum Plan, Kapitalbindungskosten 366 T€ (Plan 349). Formeln im Bereichsmodul (lager_kennzahlen); kalkulatorischer Zinssatz 8 % als Annahme.",
+    "Diagramm: Monatsendbestand mit Plan (Rahmen), Ist/Forecast und Vorjahr (Strich), Reichweite in Tagen als Zahl unter den Monaten – statt Zugang/Abgang/Endbestand mit zwei Linien auf zwei Achsen (Reichweite in Monaten). Zugang und Verbrauch stehen im Tooltip.",
+    "Bullet „Kapitalbindungskosten“ ersetzt durch eine Kennzahlentabelle (Bestand, Ø Bestand, Reichweite, Umschlag, Lagerdauer, Kapitalbindungskosten) mit Plan, Vorjahr und ΔPL nach Wirkung.",
+    "Artikeltabelle Warengruppe › Einkaufsartikel (23 Artikel mit Lager; Fremdleistungen und Handelswaren ohne Lager): Bestandsmenge mit Einheit nur je Artikel, Werte in T€, ΔPL der Reichweite als Balken. Die zweite Tabelle (Lagerort/Lagerplatz) wird zum Datenschnitt Lager; das Modell kennt zwei Rohstofflager ohne Lagerplätze.",
+    "Hinweis Basismodell: Plan-Bestand je Artikel (einkauf.bestand_wert plan, 30.06.: 7,83 Mio. €) weicht von der Plan-Bilanz RHB (7,45 Mio. €) ab – die Seite nutzt die Artikelwerte. Bitte im Basismodell abstimmen.",
+    "Original widersprüchlich (Reichweite 78,9 Tage neben Lagerdauer 27,9 Tage, Tonnen über alle Artikel summiert) – nicht übernommen."
+   ],
+   "alt": "Lageranalyse der Roh-, Hilfs- und Betriebsstoffe 2027: Säulen zeigen den Bestand zum Monatsende gegen Plan und Vorjahr mit der Reichweite in Tagen darunter; der Bestand erreicht im April 10,5 Mio. € und sinkt bis Juni auf 7,8 Mio. €. Rechts eine Tabelle der Lagerkennzahlen für Januar bis Juni: Ø Bestand 9,14 Mio. € (+4,7 % zum Plan), Umschlagshäufigkeit 9,4, Lagerdauer 38,7 Tage, Kapitalbindungskosten 366 T€. Unten die Warengruppen mit den Artikeln der Metalle: Bestand, Umschlag, Reichweite und ihre Abweichung vom Plan, Bestellungen, Lieferzeit und Zinskosten."
+  },
   "3.150": {
    "status": "pruefung",
    "datei": "Projekte_Start-Cockpit",
@@ -2818,7 +3015,7 @@
     "Kommentar und Maßnahmen getrennt: Kommentar in Sätzen mit Verfasserin und Datum, Maßnahmen als Tabelle mit Ticket, verantwortlicher Stelle, Termin und Status (im Original „Wer/Wann“ im Fließtext, Tickets als lose Liste). Texte werden im Bereichsmodul aus der Lage des Projekts erzeugt (CPI, Verzug, überfällige Rechnungen, größtes Risiko).",
     "Die Personenwertung „Der Projektleiter ist zu unerfahren“ und die Symbole (Lautsprecher, Papierkorb, Bearbeiten) wurden nicht übernommen.",
     "Frage an den Autor: Soll die Erfassung von Kommentaren (Schreibfunktion) in der HTML-Fassung angedeutet werden?",
-    "Neu gebaut nach Aktualisierung der gemeinsamen Projekt-Hilfsfunktionen (Wirkungsfarbe je Zeile, Zeilenklassen); Inhalt und Zahlen unverändert."
+    "Neu gebaut nach Aktualisierung der gemeinsamen Projekt-Hilfsfunktionen und gekürzten Risikotexten (Maßnahme aus dem größten Netto-Risiko); Druckfassung P2605 unverändert."
    ],
    "alt": "Steckbrief des Projekts P2605 Schulcampus Nord zum 30.06.2027: eine Kennzahlenzeile (69 % fertig, CPI 0,90, SPI 0,85, 60 Tage Verzug, DB II laut Forecast −399 T€), darunter Stammdaten zu Auftrag, Kunde und Objekt, Verantwortlichen und Terminen (Laufzeit 475 statt 422 Tage). Unten links der Kommentar des Projektcontrollings zu Ursachen der Kostenüberschreitung, rechts vier Maßnahmen mit Ticket, verantwortlicher Stelle, Termin und Status."
   },
@@ -2847,6 +3044,45 @@
     "Hinweis Modell: Bei jungen Projekten (Klinik West, Hotel Altstadt) liegen die Ist-Stunden fast 40 % unter Soll, weil das Modell die Montagestunden nach Leistungsanteil verteilt – bitte prüfen, ob so gewollt."
    ],
    "alt": "Oben eine Tabelle der neun 2027 laufenden Objektprojekte mit Montagestunden (Soll, Ist, Abweichung) sowie Beginn und Ende laut Plan und Ist/Forecast; sieben Projekte enden später als geplant, am stärksten das Klinikum Ost mit 65 Tagen. Unten der Terminplan des Schulcampus Nord als Gantt-Diagramm mit neun Vorgängen: Plan als umrandete Balken, Ist anthrazit bis zum Stichtag, Forecast grau, Überschreitungen rot; der zweite Bauabschnitt läuft, die Abnahme ist für den 28.12.2027 statt den 29.10.2027 zu erwarten."
+  },
+  "3.156": {
+   "status": "pruefung",
+   "datei": "Projekt-Finanzen",
+   "kommentare": [
+    "Forderungstabelle der neun 2027 laufenden Objektprojekte aus dem Cockpit-Modell (Original: elf Projekte NL Köln): Wert, Anzahlung, fakturierte Teilschluss-/Schlussrechnungen mit Fakturierungsgrad, erhalten, offen, Zahlungsgrad; Fakturierungsgrad der Summe 53,1 % wie im Start-Cockpit.",
+    "Offene Posten neu gegliedert: offen = nicht fällig + 1–30 Tage + über 30 Tage überfällig (Original: Stufen „> 10/> 30/> 50 Tage“, nicht fällige Posten nicht erkennbar). Gelb/Orange/Rot-Spalten ersetzt durch rote Schrift nur bei überfälligen Beträgen > 0.",
+    "Legende „AZ/TSR/SR“ ersetzt durch ausgeschriebene Spaltentitel; die einzelnen Rechnungen (Art, Datum, Fälligkeit, Zahlung) stehen im Tooltip.",
+    "Cashflow: kumulierter Projekt-Cashflow seit Projektbeginn je Monat 2027 (Einzahlungen inkl. Anzahlung − Einzelkosten; Anzahlung mit der Schlussrechnung verrechnet), Ist/Forecast vor Plan; Ende Juni 3,9 Mio. € gebunden statt 0,3 Mio. € Überschuss laut Plan. Original: Ist/Plan/FC in Schwarz/Blau/Grün, Ist ab Juli konstant fortgeschrieben, Spalte „GESAMT“ entfällt.",
+    "Annahme Modell: Zahlungen im Forecast/Plan nach Zahlungsziel 30 Tage (Forecast zuzüglich 14 Tage und kundenspezifischem Verzug); Einzelkosten zahlungswirksam im Monat der Entstehung.",
+    "Im Modell gibt es zum Stichtag nur Überfälligkeiten bis 30 Tage (2.120 T€) – die Spalte „über 30 Tage“ bleibt bei 0."
+   ],
+   "alt": "Oben eine Tabelle der neun 2027 laufenden Objektprojekte mit Wert, Anzahlung, fakturierten Beträgen, Zahlungen und offenen Forderungen zum 30.06.2027: 53 % des Werts sind fakturiert, 71 % davon bezahlt, von 5.098 T€ offenen Forderungen sind 2.120 T€ bis zu 30 Tage überfällig. Unten der kumulierte Projekt-Cashflow seit Projektbeginn je Monat 2027 als Säulen gegen den Plan: Ende Juni sind 3.942 T€ in den Projekten gebunden statt eines Überschusses von 252 T€; bis Dezember sinkt die Bindung laut Forecast auf 818 T€."
+  },
+  "3.157": {
+   "status": "pruefung",
+   "datei": "Projekt-Risiken",
+   "kommentare": [
+    "Risiken je Objektprojekt aus dem Cockpit-Modell (Standard P2605 Schulcampus Nord, 5 Risiken, Index brutto 62 → netto 43; Original P13 mit 7 Risiken, Index 86). Risikoindex = Summe Ausmaß × Eintritt, wie in Projektübersicht und Start-Cockpit.",
+    "Risikomatrix in der Bildsprache von Abb. 3.9.8.b: X Schadenspotenzial (Ausmaß), Y Eintrittswahrscheinlichkeit, Klassen 1–5, gestricheltes Raster, gefüllte Kreise vor und hohle Kreise nach der Maßnahme, Pfeil je Strategie; Rot-Gelb-Grün-Verlauf und bunte Blasen in € und % (Achsen des Originals vertauscht) entfallen. Schalter Brutto/Netto wie im Original.",
+    "Netto-Lage abgeleitet: Das Modell liefert nur den Netto-Index; Ausmaß und Eintritt netto werden je Strategie so bestimmt, dass ihr Produkt den Netto-Index ergibt (Vermeidung senkt den Eintritt, Transfer und Diversifikation das Ausmaß, Verminderung beide; Akzeptanz ohne Änderung) – daher teils nicht ganzzahlige Netto-Klassen im Tooltip.",
+    "Netzdiagramm ersetzt durch Balkenpaare brutto (gefüllt)/netto (hohl) je Kategorie; nicht bewertete Kategorien sind genannt.",
+    "Tabelle verdichtet: Risiko, Ursache und Wirkung, Ausmaß, Eintritt, Index brutto → netto, Strategie, Maßnahme, verantwortlich (Rollen statt Personen); Risikoart, Ausprägung, Schaden und Erwartungswert im Tooltip. Texte an Objektprojekte angepasst und gekürzt.",
+    "Filter auf Projekt und Risikokategorie reduziert (Projektleiter, Sparte, Gebäudetyp, Monat entfallen)."
+   ],
+   "alt": "Risiken des Projekts Schulcampus Nord zum 30.06.2027. Links eine Risikomatrix mit Schadenspotenzial und Eintrittswahrscheinlichkeit in fünf Klassen: fünf nummerierte gefüllte Kreise zeigen die Lage vor, hohle Kreise mit Pfeilen die Lage nach den Maßnahmen; der Risikoindex sinkt von 62 auf 43. Rechts der Index je Kategorie brutto und netto – die Vertragsqualität bleibt ohne Maßnahme bei 20. Unten eine Tabelle der Risiken mit Ursache, Bewertung, Strategie, Maßnahme und Verantwortung."
+  },
+  "3.158": {
+   "status": "pruefung",
+   "datei": "Projekt_Ressourcen",
+   "kommentare": [
+    "Stunden des Montageservice (Kostenstelle 5100) aus dem Cockpit-Modell, verteilt auf die sieben Niederlassungen des Cockpits (Original: zehn Städte) und drei Berufsgruppen; Summen = Kostenstelle, Produktivität 70,7 % wie im Start-Cockpit (Original: Summe 70,7 %, Köln 80,5 %).",
+    "Linien Soll/Ist/produktiv/indirekt ersetzt durch gestapelte Säulen der Ist-Stunden (produktiv, indirekt, Leerzeit) mit Soll als Strich; die im Original verborgene Lücke zwischen Ist und produktiv + indirekt heißt jetzt Leerzeit (Warten, Anfahrt) – im Modell 20 % der Ist-Stunden.",
+    "„Auslastungsgrad“ (Ist/Soll) heißt „Kapazitätsauslastung“, weil der Auslastungsgrad im Cockpit die Anlagenkennzahl ist; Bullet-Charts für Produktivität, Kapazitätsauslastung, Mehrarbeits- und Fehlzeitenquote (Original: zwei Balken mit roter Linie).",
+    "Tabelle je Niederlassung: Soll, Ist, Ist/Soll, produktiv, indirekt, Leerzeit, Produktivität, ΔPL (statt Spalte Plan-Produktivität), Mehrarbeit, Zuschlagsstunden, Fehlzeiten; Rot-Gelb-Grün-Färbung entfällt.",
+    "Annahmen im Bereichsmodul: produktive Stunden je Niederlassung = Montagestunden ihrer Projekte; Leerzeit, Mehrarbeit und Krankheit mit niederlassungsspezifischen Gewichten verteilt; Zuschlagsstunden = 60 % der Mehrarbeit + Nacht-/Wochenendanteil je Gebäudetyp (frei angenommen, nicht im Basismodell).",
+    "Filter „Personalgruppe: Monteure“ → Datenschnitt Berufsgruppe (Monteure, Elektriker, Bauleiter)."
+   ],
+   "alt": "Kapazität des Montageservice von Januar bis Juni 2027. Links die Ist-Stunden je Monat als gestapelte Säulen (produktiv, indirekt, Leerzeit) unter den Sollstunden; 20 % der 70.524 Ist-Stunden sind Leerzeit. Rechts Bullet-Charts: Produktivität 70,7 % (3,3 %-Pkt. unter Plan), Kapazitätsauslastung 93,5 %, Mehrarbeitsquote 7,9 % und Fehlzeitenquote 7,3 %. Unten eine Stundentabelle je Niederlassung mit Produktivität zwischen 61,5 % (Zürich) und 76,6 % (Hamburg)."
   },
   "3.159": {
    "status": "pruefung",
@@ -2885,6 +3121,56 @@
     "Auffällig im Modell: Verwaltung mit 5 Austritten bei 27 Köpfen (18,5 %) – kleine Grundgesamtheit, fachlich prüfen."
    ],
    "alt": "Cockpitseite Austrittsanalyse: links Austritte (51, Quote 4,1 %) und Kündigungen durch Arbeitnehmer (26, Fluktuationsquote 2,1 %) mit Ziel und Vorjahresvergleich, in der Mitte Kündigungen je Monat mit Vorjahreswerten, rechts Austritte nach fünf Gründen als Balken. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Austritten je Grund, Köpfen, Austritts-, Fluktuations- und Krankenquote. Aussage: Die Fluktuation ist gegenüber dem Vorjahr um einen Prozentpunkt gesunken und liegt knapp über dem Ziel."
+  },
+  "3.162": {
+   "status": "pruefung",
+   "datei": "Personal_Bestandsplanung",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Bereichsmodul Personal): Bestand 01.01.2027 1.151,2 FTE − Abgänge 103,5 + Zugänge 112,7 = Plan-Bestand 31.12. 1.160,3 FTE (= Forecast des Personalmodells); Bewegungen Januar–Juni aus den Einzelsätzen, Juli–Dezember als Erwartung (Rentenbeginn, auslaufende Befristungen, Abgangsquote 3,4 % je Halbjahr). Original (1.162,9 → 1.138,1) war rechnerisch nicht geschlossen.",
+    "Wasserfall mit Ist (anthrazit) und Erwartung (grau) je Bewegung statt Farben nach Vorzeichen; Achse gekürzt mit Bruchzeichen auf den Summensäulen, damit Bewegungen neben dem Bestand lesbar sind (bei kleinen Kostenstellen ebenfalls). Bitte prüfen, ob der Achsenbruch erwünscht ist oder der Wasserfall bei null beginnen soll.",
+    "Mehrarbeit als FTE-Äquivalent (Mehrarbeitsstunden 2027 / Sollstunden je FTE): 80,9 FTE im Unternehmen (Original 9,0) – folgt aus der Mehrarbeitsquote 8,7 % des Modells.",
+    "Personenebene (erfundene Personalnummern, Beruf, Gründe im Tooltip) nur für Kostenstellen bis 10 Köpfe bei Auswahl der Kostenstelle; offene Zugänge und erwartete unplanmäßige Abgänge Juli–Dezember als eigene Zeilen. Mehrarbeit je Person entfällt („–“).",
+    "Filter Mitarbeitergruppe und Qualifikation entfallen (Bestandsplanung im Modell je Kostenstelle).",
+    "Auffällig im Basismodell: Berufe in Verwaltungskostenstellen zufällig aus der kaufmännischen Liste (z. B. „Einkäufer/-in“ in 1200 Finanzen und Controlling) – Wunsch an das Basismodell."
+   ],
+   "alt": "Cockpitseite Bestandsplanung: links Plan-Bestand 31.12.2027 (1.160,3 FTE), Abgänge und Zugänge des Jahres mit Ist-Anteil; rechts ein Wasserfall vom Bestand 01.01. über planmäßige und unplanmäßige Abgänge, planmäßige Zugänge und Ersatz zum Plan-Bestand und weiter mit der Mehrarbeit als FTE-Äquivalent, getrennt nach Ist und Erwartung. Darunter eine Tabelle nach Bereichen und Kostenstellen, für kleine Kostenstellen bis auf Personen mit erfundenen Personalnummern. Aussage: Rund 100 FTE Abgänge müssen ersetzt werden, um den Bestand zu halten."
+  },
+  "3.163": {
+   "status": "pruefung",
+   "datei": "Personal_Bedarfsplanung",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell (Bereichsmodul Personal) für das Budgetjahr 2028: Bruttobedarf 1.223,9 FTE aus Arbeitsvolumen 2027 (eigene + Fremdstunden) × Mengenfaktor 2028 × (1 − Plan-Fremdeinsatzquote) / (Sollstunden je FTE × (1 − Fehlzeiten + Mehrarbeit)); − Plan-Bestand 31.12.2027 1.160,3 FTE (= Bestandsplanung) = Nettobedarf +63,6 FTE; Neubedarf auf halbe Stellen gerundet +64,0 FTE.",
+    "Geschichte: Der Nettobedarf entsteht fast vollständig in der Produktion (+59,9 FTE), weil die Leiharbeit von 16,5 % auf die Planquote zurückgeführt und das Volumen um 2 % steigen soll – bitte fachlich prüfen, ob diese Prämissen passen.",
+    "Wasserfall mit allen Bedarfsgrößen als Plan (weiß mit Kontur) und Plan-Bestand als Forecast (grau) statt Blau/Grau/Gelb; Formeln je Säule im Tooltip, Prämissen als Kennzahl und Tabellenspalten ergänzt.",
+    "Gelb hinterlegte Spalte Neubedarf und rot/grüne Rahmen entfallen; Nettobedarf als neutraler Abweichungsbalken. Original war rechnerisch nicht geschlossen (Produktion Netto −27,5, Neubedarf −22,5).",
+    "Bedarf direkte Leistung nur für Kostenstellen mit produktiven Stunden (Fertigung, Montageservice); übrige Kostenstellen nur indirekter Bedarf. Filter Mitarbeitergruppe und Qualifikation entfallen."
+   ],
+   "alt": "Cockpitseite Bedarfsplanung 2028: links Nettobedarf (+63,6 FTE) mit Neubedarf, Bruttobedarf mit Plan-Bestand und die Prämisse Fremdeinsatzquote; rechts ein Wasserfall vom Bedarf für direkte und indirekte Leistung und Fehlzeiten zum Bruttobedarf, dem Plan-Bestand, Nettobedarf, der Rundung und dem Plan-Neubestand. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Bestand, Bedarfsgrößen, Netto- und Neubedarf und den Prämissen. Aussage: Der Personalbedarf 2028 entsteht vor allem in der Produktion durch weniger Leiharbeit."
+  },
+  "3.164": {
+   "status": "pruefung",
+   "datei": "Personalgewinnung_-_Kanal",
+   "kommentare": [
+    "Neu auf Einzelsätzen des Bereichsmoduls Personal: 250 Stellen und 3.082 Bewerbungen (Eingang ab Oktober 2025), abgeleitet aus den Eintritten des Basismodells und den erwarteten Zugängen der Bestandsplanung; Januar–Juni 2027: 732 Bewerbungen, 37 Verträge, 37 offene Stellen am 30.06.",
+    "„Ø Kosten pro Bewerbung 3.221 €“ des Originals als Kosten je Einstellung gedeutet (hier 2.303 €; Kanal-, Bearbeitungskosten und Empfehlungsprämie); Kosten je Bewerbung (116 €) in der Tabelle. Bitte bestätigen.",
+    "Torte intern/extern und die zwei Balkendiagramme (Bewerbungen, Gewinnungsrate nach Kanal) zusammengefasst: Monatssäulen intern/extern mit Vorjahr und eine Kanaltabelle mit Bewerbungen, ΔVJ, Anteil, Verträgen, Gewinnungsrate und Kosten (intern/extern als Zwischensummen).",
+    "Definitionen: Gewinnungsrate = Verträge / Bewerbungen; Einstellungsrate = Verträge / abgeschlossene Vertragsverhandlungen (77,1 %, Original 80 %); Kohorte nach Bewerbungseingang, Verfahren aus dem Juni teils noch offen. Intern = bereits im Unternehmen eingesetzte Bewerber (auch Leiharbeitnehmer).",
+    "Schaltfläche „Absprung Stellenportal“ und Filter Kanal/Periode entfallen (Kanal per Klick in der Tabelle, Zeitraum fest Januar–Juni 2027 mit Vorjahr); Filter „NL Süd“ ersetzt durch Bereich/Kostenstelle.",
+    "Juni mit 203 Bewerbungen: Ausschreibungen für die erwarteten Zugänge im 2. Halbjahr (Bestandsplanung)."
+   ],
+   "alt": "Cockpitseite Personalgewinnung nach Kanal: links offene Stellen (37), Bewerbungen (732), Kosten je Einstellung und Einstellungsrate mit Vorjahresvergleich; rechts Bewerbungseingänge je Monat 2027, unterteilt in intern und extern, mit Vorjahreswerten. Darunter eine Tabelle der neun Kanäle, gruppiert nach intern und extern, mit Bewerbungen, Verträgen, Gewinnungsrate und Kosten. Aussage: Social Media bringt die meisten Bewerbungen, Empfehlungen die höchste Gewinnungsrate."
+  },
+  "3.165": {
+   "status": "pruefung",
+   "datei": "Personalgewinnung_-_Phasen",
+   "kommentare": [
+    "Neu auf denselben Bewerbungs-Einzelsätzen wie 3.164. Gezählt werden Entscheidungen mit Phasenende Januar–Juni 2027 (gewonnen = Phase bestanden, ausgeschieden = Absage oder Rückzug), offene Verfahren am 30.06. getrennt; Hit rate = gewonnen / (gewonnen + ausgeschieden) wie im Original (97,1 % / 30,3 % …).",
+    "Säulen „gewonnen/verloren“ unter und über der Nulllinie und farbige Hit-rate-Zellen ersetzt durch eine Phasentabelle mit Balken ab null, ΔVJ nach Wirkung, offenen Verfahren und Ø Verweildauer; „Ø Verweildauer in Tagen“ als gestapelter Balken 2027 gegen Vorjahr.",
+    "Kennzahlen umbenannt: „Ø Zeit pro Bewerbung 207 Tage“ enthielt die Probezeit – hier Ø Eingang bis Vertrag (48 Tage); „Einstellungsrate“ heißt hier Abschlussquote Vertragsverhandlung (77,5 %, Ereignissicht; auf 3.164 Kohortensicht 77,1 %); „Fluktuationsrate Onboarding“ = Abbruch Onboarding/Probezeit = 1 − Hit rate Onboarding × Hit rate Probezeit (16,2 %). Bitte Begriffe bestätigen.",
+    "Phase „Start bis Fristende“ = Probezeit (sechs Monate) statt 90 Tage im Original; Durchlaufzeit gesamt 264 Tage.",
+    "Kennzahl „Anzahl Bewerbungen“ bleibt (Eingang 732, wie 3.164); Filter Qualifikation entfällt hier, Kanal als Datenschnitt."
+   ],
+   "alt": "Cockpitseite Personalgewinnung nach Phasen: oben vier Kennzahlen (732 Bewerbungen, Ø 48 Tage vom Eingang bis zum Vertrag, Abschlussquote der Vertragsverhandlung, Abbruch in Onboarding und Probezeit) mit Vorjahresvergleich. Darunter eine Tabelle der sechs Phasen mit ausgeschiedenen und gewonnenen Bewerbern, Hit rate, offenen Verfahren und Verweildauer, unten die Durchlaufzeit je Phase als gestapelter Balken für 2027 und das Vorjahr. Aussage: Engpass ist die Pre-Selektion; die Verfahren dauern länger als im Vorjahr."
   },
   "3.9.8.a": {
    "status": "pruefung",

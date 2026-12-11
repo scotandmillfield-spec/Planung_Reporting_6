@@ -1,0 +1,51 @@
+﻿Satzart;Typ;Text;Bewertung_1_10;Quelle;Beleg;Faktoren;Projekt;Status;Fertigstellung_Prozent;Verantwortung
+Faktor;Stärke;Technologieführer bei LT20;7,88;Unternehmensanalyse;Produktqualität: Technologieführer LT20;;;;;
+Faktor;Stärke;Internationale Präsenz;7,91;Unternehmensanalyse;Vertriebsorganisation: 3 Länder, 7 Standorte;;;;;
+Faktor;Stärke;Hohe Produktivität;7,69;Unternehmensanalyse;Produktion: hohe Produktivität;;;;;
+Faktor;Stärke;Sehr gute Kundenbindung;8,68;Unternehmensanalyse;Kundentreue: sehr gute Kundenbindung;;;;;
+Faktor;Stärke;Eigene Antriebstechnik;7,74;Unternehmensanalyse;Technologie: eigene Antriebstechnik;;;;;
+Faktor;Stärke;Qualifizierte Belegschaft;7,05;Unternehmensanalyse;Personal: qualifiziert, Stellen offen;;;;;
+Faktor;Stärke;Solide Eigenkapitalquote;7;Strategische Planung;Eigenkapitalquote 46,4 %;;;;;
+Faktor;Schwäche;Kaum Online-Vertrieb;2,08;Unternehmensanalyse;Vertriebswege, online: kaum Online-Vertrieb;;;;;
+Faktor;Schwäche;Schwacher After-Sales-Service;3,32;Unternehmensanalyse;After-Sales-Service: schwach, langsam;;;;;
+Faktor;Schwäche;Kein Beschwerdemanagement;2,17;Unternehmensanalyse;Beschwerdemanagement: nicht vorhanden;;;;;
+Faktor;Schwäche;Rendite zu gering;3;Strategische Planung;ROI 10,5 % (Plan 25,5 %);;;;;
+Faktor;Schwäche;Hohe Variantenvielfalt;2;Strategische Planung;Einschätzung der Leitung;;;;;
+Faktor;Schwäche;Anlagen veraltet, Energie;2;Strategische Planung;Energieintensität +13,0 % zum Vorjahr;;;;;
+Faktor;Schwäche;Kunden zahlen später;3;Strategische Planung;Debitorenziel 39,6 Tage (Vorjahr 30,8);;;;;
+Faktor;Schwäche;Treppen und Barrieren;5;Strategische Planung;Einschätzung der Leitung;;;;;
+Faktor;Chance;Hohes Innovationspotenzial;9;Umweltanalyse;Innovationspotenzial: sehr hoch;;;;;
+Faktor;Chance;Automatisierung, Sensorik;9;Umweltanalyse;Automatisierung: sehr hoch;;;;;
+Faktor;Chance;Wohnen wird wichtiger;8;Umweltanalyse;Kultur, Lebensstil: Wohnen wichtiger;;;;;
+Faktor;Chance;Hohe Kaufkraft;7;Umweltanalyse;Verfügbare Kaufkraft: hoch;;;;;
+Faktor;Chance;Steuerungsmodule: Markt wächst;9,2;Marktanalyse (Hub- und Steuerungsmodule);Marktwachstum: +9,2 % p. a.;;;;;
+Faktor;Chance;Dauerhafte Kundenbeziehungen;7,42;Marktanalyse;Produktbindung: dauerhafte Beziehungen;;;;;
+Faktor;Risiko;Fachkräfte knapp;4;Umweltanalyse;Arbeitsmarkt: Fachkräfte knapp;;;;;
+Faktor;Risiko;Steigende Zinsen;2;Umweltanalyse;Zinsentwicklung: steigend;;;;;
+Faktor;Risiko;Strengere Kreditvergabe;3;Umweltanalyse;Kapitalregulierung: Kredite strenger;;;;;
+Faktor;Risiko;Zinkpreis +35 %;3,28;Marktanalyse;Faktorpreise: Materialquote +1,3 %-Pkt.;;;;;
+Faktor;Risiko;Abnehmer verhandeln härter;4,34;Marktanalyse;Verhandlungsstärke: nimmt zu (Boni);;;;;
+Faktor;Risiko;Qualitätsmängel bei Lieferanten;4,63;Marktanalyse;Störanfälligkeit: Qualitätsmängel nehmen zu;;;;;
+Faktor;Risiko;Schrumpfender Markt Auszüge;3,3;Marktanalyse (Auszugssysteme);Marktwachstum: −1,4 % p. a.;;;;;
+Faktor;Risiko;Höhere Umweltgrenzwerte;3;Umweltanalyse;Umweltgesetzgebung: höhere Grenzwerte;;;;;
+Strategie;SO-Strategie;Digitale Produktlinie AT20 einführen;;;;Technologieführer bei LT20, Eigene Antriebstechnik, Hohes Innovationspotenzial, Automatisierung, Sensorik;Produktlinie AT20;Umsetzung;22;Frau Leicht
+Strategie;SO-Strategie;Produktlinie AT40 entwickeln;;;;Technologieführer bei LT20, Hohes Innovationspotenzial, Wohnen wird wichtiger;Produktlinie AT40;Idee;;Herr West
+Strategie;SO-Strategie;Vertrieb in DACH ausbauen;;;;Internationale Präsenz, Sehr gute Kundenbindung, Hohe Kaufkraft;Vertriebsausbau DACH;Umsetzung;82;Herr Yilmaz
+Strategie;SO-Strategie;In Osteuropa eintreten;;;;Internationale Präsenz, Hohe Produktivität, Hohe Kaufkraft;Markteintritt Osteuropa;Planung;12;Herr Lange
+Strategie;WO-Strategie;Digitalanbieter übernehmen;;;;Kaum Online-Vertrieb, Hohes Innovationspotenzial, Steuerungsmodule: Markt wächst;Übernahme Digitalanbieter;Umsetzung;34;Frau Brandt
+Strategie;WO-Strategie;CRM einführen;;;;Kaum Online-Vertrieb, Dauerhafte Kundenbeziehungen;CRM-Einführung;Umsetzung;54;Frau Konrad
+Strategie;WO-Strategie;Online-Akquiseplattform aufbauen;;;;Kaum Online-Vertrieb, Hohe Kaufkraft;Online-Akquiseplattform;Planung;8;Frau Tamm
+Strategie;WO-Strategie;Produkte modularisieren;;;;Hohe Variantenvielfalt, Wohnen wird wichtiger;Modularisierung GT1;Umsetzung;64;Herr Tal
+Strategie;WO-Strategie;Serviceprozess digitalisieren;;;;Schwacher After-Sales-Service, Dauerhafte Kundenbeziehungen;Digitaler Serviceprozess;Umsetzung;75;Frau Schwarz
+Strategie;WO-Strategie;Ersatzteil-Webshop eröffnen;;;;Schwacher After-Sales-Service, Kaum Online-Vertrieb, Dauerhafte Kundenbeziehungen;Ersatzteil-Webshop;Planung;6;Herr Schwerdt
+Strategie;WO-Strategie;Beschwerdemanagement einführen;;;;Kein Beschwerdemanagement, Dauerhafte Kundenbeziehungen;;kein Projekt;;
+Strategie;ST-Strategie;Energiesparende Anlagen kaufen;;;;Hohe Produktivität, Höhere Umweltgrenzwerte, Zinkpreis +35 %;Energiesparende Anlagen;Idee;;Frau Lotz
+Strategie;ST-Strategie;Fachkräfte gezielt gewinnen;;;;Qualifizierte Belegschaft, Fachkräfte knapp;Recruiting Fachkräfte;Planung;10;Frau Koslowski
+Strategie;ST-Strategie;Führungskräfte selbst entwickeln;;;;Qualifizierte Belegschaft, Fachkräfte knapp;Führungskräfteentwicklung;Umsetzung;15;Frau Morgen
+Strategie;ST-Strategie;Prozesse standardisieren;;;;Hohe Produktivität, Qualitätsmängel bei Lieferanten, Abnehmer verhandeln härter;Prozessstandardisierung;Umsetzung;42;Herr Schön
+Strategie;WT-Strategie;Montage rationalisieren;;;;Rendite zu gering, Zinkpreis +35 %, Schrumpfender Markt Auszüge;Rationalisierung Montage;Idee;;Frau Dehmel
+Strategie;WT-Strategie;Fixkosten der Altanlagen senken;;;;Rendite zu gering, Anlagen veraltet, Energie, Steigende Zinsen;Fixkosten Altanlagen;Umsetzung;91;Frau Zepper
+Strategie;WT-Strategie;Mahnwesen digitalisieren;;;;Kunden zahlen später, Strengere Kreditvergabe, Steigende Zinsen;Digitales Mahnwesen;erledigt;100;Herr Sieg
+Strategie;WT-Strategie;Projektmanagement-Office aufbauen;;;;Rendite zu gering, Abnehmer verhandeln härter;Projektmanagement-Office;Umsetzung;65;Herr Schröder
+Strategie;WT-Strategie;Gebäude barrierefrei sanieren;;;;Treppen und Barrieren, Fachkräfte knapp;Gebäudesanierung Werk 2;Planung;5;Herr Schubert
+Strategie;WT-Strategie;Zweitlieferanten für Zink aufbauen;;;;Rendite zu gering, Zinkpreis +35 %, Qualitätsmängel bei Lieferanten;;kein Projekt;;

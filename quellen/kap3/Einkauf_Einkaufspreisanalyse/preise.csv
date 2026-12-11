@@ -1,0 +1,2053 @@
+﻿Szenario;Jahr;Monat;Art;Warengruppe;Einkaufsartikel;Einheit;Lieferant;Menge;EK_Volumen_TEUR
+Ist/Forecast 2027;2027;1;Ist;Metalle;Zinklegierung;t;Lieferant 202;275,64;885,98
+Ist/Forecast 2027;2027;1;Ist;Metalle;Zinklegierung;t;Lieferant 203;224,5;736,647
+Ist/Forecast 2027;2027;1;Ist;Metalle;Stahlband;t;Lieferant 206;622,01;695,433
+Ist/Forecast 2027;2027;1;Ist;Metalle;Stahlband;t;Lieferant 203;322,64;375,758
+Ist/Forecast 2027;2027;1;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;10089,65;79,347
+Ist/Forecast 2027;2027;1;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;13155,3;103,456
+Ist/Forecast 2027;2027;1;Ist;Metalle;Stahlrohr;m;Lieferant 202;11740,75;53,782
+Ist/Forecast 2027;2027;1;Ist;Metalle;Stahlrohr;m;Lieferant 201;17284,98;80,828
+Ist/Forecast 2027;2027;1;Ist;Metalle;Stahlrohr;m;Lieferant 204;13755,77;64,325
+Ist/Forecast 2027;2027;1;Ist;Metalle;Messingteile;Stk;Lieferant 204;247971,06;118,132
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;37723,26;96,935
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;38180,75;97,089
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;17083,08;44,364
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;82560,24;155,809
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;179912,17;343,146
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;161176,26;135,658
+Ist/Forecast 2027;2027;1;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;130405,44;107,496
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;27798,89;295,696
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;41709,43;438,993
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;8290,3;184,583
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5845,27;128,774
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;7562,56;168,38
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;44591,71;384,068
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;43804,0;381,297
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;1138,24;7,869
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1297,13;8,967
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2487,58;16,166
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;44414,92;106,968
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;38012,54;90,585
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;38024,82;120,02
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2335,18;35,866
+Ist/Forecast 2027;2027;1;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;26250,49;111,727
+Ist/Forecast 2027;2027;1;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;9724,59;133,721
+Ist/Forecast 2027;2027;1;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;9516,6;133,559
+Ist/Forecast 2027;2027;1;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7609,91;105,71
+Ist/Forecast 2027;2027;1;Ist;Normteile;Kugellager;Stk;Lieferant 219;81349,41;73,588
+Ist/Forecast 2027;2027;1;Ist;Normteile;Kugellager;Stk;Lieferant 220;133996,39;123,686
+Ist/Forecast 2027;2027;1;Ist;Normteile;Federn;Stk;Lieferant 221;342737,98;40,73
+Ist/Forecast 2027;2027;1;Ist;Normteile;Federn;Stk;Lieferant 222;357682,9;41,648
+Ist/Forecast 2027;2027;1;Ist;Normteile;Federn;Stk;Lieferant 219;468552,09;54,012
+Ist/Forecast 2027;2027;1;Ist;Normteile;Zahnräder;Stk;Lieferant 222;90180,63;58,697
+Ist/Forecast 2027;2027;1;Ist;Normteile;Zahnräder;Stk;Lieferant 219;105913,93;68,249
+Ist/Forecast 2027;2027;1;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;363898,97;200,366
+Ist/Forecast 2027;2027;1;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;661076,31;371,739
+Ist/Forecast 2027;2027;1;Ist;Verpackung;Paletten;Stk;Lieferant 223;1535,46;16,792
+Ist/Forecast 2027;2027;1;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;20161,48;47,479
+Ist/Forecast 2027;2027;1;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;48484,45;114,178
+Ist/Forecast 2027;2027;1;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;16645,34;40,033
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3268,6;357,08
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2533,82;279,693
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3976,76;430,011
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4611,35;630,214
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4244,73;283,575
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4724,6;318,921
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5519,45;372,576
+Ist/Forecast 2027;2027;1;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;8676,8;520,007
+Ist/Forecast 2027;2027;1;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;566,26;635,564
+Ist/Forecast 2027;2027;2;Ist;Metalle;Zinklegierung;t;Lieferant 202;243,14;823,683
+Ist/Forecast 2027;2027;2;Ist;Metalle;Zinklegierung;t;Lieferant 203;198,03;684,851
+Ist/Forecast 2027;2027;2;Ist;Metalle;Stahlband;t;Lieferant 206;555,74;631,069
+Ist/Forecast 2027;2027;2;Ist;Metalle;Stahlband;t;Lieferant 203;288,27;340,981
+Ist/Forecast 2027;2027;2;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8757,08;69,148
+Ist/Forecast 2027;2027;2;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;11417,84;90,158
+Ist/Forecast 2027;2027;2;Ist;Metalle;Stahlrohr;m;Lieferant 202;10537,84;48,615
+Ist/Forecast 2027;2027;2;Ist;Metalle;Stahlrohr;m;Lieferant 201;15514,03;73,064
+Ist/Forecast 2027;2027;2;Ist;Metalle;Stahlrohr;m;Lieferant 204;12346,4;58,146
+Ist/Forecast 2027;2027;2;Ist;Metalle;Messingteile;Stk;Lieferant 204;217412,85;103,246
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;33562,2;87,958
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;33969,23;88,098
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;15198,73;40,256
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;73564,01;139,447
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;160307,92;307,11
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;143708,84;122,059
+Ist/Forecast 2027;2027;2;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;116272,8;96,72
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24980,02;269,092
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;37480,01;399,496
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7325,82;164,595
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5165,24;114,83
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6682,74;150,146
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;39672,69;342,803
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;38971,87;340,33
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;962,17;6,624
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1096,47;7,549
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2102,78;13,608
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;39889,32;97,729
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;34139,3;82,761
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;34096,86;109,742
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2067,23;31,906
+Ist/Forecast 2027;2027;2;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;23001,94;98,527
+Ist/Forecast 2027;2027;2;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8632,98;120,145
+Ist/Forecast 2027;2027;2;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8448,33;120,0
+Ist/Forecast 2027;2027;2;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6755,68;94,978
+Ist/Forecast 2027;2027;2;Ist;Normteile;Kugellager;Stk;Lieferant 219;72579,65;66,144
+Ist/Forecast 2027;2027;2;Ist;Normteile;Kugellager;Stk;Lieferant 220;119551,1;111,175
+Ist/Forecast 2027;2027;2;Ist;Normteile;Federn;Stk;Lieferant 221;297344,28;35,753
+Ist/Forecast 2027;2027;2;Ist;Normteile;Federn;Stk;Lieferant 222;310309,82;36,558
+Ist/Forecast 2027;2027;2;Ist;Normteile;Federn;Stk;Lieferant 219;406495,03;47,411
+Ist/Forecast 2027;2027;2;Ist;Normteile;Zahnräder;Stk;Lieferant 222;81505,82;53,036
+Ist/Forecast 2027;2027;2;Ist;Normteile;Zahnräder;Stk;Lieferant 219;95725,67;61,666
+Ist/Forecast 2027;2027;2;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;322904,71;177,877
+Ist/Forecast 2027;2027;2;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;586604,17;330,015
+Ist/Forecast 2027;2027;2;Ist;Verpackung;Paletten;Stk;Lieferant 223;1347,8;14,871
+Ist/Forecast 2027;2027;2;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;17974,36;42,667
+Ist/Forecast 2027;2027;2;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;43224,85;102,606
+Ist/Forecast 2027;2027;2;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;14839,65;35,975
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3701,4;412,086
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2869,33;322,777
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4503,33;496,251
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5219,92;717,541
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4800,42;321,441
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5343,1;361,507
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6242,01;422,326
+Ist/Forecast 2027;2027;2;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9092,19;550,135
+Ist/Forecast 2027;2027;2;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;592,52;672,387
+Ist/Forecast 2027;2027;3;Ist;Metalle;Zinklegierung;t;Lieferant 202;254,04;902,113
+Ist/Forecast 2027;2027;3;Ist;Metalle;Zinklegierung;t;Lieferant 203;206,91;750,061
+Ist/Forecast 2027;2027;3;Ist;Metalle;Stahlband;t;Lieferant 206;560,9;635,597
+Ist/Forecast 2027;2027;3;Ist;Metalle;Stahlband;t;Lieferant 203;290,94;343,428
+Ist/Forecast 2027;2027;3;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;9589,54;75,52
+Ist/Forecast 2027;2027;3;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;12503,24;98,466
+Ist/Forecast 2027;2027;3;Ist;Metalle;Stahlrohr;m;Lieferant 202;10839,27;50,656
+Ist/Forecast 2027;2027;3;Ist;Metalle;Stahlrohr;m;Lieferant 201;15957,81;76,131
+Ist/Forecast 2027;2027;3;Ist;Metalle;Stahlrohr;m;Lieferant 204;12699,58;60,587
+Ist/Forecast 2027;2027;3;Ist;Metalle;Messingteile;Stk;Lieferant 204;227928,07;109,009
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;33916,62;89,581
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;34327,95;89,722
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;15359,23;40,998
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;78205,24;149,31
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;170421,93;328,832
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;144188,69;124,179
+Ist/Forecast 2027;2027;3;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;116661,04;98,4
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;26532,67;288,548
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;39809,61;428,38
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7520,95;170,786
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5302,83;119,15
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6860,75;155,795
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;42314,75;367,798
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;41567,26;365,144
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;1007,45;7,019
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1148,08;7,998
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2201,74;14,418
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;41417,85;102,881
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;35447,49;87,124
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;36740,39;118,958
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2096,49;32,347
+Ist/Forecast 2027;2027;3;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;25461,63;109,76
+Ist/Forecast 2027;2027;3;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8969,29;124,809
+Ist/Forecast 2027;2027;3;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8777,46;124,658
+Ist/Forecast 2027;2027;3;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7018,86;98,665
+Ist/Forecast 2027;2027;3;Ist;Normteile;Kugellager;Stk;Lieferant 219;73239,19;67,849
+Ist/Forecast 2027;2027;3;Ist;Normteile;Kugellager;Stk;Lieferant 220;120637,47;114,04
+Ist/Forecast 2027;2027;3;Ist;Normteile;Federn;Stk;Lieferant 221;319764,11;38,307
+Ist/Forecast 2027;2027;3;Ist;Normteile;Federn;Stk;Lieferant 222;333707,26;39,17
+Ist/Forecast 2027;2027;3;Ist;Normteile;Federn;Stk;Lieferant 219;437144,85;50,798
+Ist/Forecast 2027;2027;3;Ist;Normteile;Zahnräder;Stk;Lieferant 222;83038,73;54,975
+Ist/Forecast 2027;2027;3;Ist;Normteile;Zahnräder;Stk;Lieferant 219;97526,02;63,921
+Ist/Forecast 2027;2027;3;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;336752,43;186,879
+Ist/Forecast 2027;2027;3;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;611760,6;346,716
+Ist/Forecast 2027;2027;3;Ist;Verpackung;Paletten;Stk;Lieferant 223;1446,38;16,126
+Ist/Forecast 2027;2027;3;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;18679,29;45,201
+Ist/Forecast 2027;2027;3;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;44920,07;108,7
+Ist/Forecast 2027;2027;3;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;15421,64;38,112
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3544,35;392,06
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2747,58;307,091
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4312,25;472,134
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4996,96;699,96
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4603,27;313,981
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5123,67;353,117
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5985,66;412,524
+Ist/Forecast 2027;2027;3;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;10079,87;610,858
+Ist/Forecast 2027;2027;3;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;663,57;746,604
+Ist/Forecast 2027;2027;4;Ist;Metalle;Zinklegierung;t;Lieferant 202;268,89;998,729
+Ist/Forecast 2027;2027;4;Ist;Metalle;Zinklegierung;t;Lieferant 203;219,0;830,393
+Ist/Forecast 2027;2027;4;Ist;Metalle;Stahlband;t;Lieferant 206;604,32;692,972
+Ist/Forecast 2027;2027;4;Ist;Metalle;Stahlband;t;Lieferant 203;313,47;374,429
+Ist/Forecast 2027;2027;4;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;10165,53;80,264
+Ist/Forecast 2027;2027;4;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;13254,23;104,651
+Ist/Forecast 2027;2027;4;Ist;Metalle;Stahlrohr;m;Lieferant 202;11554,75;53,597
+Ist/Forecast 2027;2027;4;Ist;Metalle;Stahlrohr;m;Lieferant 201;17011,14;80,55
+Ist/Forecast 2027;2027;4;Ist;Metalle;Stahlrohr;m;Lieferant 204;13537,84;64,103
+Ist/Forecast 2027;2027;4;Ist;Metalle;Messingteile;Stk;Lieferant 204;240919,09;116,948
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;36530,72;96,175
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;36973,75;96,328
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;16543,04;44,017
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;81730,65;157,862
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;178104,36;347,667
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;155668,23;135,515
+Ist/Forecast 2027;2027;4;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;125948,98;107,383
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;27891,21;301,939
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;41847,96;448,261
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;8009,07;181,103
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5646,99;126,347
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;7306,02;165,205
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;44161,68;385,526
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;43381,56;382,745
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;1082,7;7,533
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1233,84;8,584
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2366,21;15,474
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;43551,38;108,664
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;37273,48;92,021
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;37866,11;122,339
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2228,12;34,59
+Ist/Forecast 2027;2027;4;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;25916,57;112,702
+Ist/Forecast 2027;2027;4;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;9526,35;133,904
+Ist/Forecast 2027;2027;4;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;9322,6;133,742
+Ist/Forecast 2027;2027;4;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7454,79;105,855
+Ist/Forecast 2027;2027;4;Ist;Normteile;Kugellager;Stk;Lieferant 219;79388,17;73,885
+Ist/Forecast 2027;2027;4;Ist;Normteile;Kugellager;Stk;Lieferant 220;130765,9;124,185
+Ist/Forecast 2027;2027;4;Ist;Normteile;Federn;Stk;Lieferant 221;335422,02;40,771
+Ist/Forecast 2027;2027;4;Ist;Normteile;Federn;Stk;Lieferant 222;350047,92;41,689
+Ist/Forecast 2027;2027;4;Ist;Normteile;Federn;Stk;Lieferant 219;458550,55;54,065
+Ist/Forecast 2027;2027;4;Ist;Normteile;Zahnräder;Stk;Lieferant 222;88405,86;58,427
+Ist/Forecast 2027;2027;4;Ist;Normteile;Zahnräder;Stk;Lieferant 219;103829,53;67,934
+Ist/Forecast 2027;2027;4;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;356656,96;201,201
+Ist/Forecast 2027;2027;4;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;647920,12;373,287
+Ist/Forecast 2027;2027;4;Ist;Verpackung;Paletten;Stk;Lieferant 223;1551,03;17,298
+Ist/Forecast 2027;2027;4;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;19815,06;47,617
+Ist/Forecast 2027;2027;4;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;47651,38;114,509
+Ist/Forecast 2027;2027;4;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;16359,33;40,149
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3604,17;406,137
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2793,95;318,117
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4385,03;489,087
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5068,34;714,542
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4733,17;322,821
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5268,25;363,059
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6154,57;424,139
+Ist/Forecast 2027;2027;4;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;11714,2;722,403
+Ist/Forecast 2027;2027;4;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;780,96;882,937
+Ist/Forecast 2027;2027;5;Ist;Metalle;Zinklegierung;t;Lieferant 202;222,46;839,915
+Ist/Forecast 2027;2027;5;Ist;Metalle;Zinklegierung;t;Lieferant 203;181,19;698,347
+Ist/Forecast 2027;2027;5;Ist;Metalle;Stahlband;t;Lieferant 206;504,33;575,32
+Ist/Forecast 2027;2027;5;Ist;Metalle;Stahlband;t;Lieferant 203;261,6;310,859
+Ist/Forecast 2027;2027;5;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8124,23;64,568
+Ist/Forecast 2027;2027;5;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;10592,7;84,187
+Ist/Forecast 2027;2027;5;Ist;Metalle;Stahlrohr;m;Lieferant 202;9446,64;44,365
+Ist/Forecast 2027;2027;5;Ist;Metalle;Stahlrohr;m;Lieferant 201;13907,54;66,676
+Ist/Forecast 2027;2027;5;Ist;Metalle;Stahlrohr;m;Lieferant 204;11067,93;53,062
+Ist/Forecast 2027;2027;5;Ist;Metalle;Messingteile;Stk;Lieferant 204;198777,16;95,911
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;30416,3;81,701
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;30785,17;81,83
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;13774,1;37,392
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;67524,54;132,183
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;147146,93;291,113
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;130882,88;114,267
+Ist/Forecast 2027;2027;5;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;105895,5;90,546
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;23041,58;252,853
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;34571,57;375,388
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6587,43;149,539
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4644,63;104,326
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6009,18;136,412
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;36433,63;318,63
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;35790,03;316,331
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;893,01;6,316
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1017,67;7,197
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1951,65;12,975
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;36192,01;91,299
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;30974,96;77,316
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;31492,86;102,004
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1852,17;29,317
+Ist/Forecast 2027;2027;5;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;21399,52;93,592
+Ist/Forecast 2027;2027;5;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7898,52;112,921
+Ist/Forecast 2027;2027;5;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7729,59;112,784
+Ist/Forecast 2027;2027;5;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6180,94;89,267
+Ist/Forecast 2027;2027;5;Ist;Normteile;Kugellager;Stk;Lieferant 219;65630,6;62,051
+Ist/Forecast 2027;2027;5;Ist;Normteile;Kugellager;Stk;Lieferant 220;108104,82;104,295
+Ist/Forecast 2027;2027;5;Ist;Normteile;Federn;Stk;Lieferant 221;276341,85;33,908
+Ist/Forecast 2027;2027;5;Ist;Normteile;Federn;Stk;Lieferant 222;288391,6;34,672
+Ist/Forecast 2027;2027;5;Ist;Normteile;Federn;Stk;Lieferant 219;377782,91;44,965
+Ist/Forecast 2027;2027;5;Ist;Normteile;Zahnräder;Stk;Lieferant 222;72766,91;48,546
+Ist/Forecast 2027;2027;5;Ist;Normteile;Zahnräder;Stk;Lieferant 219;85462,13;56,446
+Ist/Forecast 2027;2027;5;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;295558,14;166,572
+Ist/Forecast 2027;2027;5;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;536925,08;309,041
+Ist/Forecast 2027;2027;5;Ist;Verpackung;Paletten;Stk;Lieferant 223;1228,23;13,881
+Ist/Forecast 2027;2027;5;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;16509,95;40,371
+Ist/Forecast 2027;2027;5;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;39703,23;97,085
+Ist/Forecast 2027;2027;5;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;13630,63;34,04
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3780,37;425,499
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2930,55;333,283
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4599,41;512,403
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5315,94;751,449
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4946,73;342,319
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5505,96;384,987
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6432,26;449,756
+Ist/Forecast 2027;2027;5;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;12799,52;789,715
+Ist/Forecast 2027;2027;5;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;848,59;965,208
+Ist/Forecast 2027;2027;6;Ist;Metalle;Zinklegierung;t;Lieferant 202;171,53;668,622
+Ist/Forecast 2027;2027;6;Ist;Metalle;Zinklegierung;t;Lieferant 203;139,71;555,926
+Ist/Forecast 2027;2027;6;Ist;Metalle;Stahlband;t;Lieferant 206;377,26;433,981
+Ist/Forecast 2027;2027;6;Ist;Metalle;Stahlband;t;Lieferant 203;195,69;234,49
+Ist/Forecast 2027;2027;6;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;6428,64;52,149
+Ist/Forecast 2027;2027;6;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;8381,92;67,993
+Ist/Forecast 2027;2027;6;Ist;Metalle;Stahlrohr;m;Lieferant 202;7509,68;35,155
+Ist/Forecast 2027;2027;6;Ist;Metalle;Stahlrohr;m;Lieferant 201;11055,92;52,834
+Ist/Forecast 2027;2027;6;Ist;Metalle;Stahlrohr;m;Lieferant 204;8798,54;42,047
+Ist/Forecast 2027;2027;6;Ist;Metalle;Messingteile;Stk;Lieferant 204;154136,62;75,52
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;22856,21;61,692
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;23133,4;61,79
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;10350,5;28,235
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;52304,41;103,088
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;113979,8;227,036
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;95631,69;84,332
+Ist/Forecast 2027;2027;6;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;77374,25;66,825
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;17805,6;197,374
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;26715,52;293,023
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;5178,94;120,028
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;3651,53;83,738
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;4724,32;109,492
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;28087,25;247,798
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;27591,09;246,01
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;684,94;4,886
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;780,55;5,569
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1496,91;10,039
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;27835,4;70,841
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;23822,95;59,991
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;23516,12;76,567
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1452,42;23,051
+Ist/Forecast 2027;2027;6;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;16208,72;70,519
+Ist/Forecast 2027;2027;6;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;6019,83;86,573
+Ist/Forecast 2027;2027;6;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;5891,08;86,469
+Ist/Forecast 2027;2027;6;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;4710,78;68,439
+Ist/Forecast 2027;2027;6;Ist;Normteile;Kugellager;Stk;Lieferant 219;49286,98;46,835
+Ist/Forecast 2027;2027;6;Ist;Normteile;Kugellager;Stk;Lieferant 220;81184,08;78,72
+Ist/Forecast 2027;2027;6;Ist;Normteile;Federn;Stk;Lieferant 221;214951,15;26,404
+Ist/Forecast 2027;2027;6;Ist;Normteile;Federn;Stk;Lieferant 222;224323,98;26,998
+Ist/Forecast 2027;2027;6;Ist;Normteile;Federn;Stk;Lieferant 219;293856,58;35,013
+Ist/Forecast 2027;2027;6;Ist;Normteile;Zahnräder;Stk;Lieferant 222;57946,14;39,211
+Ist/Forecast 2027;2027;6;Ist;Normteile;Zahnräder;Stk;Lieferant 219;68055,67;45,591
+Ist/Forecast 2027;2027;6;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;225214,23;128,779
+Ist/Forecast 2027;2027;6;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;409134,96;238,925
+Ist/Forecast 2027;2027;6;Ist;Verpackung;Paletten;Stk;Lieferant 223;974,67;11,148
+Ist/Forecast 2027;2027;6;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;12431,39;30,481
+Ist/Forecast 2027;2027;6;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;29895,07;73,301
+Ist/Forecast 2027;2027;6;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;10263,36;25,701
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3372,39;384,195
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2614,28;300,93
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4103,04;462,663
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4744,54;673,364
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4394,29;304,636
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4891,07;342,607
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5713,93;400,246
+Ist/Forecast 2027;2027;6;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;12906,84;807,723
+Ist/Forecast 2027;2027;6;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;850,88;987,217
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Zinklegierung;t;Lieferant 202;241,39;931,065
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Zinklegierung;t;Lieferant 203;196,62;774,202
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Stahlband;t;Lieferant 206;539,12;624,581
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Stahlband;t;Lieferant 203;279,59;337,405
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Aluminiumprofil;m;Lieferant 201;9456,23;76,788
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Aluminiumprofil;m;Lieferant 203;12327,3;100,102
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Stahlrohr;m;Lieferant 202;10594,93;49,776
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Stahlrohr;m;Lieferant 201;15598,95;74,812
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Stahlrohr;m;Lieferant 204;12413,52;59,534
+Ist/Forecast 2027;2027;7;Forecast;Metalle;Messingteile;Stk;Lieferant 204;215691,6;105,869
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 208;32498,01;83,705
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 211;32890,52;83,833
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 210;14715,02;38,304
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;74889,38;140,571
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;163232,64;309,656
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;138841,25;116,057
+Ist/Forecast 2027;2027;7;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;112318,76;91,951
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;25164,08;265,84
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;37761,84;394,727
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7420,53;163,144
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5231,86;113,814
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6768,01;148,798
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;40746,36;343,436
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;40019,46;340,898
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 214;940,34;6,345
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1071,71;7,232
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2055,17;13,036
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;40046,46;98,28
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;34278,81;83,24
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Sensor;Stk;Lieferant 216;35635,93;112,014
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2050,91;31,239
+Ist/Forecast 2027;2027;7;Forecast;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;24404,8;102,526
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8613,26;118,666
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8427,78;118,504
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6739,37;93,796
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Kugellager;Stk;Lieferant 219;71446,89;65,388
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Kugellager;Stk;Lieferant 220;117666,1;109,886
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Federn;Stk;Lieferant 221;299036,38;35,576
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Federn;Stk;Lieferant 222;312091,18;36,379
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Federn;Stk;Lieferant 219;408778,25;47,173
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Zahnräder;Stk;Lieferant 222;80336,42;52,219
+Ist/Forecast 2027;2027;7;Forecast;Normteile;Zahnräder;Stk;Lieferant 219;94345,95;60,712
+Ist/Forecast 2027;2027;7;Forecast;Verpackung;Faltkarton;Stk;Lieferant 224;323517,36;174,396
+Ist/Forecast 2027;2027;7;Forecast;Verpackung;Faltkarton;Stk;Lieferant 225;587799,15;323,602
+Ist/Forecast 2027;2027;7;Forecast;Verpackung;Paletten;Stk;Lieferant 223;1469,37;16,05
+Ist/Forecast 2027;2027;7;Forecast;Verpackung;Stretchfolie;kg;Lieferant 224;17836,43;41,823
+Ist/Forecast 2027;2027;7;Forecast;Verpackung;Stretchfolie;kg;Lieferant 223;42893,45;100,576
+Ist/Forecast 2027;2027;7;Forecast;Verpackung;Stretchfolie;kg;Lieferant 225;14727,88;35,269
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;2743,84;317,441
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2127,25;248,671
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3339,07;382,364
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;3862,56;559,027
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;3597,9;252,79
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4004,35;284,278
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;4677,27;332,05
+Ist/Forecast 2027;2027;7;Forecast;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;13376,99;844,784
+Ist/Forecast 2027;2027;7;Forecast;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;888,18;1032,508
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Zinklegierung;t;Lieferant 202;230,85;876,289
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Zinklegierung;t;Lieferant 203;188,04;728,654
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Stahlband;t;Lieferant 206;531,47;618,782
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Stahlband;t;Lieferant 203;275,62;334,273
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Aluminiumprofil;m;Lieferant 201;8409,59;68,069
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Aluminiumprofil;m;Lieferant 203;10962,89;88,735
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Stahlrohr;m;Lieferant 202;9878,53;46,828
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Stahlrohr;m;Lieferant 201;14544,2;70,382
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Stahlrohr;m;Lieferant 204;11574,16;56,009
+Ist/Forecast 2027;2027;8;Forecast;Metalle;Messingteile;Stk;Lieferant 204;205672,13;102,022
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 208;32014,7;82,028
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 211;32401,37;82,154
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 210;14496,18;37,537
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;70083,99;131,441
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;152758,58;289,543
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;137104,26;116,553
+Ist/Forecast 2027;2027;8;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;110913,57;92,344
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;23648,49;249,117
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;35487,53;369,896
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6913,26;152,935
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4874,2;106,692
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6305,34;139,487
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;37758,05;321,389
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;37084,47;319,013
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 214;955,27;6,461
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1088,73;7,363
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2087,8;13,273
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;37473,92;92,517
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;32076,79;78,359
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Sensor;Stk;Lieferant 216;32038,24;99,966
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1955,66;29,395
+Ist/Forecast 2027;2027;8;Forecast;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22388,77;93,352
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8186,89;113,13
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8010,59;112,977
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6405,76;89,421
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Kugellager;Stk;Lieferant 219;69166,58;62,769
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Kugellager;Stk;Lieferant 220;113910,66;105,484
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Federn;Stk;Lieferant 221;287789,02;34,386
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Federn;Stk;Lieferant 222;300352,8;35,163
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Federn;Stk;Lieferant 219;393403,27;45,595
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Zahnräder;Stk;Lieferant 222;76414,08;49,492
+Ist/Forecast 2027;2027;8;Forecast;Normteile;Zahnräder;Stk;Lieferant 219;89739,61;57,541
+Ist/Forecast 2027;2027;8;Forecast;Verpackung;Faltkarton;Stk;Lieferant 224;307051,95;168,335
+Ist/Forecast 2027;2027;8;Forecast;Verpackung;Faltkarton;Stk;Lieferant 225;557883,13;312,355
+Ist/Forecast 2027;2027;8;Forecast;Verpackung;Paletten;Stk;Lieferant 223;1259,7;13,81
+Ist/Forecast 2027;2027;8;Forecast;Verpackung;Stretchfolie;kg;Lieferant 224;17003,37;40,151
+Ist/Forecast 2027;2027;8;Forecast;Verpackung;Stretchfolie;kg;Lieferant 223;40890,09;96,556
+Ist/Forecast 2027;2027;8;Forecast;Verpackung;Stretchfolie;kg;Lieferant 225;14040,01;33,859
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3406,87;396,992
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2641,29;310,988
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4145,94;478,184
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4782,97;688,237
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4502,8;319,74
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5011,48;359,568
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5853,64;419,992
+Ist/Forecast 2027;2027;8;Forecast;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;12761,09;814,659
+Ist/Forecast 2027;2027;8;Forecast;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;856,79;995,697
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Zinklegierung;t;Lieferant 202;212,83;794,852
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Zinklegierung;t;Lieferant 203;173,36;660,938
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Stahlband;t;Lieferant 206;463,0;543,748
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Stahlband;t;Lieferant 203;240,11;293,739
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Aluminiumprofil;m;Lieferant 201;8187,28;66,922
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Aluminiumprofil;m;Lieferant 203;10673,07;87,241
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Stahlrohr;m;Lieferant 202;9337,02;44,423
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Stahlrohr;m;Lieferant 201;13746,93;66,767
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Stahlrohr;m;Lieferant 204;10939,7;53,133
+Ist/Forecast 2027;2027;9;Forecast;Metalle;Messingteile;Stk;Lieferant 204;190468,22;94,758
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 208;27895,66;72,579
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 211;28232,58;72,69
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 210;12631,09;33,213
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;65383,42;124,621
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;142513,0;274,519
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;118698,82;100,594
+Ist/Forecast 2027;2027;9;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;96024,08;79,7
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;22414,08;235,734
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;33635,14;350,025
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6502,61;143,411
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4584,67;100,048
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5930,8;130,8
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;35237,67;297,124
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;34609,05;294,928
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 214;878,51;5,992
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1001,25;6,829
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1920,04;12,311
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;34880,6;86,077
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;29856,97;72,904
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Sensor;Stk;Lieferant 216;30160,51;95,16
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1808,97;27,626
+Ist/Forecast 2027;2027;9;Forecast;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;20172,28;84,28
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7541,94;104,729
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7379,52;104,586
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5901,12;82,78
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Kugellager;Stk;Lieferant 219;60629,37;56,046
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Kugellager;Stk;Lieferant 220;99850,7;94,186
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Federn;Stk;Lieferant 221;264859,15;31,647
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Federn;Stk;Lieferant 222;276421,9;32,361
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Federn;Stk;Lieferant 219;362058,49;41,963
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Zahnräder;Stk;Lieferant 222;71335,47;46,649
+Ist/Forecast 2027;2027;9;Forecast;Normteile;Zahnräder;Stk;Lieferant 219;83775,35;54,236
+Ist/Forecast 2027;2027;9;Forecast;Verpackung;Faltkarton;Stk;Lieferant 224;281517,46;154,101
+Ist/Forecast 2027;2027;9;Forecast;Verpackung;Faltkarton;Stk;Lieferant 225;511489,48;285,944
+Ist/Forecast 2027;2027;9;Forecast;Verpackung;Paletten;Stk;Lieferant 223;1259,04;13,833
+Ist/Forecast 2027;2027;9;Forecast;Verpackung;Stretchfolie;kg;Lieferant 224;15662,89;37,196
+Ist/Forecast 2027;2027;9;Forecast;Verpackung;Stretchfolie;kg;Lieferant 223;37666,47;89,45
+Ist/Forecast 2027;2027;9;Forecast;Verpackung;Stretchfolie;kg;Lieferant 225;12933,15;31,367
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3529,38;413,408
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2736,27;323,847
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4295,02;497,958
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4961,29;724,482
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4606,67;329,596
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5127,08;370,651
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5988,67;432,938
+Ist/Forecast 2027;2027;9;Forecast;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;11494,98;735,097
+Ist/Forecast 2027;2027;9;Forecast;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;770,29;898,452
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Zinklegierung;t;Lieferant 202;191,79;704,549
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Zinklegierung;t;Lieferant 203;156,23;585,848
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Stahlband;t;Lieferant 206;433,85;507,325
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Stahlband;t;Lieferant 203;224,99;274,063
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Aluminiumprofil;m;Lieferant 201;7311,72;60,273
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Aluminiumprofil;m;Lieferant 203;9531,69;78,573
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Stahlrohr;m;Lieferant 202;8412,46;40,107
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Stahlrohr;m;Lieferant 201;12385,7;60,28
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Stahlrohr;m;Lieferant 204;9856,44;47,97
+Ist/Forecast 2027;2027;10;Forecast;Metalle;Messingteile;Stk;Lieferant 204;169919,11;84,305
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 208;25985,71;67,183
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 211;26299,57;67,286
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 210;11766,27;30,744
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;60138,81;114,479
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;131081,57;252,179
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;111551,33;95,194
+Ist/Forecast 2027;2027;10;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;90241,96;75,422
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;20140,32;213,586
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;30223,06;317,139
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;5892,33;129,343
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4154,39;90,233
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5374,18;117,969
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;32599,81;276,124
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;32018,24;274,083
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 214;750,38;5,085
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 216;855,21;5,796
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1639,99;10,448
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;32167,23;80,418
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;27534,39;68,111
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Sensor;Stk;Lieferant 216;28256,85;88,429
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1652,06;25,099
+Ist/Forecast 2027;2027;10;Forecast;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;19697,0;82,054
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 222;6856,71;95,505
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 221;6709,05;95,375
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5364,97;75,489
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Kugellager;Stk;Lieferant 219;56729,25;52,021
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Kugellager;Stk;Lieferant 220;93427,57;87,422
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Federn;Stk;Lieferant 221;238694,13;28,791
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Federn;Stk;Lieferant 222;249114,61;29,441
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Federn;Stk;Lieferant 219;326291,29;38,176
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Zahnräder;Stk;Lieferant 222;64564,6;41,876
+Ist/Forecast 2027;2027;10;Forecast;Normteile;Zahnräder;Stk;Lieferant 219;75823,74;48,686
+Ist/Forecast 2027;2027;10;Forecast;Verpackung;Faltkarton;Stk;Lieferant 224;258002,89;139,993
+Ist/Forecast 2027;2027;10;Forecast;Verpackung;Faltkarton;Stk;Lieferant 225;468765,82;259,766
+Ist/Forecast 2027;2027;10;Forecast;Verpackung;Paletten;Stk;Lieferant 223;1109,62;12,143
+Ist/Forecast 2027;2027;10;Forecast;Verpackung;Stretchfolie;kg;Lieferant 224;14214,73;33,465
+Ist/Forecast 2027;2027;10;Forecast;Verpackung;Stretchfolie;kg;Lieferant 223;34183,9;80,478
+Ist/Forecast 2027;2027;10;Forecast;Verpackung;Stretchfolie;kg;Lieferant 225;11737,37;28,221
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3355,14;397,704
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2601,19;311,545
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4082,99;479,042
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4716,87;692,318
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4421,43;315,289
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4920,92;354,563
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5747,86;414,146
+Ist/Forecast 2027;2027;10;Forecast;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9369,31;602,006
+Ist/Forecast 2027;2027;10;Forecast;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;622,56;735,787
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Zinklegierung;t;Lieferant 202;197,07;713,888
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Zinklegierung;t;Lieferant 203;160,53;593,614
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Stahlband;t;Lieferant 206;437,24;518,166
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Stahlband;t;Lieferant 203;226,76;279,919
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Aluminiumprofil;m;Lieferant 201;7805,99;64,737
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Aluminiumprofil;m;Lieferant 203;10176,01;84,392
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Stahlrohr;m;Lieferant 202;8746,42;42,381
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Stahlrohr;m;Lieferant 201;12877,38;63,697
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Stahlrohr;m;Lieferant 204;10247,72;50,69
+Ist/Forecast 2027;2027;11;Forecast;Metalle;Messingteile;Stk;Lieferant 204;177219,62;88,721
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 208;26501,43;68,594
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 211;26821,51;68,699
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 210;11999,79;31,39
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;60134,72;114,288
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;131072,67;251,757
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;112057,58;95,662
+Ist/Forecast 2027;2027;11;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;90651,51;75,792
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;20159,25;215,011
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;30251,47;319,255
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6125,64;136,118
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4318,89;94,96
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5586,98;124,149
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;32720,61;279,665
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;32136,89;277,598
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 214;782,4;5,299
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 216;891,71;6,039
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1709,98;10,886
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;32390,17;81,74
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;27725,22;69,231
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Sensor;Stk;Lieferant 216;27717,32;87,64
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1690,07;25,685
+Ist/Forecast 2027;2027;11;Forecast;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;19290,77;81,003
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 222;6985,12;99,137
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 221;6834,69;99,002
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5465,44;78,36
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Kugellager;Stk;Lieferant 219;58337,85;53,887
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Kugellager;Stk;Lieferant 220;96076,79;90,557
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Federn;Stk;Lieferant 221;244844,51;29,735
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Federn;Stk;Lieferant 222;255533,49;30,406
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Federn;Stk;Lieferant 219;334698,77;39,428
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Zahnräder;Stk;Lieferant 222;66223,07;43,212
+Ist/Forecast 2027;2027;11;Forecast;Normteile;Zahnräder;Stk;Lieferant 219;77771,42;50,24
+Ist/Forecast 2027;2027;11;Forecast;Verpackung;Faltkarton;Stk;Lieferant 224;261729,53;144,497
+Ist/Forecast 2027;2027;11;Forecast;Verpackung;Faltkarton;Stk;Lieferant 225;475536,74;268,122
+Ist/Forecast 2027;2027;11;Forecast;Verpackung;Paletten;Stk;Lieferant 223;1220,14;13,344
+Ist/Forecast 2027;2027;11;Forecast;Verpackung;Stretchfolie;kg;Lieferant 224;14333,69;34,029
+Ist/Forecast 2027;2027;11;Forecast;Verpackung;Stretchfolie;kg;Lieferant 223;34469,99;81,834
+Ist/Forecast 2027;2027;11;Forecast;Verpackung;Stretchfolie;kg;Lieferant 225;11835,6;28,696
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3110,96;368,918
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2411,88;288,995
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3785,84;444,368
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4361,75;649,13
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4117,81;296,415
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4582,99;333,337
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5353,15;389,353
+Ist/Forecast 2027;2027;11;Forecast;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;6021,39;392,926
+Ist/Forecast 2027;2027;11;Forecast;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;405,92;480,245
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Zinklegierung;t;Lieferant 202;197,82;706,51
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Zinklegierung;t;Lieferant 203;161,14;587,479
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Stahlband;t;Lieferant 206;440,41;519,094
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Stahlband;t;Lieferant 203;228,4;280,421
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Aluminiumprofil;m;Lieferant 201;7748,33;65,032
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Aluminiumprofil;m;Lieferant 203;10100,86;84,777
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Stahlrohr;m;Lieferant 202;8745,02;42,321
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Stahlrohr;m;Lieferant 201;12875,33;63,608
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Stahlrohr;m;Lieferant 204;10246,08;50,619
+Ist/Forecast 2027;2027;12;Forecast;Metalle;Messingteile;Stk;Lieferant 204;177285,42;89,437
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 208;26616,65;69,133
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 211;26938,13;69,239
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;POM-Granulat;kg;Lieferant 210;12051,96;31,636
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;60712,65;116,773
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;132332,34;257,232
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;112964,66;96,186
+Ist/Forecast 2027;2027;12;Forecast;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;91385,31;76,208
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;20382,88;216,885
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;30587,05;322,037
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6122,26;135,099
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4316,51;94,249
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5583,9;123,219
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;32982,04;280,41
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;32393,65;278,337
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 214;785,83;5,41
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 216;895,61;6,165
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1717,47;11,114
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;32628,4;83,025
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;27929,13;70,32
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Sensor;Stk;Lieferant 216;28093,36;88,067
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1696,3;26,002
+Ist/Forecast 2027;2027;12;Forecast;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;19508,05;81,639
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7023,68;98,972
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 221;6872,43;98,838
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5495,61;78,23
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Kugellager;Stk;Lieferant 219;58421,68;54,689
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Kugellager;Stk;Lieferant 220;96214,86;91,905
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Federn;Stk;Lieferant 221;245903,75;29,838
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Federn;Stk;Lieferant 222;256638,97;30,512
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Federn;Stk;Lieferant 219;336146,74;39,564
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Zahnräder;Stk;Lieferant 222;66459,31;43,628
+Ist/Forecast 2027;2027;12;Forecast;Normteile;Zahnräder;Stk;Lieferant 219;78048,86;50,724
+Ist/Forecast 2027;2027;12;Forecast;Verpackung;Faltkarton;Stk;Lieferant 224;263335,56;145,795
+Ist/Forecast 2027;2027;12;Forecast;Verpackung;Faltkarton;Stk;Lieferant 225;478454,76;270,531
+Ist/Forecast 2027;2027;12;Forecast;Verpackung;Paletten;Stk;Lieferant 223;1202,06;13,226
+Ist/Forecast 2027;2027;12;Forecast;Verpackung;Stretchfolie;kg;Lieferant 224;14458,14;34,763
+Ist/Forecast 2027;2027;12;Forecast;Verpackung;Stretchfolie;kg;Lieferant 223;34769,26;83,598
+Ist/Forecast 2027;2027;12;Forecast;Verpackung;Stretchfolie;kg;Lieferant 225;11938,36;29,315
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3067,36;367,756
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2378,08;288,085
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3732,78;442,969
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4308,12;639,527
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4058,55;295,892
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4517,04;332,749
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5276,12;388,667
+Ist/Forecast 2027;2027;12;Forecast;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;4354,96;284,106
+Ist/Forecast 2027;2027;12;Forecast;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;293,75;347,238
+Plan 2027;2027;1;Plan;Metalle;Zinklegierung;t;Lieferant 202;255,02;775,46
+Plan 2027;2027;1;Plan;Metalle;Zinklegierung;t;Lieferant 203;207,71;644,756
+Plan 2027;2027;1;Plan;Metalle;Stahlband;t;Lieferant 206;576,14;649,441
+Plan 2027;2027;1;Plan;Metalle;Stahlband;t;Lieferant 203;298,85;350,908
+Plan 2027;2027;1;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;9265,13;72,073
+Plan 2027;2027;1;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;12080,26;93,971
+Plan 2027;2027;1;Plan;Metalle;Stahlrohr;m;Lieferant 202;10927,44;50,276
+Plan 2027;2027;1;Plan;Metalle;Stahlrohr;m;Lieferant 201;16087,6;75,56
+Plan 2027;2027;1;Plan;Metalle;Stahlrohr;m;Lieferant 204;12802,87;60,132
+Plan 2027;2027;1;Plan;Metalle;Messingteile;Stk;Lieferant 204;229169,8;108,872
+Plan 2027;2027;1;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;34941,39;96,741
+Plan 2027;2027;1;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;35365,14;96,894
+Plan 2027;2027;1;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;15823,3;44,275
+Plan 2027;2027;1;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;76714,41;155,213
+Plan 2027;2027;1;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;167173,17;341,832
+Plan 2027;2027;1;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;148172,52;134,117
+Plan 2027;2027;1;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;119884,3;106,275
+Plan 2027;2027;1;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;26135,68;300,579
+Plan 2027;2027;1;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;39213,96;446,241
+Plan 2027;2027;1;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7553,91;181,305
+Plan 2027;2027;1;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5326,07;126,488
+Plan 2027;2027;1;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6890,82;165,39
+Plan 2027;2027;1;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;41326,53;380,192
+Plan 2027;2027;1;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;40596,49;377,449
+Plan 2027;2027;1;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;985,31;7,292
+Plan 2027;2027;1;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1122,85;8,31
+Plan 2027;2027;1;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2153,36;14,98
+Plan 2027;2027;1;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;41290,33;105,17
+Plan 2027;2027;1;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;35338,36;89,062
+Plan 2027;2027;1;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;34911,85;119,239
+Plan 2027;2027;1;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2126,48;35,084
+Plan 2027;2027;1;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;24026,13;109,365
+Plan 2027;2027;1;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8985,49;130,538
+Plan 2027;2027;1;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8793,31;130,379
+Plan 2027;2027;1;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7031,54;103,194
+Plan 2027;2027;1;Plan;Normteile;Kugellager;Stk;Lieferant 219;75193,57;72,552
+Plan 2027;2027;1;Plan;Normteile;Kugellager;Stk;Lieferant 220;123856,67;121,944
+Plan 2027;2027;1;Plan;Normteile;Federn;Stk;Lieferant 221;317486,38;39,891
+Plan 2027;2027;1;Plan;Normteile;Federn;Stk;Lieferant 222;331330,21;40,79
+Plan 2027;2027;1;Plan;Normteile;Federn;Stk;Lieferant 219;434030,99;52,899
+Plan 2027;2027;1;Plan;Normteile;Zahnräder;Stk;Lieferant 222;84513,33;58,725
+Plan 2027;2027;1;Plan;Normteile;Zahnräder;Stk;Lieferant 219;99257,89;68,28
+Plan 2027;2027;1;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;335971,95;198,05
+Plan 2027;2027;1;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;610342,75;367,442
+Plan 2027;2027;1;Plan;Verpackung;Paletten;Stk;Lieferant 223;1402,19;16,531
+Plan 2027;2027;1;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;18660,9;47,195
+Plan 2027;2027;1;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;44875,84;113,494
+Plan 2027;2027;1;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;15406,46;39,793
+Plan 2027;2027;1;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3301,96;357,206
+Plan 2027;2027;1;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2559,68;279,791
+Plan 2027;2027;1;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4017,35;430,162
+Plan 2027;2027;1;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4654,29;629,511
+Plan 2027;2027;1;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4273,26;282,235
+Plan 2027;2027;1;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4756,35;317,414
+Plan 2027;2027;1;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5556,54;370,814
+Plan 2027;2027;1;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;7774,4;460,356
+Plan 2027;2027;1;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;502,62;562,657
+Plan 2027;2027;2;Plan;Metalle;Zinklegierung;t;Lieferant 202;240,75;732,081
+Plan 2027;2027;2;Plan;Metalle;Zinklegierung;t;Lieferant 203;196,09;608,689
+Plan 2027;2027;2;Plan;Metalle;Stahlband;t;Lieferant 206;544,84;614,156
+Plan 2027;2027;2;Plan;Metalle;Stahlband;t;Lieferant 203;282,61;331,843
+Plan 2027;2027;2;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;8831,93;68,703
+Plan 2027;2027;2;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;11515,43;89,578
+Plan 2027;2027;2;Plan;Metalle;Stahlrohr;m;Lieferant 202;10398,53;47,843
+Plan 2027;2027;2;Plan;Metalle;Stahlrohr;m;Lieferant 201;15308,94;71,903
+Plan 2027;2027;2;Plan;Metalle;Stahlrohr;m;Lieferant 204;12183,19;57,222
+Plan 2027;2027;2;Plan;Metalle;Messingteile;Stk;Lieferant 204;215476,27;102,366
+Plan 2027;2027;2;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;32932,33;91,179
+Plan 2027;2027;2;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;33331,71;91,323
+Plan 2027;2027;2;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;14913,49;41,73
+Plan 2027;2027;2;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;72966,09;147,629
+Plan 2027;2027;2;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;159004,96;325,13
+Plan 2027;2027;2;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;139938,56;126,664
+Plan 2027;2027;2;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;113222,32;100,369
+Plan 2027;2027;2;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24898,66;286,352
+Plan 2027;2027;2;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;37357,94;425,12
+Plan 2027;2027;2;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7166,99;172,018
+Plan 2027;2027;2;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5053,26;120,009
+Plan 2027;2027;2;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6537,86;156,918
+Plan 2027;2027;2;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;39312,3;361,662
+Plan 2027;2027;2;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;38617,85;359,052
+Plan 2027;2027;2;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;933,81;6,911
+Plan 2027;2027;2;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1064,16;7,875
+Plan 2027;2027;2;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2040,81;14,197
+Plan 2027;2027;2;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;39273,68;100,033
+Plan 2027;2027;2;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33612,4;84,712
+Plan 2027;2027;2;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;33103,56;113,063
+Plan 2027;2027;2;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2015,66;33,255
+Plan 2027;2027;2;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22849,87;104,011
+Plan 2027;2027;2;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8509,63;123,624
+Plan 2027;2027;2;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8327,63;123,475
+Plan 2027;2027;2;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6659,16;97,729
+Plan 2027;2027;2;Plan;Normteile;Kugellager;Stk;Lieferant 219;71084,06;68,587
+Plan 2027;2027;2;Plan;Normteile;Kugellager;Stk;Lieferant 220;117087,61;115,279
+Plan 2027;2027;2;Plan;Normteile;Federn;Stk;Lieferant 221;299813,36;37,671
+Plan 2027;2027;2;Plan;Normteile;Federn;Stk;Lieferant 222;312886,57;38,519
+Plan 2027;2027;2;Plan;Normteile;Federn;Stk;Lieferant 219;409870,48;49,954
+Plan 2027;2027;2;Plan;Normteile;Zahnräder;Stk;Lieferant 222;80441,93;55,895
+Plan 2027;2027;2;Plan;Normteile;Zahnräder;Stk;Lieferant 219;94476,17;64,991
+Plan 2027;2027;2;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;318285,07;187,624
+Plan 2027;2027;2;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;578211,91;348,098
+Plan 2027;2027;2;Plan;Verpackung;Paletten;Stk;Lieferant 223;1334,97;15,739
+Plan 2027;2027;2;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;17670,59;44,69
+Plan 2027;2027;2;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;42494,34;107,471
+Plan 2027;2027;2;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;14588,86;37,681
+Plan 2027;2027;2;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3687,33;398,896
+Plan 2027;2027;2;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2858,42;312,445
+Plan 2027;2027;2;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4486,21;480,366
+Plan 2027;2027;2;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5197,35;702,963
+Plan 2027;2027;2;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4782,04;315,838
+Plan 2027;2027;2;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5322,64;355,205
+Plan 2027;2027;2;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6218,11;414,964
+Plan 2027;2027;2;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;8039,28;476,041
+Plan 2027;2027;2;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;519,74;581,827
+Plan 2027;2027;3;Plan;Metalle;Zinklegierung;t;Lieferant 202;241,49;734,312
+Plan 2027;2027;3;Plan;Metalle;Zinklegierung;t;Lieferant 203;196,69;610,543
+Plan 2027;2027;3;Plan;Metalle;Stahlband;t;Lieferant 206;543,66;612,829
+Plan 2027;2027;3;Plan;Metalle;Stahlband;t;Lieferant 203;282,0;331,126
+Plan 2027;2027;3;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;8912,24;69,328
+Plan 2027;2027;3;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;11620,15;90,392
+Plan 2027;2027;3;Plan;Metalle;Stahlrohr;m;Lieferant 202;10473,99;48,19
+Plan 2027;2027;3;Plan;Metalle;Stahlrohr;m;Lieferant 201;15420,03;72,425
+Plan 2027;2027;3;Plan;Metalle;Stahlrohr;m;Lieferant 204;12271,6;57,637
+Plan 2027;2027;3;Plan;Metalle;Messingteile;Stk;Lieferant 204;215685,78;102,466
+Plan 2027;2027;3;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;32790,47;90,786
+Plan 2027;2027;3;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;33188,14;90,93
+Plan 2027;2027;3;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;14849,25;41,55
+Plan 2027;2027;3;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;73620,18;148,952
+Plan 2027;2027;3;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;160430,33;328,044
+Plan 2027;2027;3;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;139450,09;126,222
+Plan 2027;2027;3;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;112827,11;100,019
+Plan 2027;2027;3;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;25168,17;289,452
+Plan 2027;2027;3;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;37762,3;429,721
+Plan 2027;2027;3;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7200,35;172,819
+Plan 2027;2027;3;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5076,78;120,567
+Plan 2027;2027;3;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6568,29;157,649
+Plan 2027;2027;3;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;39659,12;364,852
+Plan 2027;2027;3;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;38958,54;362,22
+Plan 2027;2027;3;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;952,0;7,045
+Plan 2027;2027;3;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1084,89;8,029
+Plan 2027;2027;3;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2080,57;14,473
+Plan 2027;2027;3;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;39574,45;100,799
+Plan 2027;2027;3;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33869,82;85,361
+Plan 2027;2027;3;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;33313,85;113,781
+Plan 2027;2027;3;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2024,46;33,401
+Plan 2027;2027;3;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;23094,27;105,124
+Plan 2027;2027;3;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8540,92;124,079
+Plan 2027;2027;3;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8358,24;123,929
+Plan 2027;2027;3;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6683,64;98,088
+Plan 2027;2027;3;Plan;Normteile;Kugellager;Stk;Lieferant 219;70781,86;68,295
+Plan 2027;2027;3;Plan;Normteile;Kugellager;Stk;Lieferant 220;116589,83;114,789
+Plan 2027;2027;3;Plan;Normteile;Federn;Stk;Lieferant 221;301441,0;37,875
+Plan 2027;2027;3;Plan;Normteile;Federn;Stk;Lieferant 222;314585,19;38,728
+Plan 2027;2027;3;Plan;Normteile;Federn;Stk;Lieferant 219;412095,6;50,225
+Plan 2027;2027;3;Plan;Normteile;Zahnräder;Stk;Lieferant 222;81078,33;56,338
+Plan 2027;2027;3;Plan;Normteile;Zahnräder;Stk;Lieferant 219;95223,6;65,505
+Plan 2027;2027;3;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;319528,04;188,356
+Plan 2027;2027;3;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;580469,95;349,458
+Plan 2027;2027;3;Plan;Verpackung;Paletten;Stk;Lieferant 223;1342,59;15,829
+Plan 2027;2027;3;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;17741,92;44,871
+Plan 2027;2027;3;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;42665,87;107,905
+Plan 2027;2027;3;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;14647,75;37,833
+Plan 2027;2027;3;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3602,02;389,666
+Plan 2027;2027;3;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2792,29;305,216
+Plan 2027;2027;3;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4382,42;469,252
+Plan 2027;2027;3;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5070,58;685,817
+Plan 2027;2027;3;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4687,68;309,606
+Plan 2027;2027;3;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5217,62;348,196
+Plan 2027;2027;3;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6095,41;406,776
+Plan 2027;2027;3;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9319,79;551,865
+Plan 2027;2027;3;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;602,52;674,502
+Plan 2027;2027;4;Plan;Metalle;Zinklegierung;t;Lieferant 202;252,48;767,751
+Plan 2027;2027;4;Plan;Metalle;Zinklegierung;t;Lieferant 203;205,64;638,346
+Plan 2027;2027;4;Plan;Metalle;Stahlband;t;Lieferant 206;572,59;645,441
+Plan 2027;2027;4;Plan;Metalle;Stahlband;t;Lieferant 203;297,01;348,747
+Plan 2027;2027;4;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;9481,32;73,754
+Plan 2027;2027;4;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;12362,14;96,164
+Plan 2027;2027;4;Plan;Metalle;Stahlrohr;m;Lieferant 202;10964,48;50,447
+Plan 2027;2027;4;Plan;Metalle;Stahlrohr;m;Lieferant 201;16142,14;75,816
+Plan 2027;2027;4;Plan;Metalle;Stahlrohr;m;Lieferant 204;12846,27;60,336
+Plan 2027;2027;4;Plan;Metalle;Messingteile;Stk;Lieferant 204;224764,17;106,779
+Plan 2027;2027;4;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;34446,96;95,372
+Plan 2027;2027;4;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;34864,71;95,523
+Plan 2027;2027;4;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;15599,4;43,649
+Plan 2027;2027;4;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;77072,28;155,937
+Plan 2027;2027;4;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;167953,0;343,427
+Plan 2027;2027;4;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;147174,38;133,213
+Plan 2027;2027;4;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;119076,72;105,559
+Plan 2027;2027;4;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;26398,62;303,603
+Plan 2027;2027;4;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;39608,48;450,73
+Plan 2027;2027;4;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7576,47;181,846
+Plan 2027;2027;4;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5341,97;126,866
+Plan 2027;2027;4;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6911,4;165,884
+Plan 2027;2027;4;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;41515,3;381,928
+Plan 2027;2027;4;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;40781,93;379,173
+Plan 2027;2027;4;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;1006,12;7,446
+Plan 2027;2027;4;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1146,57;8,485
+Plan 2027;2027;4;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2198,85;15,296
+Plan 2027;2027;4;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;41271,14;105,121
+Plan 2027;2027;4;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;35321,93;89,021
+Plan 2027;2027;4;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;35045,11;119,694
+Plan 2027;2027;4;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2120,64;34,987
+Plan 2027;2027;4;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;23997,91;109,237
+Plan 2027;2027;4;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8976,51;130,407
+Plan 2027;2027;4;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8784,52;130,249
+Plan 2027;2027;4;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7024,51;103,09
+Plan 2027;2027;4;Plan;Normteile;Kugellager;Stk;Lieferant 219;74871,25;72,241
+Plan 2027;2027;4;Plan;Normteile;Kugellager;Stk;Lieferant 220;123325,76;121,421
+Plan 2027;2027;4;Plan;Normteile;Federn;Stk;Lieferant 221;314597,42;39,528
+Plan 2027;2027;4;Plan;Normteile;Federn;Stk;Lieferant 222;328315,28;40,419
+Plan 2027;2027;4;Plan;Normteile;Federn;Stk;Lieferant 219;430081,54;52,417
+Plan 2027;2027;4;Plan;Normteile;Zahnräder;Stk;Lieferant 222;84408,05;58,651
+Plan 2027;2027;4;Plan;Normteile;Zahnräder;Stk;Lieferant 219;99134,24;68,195
+Plan 2027;2027;4;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;335664,91;197,869
+Plan 2027;2027;4;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;609784,96;367,106
+Plan 2027;2027;4;Plan;Verpackung;Paletten;Stk;Lieferant 223;1436,0;16,93
+Plan 2027;2027;4;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;18656,82;47,184
+Plan 2027;2027;4;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;44866,03;113,469
+Plan 2027;2027;4;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;15403,09;39,784
+Plan 2027;2027;4;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3593,2;388,712
+Plan 2027;2027;4;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2785,45;304,469
+Plan 2027;2027;4;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4371,68;468,103
+Plan 2027;2027;4;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5052,95;683,432
+Plan 2027;2027;4;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4695,27;310,107
+Plan 2027;2027;4;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5226,07;348,761
+Plan 2027;2027;4;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6105,29;407,435
+Plan 2027;2027;4;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;10827,62;641,15
+Plan 2027;2027;4;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;700,01;783,628
+Plan 2027;2027;5;Plan;Metalle;Zinklegierung;t;Lieferant 202;236,47;719,048
+Plan 2027;2027;5;Plan;Metalle;Zinklegierung;t;Lieferant 203;192,6;597,852
+Plan 2027;2027;5;Plan;Metalle;Stahlband;t;Lieferant 206;537,79;606,213
+Plan 2027;2027;5;Plan;Metalle;Stahlband;t;Lieferant 203;278,96;327,551
+Plan 2027;2027;5;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;8765,86;68,189
+Plan 2027;2027;5;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;11429,29;88,908
+Plan 2027;2027;5;Plan;Metalle;Stahlrohr;m;Lieferant 202;10301,82;47,398
+Plan 2027;2027;5;Plan;Metalle;Stahlrohr;m;Lieferant 201;15166,56;71,234
+Plan 2027;2027;5;Plan;Metalle;Stahlrohr;m;Lieferant 204;12069,88;56,69
+Plan 2027;2027;5;Plan;Metalle;Messingteile;Stk;Lieferant 204;210935,98;100,209
+Plan 2027;2027;5;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;32414,96;89,746
+Plan 2027;2027;5;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;32808,07;89,888
+Plan 2027;2027;5;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;14679,2;41,074
+Plan 2027;2027;5;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;72153,38;145,985
+Plan 2027;2027;5;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;157233,94;321,509
+Plan 2027;2027;5;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;138355,37;125,231
+Plan 2027;2027;5;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;111941,38;99,234
+Plan 2027;2027;5;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24551,58;282,36
+Plan 2027;2027;5;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;36837,19;419,194
+Plan 2027;2027;5;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7109,99;170,65
+Plan 2027;2027;5;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5013,07;119,054
+Plan 2027;2027;5;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6485,86;155,67
+Plan 2027;2027;5;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38959,15;358,413
+Plan 2027;2027;5;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;38270,93;355,827
+Plan 2027;2027;5;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;932,97;6,904
+Plan 2027;2027;5;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1063,2;7,868
+Plan 2027;2027;5;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2038,98;14,184
+Plan 2027;2027;5;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;38903,16;99,089
+Plan 2027;2027;5;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33295,3;83,913
+Plan 2027;2027;5;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;33023,96;112,791
+Plan 2027;2027;5;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1995,05;32,915
+Plan 2027;2027;5;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22786,14;103,721
+Plan 2027;2027;5;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8396,89;121,987
+Plan 2027;2027;5;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8217,3;121,839
+Plan 2027;2027;5;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6570,94;96,434
+Plan 2027;2027;5;Plan;Normteile;Kugellager;Stk;Lieferant 219;70351,56;67,88
+Plan 2027;2027;5;Plan;Normteile;Kugellager;Stk;Lieferant 220;115881,05;114,091
+Plan 2027;2027;5;Plan;Normteile;Federn;Stk;Lieferant 221;292865,51;36,798
+Plan 2027;2027;5;Plan;Normteile;Federn;Stk;Lieferant 222;305635,77;37,626
+Plan 2027;2027;5;Plan;Normteile;Federn;Stk;Lieferant 219;400372,17;48,796
+Plan 2027;2027;5;Plan;Normteile;Zahnräder;Stk;Lieferant 222;79505,14;55,245
+Plan 2027;2027;5;Plan;Normteile;Zahnräder;Stk;Lieferant 219;93375,95;64,234
+Plan 2027;2027;5;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;314422,58;185,347
+Plan 2027;2027;5;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;571195,12;343,874
+Plan 2027;2027;5;Plan;Verpackung;Paletten;Stk;Lieferant 223;1335,47;15,745
+Plan 2027;2027;5;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;17437,1;44,1
+Plan 2027;2027;5;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;41932,84;106,051
+Plan 2027;2027;5;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;14396,09;37,183
+Plan 2027;2027;5;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3735,09;404,062
+Plan 2027;2027;5;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2895,45;316,492
+Plan 2027;2027;5;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4544,32;486,588
+Plan 2027;2027;5;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5245,33;709,453
+Plan 2027;2027;5;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4877,43;322,139
+Plan 2027;2027;5;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5428,83;362,291
+Plan 2027;2027;5;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6342,16;423,242
+Plan 2027;2027;5;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;11283,61;668,151
+Plan 2027;2027;5;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;729,49;816,629
+Plan 2027;2027;6;Plan;Metalle;Zinklegierung;t;Lieferant 202;205,46;624,754
+Plan 2027;2027;6;Plan;Metalle;Zinklegierung;t;Lieferant 203;167,34;519,451
+Plan 2027;2027;6;Plan;Metalle;Stahlband;t;Lieferant 206;461,46;520,165
+Plan 2027;2027;6;Plan;Metalle;Stahlband;t;Lieferant 203;239,36;281,057
+Plan 2027;2027;6;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;7609,85;59,196
+Plan 2027;2027;6;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;9922,04;77,183
+Plan 2027;2027;6;Plan;Metalle;Stahlrohr;m;Lieferant 202;8952,27;41,189
+Plan 2027;2027;6;Plan;Metalle;Stahlrohr;m;Lieferant 201;13179,72;61,902
+Plan 2027;2027;6;Plan;Metalle;Stahlrohr;m;Lieferant 204;10488,71;49,263
+Plan 2027;2027;6;Plan;Metalle;Messingteile;Stk;Lieferant 204;184259,81;87,536
+Plan 2027;2027;6;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;27925,99;77,318
+Plan 2027;2027;6;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;28264,66;77,44
+Plan 2027;2027;6;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;12646,36;35,386
+Plan 2027;2027;6;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;62488,65;126,43
+Plan 2027;2027;6;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;136172,91;278,443
+Plan 2027;2027;6;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;118494,91;107,254
+Plan 2027;2027;6;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;95872,56;84,989
+Plan 2027;2027;6;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;21094,95;242,607
+Plan 2027;2027;6;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;31650,86;360,175
+Plan 2027;2027;6;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6217,38;149,226
+Plan 2027;2027;6;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4383,71;104,108
+Plan 2027;2027;6;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5671,61;136,127
+Plan 2027;2027;6;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;33773,31;310,704
+Plan 2027;2027;6;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;33176,71;308,463
+Plan 2027;2027;6;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;801,22;5,929
+Plan 2027;2027;6;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;913,07;6,757
+Plan 2027;2027;6;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1751,05;12,181
+Plan 2027;2027;6;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;33760,26;85,99
+Plan 2027;2027;6;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;28893,74;72,82
+Plan 2027;2027;6;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;28560,67;97,547
+Plan 2027;2027;6;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1747,35;28,829
+Plan 2027;2027;6;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;19855,13;90,379
+Plan 2027;2027;6;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7257,67;105,436
+Plan 2027;2027;6;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7102,44;105,309
+Plan 2027;2027;6;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5679,44;83,351
+Plan 2027;2027;6;Plan;Normteile;Kugellager;Stk;Lieferant 219;60404,93;58,283
+Plan 2027;2027;6;Plan;Normteile;Kugellager;Stk;Lieferant 220;99497,25;97,961
+Plan 2027;2027;6;Plan;Normteile;Federn;Stk;Lieferant 221;255149,94;32,059
+Plan 2027;2027;6;Plan;Normteile;Federn;Stk;Lieferant 222;266275,62;32,781
+Plan 2027;2027;6;Plan;Normteile;Federn;Stk;Lieferant 219;348811,76;42,512
+Plan 2027;2027;6;Plan;Normteile;Zahnräder;Stk;Lieferant 222;69030,87;47,966
+Plan 2027;2027;6;Plan;Normteile;Zahnräder;Stk;Lieferant 219;81074,29;55,772
+Plan 2027;2027;6;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;271837,53;160,244
+Plan 2027;2027;6;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;493833,09;297,3
+Plan 2027;2027;6;Plan;Verpackung;Paletten;Stk;Lieferant 223;1161,11;13,689
+Plan 2027;2027;6;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;15010,7;37,963
+Plan 2027;2027;6;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;36097,81;91,294
+Plan 2027;2027;6;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;12392,85;32,009
+Plan 2027;2027;6;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3572,72;386,497
+Plan 2027;2027;6;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2769,58;302,734
+Plan 2027;2027;6;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4346,78;465,436
+Plan 2027;2027;6;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5021,15;679,131
+Plan 2027;2027;6;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4669,7;308,418
+Plan 2027;2027;6;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5197,61;346,861
+Plan 2027;2027;6;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6072,04;405,216
+Plan 2027;2027;6;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;11507,22;681,392
+Plan 2027;2027;6;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;743,94;832,813
+Plan 2027;2027;7;Plan;Metalle;Zinklegierung;t;Lieferant 202;249,83;759,696
+Plan 2027;2027;7;Plan;Metalle;Zinklegierung;t;Lieferant 203;203,48;631,649
+Plan 2027;2027;7;Plan;Metalle;Stahlband;t;Lieferant 206;560,48;631,792
+Plan 2027;2027;7;Plan;Metalle;Stahlband;t;Lieferant 203;290,73;341,372
+Plan 2027;2027;7;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;9274,11;72,143
+Plan 2027;2027;7;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;12091,96;94,062
+Plan 2027;2027;7;Plan;Metalle;Stahlrohr;m;Lieferant 202;10882,73;50,071
+Plan 2027;2027;7;Plan;Metalle;Stahlrohr;m;Lieferant 201;16021,78;75,251
+Plan 2027;2027;7;Plan;Metalle;Stahlrohr;m;Lieferant 204;12750,49;59,886
+Plan 2027;2027;7;Plan;Metalle;Messingteile;Stk;Lieferant 204;223165,32;106,019
+Plan 2027;2027;7;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;33796,75;93,572
+Plan 2027;2027;7;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;34206,62;93,72
+Plan 2027;2027;7;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;15304,95;42,825
+Plan 2027;2027;7;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;76403,36;154,583
+Plan 2027;2027;7;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;166495,32;340,446
+Plan 2027;2027;7;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;143780,79;130,142
+Plan 2027;2027;7;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;116331,01;103,125
+Plan 2027;2027;7;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;25959,51;298,553
+Plan 2027;2027;7;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;38949,64;443,233
+Plan 2027;2027;7;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7537,14;180,902
+Plan 2027;2027;7;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5314,24;126,207
+Plan 2027;2027;7;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6875,52;165,023
+Plan 2027;2027;7;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;41192,76;378,961
+Plan 2027;2027;7;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;40465,09;376,227
+Plan 2027;2027;7;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;994,0;7,356
+Plan 2027;2027;7;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1132,75;8,383
+Plan 2027;2027;7;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2172,35;15,112
+Plan 2027;2027;7;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;41064,78;104,595
+Plan 2027;2027;7;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;35145,32;88,575
+Plan 2027;2027;7;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;34809,2;118,889
+Plan 2027;2027;7;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2119,46;34,968
+Plan 2027;2027;7;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;24081,3;109,617
+Plan 2027;2027;7;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8842,38;128,458
+Plan 2027;2027;7;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8653,26;128,303
+Plan 2027;2027;7;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6919,54;101,55
+Plan 2027;2027;7;Plan;Normteile;Kugellager;Stk;Lieferant 219;73075,98;70,508
+Plan 2027;2027;7;Plan;Normteile;Kugellager;Stk;Lieferant 220;120368,64;118,51
+Plan 2027;2027;7;Plan;Normteile;Federn;Stk;Lieferant 221;311156,54;39,096
+Plan 2027;2027;7;Plan;Normteile;Federn;Stk;Lieferant 222;324724,36;39,976
+Plan 2027;2027;7;Plan;Normteile;Federn;Stk;Lieferant 219;425377,57;51,844
+Plan 2027;2027;7;Plan;Normteile;Zahnräder;Stk;Lieferant 222;84037,34;58,394
+Plan 2027;2027;7;Plan;Normteile;Zahnräder;Stk;Lieferant 219;98698,85;67,896
+Plan 2027;2027;7;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;331047,46;195,147
+Plan 2027;2027;7;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;601396,68;362,056
+Plan 2027;2027;7;Plan;Verpackung;Paletten;Stk;Lieferant 223;1404,65;16,56
+Plan 2027;2027;7;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;18336,39;46,374
+Plan 2027;2027;7;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;44095,45;111,52
+Plan 2027;2027;7;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;15138,54;39,101
+Plan 2027;2027;7;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3155,93;341,408
+Plan 2027;2027;7;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2446,48;267,417
+Plan 2027;2027;7;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3839,68;411,138
+Plan 2027;2027;7;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4441,39;600,716
+Plan 2027;2027;7;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4133,67;273,015
+Plan 2027;2027;7;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4600,98;307,045
+Plan 2027;2027;7;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5375,03;358,701
+Plan 2027;2027;7;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;12157,06;719,872
+Plan 2027;2027;7;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;785,95;879,844
+Plan 2027;2027;8;Plan;Metalle;Zinklegierung;t;Lieferant 202;259,08;787,81
+Plan 2027;2027;8;Plan;Metalle;Zinklegierung;t;Lieferant 203;211,01;655,024
+Plan 2027;2027;8;Plan;Metalle;Stahlband;t;Lieferant 206;583,4;657,627
+Plan 2027;2027;8;Plan;Metalle;Stahlband;t;Lieferant 203;302,62;355,331
+Plan 2027;2027;8;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;9826,38;76,439
+Plan 2027;2027;8;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;12812,03;99,664
+Plan 2027;2027;8;Plan;Metalle;Stahlrohr;m;Lieferant 202;11432,71;52,601
+Plan 2027;2027;8;Plan;Metalle;Stahlrohr;m;Lieferant 201;16831,48;79,054
+Plan 2027;2027;8;Plan;Metalle;Stahlrohr;m;Lieferant 204;13394,87;62,913
+Plan 2027;2027;8;Plan;Metalle;Messingteile;Stk;Lieferant 204;230302,01;109,41
+Plan 2027;2027;8;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;35040,14;97,014
+Plan 2027;2027;8;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;35465,09;97,168
+Plan 2027;2027;8;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;15868,02;44,401
+Plan 2027;2027;8;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;79733,73;161,322
+Plan 2027;2027;8;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;173752,74;355,286
+Plan 2027;2027;8;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;149513,82;135,331
+Plan 2027;2027;8;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;120969,53;107,237
+Plan 2027;2027;8;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;27210,5;312,94
+Plan 2027;2027;8;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;40826,62;464,592
+Plan 2027;2027;8;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7879,13;189,111
+Plan 2027;2027;8;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5555,37;131,933
+Plan 2027;2027;8;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;7187,49;172,51
+Plan 2027;2027;8;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;43032,39;395,885
+Plan 2027;2027;8;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;42272,22;393,029
+Plan 2027;2027;8;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;1032,24;7,639
+Plan 2027;2027;8;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1176,33;8,705
+Plan 2027;2027;8;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2255,92;15,693
+Plan 2027;2027;8;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;42948,35;109,393
+Plan 2027;2027;8;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;36757,37;92,638
+Plan 2027;2027;8;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;36072,6;123,204
+Plan 2027;2027;8;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2205,09;36,381
+Plan 2027;2027;8;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;24986,86;113,739
+Plan 2027;2027;8;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;9216,82;133,898
+Plan 2027;2027;8;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;9019,69;133,736
+Plan 2027;2027;8;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7212,56;105,85
+Plan 2027;2027;8;Plan;Normteile;Kugellager;Stk;Lieferant 219;76317,88;73,636
+Plan 2027;2027;8;Plan;Normteile;Kugellager;Stk;Lieferant 220;125708,61;123,767
+Plan 2027;2027;8;Plan;Normteile;Federn;Stk;Lieferant 221;322392,95;40,508
+Plan 2027;2027;8;Plan;Normteile;Federn;Stk;Lieferant 222;336450,74;41,42
+Plan 2027;2027;8;Plan;Normteile;Federn;Stk;Lieferant 219;440738,71;53,716
+Plan 2027;2027;8;Plan;Normteile;Zahnräder;Stk;Lieferant 222;88085,47;61,207
+Plan 2027;2027;8;Plan;Normteile;Zahnräder;Stk;Lieferant 219;103453,24;71,166
+Plan 2027;2027;8;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;344885,64;203,304
+Plan 2027;2027;8;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;626535,78;377,191
+Plan 2027;2027;8;Plan;Verpackung;Paletten;Stk;Lieferant 223;1494,0;17,614
+Plan 2027;2027;8;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;19094,84;48,292
+Plan 2027;2027;8;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;45919,37;116,133
+Plan 2027;2027;8;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;15764,71;40,718
+Plan 2027;2027;8;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3602,53;389,722
+Plan 2027;2027;8;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2792,69;305,26
+Plan 2027;2027;8;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4383,04;469,319
+Plan 2027;2027;8;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5065,9;685,184
+Plan 2027;2027;8;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4725,3;312,09
+Plan 2027;2027;8;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5259,49;350,991
+Plan 2027;2027;8;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6144,33;410,04
+Plan 2027;2027;8;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;11626,45;688,453
+Plan 2027;2027;8;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;751,65;841,442
+Plan 2027;2027;9;Plan;Metalle;Zinklegierung;t;Lieferant 202;252,25;767,059
+Plan 2027;2027;9;Plan;Metalle;Zinklegierung;t;Lieferant 203;205,46;637,771
+Plan 2027;2027;9;Plan;Metalle;Stahlband;t;Lieferant 206;568,14;640,424
+Plan 2027;2027;9;Plan;Metalle;Stahlband;t;Lieferant 203;294,7;346,036
+Plan 2027;2027;9;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;9488,12;73,807
+Plan 2027;2027;9;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;12370,99;96,233
+Plan 2027;2027;9;Plan;Metalle;Stahlrohr;m;Lieferant 202;11124,79;51,184
+Plan 2027;2027;9;Plan;Metalle;Stahlrohr;m;Lieferant 201;16378,15;76,925
+Plan 2027;2027;9;Plan;Metalle;Stahlrohr;m;Lieferant 204;13034,09;61,218
+Plan 2027;2027;9;Plan;Metalle;Messingteile;Stk;Lieferant 204;225020,74;106,901
+Plan 2027;2027;9;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;34228,93;94,768
+Plan 2027;2027;9;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;34644,04;94,919
+Plan 2027;2027;9;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;15500,66;43,373
+Plan 2027;2027;9;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;77647,52;157,101
+Plan 2027;2027;9;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;169206,56;345,99
+Plan 2027;2027;9;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;145696,05;131,875
+Plan 2027;2027;9;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;117880,62;104,499
+Plan 2027;2027;9;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;26272,07;302,147
+Plan 2027;2027;9;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;39418,59;448,569
+Plan 2027;2027;9;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7677,84;184,279
+Plan 2027;2027;9;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5413,44;128,563
+Plan 2027;2027;9;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;7003,87;168,103
+Plan 2027;2027;9;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;42025,23;386,62
+Plan 2027;2027;9;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;41282,85;383,83
+Plan 2027;2027;9;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;986,44;7,3
+Plan 2027;2027;9;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1124,14;8,319
+Plan 2027;2027;9;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2155,83;14,997
+Plan 2027;2027;9;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;41960,43;106,876
+Plan 2027;2027;9;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;35911,86;90,507
+Plan 2027;2027;9;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;35595,14;121,573
+Plan 2027;2027;9;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2150,42;35,479
+Plan 2027;2027;9;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;24793,88;112,86
+Plan 2027;2027;9;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8956,74;130,12
+Plan 2027;2027;9;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8765,18;129,962
+Plan 2027;2027;9;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7009,04;102,864
+Plan 2027;2027;9;Plan;Normteile;Kugellager;Stk;Lieferant 219;74460,17;71,844
+Plan 2027;2027;9;Plan;Normteile;Kugellager;Stk;Lieferant 220;122648,63;120,755
+Plan 2027;2027;9;Plan;Normteile;Federn;Stk;Lieferant 221;312578,42;39,275
+Plan 2027;2027;9;Plan;Normteile;Federn;Stk;Lieferant 222;326208,25;40,159
+Plan 2027;2027;9;Plan;Normteile;Federn;Stk;Lieferant 219;427321,41;52,081
+Plan 2027;2027;9;Plan;Normteile;Zahnräder;Stk;Lieferant 222;85725,51;59,567
+Plan 2027;2027;9;Plan;Normteile;Zahnräder;Stk;Lieferant 219;100681,55;69,259
+Plan 2027;2027;9;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;335812,69;197,956
+Plan 2027;2027;9;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;610053,43;367,268
+Plan 2027;2027;9;Plan;Verpackung;Paletten;Stk;Lieferant 223;1451,78;17,116
+Plan 2027;2027;9;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;18537,91;46,884
+Plan 2027;2027;9;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;44580,07;112,746
+Plan 2027;2027;9;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;15304,91;39,531
+Plan 2027;2027;9;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3814,15;412,615
+Plan 2027;2027;9;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2956,74;323,192
+Plan 2027;2027;9;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4640,51;496,888
+Plan 2027;2027;9;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5353,08;724,025
+Plan 2027;2027;9;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;5018,41;331,449
+Plan 2027;2027;9;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5585,74;372,763
+Plan 2027;2027;9;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6525,47;435,475
+Plan 2027;2027;9;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9838,98;582,609
+Plan 2027;2027;9;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;636,09;712,077
+Plan 2027;2027;10;Plan;Metalle;Zinklegierung;t;Lieferant 202;228,71;695,475
+Plan 2027;2027;10;Plan;Metalle;Zinklegierung;t;Lieferant 203;186,28;578,252
+Plan 2027;2027;10;Plan;Metalle;Stahlband;t;Lieferant 206;517,74;583,606
+Plan 2027;2027;10;Plan;Metalle;Stahlband;t;Lieferant 203;268,55;315,336
+Plan 2027;2027;10;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;8690,17;67,6
+Plan 2027;2027;10;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;11330,6;88,14
+Plan 2027;2027;10;Plan;Metalle;Stahlrohr;m;Lieferant 202;10238,93;47,109
+Plan 2027;2027;10;Plan;Metalle;Stahlrohr;m;Lieferant 201;15073,97;70,799
+Plan 2027;2027;10;Plan;Metalle;Stahlrohr;m;Lieferant 204;11996,2;56,344
+Plan 2027;2027;10;Plan;Metalle;Messingteile;Stk;Lieferant 204;202381,09;96,145
+Plan 2027;2027;10;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;30983,88;85,784
+Plan 2027;2027;10;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;31359,64;85,92
+Plan 2027;2027;10;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;14031,13;39,261
+Plan 2027;2027;10;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;71262,93;144,183
+Plan 2027;2027;10;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;155293,49;317,541
+Plan 2027;2027;10;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;132621,88;120,041
+Plan 2027;2027;10;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;107302,5;95,121
+Plan 2027;2027;10;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24078,62;276,921
+Plan 2027;2027;10;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;36127,55;411,119
+Plan 2027;2027;10;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7086,9;170,096
+Plan 2027;2027;10;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4996,79;118,668
+Plan 2027;2027;10;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6464,8;155,165
+Plan 2027;2027;10;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38538,18;354,54
+Plan 2027;2027;10;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;37857,4;351,982
+Plan 2027;2027;10;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;906,5;6,709
+Plan 2027;2027;10;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1033,04;7,645
+Plan 2027;2027;10;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1981,13;13,782
+Plan 2027;2027;10;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;38580,57;98,268
+Plan 2027;2027;10;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33019,21;83,217
+Plan 2027;2027;10;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;32495,01;110,985
+Plan 2027;2027;10;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1989,88;32,83
+Plan 2027;2027;10;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22644,88;103,078
+Plan 2027;2027;10;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8172,56;118,728
+Plan 2027;2027;10;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7997,76;118,584
+Plan 2027;2027;10;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6395,38;93,858
+Plan 2027;2027;10;Plan;Normteile;Kugellager;Stk;Lieferant 219;67719,58;65,34
+Plan 2027;2027;10;Plan;Normteile;Kugellager;Stk;Lieferant 220;111545,73;109,823
+Plan 2027;2027;10;Plan;Normteile;Federn;Stk;Lieferant 221;282709,01;35,522
+Plan 2027;2027;10;Plan;Normteile;Federn;Stk;Lieferant 222;295036,4;36,322
+Plan 2027;2027;10;Plan;Normteile;Federn;Stk;Lieferant 219;386487,37;47,104
+Plan 2027;2027;10;Plan;Normteile;Zahnräder;Stk;Lieferant 222;78984,31;54,883
+Plan 2027;2027;10;Plan;Normteile;Zahnräder;Stk;Lieferant 219;92764,25;63,813
+Plan 2027;2027;10;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;306513,38;180,685
+Plan 2027;2027;10;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;556826,9;335,224
+Plan 2027;2027;10;Plan;Verpackung;Paletten;Stk;Lieferant 223;1327,96;15,656
+Plan 2027;2027;10;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;16894,03;42,726
+Plan 2027;2027;10;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;40626,86;102,748
+Plan 2027;2027;10;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;13947,72;36,025
+Plan 2027;2027;10;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3774,59;408,335
+Plan 2027;2027;10;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2926,06;319,839
+Plan 2027;2027;10;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4592,38;491,734
+Plan 2027;2027;10;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5301,18;717,007
+Plan 2027;2027;10;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4975,21;328,597
+Plan 2027;2027;10;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5537,66;369,554
+Plan 2027;2027;10;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6469,3;431,727
+Plan 2027;2027;10;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;7497,63;443,967
+Plan 2027;2027;10;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;484,72;542,627
+Plan 2027;2027;11;Plan;Metalle;Zinklegierung;t;Lieferant 202;227,44;691,588
+Plan 2027;2027;11;Plan;Metalle;Zinklegierung;t;Lieferant 203;185,24;575,021
+Plan 2027;2027;11;Plan;Metalle;Stahlband;t;Lieferant 206;515,04;580,57
+Plan 2027;2027;11;Plan;Metalle;Stahlband;t;Lieferant 203;267,16;313,696
+Plan 2027;2027;11;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;8651,48;67,299
+Plan 2027;2027;11;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;11280,16;87,747
+Plan 2027;2027;11;Plan;Metalle;Stahlrohr;m;Lieferant 202;10193,19;46,898
+Plan 2027;2027;11;Plan;Metalle;Stahlrohr;m;Lieferant 201;15006,63;70,483
+Plan 2027;2027;11;Plan;Metalle;Stahlrohr;m;Lieferant 204;11942,61;56,092
+Plan 2027;2027;11;Plan;Metalle;Messingteile;Stk;Lieferant 204;201076,82;95,526
+Plan 2027;2027;11;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;30800,53;85,276
+Plan 2027;2027;11;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;31174,07;85,411
+Plan 2027;2027;11;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;13948,1;39,028
+Plan 2027;2027;11;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;70931,74;143,513
+Plan 2027;2027;11;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;154571,79;316,065
+Plan 2027;2027;11;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;131914,2;119,401
+Plan 2027;2027;11;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;106729,92;94,614
+Plan 2027;2027;11;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;23977,4;275,757
+Plan 2027;2027;11;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;35975,68;409,39
+Plan 2027;2027;11;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7055,98;169,354
+Plan 2027;2027;11;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4974,98;118,15
+Plan 2027;2027;11;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6436,59;154,488
+Plan 2027;2027;11;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38349,2;352,801
+Plan 2027;2027;11;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;37671,76;350,256
+Plan 2027;2027;11;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;903,35;6,685
+Plan 2027;2027;11;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1029,44;7,618
+Plan 2027;2027;11;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1974,23;13,734
+Plan 2027;2027;11;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;38398,17;97,803
+Plan 2027;2027;11;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;32863,1;82,824
+Plan 2027;2027;11;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;32303,53;110,331
+Plan 2027;2027;11;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1981,58;32,693
+Plan 2027;2027;11;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22505,4;102,443
+Plan 2027;2027;11;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8131,73;118,134
+Plan 2027;2027;11;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7957,81;117,991
+Plan 2027;2027;11;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6363,43;93,389
+Plan 2027;2027;11;Plan;Normteile;Kugellager;Stk;Lieferant 219;67344,95;64,979
+Plan 2027;2027;11;Plan;Normteile;Kugellager;Stk;Lieferant 220;110928,65;109,216
+Plan 2027;2027;11;Plan;Normteile;Federn;Stk;Lieferant 221;281160,48;35,327
+Plan 2027;2027;11;Plan;Normteile;Federn;Stk;Lieferant 222;293420,34;36,123
+Plan 2027;2027;11;Plan;Normteile;Federn;Stk;Lieferant 219;384370,4;46,846
+Plan 2027;2027;11;Plan;Normteile;Zahnräder;Stk;Lieferant 222;78641,25;54,644
+Plan 2027;2027;11;Plan;Normteile;Zahnräder;Stk;Lieferant 219;92361,34;63,536
+Plan 2027;2027;11;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;304953,82;179,765
+Plan 2027;2027;11;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;553993,73;333,518
+Plan 2027;2027;11;Plan;Verpackung;Paletten;Stk;Lieferant 223;1321,24;15,577
+Plan 2027;2027;11;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;16809,41;42,512
+Plan 2027;2027;11;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;40423,37;102,233
+Plan 2027;2027;11;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;13877,87;35,845
+Plan 2027;2027;11;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3497,89;378,402
+Plan 2027;2027;11;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2711,57;296,393
+Plan 2027;2027;11;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4255,74;455,688
+Plan 2027;2027;11;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4903,65;663,239
+Plan 2027;2027;11;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4631,12;305,87
+Plan 2027;2027;11;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5154,66;343,995
+Plan 2027;2027;11;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;6021,87;401,868
+Plan 2027;2027;11;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;4537,91;268,709
+Plan 2027;2027;11;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;293,38;328,422
+Plan 2027;2027;12;Plan;Metalle;Zinklegierung;t;Lieferant 202;228,66;695,313
+Plan 2027;2027;12;Plan;Metalle;Zinklegierung;t;Lieferant 203;186,24;578,118
+Plan 2027;2027;12;Plan;Metalle;Stahlband;t;Lieferant 206;517,66;583,517
+Plan 2027;2027;12;Plan;Metalle;Stahlband;t;Lieferant 203;268,51;315,288
+Plan 2027;2027;12;Plan;Metalle;Aluminiumprofil;m;Lieferant 201;8692,51;67,618
+Plan 2027;2027;12;Plan;Metalle;Aluminiumprofil;m;Lieferant 203;11333,65;88,164
+Plan 2027;2027;12;Plan;Metalle;Stahlrohr;m;Lieferant 202;10238,83;47,108
+Plan 2027;2027;12;Plan;Metalle;Stahlrohr;m;Lieferant 201;15073,82;70,798
+Plan 2027;2027;12;Plan;Metalle;Stahlrohr;m;Lieferant 204;11996,08;56,343
+Plan 2027;2027;12;Plan;Metalle;Messingteile;Stk;Lieferant 204;202263,5;96,089
+Plan 2027;2027;12;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 208;30969,94;85,745
+Plan 2027;2027;12;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 211;31345,52;85,881
+Plan 2027;2027;12;Plan;Kunststoffe;POM-Granulat;kg;Lieferant 210;14024,82;39,243
+Plan 2027;2027;12;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;71260,94;144,179
+Plan 2027;2027;12;Plan;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;155289,17;317,532
+Plan 2027;2027;12;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;132593,35;120,016
+Plan 2027;2027;12;Plan;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;107279,41;95,101
+Plan 2027;2027;12;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24089,57;277,047
+Plan 2027;2027;12;Plan;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;36143,98;411,306
+Plan 2027;2027;12;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7086,5;170,086
+Plan 2027;2027;12;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4996,51;118,661
+Plan 2027;2027;12;Plan;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6464,44;155,156
+Plan 2027;2027;12;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38529,57;354,461
+Plan 2027;2027;12;Plan;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;37848,95;351,903
+Plan 2027;2027;12;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 214;907,43;6,715
+Plan 2027;2027;12;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1034,1;7,653
+Plan 2027;2027;12;Plan;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1983,15;13,796
+Plan 2027;2027;12;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;38572,75;98,248
+Plan 2027;2027;12;Plan;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33012,52;83,2
+Plan 2027;2027;12;Plan;Elektrokomponenten;Sensor;Stk;Lieferant 216;32465,94;110,885
+Plan 2027;2027;12;Plan;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1989,86;32,83
+Plan 2027;2027;12;Plan;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22618,2;102,957
+Plan 2027;2027;12;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8172,32;118,724
+Plan 2027;2027;12;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7997,53;118,58
+Plan 2027;2027;12;Plan;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6395,19;93,855
+Plan 2027;2027;12;Plan;Normteile;Kugellager;Stk;Lieferant 219;67695,8;65,317
+Plan 2027;2027;12;Plan;Normteile;Kugellager;Stk;Lieferant 220;111506,56;109,785
+Plan 2027;2027;12;Plan;Normteile;Federn;Stk;Lieferant 221;282710,24;35,522
+Plan 2027;2027;12;Plan;Normteile;Federn;Stk;Lieferant 222;295037,68;36,322
+Plan 2027;2027;12;Plan;Normteile;Federn;Stk;Lieferant 219;386489,05;47,104
+Plan 2027;2027;12;Plan;Normteile;Zahnräder;Stk;Lieferant 222;78987,84;54,885
+Plan 2027;2027;12;Plan;Normteile;Zahnräder;Stk;Lieferant 219;92768,39;63,816
+Plan 2027;2027;12;Plan;Verpackung;Faltkarton;Stk;Lieferant 224;306472,16;180,66
+Plan 2027;2027;12;Plan;Verpackung;Faltkarton;Stk;Lieferant 225;556752,01;335,179
+Plan 2027;2027;12;Plan;Verpackung;Paletten;Stk;Lieferant 223;1327,66;15,653
+Plan 2027;2027;12;Plan;Verpackung;Stretchfolie;kg;Lieferant 224;16894,44;42,727
+Plan 2027;2027;12;Plan;Verpackung;Stretchfolie;kg;Lieferant 223;40627,84;102,751
+Plan 2027;2027;12;Plan;Verpackung;Stretchfolie;kg;Lieferant 225;13948,06;36,026
+Plan 2027;2027;12;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3428,19;370,862
+Plan 2027;2027;12;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2657,54;290,487
+Plan 2027;2027;12;Plan;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4170,93;446,607
+Plan 2027;2027;12;Plan;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4802,96;649,62
+Plan 2027;2027;12;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4544,35;300,139
+Plan 2027;2027;12;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5058,08;337,55
+Plan 2027;2027;12;Plan;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5909,04;394,338
+Plan 2027;2027;12;Plan;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;3169,42;187,675
+Plan 2027;2027;12;Plan;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;204,9;229,381
+Ist 2026;2026;1;Ist;Metalle;Zinklegierung;t;Lieferant 202;261,34;720,02
+Ist 2026;2026;1;Ist;Metalle;Zinklegierung;t;Lieferant 203;212,86;598,66
+Ist 2026;2026;1;Ist;Metalle;Stahlband;t;Lieferant 206;603,04;654,38
+Ist 2026;2026;1;Ist;Metalle;Stahlband;t;Lieferant 203;312,8;353,577
+Ist 2026;2026;1;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8569,04;63,171
+Ist 2026;2026;1;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;11172,66;82,365
+Ist 2026;2026;1;Ist;Metalle;Stahlrohr;m;Lieferant 202;10564,56;46,409
+Ist 2026;2026;1;Ist;Metalle;Stahlrohr;m;Lieferant 201;15553,38;69,748
+Ist 2026;2026;1;Ist;Metalle;Stahlrohr;m;Lieferant 204;12377,72;55,507
+Ist 2026;2026;1;Ist;Metalle;Messingteile;Stk;Lieferant 204;235613,25;106,803
+Ist 2026;2026;1;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;36694,79;91,259
+Ist 2026;2026;1;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;37139,8;91,404
+Ist 2026;2026;1;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;16617,33;41,767
+Ist 2026;2026;1;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;75879,4;137,161
+Ist 2026;2026;1;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;165353,53;302,076
+Ist 2026;2026;1;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;157201,95;127,409
+Ist 2026;2026;1;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;127189,88;100,96
+Ist 2026;2026;1;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;26580,91;278,401
+Ist 2026;2026;1;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;39881,99;413,316
+Ist 2026;2026;1;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7248,41;157,542
+Ist 2026;2026;1;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;5110,66;109,909
+Ist 2026;2026;1;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6612,13;143,713
+Ist 2026;2026;1;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;40423,69;343,755
+Ist 2026;2026;1;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;39709,61;341,275
+Ist 2026;2026;1;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;996,25;6,679
+Ist 2026;2026;1;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1135,32;7,611
+Ist 2026;2026;1;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2177,27;13,72
+Ist 2026;2026;1;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;40880,59;92,122
+Ist 2026;2026;1;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;34987,68;78,013
+Ist 2026;2026;1;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;34213,16;107,461
+Ist 2026;2026;1;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;2078,85;31,33
+Ist 2026;2026;1;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22610,14;94,897
+Ist 2026;2026;1;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;9159,41;117,719
+Ist 2026;2026;1;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8963,5;117,576
+Ist 2026;2026;1;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;7167,63;93,06
+Ist 2026;2026;1;Ist;Normteile;Kugellager;Stk;Lieferant 219;77166,92;65,99
+Ist 2026;2026;1;Ist;Normteile;Kugellager;Stk;Lieferant 220;127107,12;110,915
+Ist 2026;2026;1;Ist;Normteile;Federn;Stk;Lieferant 221;325275,97;36,504
+Ist 2026;2026;1;Ist;Normteile;Federn;Stk;Lieferant 222;339459,46;37,326
+Ist 2026;2026;1;Ist;Normteile;Federn;Stk;Lieferant 219;444680,03;48,406
+Ist 2026;2026;1;Ist;Normteile;Zahnräder;Stk;Lieferant 222;83186,78;51,529
+Ist 2026;2026;1;Ist;Normteile;Zahnräder;Stk;Lieferant 219;97699,9;59,914
+Ist 2026;2026;1;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;340227,83;177,927
+Ist 2026;2026;1;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;618074,18;330,108
+Ist 2026;2026;1;Ist;Verpackung;Paletten;Stk;Lieferant 223;1252,24;13,258
+Ist 2026;2026;1;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;19346,43;44,024
+Ist 2026;2026;1;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;46524,42;105,869
+Ist 2026;2026;1;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;15972,43;37,12
+Ist 2026;2026;1;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3240,2;333,153
+Ist 2026;2026;1;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2511,81;260,95
+Ist 2026;2026;1;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3942,21;401,196
+Ist 2026;2026;1;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4609,64;592,638
+Ist 2026;2026;1;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4072,55;253,507
+Ist 2026;2026;1;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4532,95;285,105
+Ist 2026;2026;1;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5295,56;333,07
+Ist 2026;2026;1;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;5295,56;294,779
+Ist 2026;2026;1;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;334,06;360,286
+Ist 2026;2026;2;Ist;Metalle;Zinklegierung;t;Lieferant 202;238,96;663,224
+Ist 2026;2026;2;Ist;Metalle;Zinklegierung;t;Lieferant 203;194,62;551,437
+Ist 2026;2026;2;Ist;Metalle;Stahlband;t;Lieferant 206;528,09;574,478
+Ist 2026;2026;2;Ist;Metalle;Stahlband;t;Lieferant 203;273,93;310,404
+Ist 2026;2026;2;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;7886,6;58,684
+Ist 2026;2026;2;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;10282,88;76,514
+Ist 2026;2026;2;Ist;Metalle;Stahlrohr;m;Lieferant 202;9658,87;42,554
+Ist 2026;2026;2;Ist;Metalle;Stahlrohr;m;Lieferant 201;14219,99;63,955
+Ist 2026;2026;2;Ist;Metalle;Stahlrohr;m;Lieferant 204;11316,58;50,896
+Ist 2026;2026;2;Ist;Metalle;Messingteile;Stk;Lieferant 204;218142,28;99,72
+Ist 2026;2026;2;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;32435,79;80,8
+Ist 2026;2026;2;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;32829,15;80,928
+Ist 2026;2026;2;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;14688,63;36,98
+Ist 2026;2026;2;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;68333,67;124,053
+Ist 2026;2026;2;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;148910,15;273,207
+Ist 2026;2026;2;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;136700,23;110,57
+Ist 2026;2026;2;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;110602,24;87,616
+Ist 2026;2026;2;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24249,61;251,264
+Ist 2026;2026;2;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;36384,1;373,028
+Ist 2026;2026;2;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6545,34;142,934
+Ist 2026;2026;2;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4614,95;99,718
+Ist 2026;2026;2;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5970,78;130,387
+Ist 2026;2026;2;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;36328,26;305,316
+Ist 2026;2026;2;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;35686,52;303,113
+Ist 2026;2026;2;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;875,18;5,87
+Ist 2026;2026;2;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;997,34;6,69
+Ist 2026;2026;2;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1912,67;12,06
+Ist 2026;2026;2;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;37003,95;82,83
+Ist 2026;2026;2;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;31669,86;70,144
+Ist 2026;2026;2;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;29748,68;93,246
+Ist 2026;2026;2;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1870,5;28,231
+Ist 2026;2026;2;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;19709,95;82,718
+Ist 2026;2026;2;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8253,5;105,994
+Ist 2026;2026;2;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8076,97;105,866
+Ist 2026;2026;2;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6458,72;83,791
+Ist 2026;2026;2;Ist;Normteile;Kugellager;Stk;Lieferant 219;67404,44;57,81
+Ist 2026;2026;2;Ist;Normteile;Kugellager;Stk;Lieferant 220;111026,65;97,166
+Ist 2026;2026;2;Ist;Normteile;Federn;Stk;Lieferant 221;301576,17;33,994
+Ist 2026;2026;2;Ist;Normteile;Federn;Stk;Lieferant 222;314726,25;34,759
+Ist 2026;2026;2;Ist;Normteile;Federn;Stk;Lieferant 219;412280,39;45,078
+Ist 2026;2026;2;Ist;Normteile;Zahnräder;Stk;Lieferant 222;76132,81;47,687
+Ist 2026;2026;2;Ist;Normteile;Zahnräder;Stk;Lieferant 219;89415,27;55,446
+Ist 2026;2026;2;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;304913,21;161,602
+Ist 2026;2026;2;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;553919,95;299,82
+Ist 2026;2026;2;Ist;Verpackung;Paletten;Stk;Lieferant 223;1147,08;12,075
+Ist 2026;2026;2;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;17364,18;39,409
+Ist 2026;2026;2;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;41757,48;94,77
+Ist 2026;2026;2;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;14335,88;33,228
+Ist 2026;2026;2;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3634,46;374,594
+Ist 2026;2026;2;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2817,44;293,411
+Ist 2026;2026;2;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4421,89;451,102
+Ist 2026;2026;2;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5152,8;658,544
+Ist 2026;2026;2;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4565,4;287,279
+Ist 2026;2026;2;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5081,51;323,086
+Ist 2026;2026;2;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5936,41;377,441
+Ist 2026;2026;2;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;4109,63;232,286
+Ist 2026;2026;2;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;264,8;283,905
+Ist 2026;2026;3;Ist;Metalle;Zinklegierung;t;Lieferant 202;239,53;672,15
+Ist 2026;2026;3;Ist;Metalle;Zinklegierung;t;Lieferant 203;195,09;558,859
+Ist 2026;2026;3;Ist;Metalle;Stahlband;t;Lieferant 206;551,11;594,266
+Ist 2026;2026;3;Ist;Metalle;Stahlband;t;Lieferant 203;285,87;321,096
+Ist 2026;2026;3;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8158,26;60,77
+Ist 2026;2026;3;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;10637,07;79,235
+Ist 2026;2026;3;Ist;Metalle;Stahlrohr;m;Lieferant 202;9584,16;42,46
+Ist 2026;2026;3;Ist;Metalle;Stahlrohr;m;Lieferant 201;14110,01;63,813
+Ist 2026;2026;3;Ist;Metalle;Stahlrohr;m;Lieferant 204;11229,05;50,784
+Ist 2026;2026;3;Ist;Metalle;Messingteile;Stk;Lieferant 204;220129,52;100,208
+Ist 2026;2026;3;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;34089,13;84,001
+Ist 2026;2026;3;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;34502,55;84,134
+Ist 2026;2026;3;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;15437,36;38,445
+Ist 2026;2026;3;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;67748,34;123,474
+Ist 2026;2026;3;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;147634,64;271,932
+Ist 2026;2026;3;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;144250,97;116,386
+Ist 2026;2026;3;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;116711,43;92,225
+Ist 2026;2026;3;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;23187,75;242,027
+Ist 2026;2026;3;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;34790,89;359,315
+Ist 2026;2026;3;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6658,0;145,381
+Ist 2026;2026;3;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4694,39;101,425
+Ist 2026;2026;3;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6073,55;132,619
+Ist 2026;2026;3;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;36597,14;308,019
+Ist 2026;2026;3;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;35950,65;305,797
+Ist 2026;2026;3;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;856,45;5,73
+Ist 2026;2026;3;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;976,01;6,53
+Ist 2026;2026;3;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1871,75;11,772
+Ist 2026;2026;3;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;36789,74;83,167
+Ist 2026;2026;3;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;31486,52;70,429
+Ist 2026;2026;3;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;31197,08;97,467
+Ist 2026;2026;3;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1874,13;28,106
+Ist 2026;2026;3;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;21220,35;87,992
+Ist 2026;2026;3;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8322,56;108,202
+Ist 2026;2026;3;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8144,56;108,071
+Ist 2026;2026;3;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6512,77;85,537
+Ist 2026;2026;3;Ist;Normteile;Kugellager;Stk;Lieferant 219;72337,09;62,687
+Ist 2026;2026;3;Ist;Normteile;Kugellager;Stk;Lieferant 220;119151,56;105,364
+Ist 2026;2026;3;Ist;Normteile;Federn;Stk;Lieferant 221;298344,03;33,303
+Ist 2026;2026;3;Ist;Normteile;Federn;Stk;Lieferant 222;311353,17;34,053
+Ist 2026;2026;3;Ist;Normteile;Federn;Stk;Lieferant 219;407861,78;44,162
+Ist 2026;2026;3;Ist;Normteile;Zahnräder;Stk;Lieferant 222;73994,08;45,922
+Ist 2026;2026;3;Ist;Normteile;Zahnräder;Stk;Lieferant 219;86903,41;53,395
+Ist 2026;2026;3;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;309888,36;163,911
+Ist 2026;2026;3;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;562958,04;304,104
+Ist 2026;2026;3;Ist;Verpackung;Paletten;Stk;Lieferant 223;1236,23;12,983
+Ist 2026;2026;3;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;17387,2;39,297
+Ist 2026;2026;3;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;41812,84;94,502
+Ist 2026;2026;3;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;14354,89;33,134
+Ist 2026;2026;3;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3494,43;361,078
+Ist 2026;2026;3;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2708,88;282,824
+Ist 2026;2026;3;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4251,52;434,825
+Ist 2026;2026;3;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4964,59;636,145
+Ist 2026;2026;3;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4401,55;275,864
+Ist 2026;2026;3;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4899,15;310,249
+Ist 2026;2026;3;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5723,36;362,444
+Ist 2026;2026;3;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;3516,55;197,777
+Ist 2026;2026;3;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;223,32;241,728
+Ist 2026;2026;4;Ist;Metalle;Zinklegierung;t;Lieferant 202;253,0;717,686
+Ist 2026;2026;4;Ist;Metalle;Zinklegierung;t;Lieferant 203;206,06;596,719
+Ist 2026;2026;4;Ist;Metalle;Stahlband;t;Lieferant 206;585,88;639,358
+Ist 2026;2026;4;Ist;Metalle;Stahlband;t;Lieferant 203;303,9;345,46
+Ist 2026;2026;4;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8555,95;63,569
+Ist 2026;2026;4;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;11155,59;82,884
+Ist 2026;2026;4;Ist;Metalle;Stahlrohr;m;Lieferant 202;10081,02;44,432
+Ist 2026;2026;4;Ist;Metalle;Stahlrohr;m;Lieferant 201;14841,5;66,777
+Ist 2026;2026;4;Ist;Metalle;Stahlrohr;m;Lieferant 204;11811,19;53,143
+Ist 2026;2026;4;Ist;Metalle;Messingteile;Stk;Lieferant 204;229938,53;104,944
+Ist 2026;2026;4;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;35896,47;89,694
+Ist 2026;2026;4;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;36331,8;89,836
+Ist 2026;2026;4;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;16255,81;41,05
+Ist 2026;2026;4;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;72041,24;131,736
+Ist 2026;2026;4;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;156989,56;290,129
+Ist 2026;2026;4;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;153840,34;124,11
+Ist 2026;2026;4;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;124470,06;98,345
+Ist 2026;2026;4;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24977,13;258,545
+Ist 2026;2026;4;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;37475,67;383,838
+Ist 2026;2026;4;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7030,75;153,52
+Ist 2026;2026;4;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4957,2;107,103
+Ist 2026;2026;4;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6413,58;140,044
+Ist 2026;2026;4;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38666,62;323,612
+Ist 2026;2026;4;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;37983,57;321,278
+Ist 2026;2026;4;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;938,26;6,319
+Ist 2026;2026;4;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1069,23;7,201
+Ist 2026;2026;4;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2050,54;12,982
+Ist 2026;2026;4;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;39005,06;88,293
+Ist 2026;2026;4;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33382,51;74,77
+Ist 2026;2026;4;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;32524,56;101,824
+Ist 2026;2026;4;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1996,15;29,951
+Ist 2026;2026;4;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;21903,7;91,33
+Ist 2026;2026;4;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8851,76;114,599
+Ist 2026;2026;4;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8662,44;114,461
+Ist 2026;2026;4;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6926,89;90,594
+Ist 2026;2026;4;Ist;Normteile;Kugellager;Stk;Lieferant 219;75988,54;65,544
+Ist 2026;2026;4;Ist;Normteile;Kugellager;Stk;Lieferant 220;125166,12;110,166
+Ist 2026;2026;4;Ist;Normteile;Federn;Stk;Lieferant 221;317107,77;35,502
+Ist 2026;2026;4;Ist;Normteile;Federn;Stk;Lieferant 222;330935,09;36,302
+Ist 2026;2026;4;Ist;Normteile;Federn;Stk;Lieferant 219;433513,41;47,079
+Ist 2026;2026;4;Ist;Normteile;Zahnräder;Stk;Lieferant 222;78289,88;48,697
+Ist 2026;2026;4;Ist;Normteile;Zahnräder;Stk;Lieferant 219;91948,66;56,62
+Ist 2026;2026;4;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;328686,67;172,827
+Ist 2026;2026;4;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;597107,95;320,646
+Ist 2026;2026;4;Ist;Verpackung;Paletten;Stk;Lieferant 223;1263,9;13,349
+Ist 2026;2026;4;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;18580,29;41,923
+Ist 2026;2026;4;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;44681,99;100,816
+Ist 2026;2026;4;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;15339,91;35,348
+Ist 2026;2026;4;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3516,73;363,348
+Ist 2026;2026;4;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2726,17;284,602
+Ist 2026;2026;4;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4278,65;437,559
+Ist 2026;2026;4;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4999,54;641,884
+Ist 2026;2026;4;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4404,53;276,572
+Ist 2026;2026;4;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4902,47;311,045
+Ist 2026;2026;4;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5727,24;363,374
+Ist 2026;2026;4;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;3575,61;201,211
+Ist 2026;2026;4;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;226,85;245,925
+Ist 2026;2026;5;Ist;Metalle;Zinklegierung;t;Lieferant 202;231,8;662,291
+Ist 2026;2026;5;Ist;Metalle;Zinklegierung;t;Lieferant 203;188,8;550,661
+Ist 2026;2026;5;Ist;Metalle;Stahlband;t;Lieferant 206;505,61;553,91
+Ist 2026;2026;5;Ist;Metalle;Stahlband;t;Lieferant 203;262,27;299,29
+Ist 2026;2026;5;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;7567,95;56,225
+Ist 2026;2026;5;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;9867,4;73,309
+Ist 2026;2026;5;Ist;Metalle;Stahlrohr;m;Lieferant 202;9152,47;40,375
+Ist 2026;2026;5;Ist;Metalle;Stahlrohr;m;Lieferant 201;13474,47;60,679
+Ist 2026;2026;5;Ist;Metalle;Stahlrohr;m;Lieferant 204;10723,28;48,29
+Ist 2026;2026;5;Ist;Metalle;Messingteile;Stk;Lieferant 204;214853,94;98,531
+Ist 2026;2026;5;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;31453,98;78,098
+Ist 2026;2026;5;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;31835,44;78,222
+Ist 2026;2026;5;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;14244,02;35,743
+Ist 2026;2026;5;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;65251,38;118,04
+Ist 2026;2026;5;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;142193,35;259,966
+Ist 2026;2026;5;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;131690,34;107,044
+Ist 2026;2026;5;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;106548,8;84,822
+Ist 2026;2026;5;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;22653,52;236,291
+Ist 2026;2026;5;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;33989,33;350,799
+Ist 2026;2026;5;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6327,29;138,191
+Ist 2026;2026;5;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4461,21;96,409
+Ist 2026;2026;5;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5771,87;126,06
+Ist 2026;2026;5;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;34936,56;289,985
+Ist 2026;2026;5;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;34319,41;287,893
+Ist 2026;2026;5;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;845,45;5,669
+Ist 2026;2026;5;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;963,46;6,46
+Ist 2026;2026;5;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1847,7;11,646
+Ist 2026;2026;5;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;35319,9;80,655
+Ist 2026;2026;5;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;30228,56;68,302
+Ist 2026;2026;5;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;29503,4;91,089
+Ist 2026;2026;5;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1803,9;26,982
+Ist 2026;2026;5;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;19746,84;81,73
+Ist 2026;2026;5;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7926,42;102,868
+Ist 2026;2026;5;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7756,88;102,744
+Ist 2026;2026;5;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6202,76;81,32
+Ist 2026;2026;5;Ist;Normteile;Kugellager;Stk;Lieferant 219;65021,0;56,413
+Ist 2026;2026;5;Ist;Normteile;Kugellager;Stk;Lieferant 220;107100,71;94,818
+Ist 2026;2026;5;Ist;Normteile;Federn;Stk;Lieferant 221;292178,9;33,105
+Ist 2026;2026;5;Ist;Normteile;Federn;Stk;Lieferant 222;304919,21;33,85
+Ist 2026;2026;5;Ist;Normteile;Federn;Stk;Lieferant 219;399433,51;43,899
+Ist 2026;2026;5;Ist;Normteile;Zahnräder;Stk;Lieferant 222;71536,1;44,993
+Ist 2026;2026;5;Ist;Normteile;Zahnräder;Stk;Lieferant 219;84016,59;52,314
+Ist 2026;2026;5;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;293737,72;156,279
+Ist 2026;2026;5;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;533618,01;289,944
+Ist 2026;2026;5;Ist;Verpackung;Paletten;Stk;Lieferant 223;1119,3;11,812
+Ist 2026;2026;5;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;16628,81;37,645
+Ist 2026;2026;5;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;39989,05;90,53
+Ist 2026;2026;5;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;13728,76;31,741
+Ist 2026;2026;5;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3683,5;380,987
+Ist 2026;2026;5;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2855,45;298,418
+Ist 2026;2026;5;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4481,55;458,801
+Ist 2026;2026;5;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5225,17;672,478
+Ist 2026;2026;5;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4595,83;291,143
+Ist 2026;2026;5;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5115,39;327,432
+Ist 2026;2026;5;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5975,99;382,519
+Ist 2026;2026;5;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;4890,44;277,119
+Ist 2026;2026;5;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;314,33;338,7
+Ist 2026;2026;6;Ist;Metalle;Zinklegierung;t;Lieferant 202;194,1;560,52
+Ist 2026;2026;6;Ist;Metalle;Zinklegierung;t;Lieferant 203;158,09;466,044
+Ist 2026;2026;6;Ist;Metalle;Stahlband;t;Lieferant 206;440,26;481,29
+Ist 2026;2026;6;Ist;Metalle;Stahlband;t;Lieferant 203;228,37;260,052
+Ist 2026;2026;6;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;6450,82;48,103
+Ist 2026;2026;6;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;8410,85;62,719
+Ist 2026;2026;6;Ist;Metalle;Stahlrohr;m;Lieferant 202;8134,09;36,086
+Ist 2026;2026;6;Ist;Metalle;Stahlrohr;m;Lieferant 201;11975,18;54,233
+Ist 2026;2026;6;Ist;Metalle;Stahlrohr;m;Lieferant 204;9530,11;43,16
+Ist 2026;2026;6;Ist;Metalle;Messingteile;Stk;Lieferant 204;175065,86;79,749
+Ist 2026;2026;6;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;26783,71;67,117
+Ist 2026;2026;6;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;27108,53;67,223
+Ist 2026;2026;6;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;12129,07;30,717
+Ist 2026;2026;6;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;57343,89;103,686
+Ist 2026;2026;6;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;124961,64;228,353
+Ist 2026;2026;6;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;114215,31;93,336
+Ist 2026;2026;6;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;92410,0;73,96
+Ist 2026;2026;6;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;19867,61;207,548
+Ist 2026;2026;6;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;29809,36;308,127
+Ist 2026;2026;6;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;5544,48;119,677
+Ist 2026;2026;6;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;3909,27;83,493
+Ist 2026;2026;6;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5057,78;109,172
+Ist 2026;2026;6;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;30745,95;256,213
+Ist 2026;2026;6;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;30202,82;254,364
+Ist 2026;2026;6;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;700,86;4,665
+Ist 2026;2026;6;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;798,69;5,316
+Ist 2026;2026;6;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1531,71;9,583
+Ist 2026;2026;6;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;31467,37;72,032
+Ist 2026;2026;6;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;26931,37;61,0
+Ist 2026;2026;6;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;25921,54;80,639
+Ist 2026;2026;6;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1588,53;23,701
+Ist 2026;2026;6;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;17428,19;72,087
+Ist 2026;2026;6;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;6805,69;88,575
+Ist 2026;2026;6;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;6660,13;88,468
+Ist 2026;2026;6;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5325,75;70,021
+Ist 2026;2026;6;Ist;Normteile;Kugellager;Stk;Lieferant 219;56462,68;48,516
+Ist 2026;2026;6;Ist;Normteile;Kugellager;Stk;Lieferant 220;93003,7;81,545
+Ist 2026;2026;6;Ist;Normteile;Federn;Stk;Lieferant 221;239437,07;27,007
+Ist 2026;2026;6;Ist;Normteile;Federn;Stk;Lieferant 222;249877,61;27,615
+Ist 2026;2026;6;Ist;Normteile;Federn;Stk;Lieferant 219;327330,93;35,813
+Ist 2026;2026;6;Ist;Normteile;Zahnräder;Stk;Lieferant 222;64128,3;40,295
+Ist 2026;2026;6;Ist;Normteile;Zahnräder;Stk;Lieferant 219;75316,39;46,852
+Ist 2026;2026;6;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;253208,22;135,656
+Ist 2026;2026;6;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;459990,18;251,683
+Ist 2026;2026;6;Ist;Verpackung;Paletten;Stk;Lieferant 223;961,84;10,203
+Ist 2026;2026;6;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;14284,38;32,518
+Ist 2026;2026;6;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;34351,17;78,199
+Ist 2026;2026;6;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;11793,2;27,418
+Ist 2026;2026;6;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3408,23;351,74
+Ist 2026;2026;6;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2642,06;275,51
+Ist 2026;2026;6;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4146,64;423,58
+Ist 2026;2026;6;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4860,4;632,284
+Ist 2026;2026;6;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4279,65;269,458
+Ist 2026;2026;6;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4763,47;303,045
+Ist 2026;2026;6;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5564,86;354,028
+Ist 2026;2026;6;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;5295,0;299,366
+Ist 2026;2026;6;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;336,55;365,892
+Ist 2026;2026;7;Ist;Metalle;Zinklegierung;t;Lieferant 202;245,45;713,808
+Ist 2026;2026;7;Ist;Metalle;Zinklegierung;t;Lieferant 203;199,91;593,495
+Ist 2026;2026;7;Ist;Metalle;Stahlband;t;Lieferant 206;562,2;615,999
+Ist 2026;2026;7;Ist;Metalle;Stahlband;t;Lieferant 203;291,62;332,838
+Ist 2026;2026;7;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8367,8;63,073
+Ist 2026;2026;7;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;10910,28;82,237
+Ist 2026;2026;7;Ist;Metalle;Stahlrohr;m;Lieferant 202;10093,66;45,102
+Ist 2026;2026;7;Ist;Metalle;Stahlrohr;m;Lieferant 201;14860,1;67,783
+Ist 2026;2026;7;Ist;Metalle;Stahlrohr;m;Lieferant 204;11826,0;53,943
+Ist 2026;2026;7;Ist;Metalle;Messingteile;Stk;Lieferant 204;223094,47;102,077
+Ist 2026;2026;7;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;34466,32;85,731
+Ist 2026;2026;7;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;34884,31;85,867
+Ist 2026;2026;7;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;15608,16;39,237
+Ist 2026;2026;7;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;70450,51;128,815
+Ist 2026;2026;7;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;153523,09;283,695
+Ist 2026;2026;7;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;145295,7;117,928
+Ist 2026;2026;7;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;117556,7;93,447
+Ist 2026;2026;7;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24407,15;253,841
+Ist 2026;2026;7;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;36620,47;376,854
+Ist 2026;2026;7;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6965,09;152,181
+Ist 2026;2026;7;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4910,9;106,169
+Ist 2026;2026;7;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6353,68;138,822
+Ist 2026;2026;7;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;37621,22;314,168
+Ist 2026;2026;7;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;36956,64;311,901
+Ist 2026;2026;7;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;886,89;5,921
+Ist 2026;2026;7;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1010,69;6,748
+Ist 2026;2026;7;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1938,27;12,164
+Ist 2026;2026;7;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;38112,14;86,764
+Ist 2026;2026;7;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;32618,3;73,475
+Ist 2026;2026;7;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;30987,27;95,452
+Ist 2026;2026;7;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1980,58;29,413
+Ist 2026;2026;7;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;20814,56;85,108
+Ist 2026;2026;7;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8550,68;111,636
+Ist 2026;2026;7;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8367,8;111,501
+Ist 2026;2026;7;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6691,28;88,251
+Ist 2026;2026;7;Ist;Normteile;Kugellager;Stk;Lieferant 219;73012,03;63,43
+Ist 2026;2026;7;Ist;Normteile;Kugellager;Stk;Lieferant 220;120263,31;106,612
+Ist 2026;2026;7;Ist;Normteile;Federn;Stk;Lieferant 221;306923,41;34,723
+Ist 2026;2026;7;Ist;Normteile;Federn;Stk;Lieferant 222;320306,65;35,505
+Ist 2026;2026;7;Ist;Normteile;Federn;Stk;Lieferant 219;419590,52;46,045
+Ist 2026;2026;7;Ist;Normteile;Zahnräder;Stk;Lieferant 222;78769,87;49,59
+Ist 2026;2026;7;Ist;Normteile;Zahnräder;Stk;Lieferant 219;92512,4;57,659
+Ist 2026;2026;7;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;317377,11;170,367
+Ist 2026;2026;7;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;576562,46;316,082
+Ist 2026;2026;7;Ist;Verpackung;Paletten;Stk;Lieferant 223;1244,64;13,279
+Ist 2026;2026;7;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;17816,87;40,414
+Ist 2026;2026;7;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;42846,12;97,188
+Ist 2026;2026;7;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;14709,63;34,076
+Ist 2026;2026;7;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;2977,34;308,985
+Ist 2026;2026;7;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2308,03;242,02
+Ist 2026;2026;7;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3622,4;372,092
+Ist 2026;2026;7;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4224,48;554,12
+Ist 2026;2026;7;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;3797,3;242,075
+Ist 2026;2026;7;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4226,58;272,248
+Ist 2026;2026;7;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;4937,65;318,05
+Ist 2026;2026;7;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;7342,82;420,115
+Ist 2026;2026;7;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;473,26;513,474
+Ist 2026;2026;8;Ist;Metalle;Zinklegierung;t;Lieferant 202;248,49;730,245
+Ist 2026;2026;8;Ist;Metalle;Zinklegierung;t;Lieferant 203;202,39;607,162
+Ist 2026;2026;8;Ist;Metalle;Stahlband;t;Lieferant 206;551,93;608,099
+Ist 2026;2026;8;Ist;Metalle;Stahlband;t;Lieferant 203;286,29;328,57
+Ist 2026;2026;8;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8668,25;66,151
+Ist 2026;2026;8;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;11302,02;86,25
+Ist 2026;2026;8;Ist;Metalle;Stahlrohr;m;Lieferant 202;10284,28;46,367
+Ist 2026;2026;8;Ist;Metalle;Stahlrohr;m;Lieferant 201;15140,74;69,685
+Ist 2026;2026;8;Ist;Metalle;Stahlrohr;m;Lieferant 204;12049,33;55,457
+Ist 2026;2026;8;Ist;Metalle;Messingteile;Stk;Lieferant 204;226323,08;104,641
+Ist 2026;2026;8;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;33818,94;84,732
+Ist 2026;2026;8;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;34229,08;84,866
+Ist 2026;2026;8;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;15315,0;38,779
+Ist 2026;2026;8;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;72022,22;132,951
+Ist 2026;2026;8;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;156948,12;292,804
+Ist 2026;2026;8;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;143280,31;117,554
+Ist 2026;2026;8;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;115926,08;93,15
+Ist 2026;2026;8;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;25031,48;262,619
+Ist 2026;2026;8;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;37557,22;389,886
+Ist 2026;2026;8;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;7061,98;154,364
+Ist 2026;2026;8;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4979,22;107,692
+Ist 2026;2026;8;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6442,07;140,814
+Ist 2026;2026;8;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38705,39;324,215
+Ist 2026;2026;8;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;38021,66;321,876
+Ist 2026;2026;8;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;967,51;6,512
+Ist 2026;2026;8;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1102,57;7,421
+Ist 2026;2026;8;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2114,46;13,378
+Ist 2026;2026;8;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;39091,5;90,078
+Ist 2026;2026;8;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33456,49;76,282
+Ist 2026;2026;8;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;32194,41;99,771
+Ist 2026;2026;8;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1992,13;29,938
+Ist 2026;2026;8;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;21870,7;89,858
+Ist 2026;2026;8;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8648,88;114,154
+Ist 2026;2026;8;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8463,9;114,016
+Ist 2026;2026;8;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6768,13;90,242
+Ist 2026;2026;8;Ist;Normteile;Kugellager;Stk;Lieferant 219;71582,06;62,231
+Ist 2026;2026;8;Ist;Normteile;Kugellager;Stk;Lieferant 220;117907,9;104,597
+Ist 2026;2026;8;Ist;Normteile;Federn;Stk;Lieferant 221;311155,06;35,191
+Ist 2026;2026;8;Ist;Normteile;Federn;Stk;Lieferant 222;324722,82;35,983
+Ist 2026;2026;8;Ist;Normteile;Federn;Stk;Lieferant 219;425375,55;46,666
+Ist 2026;2026;8;Ist;Normteile;Zahnräder;Stk;Lieferant 222;79858,02;50,653
+Ist 2026;2026;8;Ist;Normteile;Zahnräder;Stk;Lieferant 219;93790,39;58,895
+Ist 2026;2026;8;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;321139,76;171,973
+Ist 2026;2026;8;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;583397,88;319,062
+Ist 2026;2026;8;Ist;Verpackung;Paletten;Stk;Lieferant 223;1300,82;13,801
+Ist 2026;2026;8;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;18072,58;41,357
+Ist 2026;2026;8;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;43461,04;99,455
+Ist 2026;2026;8;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;14920,74;34,871
+Ist 2026;2026;8;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3470,34;362,955
+Ist 2026;2026;8;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2690,21;284,294
+Ist 2026;2026;8;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4222,22;437,086
+Ist 2026;2026;8;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4919,53;641,687
+Ist 2026;2026;8;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4372,65;282,373
+Ist 2026;2026;8;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4866,98;317,569
+Ist 2026;2026;8;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5685,79;370,996
+Ist 2026;2026;8;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;8709,42;501,751
+Ist 2026;2026;8;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;559,38;613,251
+Ist 2026;2026;9;Ist;Metalle;Zinklegierung;t;Lieferant 202;237,96;704,162
+Ist 2026;2026;9;Ist;Metalle;Zinklegierung;t;Lieferant 203;193,81;585,475
+Ist 2026;2026;9;Ist;Metalle;Stahlband;t;Lieferant 206;544,7;601,676
+Ist 2026;2026;9;Ist;Metalle;Stahlband;t;Lieferant 203;282,54;325,099
+Ist 2026;2026;9;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8650,71;65,448
+Ist 2026;2026;9;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;11279,15;85,334
+Ist 2026;2026;9;Ist;Metalle;Stahlrohr;m;Lieferant 202;10141,3;45,836
+Ist 2026;2026;9;Ist;Metalle;Stahlrohr;m;Lieferant 201;14930,24;68,887
+Ist 2026;2026;9;Ist;Metalle;Stahlrohr;m;Lieferant 204;11881,82;54,822
+Ist 2026;2026;9;Ist;Metalle;Messingteile;Stk;Lieferant 204;213301,04;99,209
+Ist 2026;2026;9;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;32963,22;82,758
+Ist 2026;2026;9;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;33362,98;82,889
+Ist 2026;2026;9;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;14927,48;37,876
+Ist 2026;2026;9;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;71271,81;130,301
+Ist 2026;2026;9;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;155312,85;286,967
+Ist 2026;2026;9;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;141648,88;116,543
+Ist 2026;2026;9;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;114606,12;92,349
+Ist 2026;2026;9;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;24331,0;252,815
+Ist 2026;2026;9;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;36506,22;375,33
+Ist 2026;2026;9;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6985,28;151,919
+Ist 2026;2026;9;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4925,14;105,986
+Ist 2026;2026;9;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6372,1;138,583
+Ist 2026;2026;9;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;38636,03;320,456
+Ist 2026;2026;9;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;37953,52;318,144
+Ist 2026;2026;9;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;941,5;6,303
+Ist 2026;2026;9;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1072,93;7,183
+Ist 2026;2026;9;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2057,62;12,949
+Ist 2026;2026;9;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;38840,5;89,553
+Ist 2026;2026;9;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;33241,67;75,837
+Ist 2026;2026;9;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;32417,47;100,954
+Ist 2026;2026;9;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1962,29;29,308
+Ist 2026;2026;9;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;22824,87;94,224
+Ist 2026;2026;9;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;8424,35;110,936
+Ist 2026;2026;9;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;8244,17;110,802
+Ist 2026;2026;9;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6592,42;87,698
+Ist 2026;2026;9;Ist;Normteile;Kugellager;Stk;Lieferant 219;71124,25;62,107
+Ist 2026;2026;9;Ist;Normteile;Kugellager;Stk;Lieferant 220;117153,81;104,388
+Ist 2026;2026;9;Ist;Normteile;Federn;Stk;Lieferant 221;296141,43;33,764
+Ist 2026;2026;9;Ist;Normteile;Federn;Stk;Lieferant 222;309054,53;34,525
+Ist 2026;2026;9;Ist;Normteile;Federn;Stk;Lieferant 219;404850,63;44,774
+Ist 2026;2026;9;Ist;Normteile;Zahnräder;Stk;Lieferant 222;78393,89;49,735
+Ist 2026;2026;9;Ist;Normteile;Zahnräder;Stk;Lieferant 219;92070,82;57,827
+Ist 2026;2026;9;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;314993,63;169,695
+Ist 2026;2026;9;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;572232,51;314,836
+Ist 2026;2026;9;Ist;Verpackung;Paletten;Stk;Lieferant 223;1306,64;13,983
+Ist 2026;2026;9;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;17539,81;40,099
+Ist 2026;2026;9;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;42179,82;96,431
+Ist 2026;2026;9;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;14480,88;33,81
+Ist 2026;2026;9;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3590,29;379,569
+Ist 2026;2026;9;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2783,2;297,307
+Ist 2026;2026;9;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4368,15;457,092
+Ist 2026;2026;9;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5091,57;675,588
+Ist 2026;2026;9;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4571,08;297,591
+Ist 2026;2026;9;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5087,84;334,683
+Ist 2026;2026;9;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5943,8;390,99
+Ist 2026;2026;9;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9800,08;569,342
+Ist 2026;2026;9;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;631,8;695,862
+Ist 2026;2026;10;Ist;Metalle;Zinklegierung;t;Lieferant 202;223,9;669,401
+Ist 2026;2026;10;Ist;Metalle;Zinklegierung;t;Lieferant 203;182,36;556,573
+Ist 2026;2026;10;Ist;Metalle;Stahlband;t;Lieferant 206;495,08;551,751
+Ist 2026;2026;10;Ist;Metalle;Stahlband;t;Lieferant 203;256,8;298,124
+Ist 2026;2026;10;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;8025,66;61,341
+Ist 2026;2026;10;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;10464,19;79,978
+Ist 2026;2026;10;Ist;Metalle;Stahlrohr;m;Lieferant 202;9493,45;43,103
+Ist 2026;2026;10;Ist;Metalle;Stahlrohr;m;Lieferant 201;13976,46;64,779
+Ist 2026;2026;10;Ist;Metalle;Stahlrohr;m;Lieferant 204;11122,77;51,553
+Ist 2026;2026;10;Ist;Metalle;Messingteile;Stk;Lieferant 204;201577,94;94,798
+Ist 2026;2026;10;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;30051,01;75,572
+Ist 2026;2026;10;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;30415,45;75,692
+Ist 2026;2026;10;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;13608,68;34,587
+Ist 2026;2026;10;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;67534,19;123,773
+Ist 2026;2026;10;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;147167,98;272,59
+Ist 2026;2026;10;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;126478,69;104,4
+Ist 2026;2026;10;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;102332,13;82,727
+Ist 2026;2026;10;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;22997,87;239,53
+Ist 2026;2026;10;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;34505,99;355,608
+Ist 2026;2026;10;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6657,28;146,047
+Ist 2026;2026;10;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4693,87;101,89
+Ist 2026;2026;10;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6072,89;133,227
+Ist 2026;2026;10;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;36069,94;301,058
+Ist 2026;2026;10;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;35432,76;298,886
+Ist 2026;2026;10;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;852,1;5,7
+Ist 2026;2026;10;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;971,04;6,496
+Ist 2026;2026;10;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1862,23;11,71
+Ist 2026;2026;10;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;35819,04;83,468
+Ist 2026;2026;10;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;30655,75;70,684
+Ist 2026;2026;10;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;30701,58;94,838
+Ist 2026;2026;10;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1890,29;28,415
+Ist 2026;2026;10;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;20579,21;85,46
+Ist 2026;2026;10;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7843,68;103,57
+Ist 2026;2026;10;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7675,92;103,444
+Ist 2026;2026;10;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6138,02;81,875
+Ist 2026;2026;10;Ist;Normteile;Kugellager;Stk;Lieferant 219;63995,41;56,154
+Ist 2026;2026;10;Ist;Normteile;Kugellager;Stk;Lieferant 220;105411,39;94,383
+Ist 2026;2026;10;Ist;Normteile;Federn;Stk;Lieferant 221;281094,82;32,401
+Ist 2026;2026;10;Ist;Normteile;Federn;Stk;Lieferant 222;293351,82;33,131
+Ist 2026;2026;10;Ist;Normteile;Federn;Stk;Lieferant 219;384280,63;42,966
+Ist 2026;2026;10;Ist;Normteile;Zahnräder;Stk;Lieferant 222;73595,52;46,265
+Ist 2026;2026;10;Ist;Normteile;Zahnräder;Stk;Lieferant 219;86435,31;53,793
+Ist 2026;2026;10;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;292865,42;157,566
+Ist 2026;2026;10;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;532033,35;292,332
+Ist 2026;2026;10;Ist;Verpackung;Paletten;Stk;Lieferant 223;1196,36;12,913
+Ist 2026;2026;10;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;16292,15;37,782
+Ist 2026;2026;10;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;39179,45;90,859
+Ist 2026;2026;10;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;13450,81;31,857
+Ist 2026;2026;10;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3556,26;378,675
+Ist 2026;2026;10;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2756,82;296,607
+Ist 2026;2026;10;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4326,75;456,016
+Ist 2026;2026;10;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;5016,73;673,869
+Ist 2026;2026;10;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4588,15;299,641
+Ist 2026;2026;10;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;5106,84;336,99
+Ist 2026;2026;10;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5966,0;393,684
+Ist 2026;2026;10;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;10195,19;593,868
+Ist 2026;2026;10;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;662,84;725,838
+Ist 2026;2026;11;Ist;Metalle;Zinklegierung;t;Lieferant 202;201,89;609,798
+Ist 2026;2026;11;Ist;Metalle;Zinklegierung;t;Lieferant 203;164,44;507,017
+Ist 2026;2026;11;Ist;Metalle;Stahlband;t;Lieferant 206;473,88;528,936
+Ist 2026;2026;11;Ist;Metalle;Stahlband;t;Lieferant 203;245,81;285,796
+Ist 2026;2026;11;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;7178,3;55,396
+Ist 2026;2026;11;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;9359,36;72,228
+Ist 2026;2026;11;Ist;Metalle;Stahlrohr;m;Lieferant 202;8478,95;38,368
+Ist 2026;2026;11;Ist;Metalle;Stahlrohr;m;Lieferant 201;12482,9;57,663
+Ist 2026;2026;11;Ist;Metalle;Stahlrohr;m;Lieferant 204;9934,16;45,89
+Ist 2026;2026;11;Ist;Metalle;Messingteile;Stk;Lieferant 204;180518,14;85,455
+Ist 2026;2026;11;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;28667,14;72,462
+Ist 2026;2026;11;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;29014,81;72,576
+Ist 2026;2026;11;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;12981,99;33,164
+Ist 2026;2026;11;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;59632,07;111,153
+Ist 2026;2026;11;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;129947,96;244,796
+Ist 2026;2026;11;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;123055,47;102,386
+Ist 2026;2026;11;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;99562,45;81,131
+Ist 2026;2026;11;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;20302,58;211,447
+Ist 2026;2026;11;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;30461,99;313,915
+Ist 2026;2026;11;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;5947,88;129,379
+Ist 2026;2026;11;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4193,7;90,261
+Ist 2026;2026;11;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;5425,77;118,022
+Ist 2026;2026;11;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;32029,38;266,588
+Ist 2026;2026;11;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;31463,58;264,665
+Ist 2026;2026;11;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;800,29;5,403
+Ist 2026;2026;11;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;912,0;6,158
+Ist 2026;2026;11;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;1749,0;11,1
+Ist 2026;2026;11;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;32138,4;74,894
+Ist 2026;2026;11;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;27505,67;63,423
+Ist 2026;2026;11;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;26765,3;83,069
+Ist 2026;2026;11;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1687,28;25,542
+Ist 2026;2026;11;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;18417,66;76,049
+Ist 2026;2026;11;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7152,94;95,469
+Ist 2026;2026;11;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;6999,95;95,353
+Ist 2026;2026;11;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;5597,49;75,471
+Ist 2026;2026;11;Ist;Normteile;Kugellager;Stk;Lieferant 219;61780,91;54,743
+Ist 2026;2026;11;Ist;Normteile;Kugellager;Stk;Lieferant 220;101763,73;92,011
+Ist 2026;2026;11;Ist;Normteile;Federn;Stk;Lieferant 221;251226,51;28,943
+Ist 2026;2026;11;Ist;Normteile;Federn;Stk;Lieferant 222;262181,11;29,595
+Ist 2026;2026;11;Ist;Normteile;Federn;Stk;Lieferant 219;343448,1;38,381
+Ist 2026;2026;11;Ist;Normteile;Zahnräder;Stk;Lieferant 222;65671,22;41,629
+Ist 2026;2026;11;Ist;Normteile;Zahnräder;Stk;Lieferant 219;77128,51;48,403
+Ist 2026;2026;11;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;267058,29;143,067
+Ist 2026;2026;11;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;485150,88;265,432
+Ist 2026;2026;11;Ist;Verpackung;Paletten;Stk;Lieferant 223;1072,7;11,603
+Ist 2026;2026;11;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;14874,06;34,593
+Ist 2026;2026;11;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;35769,23;83,19
+Ist 2026;2026;11;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;12280,04;29,168
+Ist 2026;2026;11;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3351,13;362,213
+Ist 2026;2026;11;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2597,8;283,713
+Ist 2026;2026;11;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;4077,17;436,192
+Ist 2026;2026;11;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4726,27;632,861
+Ist 2026;2026;11;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;4346,17;284,519
+Ist 2026;2026;11;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4837,5;319,982
+Ist 2026;2026;11;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5651,35;373,815
+Ist 2026;2026;11;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9276,49;550,237
+Ist 2026;2026;11;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;610,79;672,512
+Ist 2026;2026;12;Ist;Metalle;Zinklegierung;t;Lieferant 202;224,5;687,24
+Ist 2026;2026;12;Ist;Metalle;Zinklegierung;t;Lieferant 203;182,85;571,405
+Ist 2026;2026;12;Ist;Metalle;Stahlband;t;Lieferant 206;504,1;564,651
+Ist 2026;2026;12;Ist;Metalle;Stahlband;t;Lieferant 203;261,48;305,094
+Ist 2026;2026;12;Ist;Metalle;Aluminiumprofil;m;Lieferant 201;7978,15;62,162
+Ist 2026;2026;12;Ist;Metalle;Aluminiumprofil;m;Lieferant 203;10402,23;81,049
+Ist 2026;2026;12;Ist;Metalle;Stahlrohr;m;Lieferant 202;9685,48;44,201
+Ist 2026;2026;12;Ist;Metalle;Stahlrohr;m;Lieferant 201;14259,17;66,429
+Ist 2026;2026;12;Ist;Metalle;Stahlrohr;m;Lieferant 204;11347,76;52,866
+Ist 2026;2026;12;Ist;Metalle;Messingteile;Stk;Lieferant 204;200970,78;94,669
+Ist 2026;2026;12;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 208;30428,87;76,859
+Ist 2026;2026;12;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 211;30797,9;76,981
+Ist 2026;2026;12;Ist;Kunststoffe;POM-Granulat;kg;Lieferant 210;13779,8;35,176
+Ist 2026;2026;12;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 208;67660,77;126,157
+Ist 2026;2026;12;Ist;Kunststoffe;Kunststoffgehäuse;Stk;Lieferant 210;147443,8;277,842
+Ist 2026;2026;12;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 207;130527,97;107,498
+Ist 2026;2026;12;Ist;Kunststoffe;Dämpferkörper;Stk;Lieferant 209;105608,35;85,182
+Ist 2026;2026;12;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 214;23368,45;245,24
+Ist 2026;2026;12;Ist;Elektrokomponenten;Gleichstrommotor klein;Stk;Lieferant 215;35062,02;364,085
+Ist 2026;2026;12;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 216;6600,43;145,785
+Ist 2026;2026;12;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 213;4653,79;101,708
+Ist 2026;2026;12;Ist;Elektrokomponenten;Gleichstrommotor groß;Stk;Lieferant 214;6021,04;132,988
+Ist 2026;2026;12;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 213;36476,42;306,229
+Ist 2026;2026;12;Ist;Elektrokomponenten;Steuerplatine;Stk;Lieferant 217;35832,07;304,019
+Ist 2026;2026;12;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 214;924,91;6,268
+Ist 2026;2026;12;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 216;1054,02;7,143
+Ist 2026;2026;12;Ist;Elektrokomponenten;Netzteil;Stk;Lieferant 218;2021,36;12,877
+Ist 2026;2026;12;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 217;36925,38;87,657
+Ist 2026;2026;12;Ist;Elektrokomponenten;Kabelsatz;Stk;Lieferant 213;31602,61;74,232
+Ist 2026;2026;12;Ist;Elektrokomponenten;Sensor;Stk;Lieferant 216;30610,36;95,236
+Ist 2026;2026;12;Ist;Elektrokomponenten;Akku-Pack;Stk;Lieferant 218;1865,74;28,33
+Ist 2026;2026;12;Ist;Elektrokomponenten;Funkmodul;Stk;Lieferant 212;21079,18;87,183
+Ist 2026;2026;12;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 222;7928,41;105,744
+Ist 2026;2026;12;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 221;7758,83;105,616
+Ist 2026;2026;12;Ist;Normteile;Schrauben;Tsd. Stk;Lieferant 220;6204,32;83,594
+Ist 2026;2026;12;Ist;Normteile;Kugellager;Stk;Lieferant 219;65144,6;57,471
+Ist 2026;2026;12;Ist;Normteile;Kugellager;Stk;Lieferant 220;107304,3;96,596
+Ist 2026;2026;12;Ist;Normteile;Federn;Stk;Lieferant 221;277292,67;32,234
+Ist 2026;2026;12;Ist;Normteile;Federn;Stk;Lieferant 222;289383,87;32,96
+Ist 2026;2026;12;Ist;Normteile;Federn;Stk;Lieferant 219;379082,76;42,745
+Ist 2026;2026;12;Ist;Normteile;Zahnräder;Stk;Lieferant 222;75526,72;47,951
+Ist 2026;2026;12;Ist;Normteile;Zahnräder;Stk;Lieferant 219;88703,43;55,754
+Ist 2026;2026;12;Ist;Verpackung;Faltkarton;Stk;Lieferant 224;295770,52;158,413
+Ist 2026;2026;12;Ist;Verpackung;Faltkarton;Stk;Lieferant 225;537310,89;293,903
+Ist 2026;2026;12;Ist;Verpackung;Paletten;Stk;Lieferant 223;1206,57;13,047
+Ist 2026;2026;12;Ist;Verpackung;Stretchfolie;kg;Lieferant 224;16579,51;38,454
+Ist 2026;2026;12;Ist;Verpackung;Stretchfolie;kg;Lieferant 223;39870,5;92,475
+Ist 2026;2026;12;Ist;Verpackung;Stretchfolie;kg;Lieferant 225;13688,06;32,423
+Ist 2026;2026;12;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 230;3094,57;336,63
+Ist 2026;2026;12;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 229;2398,91;263,674
+Ist 2026;2026;12;Ist;Fremdleistungen;Lohnbeschichtung;Tsd. Stk;Lieferant 228;3765,03;405,384
+Ist 2026;2026;12;Ist;Fremdleistungen;Galvanik;Tsd. Stk;Lieferant 228;4360,59;596,966
+Ist 2026;2026;12;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 230;3951,1;263,902
+Ist 2026;2026;12;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 229;4397,77;296,795
+Ist 2026;2026;12;Ist;Fremdleistungen;Lohnfertigung Mechanik;h;Lieferant 226;5137,64;346,727
+Ist 2026;2026;12;Ist;Fremdleistungen;Montage-Subunternehmer;h;Lieferant 230;9248,91;551,021
+Ist 2026;2026;12;Ist;Handelswaren;Objektausstattung Zukauf;T€;Lieferant 231;607,24;673,471

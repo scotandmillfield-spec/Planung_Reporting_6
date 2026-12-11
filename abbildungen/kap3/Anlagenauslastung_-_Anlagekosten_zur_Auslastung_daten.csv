@@ -1,0 +1,481 @@
+﻿Szenario;Werk;Anlagengruppe;Anlage;Bezeichnung;Anschaffung;AK_TEUR;ND_Jahre;Restwert_30_06_2027_TEUR;Jahr;Monat;Abschreibung_TEUR;Energie_TEUR;Betriebsstoffe_Werkzeuge_TEUR;Instandhaltung_TEUR;Belegungszeit_h;Plankapazitaet_h
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;1;9,83;23,45;11,04;19,18;374,6;493,3
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;2;9,83;25,73;12,31;19,18;417,7;469,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;3;9,83;25,88;12,72;19,88;409,5;516,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;4;9,83;25,9;12,06;19,56;404,8;469,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;5;9,83;28,22;12,72;19,23;421,4;422,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;6;9,83;24,43;11,87;22,86;399,2;516,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;7;9,83;24,27;11,03;18,81;346,2;540,2
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;8;9,83;24,62;12,29;19,41;401,3;493,3
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;9;9,83;27,32;12,46;19,59;417,8;516,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;10;9,83;25,77;12,76;19,87;407,8;516,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;11;9,83;26,06;12,22;22,65;389,4;493,3
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2026;12;9,83;25,73;10,84;19,0;352,1;516,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;1;9,83;32,21;13,86;21,35;439,1;469,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;2;9,83;33,22;15,26;21,62;495,7;469,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;3;9,83;35,9;14,66;20,69;473,0;493,3
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;4;9,83;37,2;14,98;21,39;483,6;516,8
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;5;9,83;34,14;15,56;21,5;506,8;446,3
+Ist;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;6;9,83;32,84;13,41;24,96;450,2;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;1;9,83;27,97;12,65;19,59;408,7;469,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;2;9,83;30,7;13,8;20,07;456,2;469,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;3;9,83;30,07;13,54;19,91;445,2;493,3
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;4;9,83;30,03;13,52;20,0;444,6;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;5;9,83;30,93;13,9;20,02;460,2;446,3
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;6;9,83;29,74;13,4;23,25;439,6;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;7;9,83;26,9;12,2;19,18;390,2;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;8;9,83;30,11;13,56;19,57;446,0;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;9;9,83;31,58;14,18;20,18;471,5;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;10;9,83;31,27;14,04;20,12;466,1;493,3
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;11;9,83;29,24;13,19;23,02;430,9;516,8
+Plan;Werk Nord;Druckguss;A01;Druckgießzelle 1;2019-03;1180;10;196,7;2027;12;9,83;28,73;12,97;19,43;422,0;540,2
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;1;10,33;20,43;9,63;18,82;326,9;493,3
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;2;10,33;22,41;10,74;18,79;364,5;469,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;3;10,33;22,54;11,1;19,5;357,4;516,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;4;10,33;22,56;10,53;19,17;353,2;469,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;5;10,33;24,58;11,1;18,83;367,7;422,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;6;10,33;21,28;10,36;22,42;348,4;516,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;7;10,33;21,14;9,62;18,48;302,1;540,2
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;8;10,33;21,44;10,73;19,03;350,2;493,3
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;9;10,33;23,79;10,87;19,22;364,6;516,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;10;10,33;22,45;11,13;19,5;355,8;516,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;11;10,33;22,7;10,67;22,21;339,8;493,3
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2026;12;10,33;22,41;9,46;18,66;307,3;516,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;1;10,33;28,05;13,34;33,62;422,6;469,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;2;10,33;28,93;14,69;34,51;477,1;469,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;3;10,33;31,27;14,11;32,69;455,2;493,3
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;4;10,33;32,4;14,42;33,69;465,4;516,8
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;5;10,33;29,74;14,97;34,58;487,8;446,3
+Ist;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;6;10,33;28,61;12,91;39,01;433,3;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;1;10,33;24,36;11,04;19,17;356,7;469,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;2;10,33;26,74;12,05;19,62;398,1;469,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;3;10,33;26,19;11,81;19,47;388,5;493,3
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;4;10,33;26,16;11,8;19,57;388,0;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;5;10,33;26,94;12,13;19,57;401,6;446,3
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;6;10,33;25,91;11,7;22,76;383,6;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;7;10,33;23,43;10,65;18,79;340,5;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;8;10,33;26,23;11,83;19,15;389,3;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;9;10,33;27,5;12,37;19,74;411,4;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;10;10,33;27,23;12,26;19,68;406,7;493,3
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;11;10,33;25,47;11,51;22,53;376,0;516,8
+Plan;Werk Nord;Druckguss;A02;Druckgießzelle 2;2020-09;1240;10;392,7;2027;12;10,33;25,03;11,32;19,03;368,3;540,2
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;1;11,58;26,35;11,46;20,01;388,8;493,3
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;2;11,58;28,91;12,78;20,07;433,6;469,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;3;11,58;29,08;13,2;20,76;425,1;516,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;4;11,58;29,1;12,52;20,46;420,2;469,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;5;11,58;31,71;13,21;20,17;437,4;422,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;6;11,58;27,45;12,32;23,85;414,4;516,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;7;11,58;27,27;11,45;19,56;359,4;540,2
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;8;11,58;27,66;12,76;20,28;416,6;493,3
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;9;11,58;30,69;12,93;20,47;433,7;516,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;10;11,58;28,96;13,24;20,75;423,3;516,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;11;11,58;29,29;12,69;23,65;404,2;493,3
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2026;12;11,58;28,91;11,26;19,78;365,5;516,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;1;11,58;36,19;14,37;22,54;455,2;469,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;2;11,58;37,32;15,82;22,88;513,8;469,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;3;11,58;40,33;15,2;21,86;490,3;493,3
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;4;11,58;41,8;15,53;22,58;501,3;516,8
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;5;11,58;38,36;16,13;22,77;525,4;446,3
+Ist;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;6;11,58;36,9;13,9;26,33;466,7;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;1;11,58;31,42;13,12;20,54;423,9;469,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;2;11,58;34,49;14,32;21,1;473,1;469,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;3;11,58;33,78;14,04;20,89;461,7;493,3
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;4;11,58;33,75;14,03;20,98;461,1;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;5;11,58;34,75;14,42;21,07;477,2;446,3
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;6;11,58;33,42;13,9;24,38;455,9;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;7;11,58;30,23;12,65;20,06;404,7;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;8;11,58;33,84;14,06;20,52;462,6;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;9;11,58;35,48;14,7;21,18;488,9;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;10;11,58;35,13;14,56;21,14;483,3;493,3
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;11;11,58;32,86;13,68;24,12;446,9;516,8
+Plan;Werk Nord;Druckguss;A03;Druckgießzelle 3;2022-04;1390;10;660,2;2027;12;11,58;32,28;13,46;20,34;437,7;540,2
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;1;12,67;21,67;10,42;18,82;353,7;493,3
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;2;12,67;23,77;11,62;18,79;394,4;469,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;3;12,67;23,91;12,01;19,5;386,6;516,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;4;12,67;23,93;11,39;19,16;382,2;469,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;5;12,67;26,08;12,01;18,84;397,8;422,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;6;12,67;22,57;11,21;22,43;376,9;516,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;7;12,67;22,43;10,41;18,49;326,9;540,2
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;8;12,67;22,75;11,61;19,03;378,9;493,3
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;9;12,67;25,24;11,76;19,22;394,5;516,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;10;12,67;23,81;12,04;19,5;385,0;516,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;11;12,67;24,08;11,54;22,21;367,7;493,3
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2026;12;12,67;23,77;10,24;18,66;332,5;516,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;1;12,67;29,75;13,04;20,83;413,2;469,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;2;12,67;30,69;14,36;21,08;466,5;469,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;3;12,67;33,16;13,8;20,2;445,1;493,3
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;4;12,67;34,37;14,1;20,88;455,1;516,8
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;5;12,67;31,54;14,64;20,95;476,9;446,3
+Ist;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;6;12,67;30,35;12,62;24,38;423,6;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;1;12,67;25,84;11,92;19,16;385,0;469,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;2;12,67;28,36;13,01;19,62;429,8;469,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;3;12,67;27,78;12,75;19,48;419,4;493,3
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;4;12,67;27,75;12,74;19,58;418,9;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;5;12,67;28,57;13,1;19,57;433,5;446,3
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;6;12,67;27,48;12,62;22,76;414,1;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;7;12,67;24,86;11,49;18,8;367,6;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;8;12,67;27,82;12,77;19,15;420,2;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;9;12,67;29,17;13,35;19,74;444,1;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;10;12,67;28,89;13,23;19,68;439,1;493,3
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;11;12,67;27,02;12,43;22,54;405,9;516,8
+Plan;Werk Nord;Druckguss;A04;Druckgießzelle 4;2025-02;1520;10;1152,7;2027;12;12,67;26,55;12,22;19,04;397,6;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;1;6,67;5,1;10,51;16,75;325,6;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;2;6,67;5,72;11,69;17,35;365,8;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;3;6,67;6,03;10,39;17,35;352,4;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;4;6,67;5,61;10,42;17,32;353,6;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;5;6,67;6,47;11,08;17,19;370,4;422,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;6;0,0;5,69;10,3;20,86;342,3;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;7;0,0;4,87;9,12;16,97;300,3;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;8;0,0;6,25;10,86;16,64;349,6;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;9;0,0;6,37;10,57;17,45;362,3;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;10;0,0;5,55;10,0;17,59;359,2;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;11;0,0;5,26;10,5;20,45;338,4;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2026;12;0,0;4,92;10,23;16,52;311,8;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;1;0,0;6,98;12,69;25,12;412,0;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;2;0,0;7,22;14,46;25,98;465,7;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;3;0,0;6,12;11,34;21,92;379,1;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;4;0,0;6,68;11,37;22,39;384,7;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;5;0,0;6,17;12,54;22,84;404,1;446,3
+Ist;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;6;0,0;5,55;10,94;25,83;360,2;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;1;0,0;6,13;10,98;17,14;357,3;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;2;0,0;6,73;11,98;17,46;398,6;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;3;0,0;5,49;10,0;15,13;331,1;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;4;0,0;5,48;9,99;15,24;330,5;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;5;0,0;5,67;10,31;15,18;343,9;446,3
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;6;0,0;5,45;9,95;18,14;328,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;7;0,0;4,91;9,02;14,75;290,4;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;8;0,0;5,49;10,01;14,86;331,5;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;9;0,0;5,77;10,49;15,32;351,5;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;10;0,0;5,72;10,39;15,27;347,5;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;11;0,0;5,36;9,79;17,98;322,6;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A05;Bearbeitungszentrum 1;2018-06;640;8;0,0;2027;12;0,0;5,28;9,64;14,95;316,3;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;1;7,19;6,14;12,9;17,36;399,6;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;2;7,19;6,9;14,35;18,03;449,0;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;3;7,19;7,27;12,75;17,98;432,4;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;4;7,19;6,75;12,79;17,98;433,9;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;5;7,19;7,79;13,6;17,89;454,6;422,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;6;7,19;6,86;12,64;21,61;420,1;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;7;7,19;5,86;11,19;17,53;368,6;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;8;7,19;7,53;13,33;17,25;429,0;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;9;7,19;7,67;12,97;18,1;444,6;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;10;7,19;6,68;12,27;18,24;440,9;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;11;7,19;6,33;12,88;21,21;415,3;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2026;12;7,19;5,93;12,55;17,09;382,6;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;1;7,19;8,4;14,54;18,74;472,2;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;2;7,19;8,69;16,57;19,2;533,8;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;3;7,19;7,37;12,99;16,53;434,4;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;4;7,19;8,05;13,04;16,92;441,0;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;5;7,19;7,43;14,37;16,98;463,1;446,3
+Ist;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;6;7,19;6,68;12,54;19,64;412,9;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;1;7,19;7,39;13,49;17,85;439,0;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;2;7,19;8,11;14,71;18,2;489,7;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;3;7,19;6,61;12,29;15,72;406,8;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;4;7,19;6,6;12,27;15,82;406,0;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;5;7,19;6,83;12,66;15,79;422,5;446,3
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;6;7,19;6,57;12,22;18,83;403,9;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;7;7,19;5,92;11,08;15,28;356,7;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;8;7,19;6,61;12,3;15,43;407,2;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;9;7,19;6,95;12,89;15,93;431,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;10;7,19;6,89;12,77;15,88;426,9;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;11;0,0;6,46;12,03;18,66;396,3;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A06;Bearbeitungszentrum 2;2019-11;690;8;28,8;2027;12;0,0;6,36;11,85;15,49;388,6;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;1;7,5;6,28;12,17;18,14;377,0;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;2;7,5;7,05;13,54;18,9;423,6;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;3;7,5;7,43;12,03;18,8;408,0;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;4;7,5;6,91;12,07;18,84;409,4;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;5;7,5;7,97;12,83;18,79;428,9;422,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;6;7,5;7,01;11,93;22,58;396,4;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;7;7,5;5,99;10,55;18,26;347,8;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;8;7,5;7,7;12,57;18,06;404,8;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;9;7,5;7,84;12,24;18,93;419,5;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;10;7,5;6,83;11,58;19,08;416,0;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;11;7,5;6,48;12,16;22,18;391,9;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2026;12;7,5;6,06;11,84;17,82;361,1;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;1;7,5;8,59;13,75;19,83;446,4;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;2;7,5;8,89;15,66;20,36;504,6;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;3;7,5;7,54;12,28;17,46;410,8;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;4;7,5;8,23;12,32;17,86;416,9;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;5;7,5;7,6;13,59;17,99;437,9;446,3
+Ist;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;6;7,5;6,84;11,86;20,7;390,3;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;1;7,5;7,56;12,75;18,76;414,8;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;2;7,5;8,29;13,9;19,18;462,7;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;3;7,5;6,76;11,61;16,49;384,3;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;4;7,5;6,75;11,59;16,57;383,6;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;5;7,5;6,98;11,96;16,61;399,2;446,3
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;6;7,5;6,72;11,54;19,72;381,6;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;7;7,5;6,05;10,47;15,96;337,1;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;8;7,5;6,76;11,62;16,16;384,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;9;7,5;7,11;12,18;16,7;408,0;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;10;7,5;7,04;12,06;16,67;403,3;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;11;7,5;6,61;11,37;19,54;374,4;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A07;Bearbeitungszentrum 3;2021-05;720;8;165,0;2027;12;7,5;6,5;11,19;16,2;367,2;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;1;7,92;6,06;11,85;16,97;367,2;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;2;7,92;6,81;13,19;17,59;412,6;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;3;7,92;7,17;11,72;17,57;397,4;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;4;7,92;6,67;11,75;17,55;398,8;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;5;7,92;7,69;12,49;17,44;417,8;422,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;6;7,92;6,77;11,62;21,12;386,0;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;7;7,92;5,79;10,28;17,17;338,7;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;8;7,92;7,43;12,25;16,86;394,3;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;9;7,92;7,57;11,92;17,68;408,6;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;10;7,92;6,6;11,28;17,82;405,2;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;11;7,92;6,25;11,84;20,73;381,7;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2026;12;7,92;5,85;11,53;16,72;351,7;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;1;7,92;8,3;13,4;18,19;435,1;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;2;7,92;8,58;15,27;18,61;491,8;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;3;7,92;7,28;11,97;16,07;400,3;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;4;7,92;7,94;12,01;16,46;406,3;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;5;7,92;7,34;13,24;16,49;426,7;446,3
+Ist;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;6;7,92;6,6;11,55;19,11;380,4;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;1;7,92;7,3;12,42;17,38;404,1;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;2;7,92;8,01;13,54;17,71;450,8;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;3;7,92;6,52;11,31;15,34;374,5;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;4;7,92;6,51;11,29;15,45;373,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;5;7,92;6,74;11,66;15,39;389,0;446,3
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;6;7,92;6,48;11,25;18,39;371,9;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;7;7,92;5,84;10,2;14,94;328,4;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;8;7,92;6,53;11,32;15,06;374,9;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;9;7,92;6,87;11,86;15,53;397,6;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;10;7,92;6,8;11,76;15,49;393,0;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;11;7,92;6,38;11,08;18,22;364,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A08;Bearbeitungszentrum 4;2022-10;760;8;308,8;2027;12;7,92;6,28;10,91;15,14;357,8;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;1;8,44;7,62;14,11;20,23;437,1;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;2;8,44;8,56;15,7;21,26;491,2;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;3;8,44;9,02;13,95;21,01;473,1;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;4;8,44;8,38;13,99;21,15;474,7;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;5;8,44;9,67;14,87;21,24;497,3;422,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;6;8,44;8,51;13,83;25,2;459,6;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;7;8,44;7,27;12,24;20,21;403,2;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;8;8,44;9,34;14,58;20,21;469,3;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;9;8,44;9,52;14,19;21,18;486,4;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;10;8,44;8,29;13,43;21,34;482,3;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;11;8,44;7,86;14,09;24,78;454,4;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2026;12;8,44;7,35;13,73;19,8;418,6;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;1;8,44;10,43;15,93;22,77;517,3;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;2;8,44;10,79;18,15;23,48;584,8;469,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;3;8,44;9,15;14,23;19,93;476,0;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;4;8,44;9,98;14,28;20,38;483,1;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;5;8,44;9,22;15,74;20,68;507,4;446,3
+Ist;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;6;8,44;8,3;13,74;23,55;452,3;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;1;8,44;9,17;14,78;21,21;480,7;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;2;8,44;10,06;16,11;21,79;536,3;469,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;3;8,44;8,2;13,45;18,54;445,4;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;4;8,44;8,19;13,43;18,6;444,6;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;5;8,44;8,47;13,87;18,79;462,7;446,3
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;6;8,44;8,15;13,38;22,13;442,3;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;7;8,44;7,34;12,13;17,81;390,6;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;8;8,44;8,21;13,46;18,14;446,0;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;9;8,44;8,63;14,11;18,79;472,9;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;10;8,44;8,54;13,98;18,78;467,5;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;11;8,44;8,02;13,18;21,89;433,9;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A09;Bearbeitungszentrum 5;2024-04;810;8;480,9;2027;12;8,44;7,89;12,97;18,11;425,6;540,2
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;1;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;2;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;3;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;4;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;5;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;6;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;7;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;8;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;9;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;10;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;11;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2026;12;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;1;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;2;0,0;0,0;0,0;0,0;0,0;0,0
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;3;9,17;7,51;10,74;16,28;359,3;493,3
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;4;9,17;8,2;10,78;16,67;364,6;516,8
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;5;9,17;7,57;11,88;16,72;383,0;446,3
+Ist;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;6;9,17;6,81;10,37;19,35;341,4;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;1;0,0;0,0;0,0;0,0;0,0;0,0
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;2;0,0;0,0;0,0;0,0;0,0;0,0
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;3;9,17;6,73;10,16;15,52;336,4;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;4;9,17;6,72;10,15;15,62;335,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;5;9,17;6,95;10,47;15,57;349,5;446,3
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;6;9,17;6,69;10,1;18,58;334,1;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;7;9,17;6,03;9,16;15,09;295,0;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;8;9,17;6,74;10,17;15,23;336,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;9;9,17;7,08;10,66;15,71;357,2;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;10;9,17;7,01;10,56;15,66;353,1;493,3
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;11;9,17;6,58;9,95;18,42;327,8;516,8
+Plan;Werk Nord;Mechanische Bearbeitung;A10;Bearbeitungszentrum 6;2027-03;880;8;843,3;2027;12;9,17;6,47;9,8;15,3;321,4;540,2
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;1;14,93;36,58;13,85;17,49;374,9;493,3
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;2;14,93;36,95;16,08;17,63;415,0;469,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;3;14,93;41,49;14,74;17,97;398,8;516,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;4;14,93;40,49;16,02;18,21;407,9;469,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;5;14,93;37,67;14,3;18,47;424,9;422,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;6;14,93;40,83;15,3;21,91;392,8;516,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;7;14,93;33,77;13,12;17,38;338,9;540,2
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;8;14,93;40,28;13,89;17,71;398,0;493,3
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;9;14,93;39,52;14,11;17,8;409,1;516,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;10;14,93;37,96;15,26;18,03;401,9;516,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;11;14,93;35,0;14,13;20,59;375,6;493,3
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2026;12;14,93;34,38;12,13;17,36;349,5;516,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;1;14,93;43,67;16,61;18,87;425,3;469,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;2;14,93;46,97;19,63;19,07;483,2;469,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;3;14,93;51,02;17,09;19,4;461,4;493,3
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;4;14,93;50,89;16,86;19,23;465,0;516,8
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;5;14,93;49,38;19,07;19,45;489,7;446,3
+Ist;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;6;14,93;42,38;17,78;22,17;436,7;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;1;14,93;39,92;14,88;17,78;397,5;469,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;2;14,93;43,81;16,6;18,15;443,6;469,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;3;14,93;42,84;16,17;18,0;432,1;493,3
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;4;14,93;42,59;16,06;18,04;429,1;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;5;14,93;43,96;16,67;18,01;445,4;446,3
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;6;14,93;42,4;15,97;21,28;426,8;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;7;14,93;38,25;14,14;17,4;377,7;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;8;14,93;42,62;16,07;17,59;429,5;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;9;14,93;44,61;16,95;18,09;453,0;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;10;14,93;44,26;16,8;18,07;448,9;493,3
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;11;14,93;41,31;15,49;20,92;414,0;516,8
+Plan;Werk Nord;Oberflächentechnik;A11;Pulverbeschichtungsanlage;2017-08;2150;12;373,3;2027;12;14,93;40,55;15,16;17,49;405,0;540,2
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;1;3,5;6,7;13,7;19,25;370,8;493,3
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;2;3,5;6,77;15,91;19,54;410,5;469,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;3;3,5;7,6;14,58;19,8;394,5;516,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;4;3,5;7,42;15,85;20,17;403,6;469,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;5;3,5;6,9;14,15;20,6;420,4;422,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;6;3,5;7,48;15,14;24,12;388,6;516,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;7;3,5;6,19;12,98;18,97;335,3;540,2
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;8;3,5;7,38;13,74;19,55;393,8;493,3
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;9;3,5;7,24;13,96;19,63;404,8;516,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;10;3,5;6,95;15,1;19,87;397,6;516,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;11;3,5;6,41;13,98;22,67;371,6;493,3
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2026;12;3,5;6,3;12,01;19,02;345,7;516,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;1;3,5;8,0;16,45;21,33;421,1;469,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;2;3,5;8,6;19,44;21,66;478,5;469,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;3;3,5;9,35;16,92;21,96;456,9;493,3
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;4;3,5;9,32;16,7;21,73;460,4;516,8
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;5;3,5;9,04;18,88;22,15;485,0;446,3
+Ist;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;6;3,5;7,76;17,61;25,0;432,5;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;1;3,5;7,31;14,73;19,8;393,5;469,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;2;3,5;8,03;16,43;20,3;439,2;469,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;3;3,5;7,85;16,01;20,08;427,7;493,3
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;4;3,5;7,8;15,9;20,08;424,8;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;5;3,5;8,05;16,5;20,21;440,9;446,3
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;6;3,5;7,76;15,81;23,68;422,6;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;7;3,5;7,0;13,99;19,25;373,9;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;8;3,5;7,81;15,91;19,57;425,2;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;9;3,5;8,17;16,78;20,18;448,5;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;10;3,5;8,11;16,63;20,19;444,4;493,3
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;11;3,5;7,57;15,34;23,25;409,8;516,8
+Plan;Werk Nord;Oberflächentechnik;A12;Gleitschleifanlage;2023-06;420;10;248,5;2027;12;3,5;7,43;15,01;19,38;401,0;540,2
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;1;8,17;5,13;9,32;15,59;347,8;493,3
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;2;8,17;5,51;10,39;15,96;384,6;469,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;3;8,17;4,93;9,31;15,76;364,0;516,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;4;8,17;5,23;9,78;16,18;376,7;469,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;5;8,17;5,81;9,8;16,14;392,8;422,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;6;8,17;4,69;9,5;19,43;360,4;516,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;7;8,17;4,29;8,85;15,71;316,4;540,2
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;8;8,17;4,84;9,11;15,71;365,8;493,3
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;9;8,17;5,26;10,61;16,03;380,8;516,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;10;8,17;5,04;10,38;16,3;386,0;516,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;11;8,17;4,78;9,65;19,06;358,4;493,3
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2026;12;8,17;4,76;8,77;15,66;332,0;516,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;1;8,17;6,44;11,52;16,83;410,0;469,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;2;8,17;7,35;11,98;17,07;467,8;469,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;3;8,17;6,78;11,88;16,89;446,8;493,3
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;4;8,17;6,7;11,56;17,4;458,7;516,8
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;5;8,17;6,7;13,72;17,23;479,5;446,3
+Ist;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;6;8,17;6,69;10,9;20,59;426,9;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;1;8,17;5,51;10,31;16,07;380,1;469,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;2;8,17;6,07;11,41;16,43;426,4;469,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;3;8,17;5,96;11,2;16,34;417,2;493,3
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;4;8,17;5,95;11,18;16,43;416,4;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;5;8,17;6,15;11,57;16,44;432,9;446,3
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;6;8,17;5,95;11,16;19,76;415,8;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;7;8,17;5,36;10,02;15,89;367,9;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;8;8,17;5,98;11,23;16,03;418,8;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;9;8,17;6,28;11,81;16,54;443,0;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;10;8,17;6,25;11,76;16,6;440,9;493,3
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;11;8,17;5,86;11,0;19,61;409,0;516,8
+Plan;Werk Nord;Montage Lineartechnik;A13;Montagelinie Auszüge;2021-01;980;10;343,0;2027;12;8,17;5,76;10,8;16,12;400,8;540,2
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;1;6,33;2,81;6,04;10,15;225,5;328,8
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;2;6,33;3,02;6,74;10,37;249,3;313,2
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;3;6,33;2,7;6,03;10,26;235,9;344,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;4;6,33;2,86;6,33;10,51;244,2;313,2
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;5;6,33;3,18;6,36;10,47;254,6;281,9
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;6;6,33;2,57;6,16;12,65;233,6;344,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;7;6,33;2,35;5,73;10,25;205,1;360,2
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;8;6,33;2,65;5,91;10,22;237,1;328,8
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;9;6,33;2,88;6,88;10,43;246,8;344,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;10;6,33;2,76;6,73;10,61;250,2;344,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;11;6,33;2,62;6,25;12,4;232,3;328,8
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2026;12;6,33;2,61;5,69;10,21;215,2;344,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;1;6,33;3,53;7,48;10,87;266,1;313,2
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;2;6,33;4,02;7,77;11,0;303,6;313,2
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;3;6,33;3,71;7,71;10,9;289,9;328,8
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;4;6,33;3,67;7,5;11,24;297,6;344,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;5;6,33;3,67;8,91;11,1;311,2;297,5
+Ist;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;6;6,33;3,66;7,07;13,3;277,0;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;1;6,33;3,02;6,68;10,42;246,5;313,2
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;2;6,33;3,32;7,4;10,64;276,6;313,2
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;3;6,33;3,26;7,26;10,59;270,6;328,8
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;4;6,33;3,26;7,25;10,66;270,1;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;5;6,33;3,37;7,5;10,65;280,8;297,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;6;6,33;3,25;7,24;12,82;269,7;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;7;6,33;2,94;6,5;10,33;238,6;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;8;6,33;3,27;7,29;10,4;271,7;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;9;6,33;3,43;7,66;10,72;287,4;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;10;6,33;3,42;7,63;10,75;286,0;328,8
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;11;6,33;3,21;7,13;12,72;265,3;344,5
+Plan;Werk Nord;Montage Lineartechnik;A14;Montagelinie Linearmodule;2023-09;760;10;468,7;2027;12;6,33;3,15;7,01;10,46;260,0;360,2
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;1;13,75;5,29;8,69;15,64;338,1;493,3
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;2;13,75;6,15;9,96;15,99;386,6;469,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;3;13,75;6,47;10,37;16,16;376,6;516,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;4;13,75;5,89;9,53;15,64;365,7;469,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;5;13,75;6,09;10,24;16,09;384,1;422,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;6;13,75;5,99;9,15;19,46;359,8;516,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;7;13,75;5,2;8,02;15,87;320,8;540,2
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;8;13,75;6,49;9,55;15,55;368,9;493,3
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;9;13,75;6,5;9,72;16,42;384,9;516,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;10;13,75;6,53;10,18;16,22;381,5;516,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;11;13,75;5,85;9,06;19,74;365,9;493,3
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2026;12;13,75;5,89;8,51;15,83;330,6;516,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;1;13,75;6,79;11,03;16,88;415,3;469,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;2;13,75;8,2;11,99;17,66;465,2;469,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;3;13,75;8,15;12,23;16,99;447,4;493,3
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;4;13,75;7,95;11,32;17,82;457,6;516,8
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;5;13,75;7,59;13,04;17,94;478,5;446,3
+Ist;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;6;13,75;7,58;11,19;20,54;426,1;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;1;13,75;6,5;10,39;16,31;384,5;469,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;2;13,75;7,12;11,45;16,63;428,7;469,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;3;13,75;7,01;11,24;16,55;420,3;493,3
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;4;13,75;7,03;11,28;16,69;421,7;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;5;13,75;7,26;11,67;16,74;438,1;446,3
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;6;13,75;6,97;11,19;19,97;417,9;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;7;13,75;6,28;10,02;16,02;369,2;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;8;13,75;7,05;11,32;16,27;423,5;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;9;13,75;7,43;11,96;16,87;450,5;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;10;13,75;7,35;11,82;16,83;444,4;493,3
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;11;13,75;6,93;11,11;19,94;414,7;516,8
+Plan;Werk Süd;Montage Antriebstechnik;A15;Montagelinie Antriebe;2020-02;1650;10;426,2;2027;12;13,75;6,82;10,93;16,4;407,4;540,2
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;1;5,62;2,9;7,43;14,17;289,2;493,3
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;2;5,62;3,34;8,45;14,29;327,9;469,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;3;5,62;3,49;8,73;14,48;317,0;516,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;4;5,62;3,23;8,14;14,07;312,4;469,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;5;5,62;3,32;8,71;14,32;326,7;422,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;6;5,62;3,26;7,78;17,57;305,9;516,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;7;5,62;2,83;6,82;14,44;272,9;540,2
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;8;5,62;3,53;8,1;13,97;312,9;493,3
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;9;5,62;3,54;8,26;14,76;326,9;516,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;10;5,62;3,6;8,75;14,67;327,8;516,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;11;5,62;3,22;7,77;17,84;314,0;493,3
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2026;12;5,62;3,23;7,29;14,39;283,2;516,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;1;5,62;3,72;9,41;14,75;354,4;469,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;2;5,62;4,52;10,3;15,43;399,6;469,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;3;5,62;4,49;10,48;14,88;383,6;493,3
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;4;5,62;4,42;9,81;15,73;396,5;516,8
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;5;5,62;4,21;11,25;15,67;413,0;446,3
+Ist;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;6;5,62;4,19;9,63;18,11;366,9;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;1;5,62;3,57;8,89;14,54;329,1;469,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;2;5,62;3,93;9,83;14,77;368,3;469,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;3;5,62;3,87;9,67;14,76;361,4;493,3
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;4;5,62;3,88;9,7;14,92;362,7;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;5;5,62;4,0;10,02;14,82;376,2;446,3
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;6;5,62;3,85;9,63;17,86;359,6;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;7;5,62;3,48;8,64;14,44;318,4;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;8;5,62;3,9;9,75;14,56;364,8;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;9;5,62;4,1;10,29;15,03;387,4;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;10;5,62;4,07;10,2;15,0;383,6;493,3
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;11;5,62;3,83;9,58;17,86;357,8;516,8
+Plan;Werk Süd;Prüfstände;A16;Prüfstand Antriebe;2024-11;540;8;360,0;2027;12;5,62;3,78;9,43;14,74;351,3;540,2

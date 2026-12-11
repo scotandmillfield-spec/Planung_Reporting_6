@@ -1,0 +1,93 @@
+﻿Projekt_Nr;Projekt;Risiko;Risikoart;Auspraegung;Ursache_Wirkung;Ausmass_brutto;Eintritt_brutto;Index_brutto;Strategie;Massnahme;Verantwortlich;Ausmass_netto;Eintritt_netto;Index_netto;Schaden_brutto_TEUR;Schaden_netto_TEUR;Erwartungswert_brutto_TEUR;Erwartungswert_netto_TEUR
+P2401;Pflegezentrum Am Stadtpark;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;2;1;2;Verminderung;Wareneingangsprüfung;Einkauf;1,00;1,00;1;37,0;18,5;3,7;1,9
+P2401;Pflegezentrum Am Stadtpark;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;1;3;3;Vermeidung;Pilotmontage, Schulung;Entwicklung;1,00;1,00;1;26,6;26,6;13,3;2,7
+P2401;Pflegezentrum Am Stadtpark;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;3;3;9;Verminderung;Zeitpuffer einplanen;Projektleitung;2,24;2,24;5;76,5;57,0;38,2;19,8
+P2401;Pflegezentrum Am Stadtpark;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;2;6;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,00;2,00;2;101,5;33,8;30,4;10,2
+P2401;Pflegezentrum Am Stadtpark;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;3;2;6;Diversifikation;Alternative Lieferanten;Einkauf;1,00;1,00;1;71,1;23,7;21,3;2,4
+P2402;Klinik Nord, Bettenhaus B;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;4;1;4;Akzeptanz;Beobachten;Einkauf;4,00;1,00;4;186,5;186,5;18,7;18,7
+P2402;Klinik Nord, Bettenhaus B;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;2;1;2;Verminderung;Zeitpuffer einplanen;Projektleitung;1,00;1,00;1;80,4;40,2;8,0;4,0
+P2402;Klinik Nord, Bettenhaus B;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;3;1;3;Diversifikation;Alternative Lieferanten;Einkauf;1,00;1,00;1;146,3;48,8;14,6;4,9
+P2403;Wohnanlage Hafenkante;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;2;5;10;Verminderung;Wareneingangsprüfung;Einkauf;1,79;4,47;8;32,0;28,6;28,8;22,7
+P2403;Wohnanlage Hafenkante;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;1;1;1;Vermeidung;Pilotmontage, Schulung;Entwicklung;1,00;1,00;1;14,9;14,9;1,5;1,5
+P2403;Wohnanlage Hafenkante;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;4;3;12;Verminderung;Schnittstellenplan;Bauleitung;3,46;2,60;9;64,7;56,0;32,4;23,5
+P2403;Wohnanlage Hafenkante;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;4;2;8;Akzeptanz;Beobachten;Recht;4,00;2,00;8;48,2;48,2;14,5;14,5
+P2403;Wohnanlage Hafenkante;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;1;3;Akzeptanz;Beobachten;Finanzen;3,00;1,00;3;62,5;62,5;6,2;6,2
+P2403;Wohnanlage Hafenkante;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;2;1;2;Diversifikation;Alternative Lieferanten;Einkauf;1,00;1,00;1;25,6;12,8;2,6;1,3
+P2404;Seniorenresidenz Lindenhof;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;4;5;20;Verminderung;Wareneingangsprüfung;Einkauf;3,79;4,74;18;103,7;98,4;93,3;83,5
+P2404;Seniorenresidenz Lindenhof;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;3;1;3;Akzeptanz;Beobachten;Entwicklung;3,00;1,00;3;101,9;101,9;10,2;10,2
+P2404;Seniorenresidenz Lindenhof;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;3;1;3;Akzeptanz;Beobachten;Bauleitung;3,00;1,00;3;67,7;67,7;6,8;6,8
+P2404;Seniorenresidenz Lindenhof;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;5;3;15;Risikotransfer;Vertragsprüfung, Nachträge;Recht;2,67;3,00;8;164,7;87,8;82,3;43,9
+P2404;Seniorenresidenz Lindenhof;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;5;4;20;Diversifikation;Alternative Lieferanten;Einkauf;4,25;4,00;17;198,3;168,6;138,8;118,0
+P2405;Schulzentrum West;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;4;4;16;Verminderung;Wareneingangsprüfung;Einkauf;3,00;3,00;9;200,1;150,1;140,1;75,0
+P2405;Schulzentrum West;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;1;3;3;Verminderung;Zeitpuffer einplanen;Projektleitung;1,00;1;1;24,2;24,2;12,1;2,4
+P2405;Schulzentrum West;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;3;4;12;Akzeptanz;Beobachten;Recht;3,00;4,00;12;57,9;57,9;40,5;40,5
+P2405;Schulzentrum West;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;1;3;Akzeptanz;Beobachten;Finanzen;3,00;1,00;3;86,2;86,2;8,6;8,6
+P2405;Schulzentrum West;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;3;1;3;Diversifikation;Alternative Lieferanten;Einkauf;1,00;1,00;1;90,8;30,3;9,1;3,0
+P2501;Hotel am Markt;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;2;4;8;Akzeptanz;Beobachten;Entwicklung;2,00;4,00;8;67,7;67,7;47,4;47,4
+P2501;Hotel am Markt;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;4;4;16;Verminderung;Schnittstellenplan;Bauleitung;3,46;3,46;12;117,0;101,3;81,9;60,1
+P2501;Hotel am Markt;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;2;3;6;Verminderung;Zeitpuffer einplanen;Projektleitung;1,63;2,45;4;45,9;37,5;22,9;14,6
+P2501;Hotel am Markt;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;2;5;10;Risikotransfer;Vertragsprüfung, Nachträge;Recht;1,00;2,00;2;50,2;25,1;45,2;7,5
+P2501;Hotel am Markt;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;4;12;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,50;4,00;6;96,5;48,2;67,5;33,8
+P2501;Hotel am Markt;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;5;5;25;Akzeptanz;Beobachten;Einkauf;5,00;5,00;25;142,6;142,6;128,3;128,3
+P2502;Klinik Süd, Station 3;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;3;4;12;Verminderung;Wareneingangsprüfung;Einkauf;2,45;3,27;8;87,5;71,4;61,2;39,5
+P2502;Klinik Süd, Station 3;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;1;5;5;Verminderung;Schnittstellenplan;Bauleitung;1,00;1;1;41,1;41,1;37,0;4,1
+P2502;Klinik Süd, Station 3;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;5;4;20;Risikotransfer;Vertragsprüfung, Nachträge;Recht;3,75;4,00;15;152,6;114,5;106,8;80,1
+P2502;Klinik Süd, Station 3;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;4;4;16;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;2,00;4,00;8;133,2;66,6;93,2;46,6
+P2502;Klinik Süd, Station 3;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;4;4;16;Diversifikation;Alternative Lieferanten;Einkauf;2,25;4,00;9;129,3;72,7;90,5;50,9
+P2503;Bürohaus Mitte;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;1;5;5;Verminderung;Wareneingangsprüfung;Einkauf;1,00;1;1;9,0;9,0;8,1;0,9
+P2503;Bürohaus Mitte;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;5;3;15;Akzeptanz;Beobachten;Entwicklung;5,00;3,00;15;63,6;63,6;31,8;31,8
+P2503;Bürohaus Mitte;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;3;4;12;Verminderung;Schnittstellenplan;Bauleitung;2,29;3,06;7;37,1;28,3;26,0;14,5
+P2503;Bürohaus Mitte;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;4;5;20;Verminderung;Zeitpuffer einplanen;Projektleitung;3,22;4,03;13;80,0;64,5;72,0;45,6
+P2503;Bürohaus Mitte;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;1;3;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,00;1,00;1;34,4;11,5;3,4;1,1
+P2503;Bürohaus Mitte;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;4;2;8;Akzeptanz;Beobachten;Einkauf;4,00;2,00;8;71,3;71,3;21,4;21,4
+P2504;Pflegeheim Sonnenhang;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;1;1;1;Akzeptanz;Beobachten;Einkauf;1,00;1,00;1;29,1;29,1;2,9;2,9
+P2504;Pflegeheim Sonnenhang;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;1;4;4;Vermeidung;Pilotmontage, Schulung;Entwicklung;1,00;2,00;2;30,2;30,2;21,1;9,1
+P2504;Pflegeheim Sonnenhang;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;3;3;9;Akzeptanz;Beobachten;Bauleitung;3,00;3,00;9;70,9;70,9;35,5;35,5
+P2504;Pflegeheim Sonnenhang;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;1;5;5;Verminderung;Zeitpuffer einplanen;Projektleitung;1,00;1;1;25,2;25,2;22,7;2,5
+P2504;Pflegeheim Sonnenhang;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;4;2;8;Risikotransfer;Vertragsprüfung, Nachträge;Recht;3,00;2,00;6;119,4;89,6;35,8;26,9
+P2504;Pflegeheim Sonnenhang;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;4;3;12;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;3,33;3,00;10;112,4;93,7;56,2;46,8
+P2505;Wohnquartier Feldmark;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;4;1;4;Akzeptanz;Beobachten;Einkauf;4,00;1,00;4;51,3;51,3;5,1;5,1
+P2505;Wohnquartier Feldmark;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;2;1;2;Vermeidung;Pilotmontage, Schulung;Entwicklung;1,00;1,00;1;56,5;28,2;5,7;2,8
+P2505;Wohnquartier Feldmark;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;1;2;2;Akzeptanz;Beobachten;Bauleitung;1,00;2,00;2;27,2;27,2;8,2;8,2
+P2505;Wohnquartier Feldmark;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;5;1;5;Akzeptanz;Beobachten;Einkauf;5,00;1,00;5;71,0;71,0;7,1;7,1
+P2601;Klinikum Ost, Neubau;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;5;1;5;Verminderung;Wareneingangsprüfung;Einkauf;1,00;1,00;1;162,7;32,5;16,3;3,3
+P2601;Klinikum Ost, Neubau;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;2;4;8;Akzeptanz;Beobachten;Entwicklung;2,00;4,00;8;121,8;121,8;85,3;85,3
+P2601;Klinikum Ost, Neubau;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;2;6;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,00;1,00;1;166,7;55,6;50,0;5,6
+P2602;Seniorenzentrum Talblick;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;5;2;10;Akzeptanz;Beobachten;Einkauf;5,00;2,00;10;114,0;114,0;34,2;34,2
+P2602;Seniorenzentrum Talblick;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;1;5;5;Risikotransfer;Vertragsprüfung, Nachträge;Recht;1,00;1,00;1;29,2;29,2;26,3;2,9
+P2602;Seniorenzentrum Talblick;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;2;3;6;Diversifikation;Alternative Lieferanten;Einkauf;1,00;3,00;3;36,0;18,0;18,0;9,0
+P2603;Hotel Seeblick;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;5;3;15;Vermeidung;Pilotmontage, Schulung;Entwicklung;5,00;2,20;11;68,9;68,9;34,5;23,4
+P2603;Hotel Seeblick;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;5;1;5;Akzeptanz;Beobachten;Projektleitung;5,00;1,00;5;124,9;124,9;12,5;12,5
+P2603;Hotel Seeblick;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;2;6;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,00;1,00;1;63,6;21,2;19,1;2,1
+P2603;Hotel Seeblick;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;5;1;5;Diversifikation;Alternative Lieferanten;Einkauf;1,00;1,00;1;50,7;10,1;5,1;1,0
+P2604;Verwaltungsgebäude Kreishaus;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;2;3;6;Verminderung;Wareneingangsprüfung;Einkauf;1,41;2,12;3;70,4;49,8;35,2;16,1
+P2604;Verwaltungsgebäude Kreishaus;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;1;3;3;Akzeptanz;Beobachten;Bauleitung;1,00;3,00;3;17,7;17,7;8,8;8,8
+P2604;Verwaltungsgebäude Kreishaus;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;4;5;20;Risikotransfer;Vertragsprüfung, Nachträge;Recht;3,40;5,00;17;113,7;96,6;102,3;87,0
+P2604;Verwaltungsgebäude Kreishaus;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;5;5;25;Diversifikation;Alternative Lieferanten;Einkauf;3,80;5,00;19;191,6;145,6;172,4;131,1
+P2605;Schulcampus Nord;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;4;3;12;Verminderung;Wareneingangsprüfung;Einkauf;3,27;2,45;8;127,7;104,3;63,9;40,7
+P2605;Schulcampus Nord;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;5;3;15;Vermeidung;Pilotmontage, Schulung;Entwicklung;5,00;1,80;9;148,3;148,3;74,2;38,6
+P2605;Schulcampus Nord;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;5;4;20;Akzeptanz;Beobachten;Recht;5,00;4,00;20;101,2;101,2;70,8;70,8
+P2605;Schulcampus Nord;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;1;3;3;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,00;1,00;1;36,6;36,6;18,3;3,7
+P2605;Schulcampus Nord;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;4;3;12;Diversifikation;Alternative Lieferanten;Einkauf;1,67;3,00;5;129,9;54,1;65,0;27,1
+P2701;Pflegezentrum Rosengarten;Technologieerfahrung;Leistung;Produktrisiko;Neue Antriebe ohne Referenzeinbau;2;3;6;Akzeptanz;Beobachten;Entwicklung;2,00;3,00;6;65,2;65,2;32,6;32,6
+P2701;Pflegezentrum Rosengarten;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;5;2;10;Verminderung;Schnittstellenplan;Bauleitung;4,47;1,79;8;175,8;157,2;52,7;40,5
+P2701;Pflegezentrum Rosengarten;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;4;3;12;Verminderung;Zeitpuffer einplanen;Projektleitung;3,27;2,45;8;92,8;75,8;46,4;29,5
+P2701;Pflegezentrum Rosengarten;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;2;2;4;Akzeptanz;Beobachten;Recht;2,00;2,00;4;63,0;63,0;18,9;18,9
+P2702;Ärztehaus am Ring;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;1;2;2;Verminderung;Schnittstellenplan;Bauleitung;1,00;1;1;13,6;13,6;4,1;1,4
+P2702;Ärztehaus am Ring;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;2;5;10;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,40;5,00;7;45,6;31,9;41,0;28,7
+P2702;Ärztehaus am Ring;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;4;1;4;Diversifikation;Alternative Lieferanten;Einkauf;1,00;1,00;1;91,8;22,9;9,2;2,3
+P2703;Wohnanlage Parkterrassen;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;5;4;20;Verminderung;Wareneingangsprüfung;Einkauf;4,47;3,58;16;146,0;130,6;102,2;80,4
+P2703;Wohnanlage Parkterrassen;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;5;5;25;Akzeptanz;Beobachten;Bauleitung;5,00;5,00;25;121,0;121,0;108,9;108,9
+P2703;Wohnanlage Parkterrassen;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;1;4;4;Verminderung;Zeitpuffer einplanen;Projektleitung;1,00;1;1;30,4;30,4;21,3;3,0
+P2703;Wohnanlage Parkterrassen;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;2;6;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;2,00;2,00;4;51,9;34,6;15,6;10,4
+P2703;Wohnanlage Parkterrassen;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;3;4;12;Diversifikation;Alternative Lieferanten;Einkauf;2,25;4,00;9;53,8;40,4;37,7;28,2
+P2704;Klinik West, OP-Trakt;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;5;2;10;Verminderung;Schnittstellenplan;Bauleitung;2,74;1,10;3;170,1;93,2;51,0;11,1
+P2704;Klinik West, OP-Trakt;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;1;3;3;Akzeptanz;Beobachten;Projektleitung;1,00;3,00;3;46,3;46,3;23,1;23,1
+P2704;Klinik West, OP-Trakt;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;3;3;9;Risikotransfer;Vertragsprüfung, Nachträge;Recht;2,33;3,00;7;94,6;73,6;47,3;36,8
+P2704;Klinik West, OP-Trakt;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;5;15;Risikotransfer;Bürgschaft, Mahnwesen;Finanzen;1,40;5,00;7;93,9;43,8;84,5;39,4
+P2704;Klinik West, OP-Trakt;Länderrisiko;Leistung;Importrisiko;Lieferketten verteuern Importteile;5;2;10;Diversifikation;Alternative Lieferanten;Einkauf;4,00;2,00;8;307,7;246,2;92,3;73,8
+P2705;Hotel Altstadt;Zulieferrisiko;Leistung;Qualitätsrisiko;Fehllieferungen verzögern Montage;4;2;8;Akzeptanz;Beobachten;Einkauf;4,00;2,00;8;77,8;77,8;23,3;23,3
+P2705;Hotel Altstadt;Schnittstellenintensität;Personal;Koordination;Vorgewerke verschieben Abschnitte;5;5;25;Verminderung;Schnittstellenplan;Bauleitung;4,69;4,69;22;66,4;62,3;59,8;52,2
+P2705;Hotel Altstadt;Projektkomplexität;Leistung;Projektmanagement;Langsamer Informationsfluss;4;2;8;Verminderung;Zeitpuffer einplanen;Projektleitung;2,00;1,00;2;58,9;29,4;17,7;2,9
+P2705;Hotel Altstadt;Vertragsqualität;Vertrag;Leistungsabgrenzung;Unklarer Leistungsumfang;3;4;12;Risikotransfer;Vertragsprüfung, Nachträge;Recht;2,00;4,00;8;48,6;32,4;34,0;22,7
+P2705;Hotel Altstadt;Kundenbonität;Finanzen;Zahlungsmoral;Späte Zahlung belastet Liquidität;3;4;12;Akzeptanz;Beobachten;Finanzen;3,00;4,00;12;56,6;56,6;39,6;39,6

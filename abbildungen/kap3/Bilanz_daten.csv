@@ -1,0 +1,391 @@
+﻿Stichtag;Szenario;Seite;Position;Art;Mio_EUR
+31.12.2024;Ist;Aktiva;Anlagevermögen;s;43,4
+31.12.2024;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,2
+31.12.2024;Ist;Aktiva;Sachanlagen;p;39,7
+31.12.2024;Ist;Aktiva;Finanzanlagen;p;2,5
+31.12.2024;Ist;Aktiva;Umlaufvermögen;s;50,8
+31.12.2024;Ist;Aktiva;Vorräte;p;17,7
+31.12.2024;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;20,6
+31.12.2024;Ist;Aktiva;Sonstige Vermögensgegenstände;p;3,9
+31.12.2024;Ist;Aktiva;Liquide Mittel;p;8,6
+31.12.2024;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+31.12.2024;Ist;Aktiva;Bilanzsumme;g;94,6
+31.12.2024;Ist;Passiva;Eigenkapital;s;37,3
+31.12.2024;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+31.12.2024;Ist;Passiva;Kapitalrücklage;p;6,0
+31.12.2024;Ist;Passiva;Gewinnrücklagen;p;17,7
+31.12.2024;Ist;Passiva;Bilanzgewinn;p;8,6
+31.12.2024;Ist;Passiva;Rückstellungen;s;18,9
+31.12.2024;Ist;Passiva;Pensionsrückstellungen;p;7,0
+31.12.2024;Ist;Passiva;Steuerrückstellungen;p;0,7
+31.12.2024;Ist;Passiva;Sonstige Rückstellungen;p;11,2
+31.12.2024;Ist;Passiva;Verbindlichkeiten;s;38,4
+31.12.2024;Ist;Passiva;gegenüber Kreditinstituten;p;21,9
+31.12.2024;Ist;Passiva;aus Lieferungen und Leistungen;p;13,7
+31.12.2024;Ist;Passiva;Erhaltene Anzahlungen;p;1,3
+31.12.2024;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,5
+31.12.2024;Ist;Passiva;Bilanzsumme;g;94,6
+31.12.2025;Ist;Aktiva;Anlagevermögen;s;43,7
+31.12.2025;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,2
+31.12.2025;Ist;Aktiva;Sachanlagen;p;40,0
+31.12.2025;Ist;Aktiva;Finanzanlagen;p;2,5
+31.12.2025;Ist;Aktiva;Umlaufvermögen;s;57,5
+31.12.2025;Ist;Aktiva;Vorräte;p;17,1
+31.12.2025;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;19,6
+31.12.2025;Ist;Aktiva;Sonstige Vermögensgegenstände;p;4,0
+31.12.2025;Ist;Aktiva;Liquide Mittel;p;16,8
+31.12.2025;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+31.12.2025;Ist;Aktiva;Bilanzsumme;g;101,6
+31.12.2025;Ist;Passiva;Eigenkapital;s;43,2
+31.12.2025;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+31.12.2025;Ist;Passiva;Kapitalrücklage;p;6,0
+31.12.2025;Ist;Passiva;Gewinnrücklagen;p;22,8
+31.12.2025;Ist;Passiva;Bilanzgewinn;p;9,4
+31.12.2025;Ist;Passiva;Rückstellungen;s;19,4
+31.12.2025;Ist;Passiva;Pensionsrückstellungen;p;7,3
+31.12.2025;Ist;Passiva;Steuerrückstellungen;p;0,9
+31.12.2025;Ist;Passiva;Sonstige Rückstellungen;p;11,2
+31.12.2025;Ist;Passiva;Verbindlichkeiten;s;39,0
+31.12.2025;Ist;Passiva;gegenüber Kreditinstituten;p;23,1
+31.12.2025;Ist;Passiva;aus Lieferungen und Leistungen;p;13,5
+31.12.2025;Ist;Passiva;Erhaltene Anzahlungen;p;0,9
+31.12.2025;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,5
+31.12.2025;Ist;Passiva;Bilanzsumme;g;101,6
+31.12.2026;Ist;Aktiva;Anlagevermögen;s;42,5
+31.12.2026;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+31.12.2026;Ist;Aktiva;Sachanlagen;p;38,7
+31.12.2026;Ist;Aktiva;Finanzanlagen;p;2,5
+31.12.2026;Ist;Aktiva;Umlaufvermögen;s;64,3
+31.12.2026;Ist;Aktiva;Vorräte;p;19,1
+31.12.2026;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;19,5
+31.12.2026;Ist;Aktiva;Sonstige Vermögensgegenstände;p;4,0
+31.12.2026;Ist;Aktiva;Liquide Mittel;p;21,7
+31.12.2026;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+31.12.2026;Ist;Aktiva;Bilanzsumme;g;107,2
+31.12.2026;Ist;Passiva;Eigenkapital;s;49,5
+31.12.2026;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+31.12.2026;Ist;Passiva;Kapitalrücklage;p;6,0
+31.12.2026;Ist;Passiva;Gewinnrücklagen;p;28,5
+31.12.2026;Ist;Passiva;Bilanzgewinn;p;10,0
+31.12.2026;Ist;Passiva;Rückstellungen;s;20,0
+31.12.2026;Ist;Passiva;Pensionsrückstellungen;p;7,4
+31.12.2026;Ist;Passiva;Steuerrückstellungen;p;0,9
+31.12.2026;Ist;Passiva;Sonstige Rückstellungen;p;11,7
+31.12.2026;Ist;Passiva;Verbindlichkeiten;s;37,7
+31.12.2026;Ist;Passiva;gegenüber Kreditinstituten;p;19,7
+31.12.2026;Ist;Passiva;aus Lieferungen und Leistungen;p;14,7
+31.12.2026;Ist;Passiva;Erhaltene Anzahlungen;p;1,7
+31.12.2026;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,6
+31.12.2026;Ist;Passiva;Bilanzsumme;g;107,2
+31.03.2027;Ist;Aktiva;Anlagevermögen;s;43,2
+31.03.2027;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+31.03.2027;Ist;Aktiva;Sachanlagen;p;39,4
+31.03.2027;Ist;Aktiva;Finanzanlagen;p;2,5
+31.03.2027;Ist;Aktiva;Umlaufvermögen;s;65,8
+31.03.2027;Ist;Aktiva;Vorräte;p;23,1
+31.03.2027;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;30,3
+31.03.2027;Ist;Aktiva;Sonstige Vermögensgegenstände;p;2,3
+31.03.2027;Ist;Aktiva;Liquide Mittel;p;10,1
+31.03.2027;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,6
+31.03.2027;Ist;Aktiva;Bilanzsumme;g;109,6
+31.03.2027;Ist;Passiva;Eigenkapital;s;51,7
+31.03.2027;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+31.03.2027;Ist;Passiva;Kapitalrücklage;p;6,0
+31.03.2027;Ist;Passiva;Gewinnrücklagen;p;28,5
+31.03.2027;Ist;Passiva;Bilanzgewinn;p;12,2
+31.03.2027;Ist;Passiva;Rückstellungen;s;13,9
+31.03.2027;Ist;Passiva;Pensionsrückstellungen;p;7,5
+31.03.2027;Ist;Passiva;Steuerrückstellungen;p;0,7
+31.03.2027;Ist;Passiva;Sonstige Rückstellungen;p;5,7
+31.03.2027;Ist;Passiva;Verbindlichkeiten;s;44,0
+31.03.2027;Ist;Passiva;gegenüber Kreditinstituten;p;23,9
+31.03.2027;Ist;Passiva;aus Lieferungen und Leistungen;p;16,1
+31.03.2027;Ist;Passiva;Erhaltene Anzahlungen;p;2,3
+31.03.2027;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,7
+31.03.2027;Ist;Passiva;Bilanzsumme;g;109,6
+31.03.2027;Plan;Aktiva;Anlagevermögen;s;43,1
+31.03.2027;Plan;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+31.03.2027;Plan;Aktiva;Sachanlagen;p;39,3
+31.03.2027;Plan;Aktiva;Finanzanlagen;p;2,5
+31.03.2027;Plan;Aktiva;Umlaufvermögen;s;68,6
+31.03.2027;Plan;Aktiva;Vorräte;p;19,8
+31.03.2027;Plan;Aktiva;Forderungen aus Lieferungen und Leistungen;p;27,7
+31.03.2027;Plan;Aktiva;Sonstige Vermögensgegenstände;p;2,3
+31.03.2027;Plan;Aktiva;Liquide Mittel;p;18,8
+31.03.2027;Plan;Aktiva;Rechnungsabgrenzungsposten;s;0,6
+31.03.2027;Plan;Aktiva;Bilanzsumme;g;112,3
+31.03.2027;Plan;Passiva;Eigenkapital;s;53,3
+31.03.2027;Plan;Passiva;Gezeichnetes Kapital;p;5,0
+31.03.2027;Plan;Passiva;Kapitalrücklage;p;6,0
+31.03.2027;Plan;Passiva;Gewinnrücklagen;p;28,4
+31.03.2027;Plan;Passiva;Bilanzgewinn;p;13,9
+31.03.2027;Plan;Passiva;Rückstellungen;s;14,7
+31.03.2027;Plan;Passiva;Pensionsrückstellungen;p;7,5
+31.03.2027;Plan;Passiva;Steuerrückstellungen;p;1,5
+31.03.2027;Plan;Passiva;Sonstige Rückstellungen;p;5,7
+31.03.2027;Plan;Passiva;Verbindlichkeiten;s;44,3
+31.03.2027;Plan;Passiva;gegenüber Kreditinstituten;p;23,9
+31.03.2027;Plan;Passiva;aus Lieferungen und Leistungen;p;17,1
+31.03.2027;Plan;Passiva;Erhaltene Anzahlungen;p;1,7
+31.03.2027;Plan;Passiva;Sonstige Verbindlichkeiten;p;1,6
+31.03.2027;Plan;Passiva;Bilanzsumme;g;112,3
+31.03.2026;Ist;Aktiva;Anlagevermögen;s;43,4
+31.03.2026;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+31.03.2026;Ist;Aktiva;Sachanlagen;p;39,6
+31.03.2026;Ist;Aktiva;Finanzanlagen;p;2,5
+31.03.2026;Ist;Aktiva;Umlaufvermögen;s;55,8
+31.03.2026;Ist;Aktiva;Vorräte;p;19,3
+31.03.2026;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;20,9
+31.03.2026;Ist;Aktiva;Sonstige Vermögensgegenstände;p;2,3
+31.03.2026;Ist;Aktiva;Liquide Mittel;p;13,3
+31.03.2026;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,6
+31.03.2026;Ist;Aktiva;Bilanzsumme;g;99,8
+31.03.2026;Ist;Passiva;Eigenkapital;s;46,4
+31.03.2026;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+31.03.2026;Ist;Passiva;Kapitalrücklage;p;6,0
+31.03.2026;Ist;Passiva;Gewinnrücklagen;p;22,9
+31.03.2026;Ist;Passiva;Bilanzgewinn;p;12,5
+31.03.2026;Ist;Passiva;Rückstellungen;s;14,1
+31.03.2026;Ist;Passiva;Pensionsrückstellungen;p;7,3
+31.03.2026;Ist;Passiva;Steuerrückstellungen;p;1,3
+31.03.2026;Ist;Passiva;Sonstige Rückstellungen;p;5,5
+31.03.2026;Ist;Passiva;Verbindlichkeiten;s;39,3
+31.03.2026;Ist;Passiva;gegenüber Kreditinstituten;p;22,2
+31.03.2026;Ist;Passiva;aus Lieferungen und Leistungen;p;14,3
+31.03.2026;Ist;Passiva;Erhaltene Anzahlungen;p;1,2
+31.03.2026;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,6
+31.03.2026;Ist;Passiva;Bilanzsumme;g;99,8
+30.06.2027;Ist;Aktiva;Anlagevermögen;s;43,0
+30.06.2027;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+30.06.2027;Ist;Aktiva;Sachanlagen;p;39,2
+30.06.2027;Ist;Aktiva;Finanzanlagen;p;2,5
+30.06.2027;Ist;Aktiva;Umlaufvermögen;s;61,2
+30.06.2027;Ist;Aktiva;Vorräte;p;22,5
+30.06.2027;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;33,7
+30.06.2027;Ist;Aktiva;Sonstige Vermögensgegenstände;p;3,1
+30.06.2027;Ist;Aktiva;Liquide Mittel;p;1,9
+30.06.2027;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,5
+30.06.2027;Ist;Aktiva;Bilanzsumme;g;104,7
+30.06.2027;Ist;Passiva;Eigenkapital;s;48,6
+30.06.2027;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+30.06.2027;Ist;Passiva;Kapitalrücklage;p;6,0
+30.06.2027;Ist;Passiva;Gewinnrücklagen;p;34,5
+30.06.2027;Ist;Passiva;Bilanzgewinn;p;3,1
+30.06.2027;Ist;Passiva;Rückstellungen;s;15,6
+30.06.2027;Ist;Passiva;Pensionsrückstellungen;p;7,6
+30.06.2027;Ist;Passiva;Steuerrückstellungen;p;0,0
+30.06.2027;Ist;Passiva;Sonstige Rückstellungen;p;8,0
+30.06.2027;Ist;Passiva;Verbindlichkeiten;s;40,5
+30.06.2027;Ist;Passiva;gegenüber Kreditinstituten;p;23,0
+30.06.2027;Ist;Passiva;aus Lieferungen und Leistungen;p;13,1
+30.06.2027;Ist;Passiva;Erhaltene Anzahlungen;p;2,4
+30.06.2027;Ist;Passiva;Sonstige Verbindlichkeiten;p;2,0
+30.06.2027;Ist;Passiva;Bilanzsumme;g;104,7
+30.06.2027;Plan;Aktiva;Anlagevermögen;s;42,8
+30.06.2027;Plan;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+30.06.2027;Plan;Aktiva;Sachanlagen;p;39,0
+30.06.2027;Plan;Aktiva;Finanzanlagen;p;2,5
+30.06.2027;Plan;Aktiva;Umlaufvermögen;s;70,1
+30.06.2027;Plan;Aktiva;Vorräte;p;17,8
+30.06.2027;Plan;Aktiva;Forderungen aus Lieferungen und Leistungen;p;28,2
+30.06.2027;Plan;Aktiva;Sonstige Vermögensgegenstände;p;3,1
+30.06.2027;Plan;Aktiva;Liquide Mittel;p;21,0
+30.06.2027;Plan;Aktiva;Rechnungsabgrenzungsposten;s;0,5
+30.06.2027;Plan;Aktiva;Bilanzsumme;g;113,4
+30.06.2027;Plan;Passiva;Eigenkapital;s;52,9
+30.06.2027;Plan;Passiva;Gezeichnetes Kapital;p;5,0
+30.06.2027;Plan;Passiva;Kapitalrücklage;p;6,0
+30.06.2027;Plan;Passiva;Gewinnrücklagen;p;34,5
+30.06.2027;Plan;Passiva;Bilanzgewinn;p;7,4
+30.06.2027;Plan;Passiva;Rückstellungen;s;17,4
+30.06.2027;Plan;Passiva;Pensionsrückstellungen;p;7,5
+30.06.2027;Plan;Passiva;Steuerrückstellungen;p;1,9
+30.06.2027;Plan;Passiva;Sonstige Rückstellungen;p;8,0
+30.06.2027;Plan;Passiva;Verbindlichkeiten;s;43,1
+30.06.2027;Plan;Passiva;gegenüber Kreditinstituten;p;23,0
+30.06.2027;Plan;Passiva;aus Lieferungen und Leistungen;p;16,4
+30.06.2027;Plan;Passiva;Erhaltene Anzahlungen;p;1,7
+30.06.2027;Plan;Passiva;Sonstige Verbindlichkeiten;p;2,0
+30.06.2027;Plan;Passiva;Bilanzsumme;g;113,4
+30.06.2026;Ist;Aktiva;Anlagevermögen;s;43,1
+30.06.2026;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+30.06.2026;Ist;Aktiva;Sachanlagen;p;39,3
+30.06.2026;Ist;Aktiva;Finanzanlagen;p;2,5
+30.06.2026;Ist;Aktiva;Umlaufvermögen;s;55,8
+30.06.2026;Ist;Aktiva;Vorräte;p;18,6
+30.06.2026;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;21,9
+30.06.2026;Ist;Aktiva;Sonstige Vermögensgegenstände;p;2,9
+30.06.2026;Ist;Aktiva;Liquide Mittel;p;12,4
+30.06.2026;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,5
+30.06.2026;Ist;Aktiva;Bilanzsumme;g;99,4
+30.06.2026;Ist;Passiva;Eigenkapital;s;45,2
+30.06.2026;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+30.06.2026;Ist;Passiva;Kapitalrücklage;p;6,0
+30.06.2026;Ist;Passiva;Gewinnrücklagen;p;28,4
+30.06.2026;Ist;Passiva;Bilanzgewinn;p;5,8
+30.06.2026;Ist;Passiva;Rückstellungen;s;16,4
+30.06.2026;Ist;Passiva;Pensionsrückstellungen;p;7,3
+30.06.2026;Ist;Passiva;Steuerrückstellungen;p;1,4
+30.06.2026;Ist;Passiva;Sonstige Rückstellungen;p;7,7
+30.06.2026;Ist;Passiva;Verbindlichkeiten;s;37,8
+30.06.2026;Ist;Passiva;gegenüber Kreditinstituten;p;21,4
+30.06.2026;Ist;Passiva;aus Lieferungen und Leistungen;p;13,3
+30.06.2026;Ist;Passiva;Erhaltene Anzahlungen;p;1,1
+30.06.2026;Ist;Passiva;Sonstige Verbindlichkeiten;p;2,0
+30.06.2026;Ist;Passiva;Bilanzsumme;g;99,4
+30.09.2027;Forecast;Aktiva;Anlagevermögen;s;42,8
+30.09.2027;Forecast;Aktiva;Immaterielle Vermögensgegenstände;p;1,4
+30.09.2027;Forecast;Aktiva;Sachanlagen;p;38,9
+30.09.2027;Forecast;Aktiva;Finanzanlagen;p;2,5
+30.09.2027;Forecast;Aktiva;Umlaufvermögen;s;65,0
+30.09.2027;Forecast;Aktiva;Vorräte;p;23,4
+30.09.2027;Forecast;Aktiva;Forderungen aus Lieferungen und Leistungen;p;35,9
+30.09.2027;Forecast;Aktiva;Sonstige Vermögensgegenstände;p;4,2
+30.09.2027;Forecast;Aktiva;Liquide Mittel;p;1,5
+30.09.2027;Forecast;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+30.09.2027;Forecast;Aktiva;Bilanzsumme;g;108,2
+30.09.2027;Forecast;Passiva;Eigenkapital;s;50,1
+30.09.2027;Forecast;Passiva;Gezeichnetes Kapital;p;5,0
+30.09.2027;Forecast;Passiva;Kapitalrücklage;p;6,0
+30.09.2027;Forecast;Passiva;Gewinnrücklagen;p;34,5
+30.09.2027;Forecast;Passiva;Bilanzgewinn;p;4,6
+30.09.2027;Forecast;Passiva;Rückstellungen;s;12,4
+30.09.2027;Forecast;Passiva;Pensionsrückstellungen;p;7,6
+30.09.2027;Forecast;Passiva;Steuerrückstellungen;p;0,0
+30.09.2027;Forecast;Passiva;Sonstige Rückstellungen;p;4,8
+30.09.2027;Forecast;Passiva;Verbindlichkeiten;s;45,7
+30.09.2027;Forecast;Passiva;gegenüber Kreditinstituten;p;27,3
+30.09.2027;Forecast;Passiva;aus Lieferungen und Leistungen;p;14,7
+30.09.2027;Forecast;Passiva;Erhaltene Anzahlungen;p;2,0
+30.09.2027;Forecast;Passiva;Sonstige Verbindlichkeiten;p;1,7
+30.09.2027;Forecast;Passiva;Bilanzsumme;g;108,2
+30.09.2027;Plan;Aktiva;Anlagevermögen;s;42,5
+30.09.2027;Plan;Aktiva;Immaterielle Vermögensgegenstände;p;1,4
+30.09.2027;Plan;Aktiva;Sachanlagen;p;38,6
+30.09.2027;Plan;Aktiva;Finanzanlagen;p;2,5
+30.09.2027;Plan;Aktiva;Umlaufvermögen;s;78,1
+30.09.2027;Plan;Aktiva;Vorräte;p;20,0
+30.09.2027;Plan;Aktiva;Forderungen aus Lieferungen und Leistungen;p;27,7
+30.09.2027;Plan;Aktiva;Sonstige Vermögensgegenstände;p;3,9
+30.09.2027;Plan;Aktiva;Liquide Mittel;p;26,5
+30.09.2027;Plan;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+30.09.2027;Plan;Aktiva;Bilanzsumme;g;121,0
+30.09.2027;Plan;Passiva;Eigenkapital;s;56,9
+30.09.2027;Plan;Passiva;Gezeichnetes Kapital;p;5,0
+30.09.2027;Plan;Passiva;Kapitalrücklage;p;6,0
+30.09.2027;Plan;Passiva;Gewinnrücklagen;p;34,4
+30.09.2027;Plan;Passiva;Bilanzgewinn;p;11,5
+30.09.2027;Plan;Passiva;Rückstellungen;s;20,4
+30.09.2027;Plan;Passiva;Pensionsrückstellungen;p;7,6
+30.09.2027;Plan;Passiva;Steuerrückstellungen;p;2,6
+30.09.2027;Plan;Passiva;Sonstige Rückstellungen;p;10,2
+30.09.2027;Plan;Passiva;Verbindlichkeiten;s;43,7
+30.09.2027;Plan;Passiva;gegenüber Kreditinstituten;p;22,2
+30.09.2027;Plan;Passiva;aus Lieferungen und Leistungen;p;18,2
+30.09.2027;Plan;Passiva;Erhaltene Anzahlungen;p;1,7
+30.09.2027;Plan;Passiva;Sonstige Verbindlichkeiten;p;1,6
+30.09.2027;Plan;Passiva;Bilanzsumme;g;121,0
+30.09.2026;Ist;Aktiva;Anlagevermögen;s;42,8
+30.09.2026;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+30.09.2026;Ist;Aktiva;Sachanlagen;p;39,0
+30.09.2026;Ist;Aktiva;Finanzanlagen;p;2,5
+30.09.2026;Ist;Aktiva;Umlaufvermögen;s;63,0
+30.09.2026;Ist;Aktiva;Vorräte;p;21,6
+30.09.2026;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;18,6
+30.09.2026;Ist;Aktiva;Sonstige Vermögensgegenstände;p;3,5
+30.09.2026;Ist;Aktiva;Liquide Mittel;p;19,3
+30.09.2026;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+30.09.2026;Ist;Aktiva;Bilanzsumme;g;106,2
+30.09.2026;Ist;Passiva;Eigenkapital;s;47,7
+30.09.2026;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+30.09.2026;Ist;Passiva;Kapitalrücklage;p;6,0
+30.09.2026;Ist;Passiva;Gewinnrücklagen;p;28,5
+30.09.2026;Ist;Passiva;Bilanzgewinn;p;8,2
+30.09.2026;Ist;Passiva;Rückstellungen;s;18,5
+30.09.2026;Ist;Passiva;Pensionsrückstellungen;p;7,4
+30.09.2026;Ist;Passiva;Steuerrückstellungen;p;1,4
+30.09.2026;Ist;Passiva;Sonstige Rückstellungen;p;9,7
+30.09.2026;Ist;Passiva;Verbindlichkeiten;s;40,0
+30.09.2026;Ist;Passiva;gegenüber Kreditinstituten;p;20,5
+30.09.2026;Ist;Passiva;aus Lieferungen und Leistungen;p;15,9
+30.09.2026;Ist;Passiva;Erhaltene Anzahlungen;p;2,0
+30.09.2026;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,6
+30.09.2026;Ist;Passiva;Bilanzsumme;g;106,2
+31.12.2027;Forecast;Aktiva;Anlagevermögen;s;42,5
+31.12.2027;Forecast;Aktiva;Immaterielle Vermögensgegenstände;p;1,4
+31.12.2027;Forecast;Aktiva;Sachanlagen;p;38,6
+31.12.2027;Forecast;Aktiva;Finanzanlagen;p;2,5
+31.12.2027;Forecast;Aktiva;Umlaufvermögen;s;59,3
+31.12.2027;Forecast;Aktiva;Vorräte;p;19,0
+31.12.2027;Forecast;Aktiva;Forderungen aus Lieferungen und Leistungen;p;30,0
+31.12.2027;Forecast;Aktiva;Sonstige Vermögensgegenstände;p;5,8
+31.12.2027;Forecast;Aktiva;Liquide Mittel;p;4,5
+31.12.2027;Forecast;Aktiva;Rechnungsabgrenzungsposten;s;0,3
+31.12.2027;Forecast;Aktiva;Bilanzsumme;g;102,1
+31.12.2027;Forecast;Passiva;Eigenkapital;s;50,6
+31.12.2027;Forecast;Passiva;Gezeichnetes Kapital;p;5,0
+31.12.2027;Forecast;Passiva;Kapitalrücklage;p;6,0
+31.12.2027;Forecast;Passiva;Gewinnrücklagen;p;34,4
+31.12.2027;Forecast;Passiva;Bilanzgewinn;p;5,2
+31.12.2027;Forecast;Passiva;Rückstellungen;s;14,8
+31.12.2027;Forecast;Passiva;Pensionsrückstellungen;p;7,7
+31.12.2027;Forecast;Passiva;Steuerrückstellungen;p;0,0
+31.12.2027;Forecast;Passiva;Sonstige Rückstellungen;p;7,1
+31.12.2027;Forecast;Passiva;Verbindlichkeiten;s;36,7
+31.12.2027;Forecast;Passiva;gegenüber Kreditinstituten;p;22,0
+31.12.2027;Forecast;Passiva;aus Lieferungen und Leistungen;p;12,4
+31.12.2027;Forecast;Passiva;Erhaltene Anzahlungen;p;0,7
+31.12.2027;Forecast;Passiva;Sonstige Verbindlichkeiten;p;1,6
+31.12.2027;Forecast;Passiva;Bilanzsumme;g;102,1
+31.12.2027;Plan;Aktiva;Anlagevermögen;s;42,2
+31.12.2027;Plan;Aktiva;Immaterielle Vermögensgegenstände;p;1,4
+31.12.2027;Plan;Aktiva;Sachanlagen;p;38,3
+31.12.2027;Plan;Aktiva;Finanzanlagen;p;2,5
+31.12.2027;Plan;Aktiva;Umlaufvermögen;s;80,8
+31.12.2027;Plan;Aktiva;Vorräte;p;17,6
+31.12.2027;Plan;Aktiva;Forderungen aus Lieferungen und Leistungen;p;24,5
+31.12.2027;Plan;Aktiva;Sonstige Vermögensgegenstände;p;4,5
+31.12.2027;Plan;Aktiva;Liquide Mittel;p;34,2
+31.12.2027;Plan;Aktiva;Rechnungsabgrenzungsposten;s;0,3
+31.12.2027;Plan;Aktiva;Bilanzsumme;g;123,3
+31.12.2027;Plan;Passiva;Eigenkapital;s;60,4
+31.12.2027;Plan;Passiva;Gezeichnetes Kapital;p;5,0
+31.12.2027;Plan;Passiva;Kapitalrücklage;p;6,0
+31.12.2027;Plan;Passiva;Gewinnrücklagen;p;34,5
+31.12.2027;Plan;Passiva;Bilanzgewinn;p;14,9
+31.12.2027;Plan;Passiva;Rückstellungen;s;22,8
+31.12.2027;Plan;Passiva;Pensionsrückstellungen;p;7,7
+31.12.2027;Plan;Passiva;Steuerrückstellungen;p;2,7
+31.12.2027;Plan;Passiva;Sonstige Rückstellungen;p;12,4
+31.12.2027;Plan;Passiva;Verbindlichkeiten;s;40,1
+31.12.2027;Plan;Passiva;gegenüber Kreditinstituten;p;21,4
+31.12.2027;Plan;Passiva;aus Lieferungen und Leistungen;p;15,4
+31.12.2027;Plan;Passiva;Erhaltene Anzahlungen;p;1,7
+31.12.2027;Plan;Passiva;Sonstige Verbindlichkeiten;p;1,6
+31.12.2027;Plan;Passiva;Bilanzsumme;g;123,3
+31.12.2026;Ist;Aktiva;Anlagevermögen;s;42,5
+31.12.2026;Ist;Aktiva;Immaterielle Vermögensgegenstände;p;1,3
+31.12.2026;Ist;Aktiva;Sachanlagen;p;38,7
+31.12.2026;Ist;Aktiva;Finanzanlagen;p;2,5
+31.12.2026;Ist;Aktiva;Umlaufvermögen;s;64,3
+31.12.2026;Ist;Aktiva;Vorräte;p;19,1
+31.12.2026;Ist;Aktiva;Forderungen aus Lieferungen und Leistungen;p;19,5
+31.12.2026;Ist;Aktiva;Sonstige Vermögensgegenstände;p;4,0
+31.12.2026;Ist;Aktiva;Liquide Mittel;p;21,7
+31.12.2026;Ist;Aktiva;Rechnungsabgrenzungsposten;s;0,4
+31.12.2026;Ist;Aktiva;Bilanzsumme;g;107,2
+31.12.2026;Ist;Passiva;Eigenkapital;s;49,5
+31.12.2026;Ist;Passiva;Gezeichnetes Kapital;p;5,0
+31.12.2026;Ist;Passiva;Kapitalrücklage;p;6,0
+31.12.2026;Ist;Passiva;Gewinnrücklagen;p;28,5
+31.12.2026;Ist;Passiva;Bilanzgewinn;p;10,0
+31.12.2026;Ist;Passiva;Rückstellungen;s;20,0
+31.12.2026;Ist;Passiva;Pensionsrückstellungen;p;7,4
+31.12.2026;Ist;Passiva;Steuerrückstellungen;p;0,9
+31.12.2026;Ist;Passiva;Sonstige Rückstellungen;p;11,7
+31.12.2026;Ist;Passiva;Verbindlichkeiten;s;37,7
+31.12.2026;Ist;Passiva;gegenüber Kreditinstituten;p;19,7
+31.12.2026;Ist;Passiva;aus Lieferungen und Leistungen;p;14,7
+31.12.2026;Ist;Passiva;Erhaltene Anzahlungen;p;1,7
+31.12.2026;Ist;Passiva;Sonstige Verbindlichkeiten;p;1,6
+31.12.2026;Ist;Passiva;Bilanzsumme;g;107,2

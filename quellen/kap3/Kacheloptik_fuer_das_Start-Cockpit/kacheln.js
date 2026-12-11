@@ -469,7 +469,7 @@ const LH = (() => {
   const kumR = (sz, kz) => LH.kum(reihe(sz, kz));
   const quote = sz => { const d = kumR(sz, "db1"), g = kumR(sz, "gesamtleistung"); return d.map((v, i) => (g[i] ? v / g[i] * 100 : 0)); };
   const buName = () => (S.bu === "alle" ? "Unternehmen" : BU[+S.bu]);
-  const unt = () => (S.bu === "alle" ? "" : ", Unternehmen");
+  const gilt = (lang, kurz) => (S.bu === "alle" ? lang : kurz + " · Unternehmen");
   const zeit = () => (m() === 0 ? "Januar 2027" : RAHMEN.zeitraum(36, 36 + m())) + (m() > IST_BIS ? " (Forecast)" : "");
   const seite = stem => (RAHMEN.daten.seiten.find(s => s.stem === stem) || {}).titel;
   const mi = v => zahl(v / 1000, 1), pk = v => zahl(v, 1);
@@ -482,16 +482,16 @@ const LH = (() => {
     const r = { hr: x100(KUM.hr.roi), plan: x100(KUM.plan.roi), vj: x100(KUM.vj.roi) };
     const p = { hr: x100(KUM.hr.produktivitaet), plan: x100(KUM.plan.produktivitaet), vj: x100(KUM.vj.produktivitaet) };
     return [
-      { key: "rentabilitaet", bereich: "Rentabilität", ziel: ZIEL.rentabilitaet, link: seite(ZIEL.rentabilitaet), label: "ROI, %, annualisiert" + unt(), r, fmt: pk, art: "pkt", richtung: 1,
-        zusatz: i => `= Umsatzrendite ${zahl(KUM.hr.umsatzrendite[i] * 100, 1)}${NBSP}% × Kapitalumschlag ${zahl(KUM.hr.kapitalumschlag[i], 2)}`,
+      { key: "rentabilitaet", bereich: "Rentabilität", ziel: ZIEL.rentabilitaet, link: seite(ZIEL.rentabilitaet), label: gilt("ROI, %, annualisiert", "ROI, %, annualisiert"), r, fmt: pk, art: "pkt", richtung: 1,
+        zusatz: i => [`= Umsatzrendite ${zahl(KUM.hr.umsatzrendite[i] * 100, 1)}${NBSP}%`, `× Kapitalumschlag ${zahl(KUM.hr.kapitalumschlag[i], 2)}`],
         satz: (a, pl) => `ROI ${pk(a)} % statt ${pk(pl)} % im Plan` },
       { key: "erfolg", bereich: "Erfolg", ziel: ZIEL.erfolg, link: seite(ZIEL.erfolg), label: "Umsatz kumuliert, Mio. €", r: u, fmt: mi, art: "proz", richtung: 1,
         satz: (a, pl, vj) => (a < pl ? "Unter Plan" : "Über Plan") + (a > vj ? ", über Vorjahr" : ", unter Vorjahr") },
-      { key: "finanzen", bereich: "Finanzen", ziel: ZIEL.finanzen, link: seite(ZIEL.finanzen), label: "Operativer Cashflow, Mio. €" + unt(), r: c, fmt: mi, art: "abs", richtung: 1,
+      { key: "finanzen", bereich: "Finanzen", ziel: ZIEL.finanzen, link: seite(ZIEL.finanzen), label: gilt("Operativer Cashflow, Mio. €", "Cashflow, Mio. €"), r: c, fmt: mi, art: "abs", richtung: 1,
         satz: a => (a < 0 ? "Mittelabfluss aus dem Geschäft" : "Mittelzufluss aus dem Geschäft") },
       { key: "bu", bereich: "Business Unit", ziel: ZIEL.bu, link: seite(ZIEL.bu), label: "DB-I-Quote, % der Gesamtleistung", r: q, fmt: pk, art: "pkt", richtung: 1,
         satz: (a, pl) => `${delta(a - pl, 1)} %-Pkt. zum Plan` },
-      { key: "leistung", bereich: "Leistung", ziel: ZIEL.leistung, link: "Produktion", label: "Produktivität, %, Fertigung" + unt(), r: p, fmt: pk, art: "pkt", richtung: 1,
+      { key: "leistung", bereich: "Leistung", ziel: ZIEL.leistung, link: "Start-Cockpit Produktion", label: gilt("Produktivität Fertigung, %", "Produktivität, %"), r: p, fmt: pk, art: "pkt", richtung: 1,
         satz: (a, pl) => (a == null ? "Kein Forecast geführt" : `${delta(a - pl, 1)} %-Pkt. zum Plan`) },
     ];
   }
@@ -538,15 +538,15 @@ const LH = (() => {
     const v = DK.visual(box, { titel: k.bereich, botschaft: LH.passt([k.satz(a, pl, vj)], v0(box)) });
     const f = v.flaeche;
     const ln = el("div", { class: "kc-link", id: "kl-" + k.key }, f);
-    ln.appendChild(document.createTextNode("Analyse: "));
     RAHMEN.link(ln, k.link, k.ziel);
+    ln.appendChild(document.createTextNode(" ›"));
     el("div", { class: "kc-label" }, f, k.label);
     el("div", { class: "kc-wert", id: "kw-" + k.key }, f, a == null ? "–" : k.fmt(a));
     [["ΔPL", pl, 78], ["ΔVJ", vj, 96]].forEach(([n, ref, top]) => {
       const [t, kl] = dTxt(k, a, ref), d = el("div", { class: "kc-delta", style: `top:${top}px` }, f, n + " ");
       el("b", { class: kl }, d, t);
     });
-    if (k.zusatz && breit) el("div", { class: "kc-delta", style: "top:122px;color:var(--text)" }, f, k.zusatz(Math.min(i, 11)));
+    if (k.zusatz && breit) k.zusatz(Math.min(i, 11)).forEach((t, n) => el("div", { class: "kc-delta", style: `top:${124 + n * 18}px;color:var(--text)` }, f, t));
     const sx = breit ? 250 : 0, sb = breit ? v.breite - 250 : v.breite, sh = breit ? v.hoehe - 10 : v.hoehe - 122, st = breit ? 6 : 120;
     const sp = el("div", { class: "kc-spark", style: `left:${sx}px;top:${st}px` }, f);
     LH.spark(sp, { breite: sb, hoehe: sh, werte: k.r.hr, plan: k.r.plan, istBis: IST_BIS, auswahl: S.mon, onClick: waehlen, id: "sp-" + k.key,
@@ -554,7 +554,8 @@ const LH = (() => {
       tooltip: j => [`${k.bereich}: ${k.label}`, `Januar–${RAHMEN.monat(j)} 2027 (${j <= IST_BIS ? "Ist" : "Forecast"}): ${k.r.hr[j] == null ? "–" : k.fmt(k.r.hr[j])}`,
         `Plan ${k.r.plan[j] == null ? "–" : k.fmt(k.r.plan[j])} · Vorjahr ${k.r.vj[j] == null ? "–" : k.fmt(k.r.vj[j])}`,
         `ΔPL ${dTxt(k, k.r.hr[j], k.r.plan[j])[0]} · ΔVJ ${dTxt(k, k.r.hr[j], k.r.vj[j])[0]}`, j <= IST_BIS ? "Klick zeigt alle Kacheln bis zu diesem Monat" : ""] });
-    [k.label, k.zusatz && breit ? k.zusatz(i) : ""].forEach(t => { if (tw(t) > (breit ? 250 : v.breite) + (t === k.label ? 0 : 240)) console.error("Kachel: Text zu lang: " + t); });
+    [k.label, ...(k.zusatz && breit ? k.zusatz(i) : [])].forEach(t => { if (tw(t) > (breit ? 236 : v.breite)) console.error("Kachel: Text zu lang: " + t); });
+    if (ln.scrollWidth > v.breite) console.error("Kachel: Verweis zu lang: " + k.link);
   }
   const v0 = box => box.clientWidth;
   function kachelDb() {
@@ -563,8 +564,8 @@ const LH = (() => {
       botschaft: LH.passt([`${wer}Break-even voraussichtlich ${d.hr.be == null ? "nicht im laufenden Jahr" : "im " + RAHMEN.monat(d.hr.be)} – Plan: ${beText(d.plan.be)}`,
                            `${wer}Break-even ${beText(d.hr.be)} (Plan ${beText(d.plan.be)})`, `Break-even ${beText(d.hr.be)}`], BW) });
     const ln = el("div", { class: "kc-link", id: "kl-db" }, v.flaeche);
-    ln.appendChild(document.createTextNode("Analyse: "));
     RAHMEN.link(ln, seite(ZIEL.db), ZIEL.db);
+    ln.appendChild(document.createTextNode(" ›"));
     const fl = el("div", { style: "position:absolute;left:0;top:22px" }, v.flaeche);
     LH.monate(fl, { breite: v.breite, hoehe: v.hoehe - 22, hr: d.hr.kum, plan: d.plan.kum, vj: d.vj.kum, istBis: IST_BIS, fmt: mi, rechts: 80, id: "db",
       beschriften: [m(), d.hr.be ?? 11], auswahl: S.mon, onClick: waehlen, linie: { wert: d.hr.fix, text: "Fixkosten" }, aria: "DB I kumuliert und Fixkosten 2027",
@@ -584,14 +585,14 @@ const LH = (() => {
     regeln: [
       { nr: 1, ziel: "k-erfolg", anker: "links", versatz: [BK + 2, 20], regel: "SAY – Botschaft vermitteln", titel: "Ein Satz je Kachel",
         text: "Unter dem Bereichsnamen steht, was die Kennzahl sagt: Umsatz unter Plan, aber über Vorjahr; Break-even erst im Oktober. Die Sätze werden aus den Daten berechnet. Im Original trug die Farbe der Zahl (rot, gelb, grün) die Aussage – ohne Angabe, womit verglichen wird." },
-      { nr: 2, ziel: "kw-finanzen", anker: "links", versatz: [130, 36], regel: "UNIFY – Semantische Notation", titel: "Abweichung statt Ampelfarbe",
+      { nr: 2, ziel: "kw-finanzen", anker: "links", versatz: [130, 6], regel: "UNIFY – Semantische Notation", titel: "Abweichung statt Ampelfarbe",
         text: "Die Kennzahl steht schwarz; farbig sind nur die Abweichungen zu Plan und Vorjahr – blaugrün günstig, rot ungünstig, mit Vorzeichen und Einheit. Das Original färbte die Zahl selbst rot, gelb oder grün und setzte einen Pfeil dazu (Cashflow „40 Mio.“ gelb mit Pfeil nach rechts)." },
-      { nr: 3, ziel: "sp-bu", anker: "links", versatz: [60, 30], regel: "EXPRESS – Passende Darstellung", titel: "Sparkline statt Pfeil",
+      { nr: 3, ziel: "sp-bu", versatz: [0, -22], regel: "EXPRESS – Passende Darstellung", titel: "Sparkline statt Pfeil",
         text: "Der Verlauf 2027 steht als kleine Säulenreihe (kumuliert; Ist anthrazit, Forecast grau), der Plan als Strich je Monat. Das zeigt Richtung und Abstand zum Plan; ein Trendpfeil des Originals zeigte nur „hoch, runter, gleich“." },
       { nr: 4, ziel: "k-rentabilitaet", anker: "links", versatz: [BW - 6, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Kacheln ohne Kacheln",
         text: "Weiße Flächen mit Schatten auf blauem Verlauf, Piktogramme (Kurve, Euro, Geldscheine, Läufer) und die Reiter entfallen. Das Raster entsteht durch Haarlinien und Weißraum – die Kacheloptik bleibt als Ordnung erhalten, nicht als Dekoration." },
       { nr: 5, ziel: "kl-rentabilitaet", versatz: [24, -4], regel: "STRUCTURE – Vom Überblick zum Detail", titel: "Jede Kachel führt zur Analyse",
-        text: "Jede Kachel nennt ihre Analyseseite als Verweis: Rentabilität → Rentabilitäts-Kennzahlen, Deckungsbeitrag → Erfolgsanalyse, Finanzen → Cash-Flow-Analyse. In der Lernplattform ist der Verweis ein Link; im Original war die ganze Kachel eine Schaltfläche ohne sichtbares Ziel." },
+        text: "Jede Kachel nennt unter der Aussage ihre Analyseseite als Verweis (›): Rentabilität → Rentabilitäts-Kennzahlen, Deckungsbeitrag → Erfolgsanalyse, Finanzen → Cash-Flow-Analyse. In der Lernplattform ist der Verweis ein Link; im Original war die ganze Kachel eine Schaltfläche ohne sichtbares Ziel." },
       { nr: 6, ziel: "db-linie", versatz: [10, -30], regel: "CHECK – Visuelle Integrität", titel: "Dieselben Zahlen wie das Start-Cockpit",
         text: "ROI 10,5 %, Umsatz 128,0 Mio. €, DB-I-Quote 15,9 % und Produktivität 68,3 % sind die Werte der Abb. 3.80. Das Original zeigte 63,3 % Produktivität (Start-Cockpit 68,3 %) und einen Cashflow von 40 Mio. €; im Modell ist der operative Cashflow des Halbjahres negativ." },
       { nr: 7, ziel: "db-saeulen", anker: "links", versatz: [70, 60], regel: "CONDENSE – Ein Monat für alle Kacheln", titel: "Monat wählen",
@@ -599,10 +600,10 @@ const LH = (() => {
     ],
     nachbauIntro: "Seitengröße benutzerdefiniert 1024 × 646 px. Schrift Arial: Beschriftungen 10,5 pt, Kacheltitel 12 pt, Kennzahl 19,5 pt. Datenmodell wie das Start-Cockpit: Faktentabelle DB-Rechnung (Monat, Szenario, Business Unit) und Kennzahlentabelle (ROI, Produktivität, Cashflow) wie in der CSV-Datei. Visualrahmen, Hintergrund und Schatten aus; Trennlinien als Formen (Linie 0,75 pt #D9D9D9).",
     nachbau: [
-      { id: "A", ziel: "kw-erfolg", anker: "links", versatz: [130, 36], titel: "Kennzahlenkachel", visual: "Karte (neu) mit Referenzbeschriftungen (5×)",
+      { id: "A", ziel: "kw-erfolg", anker: "links", versatz: [130, 6], titel: "Kennzahlenkachel", visual: "Karte (neu) mit Referenzbeschriftungen (5×)",
         felder: "Wert: Kennzahl kumuliert (TOTALYTD); Referenzbeschriftungen: ΔPL und ΔVJ", format: "Wert 19,5 pt fett #1A1A1A; Referenzwerte bedingt #00806B / #C62828 nach Wirkung; Kartenhintergrund, Rahmen und Akzentleiste aus",
         hinweis: "Quoten-Abweichungen als %-Pkt.-Measure, Beträge als %-Measure, Cashflow als Differenz in Mio. €." },
-      { id: "B", ziel: "sp-erfolg", anker: "links", versatz: [60, 30], titel: "Sparkline", visual: "Gruppiertes Säulendiagramm (klein) mit Fehlerbalken",
+      { id: "B", ziel: "sp-erfolg", versatz: [0, -22], titel: "Sparkline", visual: "Gruppiertes Säulendiagramm (klein) mit Fehlerbalken",
         felder: "X: Monat; Wert: Kennzahl kumuliert; Fehlerbalken oder Linie mit Markierung: Plan kumuliert", format: "Ist #3A3F44, Forecast #8F8F8F (bedingte Farbe); Achsen, Titel und Gitternetz aus",
         hinweis: "Alternativ Sparkline der Tabelle/Matrix (Säulen); dort fehlt die Planmarke." },
       { id: "C", ziel: "k-db", anker: "links", versatz: [BW - 6, 0], titel: "Deckungsbeitrag und Break-even", visual: "Gruppiertes Säulendiagramm",

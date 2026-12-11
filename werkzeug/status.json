@@ -2275,6 +2275,45 @@
    ],
    "alt": "Start-Cockpit der Leitung für Januar bis Juni 2027: fünf Bullet-Charts für ROI (10,5 %), Umsatz kumuliert (128,0 Mio. €), DB-I-Quote (15,9 %), Produktivität (68,3 %) und Auslastungsgrad (91,6 %) mit Abweichungen zu Plan und Vorjahr; Umsatz und Leistungskennzahlen liegen über Vorjahr, ROI und DB-I-Quote deutlich unter Plan. Darunter der kumulierte DB I 2027 als Säulen gegen Plan, Vorjahr und die Fixkosten von 32,0 Mio. €; der Break-even wird voraussichtlich erst im Oktober erreicht. Rechts eine Linkliste zu den Analyseseiten und den übrigen Bereichen."
   },
+  "3.81": {
+   "status": "pruefung",
+   "datei": "Kacheloptik_fuer_das_Start-Cockpit",
+   "kommentare": [
+    "Kacheloptik im Buchstil: sechs Kennzahlenkacheln in einem Haarlinien-Raster (2 + 4 wie im Original) ohne Kachelhintergründe, Schatten, Verläufe, Piktogramme und Reiter; je Kachel Bereich, berechnete Aussage, Verweis auf die Analyseseite (›), Kennzahl groß, ΔPL und ΔVJ nach Wirkung, Sparkline 2027 (kumuliert, Plan als Strich).",
+    "Zahlen wie im Start-Cockpit (Abb. 3.80): ROI 10,5 %, Umsatz 128,0 Mio. €, DB-I-Quote 15,9 %, Break-even Oktober (Fixkosten 32,0). Korrigiert: Produktivität 63,3 % → 68,3 % (Wert des Start-Cockpits); Cashflow „40 Mio.“ → operativer Cashflow Januar–Juni −17,1 Mio. € (Plan +1,8) aus dem Modell.",
+    "Ampelfarbige Werte und Trendpfeile ersetzt durch schwarze Kennzahl plus farbige Abweichungen; der Rentabilitätskachel ist die Zerlegung Umsatzrendite × Kapitalumschlag beigefügt (statt „BU HB 1“).",
+    "Verweise: Rentabilität → Rentabilitäts-Kennzahlen, Deckungsbeitrag → Erfolgsanalyse, Erfolg → Umsatz-, DB-, Auftragsanalyse, Finanzen → Cash-Flow-Analyse, Business Unit → Business-Unit-Analyse, Leistung → Start-Cockpit Produktion (in Leitung operativ gibt es keine Leistungsanalyse).",
+    "Datenschnitt Business Unit wie im Start-Cockpit (wirkt auf Umsatz, DB-I-Quote, Deckungsbeitrag; ROI, Cashflow, Produktivität gelten für das Unternehmen). Klick auf einen Monat stellt alle Kacheln auf den kumulierten Stand dieses Monats.",
+    "Frage an den Autor: Auslastungsgrad (Bullet im Start-Cockpit) fehlt wie im Original in den Kacheln – ergänzen?"
+   ],
+   "alt": "Alternative Darstellung des Start-Cockpits der Leitung als sechs Kennzahlenkacheln, getrennt durch feine Linien: Rentabilität (ROI 10,5 %), Deckungsbeitrag (DB I kumuliert gegen Fixkosten, Break-even im Oktober), Erfolg (Umsatz 128,0 Mio. €), Finanzen (operativer Cashflow −17,1 Mio. €), Business Unit (DB-I-Quote 15,9 %) und Leistung (Produktivität 68,3 %). Jede Kachel zeigt die Kennzahl groß mit Abweichung zu Plan und Vorjahr, den Verlauf 2027 als Sparkline und einen Verweis auf die zugehörige Analyseseite."
+  },
+  "3.82": {
+   "status": "pruefung",
+   "datei": "Rentabilitaets-Kennzahlen",
+   "kommentare": [
+    "Auf dem gemeinsamen Datenmodell neu gebaut, Jahre 2022–2025 → 2024–2027: ROI Januar–Juni 2027 10,5 % (Plan 25,5 %) wie im Start-Cockpit; Eigenkapitalrentabilität 12,2 %, Gesamtkapitalrentabilität 6,5 %. Originalwerte (Jahresüberschuss 223, EBIT 229, Betriebsergebnis 22 Mio. €) waren untereinander und mit dem Start-Cockpit unvereinbar.",
+    "Neun Einzeldiagramme in drei Spalten umgebaut: links die drei Rentabilitäten als Kennzahl plus Säulen über vier Jahre, rechts die Ergebnisrechnung EBITDA − Abschreibungen = EBIT + Finanzergebnis = Ergebnis vor Steuern − Steuern = Jahresüberschuss als Tabelle mit ΔPL, darunter EBITDA, EBIT und Jahresüberschuss als Säulen.",
+    "„Operatives Betriebsergebnis“ = EBIT (im Modell identisch, Betriebsergebnis KLR = GuV); „Betriebsfremdes Ergebnis“ entfällt, weil das Modell keine neutralen Posten führt – an seine Stelle tritt die Brücke über Finanzergebnis und Steuern.",
+    "Datenschnitt Zeitraum: Januar–Juni (Rentabilitäten annualisiert, gleiche Halbjahre vergleichbar) oder Gesamtjahr (2027 Hochrechnung grau). Plan für Rentabilitäten nur 2027 (Planbilanz erst ab 2027). Filter Firma/Business Unit entfallen (Bilanzkennzahlen nur für das Unternehmen).",
+    "Plan als Rahmen statt blauer Linie, laufendes Jahr nicht mehr gelb; Achsen ab null (Original: Finanzergebnis ab 120, betriebsfremdes Ergebnis ab 44).",
+    "Frage an den Autor: Ist der Wegfall des betriebsfremden Ergebnisses für den Buchtext in Ordnung, oder soll das Modell ein neutrales Ergebnis erhalten?"
+   ],
+   "alt": "Cockpitseite Rentabilitäts-Kennzahlen der Leitung: links ROI, Eigenkapital- und Gesamtkapitalrentabilität als Kennzahl mit Abweichung zum Plan und als Säulen 2024 bis 2027 (Plan 2027 als Rahmen); rechts die Ergebnisrechnung vom EBITDA über EBIT, Finanzergebnis und Steuern zum Jahresüberschuss mit Abweichungsbalken sowie EBITDA, EBIT und Jahresüberschuss als Säulen. Aussage: Der ROI 2027 liegt mit 10,5 % weit unter Plan (25,5 %), die Lücke entsteht im EBIT, nicht im Finanzergebnis."
+  },
+  "3.83": {
+   "status": "pruefung",
+   "datei": "ROI-Analyse",
+   "kommentare": [
+    "Du-Pont-Baum in der Bildsprache von Abb. 5.50 neu gebaut (Knoten mit Wert, Abweichung nach Wirkung, Mini-Säulen 2024–2027, Plan 2027 als Rahmen; Rechenzeichen ×, ÷, −, + in den Verbindungen). Das Bullet-Chart „ROI % 10,5 %“ des Originals geht im ROI-Knoten auf.",
+    "Alle Knoten aus dem gemeinsamen Datenmodell gerechnet: ROI 10,5 % = Umsatzrendite 3,8 % × Kapitalumschlag 2,77; Umsatz 128,0, DB I 21,0, Fixkosten 16,1, Betriebsergebnis 4,9 Mio. €. Die Originalwerte (Umsatz 1.610 Mio. €, betr. Vermögen 4.388 Mio. €, 28,7 % × 0,4 ≠ 10,5 %) sind ersetzt.",
+    "Fixkosten = DB I − Betriebsergebnis (Gemeinkosten und zentrale Kosten abzüglich sonstiger Erträge, wie Abb. 3.80); betriebsnotwendiges Anlagevermögen = immaterielle VG + Sachanlagen, Umlaufvermögen = Vorräte + Forderungen LuL (Ø Monatsenden) – definiert in bereich_leitung_a.py.",
+    "Datenschnitt Zeitraum (Januar–Juni annualisiert / Gesamtjahr mit Hochrechnung); Filter Business Unit entfällt (Vermögen nur für das Unternehmen). Klick auf eine Säule wählt das Jahr (Abweichung dann zum Vorjahr), Klick auf einen Knoten klappt Äste ein.",
+    "Entfallen: Achsen ab 1.450 bzw. 3.200, Rollbalken, elf Legenden, freistehende „+/−“-Zeichen; die Knoten haben wie in Abb. 5.50 eine hellgraue Fläche #F6F6F6.",
+    "Frage an den Autor: Knotenflächen #F6F6F6 wie in Abb. 5.50 beibehalten (Brief verbietet Kacheln mit Hintergrund) – bitte bestätigen."
+   ],
+   "alt": "Cockpitseite ROI-Analyse der Leitung als Kennzahlenbaum nach Du Pont: Der ROI (10,5 %) zerfällt in Umsatzrendite (3,8 %) mal Kapitalumschlag (2,77), die Umsatzrendite in Betriebsergebnis (DB I minus Fixkosten) durch Umsatz, der Kapitalumschlag in Umsatz durch betriebsnotwendiges Vermögen (Umlauf- plus Anlagevermögen); jeder Knoten zeigt Wert, Abweichung zum Plan und die Jahre 2024 bis 2027. Aussage: Der ROI liegt 15 Prozentpunkte unter Plan, weil der DB I fehlt und das Umlaufvermögen steigt."
+  },
   "3.84": {
    "status": "pruefung",
    "datei": "Ergebnisobjekthierarchien",
@@ -2300,6 +2339,32 @@
     "Frage an den Autor: Soll „DB III (Ergebnis Business Unit)“ im Text der 6. Auflage die Bezeichnung „DB Business Unit“ des Originals ersetzen?"
    ],
    "alt": "Cockpitseite Erfolgsanalyse der Leitung: links die Deckungsbeitragsrechnung Januar bis Juni 2027 von der Gesamtleistung (132,0 Mio. €) über DB I (21,0) bis zum Betriebsergebnis (4,9) mit Vorjahr, Plan, Ist und Abweichungsbalken nach Wirkung; rechts die DB-I- und DB-III-Quote als Bullet-Charts sowie die Gesamtleistung je Monat und kumuliert mit Plan, Vorjahr und Forecast. Aussage: Der DB I liegt 5,5 Mio. € unter Plan, weil Gesamtleistung fehlt und die variablen Kosten steigen."
+  },
+  "3.86": {
+   "status": "pruefung",
+   "datei": "Business-Unit-Analyse",
+   "kommentare": [
+    "Auf dem gemeinsamen Datenmodell neu gebaut: DB-Rechnung Januar–Juni 2027 je Business Unit (Spalten AT-M … SV-O, ohne BU, Gesamt); Gesamt = Erfolgsanalyse (Gesamtleistung 132,0, DB I 21,0, Betriebsergebnis 4,9 Mio. €). Die Originalwerte (Gesamtleistung 840 Mio. €, Betriebsergebnis 231) passten nicht zum Start-Cockpit und sind ersetzt.",
+    "Kreisdiagramm mit sechs Segmenten durch Balkendiagramm „Anteil an der Gesamtleistung“ ersetzt (Kürzel und Name der Business Units, direkt beschriftet).",
+    "Spaltenköpfe mit den Kürzeln der Stammdaten statt „BU HB 1 … BU SB 2“; Zeilen und Begriffe wie in der Erfolgsanalyse; Sonderzeilen „kalk. Ergebnis“, „Abw. BU-GK“, „Abw. Restl. GK“ entfallen; Quoten als eigene Zeilen statt Rot-Gelb-Grün-Zellen; %GL-Spalte entfällt (Anteil im Balkendiagramm, Quoten in der Tabelle).",
+    "Neuer Datenschnitt Werteart (Ist, Plan, Vorjahr, ΔPL, ΔVJ – Abweichungen farbig nach Wirkung), dazu Monat und Zeitraum; Produktgruppe, Region, Kundengruppe entfallen (Gemeinkosten nicht kundenbezogen zuordenbar).",
+    "Monats- und Kumuliert-Diagramm mit Achse ab null und Forecast Juli–Dezember (Original: Achse ab 125, Ist ab Juli stehend); Klick auf Business Unit filtert die Diagramme, Klick auf eine Zeile zeigt ihren Verlauf.",
+    "Frage an den Autor: Reichen die Kürzel AT-M … SV-O im Tabellenkopf (Namen im Balkendiagramm), oder sollen im Buchtext die vollen Namen eingeführt werden?"
+   ],
+   "alt": "Cockpitseite Business-Unit-Analyse der Leitung: rechts die Deckungsbeitragsrechnung Januar bis Juni 2027 mit einer Spalte je Business Unit, der Zentrale und dem Gesamtwert bis zum Betriebsergebnis sowie DB-I- und DB-III-Quote; links der Anteil der Business Units an der Gesamtleistung als Balken und die Gesamtleistung je Monat und kumuliert. Aussage: Auszugssysteme (größte Business Unit, 31 %) und Objektprojekte schließen mit negativem DB III."
+  },
+  "3.87": {
+   "status": "pruefung",
+   "datei": "Umsatz-_DB-_und_Auftrags-Analyse",
+   "kommentare": [
+    "Auf dem gemeinsamen Würfel Kunde × Artikel × Monat neu gebaut (Produkthierarchie und Werte aus bereich_vertrieb_a, damit dieselben Zahlen wie Abb. 3.109): Umsatz Januar–Juni 2027 128.002 Tsd. € = Start-Cockpit, DB I 20.375 Tsd. € (= DB I der Business Units, ohne aktivierte Eigenleistungen der Zentrale), Auftragseingang 116.650 Tsd. €.",
+    "Datenschnitt Kennzahl (Umsatz, DB I, Auftragseingang) wie im Original; Plan-Auftragseingang = Plan-Umsatz der Produkte (Annahme Book-to-Bill 1,0, im Bereichsmodul dokumentiert), Objektprojekte ohne Auftragseingang („–“).",
+    "Filter: Region, Kundengruppe, Kundentyp (Key Account/Standard statt „Privat“), Verkäufer (auf die Region beschränkt), Monat; „Firma“, „Jahr“ und „Organisation München“ entfallen (Region umfasst die Niederlassung). „Hierarchieauswahl“ als Schalter Produkte | Kunden (Kundengruppe › Kunde).",
+    "Tabelle je Zeitraum Vorjahr, Plan, Ist, ΔVJ %, ΔPL (Zahl + Balken nach Wirkung) statt sieben Spalten mit Rot-Gelb-Grün-Füllung; Hierarchie mit Dreieck aufklappbar, echte Bezeichnungen statt „Produktgruppe A / Artikel A1.1“, Objektprojekte als eigene Gruppe.",
+    "Diagramme in Tsd. € wie die Tabelle; Plan als Rahmen, Forecast grau, Vorjahr als Strich statt blauer und gelber Linien; kumuliertes Ist läuft mit Forecast bis Dezember. Widerspruch des Originals (Diagramm ≈ 6.000 Tsd. €/Monat, Tabelle 1.093) aufgelöst.",
+    "Frage an den Autor: Die Seite überschneidet sich stark mit Vertrieb › Umsatzanalyse (Abb. 3.109); Unterschied ist die Kennzahlenwahl (DB I, Auftragseingang) und die Kundenhierarchie – so beabsichtigt?"
+   ],
+   "alt": "Cockpitseite Umsatz-, DB- und Auftragsanalyse der Leitung: oben die gewählte Kennzahl (hier Umsatz) 2027 je Monat und kumuliert mit Plan, Vorjahr und Forecast; kumuliert bis Juni 128,0 Mio. €, 3,4 % unter Plan. Darunter eine aufklappbare Tabelle nach Produktgruppen (umschaltbar auf Kunden) mit Vorjahr, Plan, Ist und Abweichungen für Juni und Januar bis Juni: zehn von elf Produktgruppen liegen unter Plan, die größte Lücke haben die Schubkastenführungen, die Objektprojekte liegen deutlich über Plan und Vorjahr."
   },
   "3.88": {
    "status": "pruefung",

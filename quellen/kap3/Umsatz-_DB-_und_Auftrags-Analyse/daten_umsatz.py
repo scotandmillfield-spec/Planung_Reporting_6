@@ -7,7 +7,7 @@ Würfel Kunde × Artikel × Monat aus dem Cockpit-Basismodell, über die Module 
 - Auftragseingang des Produktgeschäfts: bereich_leitung_a.auftragseingang (Ist nach Eingangsdatum; Plan und
   Forecast = Umsatz der Produkte, Annahme Book-to-Bill 1,0; Objektprojekte ohne Auftragseingang).
 Je Kombination (Kunde, Artikel) 36 Werte Umsatz und DB I (12 Monate Vorjahr 2026, 12 Monate 2027 Ist/Forecast,
-12 Monate Plan 2027) und 18 Werte Auftragseingang (12 Monate 2026, Januar–Juni 2027), in 100 € (ganzzahlig).
+12 Monate Plan 2027) und 18 Werte Auftragseingang (12 Monate 2026, Januar–Juni 2027), in Euro (ganzzahlig).
 Ausgabe: umsatz.json und umsatz.csv.
 """
 import csv
@@ -24,7 +24,7 @@ S = M["stamm"]
 H, P, db1 = V["hierarchie"](), V["paare"](), V["db1"]
 AE = B["auftragseingang"](M)
 N_PROD = H["erster_projektartikel"]
-z10 = lambda v: int(round(v * 10))
+z10 = lambda v: int(round(v * 1000))      # ganze Euro
 
 
 def reihe(k, a, feld):
@@ -60,7 +60,7 @@ json.dump(daten, open(os.path.join(HIER, "umsatz.json"), "w", encoding="utf-8"),
           separators=(",", ":"))
 
 # CSV: Einzelsätze Januar–Juni (Vorjahr, Ist, Plan) und Juli–Dezember (Vorjahr, Forecast, Plan) je Kunde × Artikel × Monat
-d = lambda v: ("%.1f" % (v / 10)).replace(".", ",")
+d = lambda v: ("%.1f" % (v / 1000)).replace(".", ",")
 with open(os.path.join(HIER, "umsatz.csv"), "w", newline="", encoding="utf-8-sig") as fh:
     w = csv.writer(fh, delimiter=";", lineterminator="\r\n")
     w.writerow(["Monat_2027", "Art", "Kunde", "Kundengruppe", "Kundentyp", "Region", "Verkaeufer", "Produktgruppe",
@@ -79,7 +79,7 @@ with open(os.path.join(HIER, "umsatz.csv"), "w", newline="", encoding="utf-8-sig
                        [d(u[12 + i]), d(u[24 + i]), d(u[i]), d(db[12 + i]), d(db[24 + i]), d(db[i]),
                         "" if ae is None or i >= 6 else d(ae[12 + i]), "" if ae is None else d(ae[i])])
 
-t = lambda X, a, b: sum(sum(x[a:b]) for x in X if x) / 10000
+t = lambda X, a, b: sum(sum(x[a:b]) for x in X if x) / 1e6
 print(f"Kombinationen Kunde × Artikel: {len(obj)} (davon Projekte {sum(1 for o in obj if o[1] >= N_PROD)})")
 print(f"Umsatz Jan–Jun 2027 {t(U, 12, 18):.1f} Mio. € (Plan {t(U, 24, 30):.1f}, VJ {t(U, 0, 6):.1f}); Juni {t(U, 17, 18):.2f}")
 print(f"DB I   Jan–Jun 2027 {t(DB, 12, 18):.1f} Mio. € (Plan {t(DB, 24, 30):.1f}, VJ {t(DB, 0, 6):.1f})")

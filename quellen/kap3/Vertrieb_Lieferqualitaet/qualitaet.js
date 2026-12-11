@@ -465,13 +465,13 @@ const VB = (() => {
   /* ---------- Lernplattform ---------- */
   DK.ebenen({
     regeln: [
-      { nr: 1, ziel: "v-rekl", versatz: [0, 22], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
+      { nr: 1, ziel: "v-rekl", versatz: [0, 0], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
         text: "Die Sätze nennen jede Quote für Januar–Juni gegen Vorjahr bzw. Plan und den Kunden mit der höchsten Reklamationsquote – berechnet für Region, Kundengruppe, Kundentyp und Auswahl. Das Original setzte nur die Quoten in Ampelfarben über die Bullet-Charts." },
-      { nr: 2, ziel: "r-saeulen", anker: "links", versatz: [80, -10], regel: "EXPRESS – Passende Darstellung", titel: "Quoten statt Anzahlen",
+      { nr: 2, ziel: "v-rekl", versatz: [12, 60], regel: "EXPRESS – Passende Darstellung", titel: "Quoten statt Anzahlen",
         text: "Die Monatsdiagramme zeigen Quoten mit dem Vorjahresmonat, damit der Verlauf unabhängig von der Liefermenge vergleichbar ist; die Reklamationsquote zusätzlich mit dem Plan 0,25 %. Das Original zeigte Bullet-Charts ohne Erklärung der Marken und darunter Anzahlen (Rückläufe, Reklamationen) und Gutschriften in €." },
-      { nr: 3, ziel: "v-gut", anker: "links", versatz: [190, 50], regel: "UNIFY – Semantische Notation", titel: "Grau statt Blau, Rot und Orange",
+      { nr: 3, ziel: "v-gut", anker: "links", versatz: [6, 60], regel: "UNIFY – Semantische Notation", titel: "Grau statt Blau, Rot und Orange",
         text: "Alle drei Diagramme nutzen dieselbe Notation: Ist anthrazit, Vorjahr grau, Plan als Linie. Das Original färbte jedes Diagramm anders (blau, rot, orange) und die Quoten nach Ampel (4,0 % grün, 5,7 % gelb, 17,6 % rot) ohne Bezug zu einem Ziel." },
-      { nr: 4, ziel: "sp-qrekl", anker: "links", versatz: [40, -4], regel: "CHECK – Visuelle Integrität", titel: "Ein Maßstab für alle Quoten",
+      { nr: 4, ziel: "sp-qrekl", versatz: [0, -4], regel: "CHECK – Visuelle Integrität", titel: "Ein Maßstab für alle Quoten",
         text: "Die drei Quotenspalten teilen den Maßstab 0–0,8 %. Im Original füllten rote Balken die Zellen mit eigener Skala je Spalte (Gutschriftenquote 54,3 % neben Rücklaufquote 12 %); die Quoten passen nun zur Reklamationsquote des Start-Cockpits (0,34 %)." },
       { nr: 5, ziel: "sp-g-rueck", versatz: [0, -4], regel: "STRUCTURE – Inhalte ordnen", titel: "Prozessfolge Reklamation › Rücklauf › Gutschrift",
         text: "Die Spaltengruppen folgen dem Reklamationsprozess; je Kundengruppe stehen die sechs Kunden mit den meisten Reklamationen, die übrigen in einer Zeile." },

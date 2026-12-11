@@ -300,22 +300,27 @@ const VB = (() => {
     const hat = a => a && a.some(v => v != null);
     const maxO = o.max || Math.max(1e-9, ...[...o.ist, ...(o.vj || []), ...(o.plan || []), o.linie ? o.linie.wert : 0].filter(v => v != null));
     const maxU = hat(o.unten) ? Math.max(1e-9, ...o.unten.filter(v => v != null)) : 0;
-    const PH = H - oben - unten - (maxU ? 15 : 0), ks = PH / (maxO + maxU), basis = oben + maxO * ks;
+    const minN = Math.min(0, ...[...o.ist, ...(o.vj || []), ...(o.plan || [])].filter(v => v != null));   // negative Werte
+    const PH = H - oben - unten - (maxU ? 15 : 0) - (minN < 0 ? 14 : 0), ks = PH / (maxO - minN + maxU), basis = oben + maxO * ks;
     const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "Säulendiagramm" }, flaeche);
     if (o.titelOben) sv("text", { x: 0, y: basis - 6, class: "muted" }, svg, o.titelOben);
     if (o.titelUnten) sv("text", { x: 0, y: basis + 16, class: "muted" }, svg, o.titelUnten);
     const yAchse = H - zl.length * 17 - 3;
     zl.forEach((z, j) => sv("text", { x: 0, y: yAchse + 17 * (j + 1), class: "muted", id: z.id || null }, svg, z.titel));
+    if (o.linie) { const y = basis - o.linie.wert * ks;                        // Ziellinie hinter den Säulen
+      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
+      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
+    const halo = o.linie ? ";paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round" : "";
     const gS = sv("g", o.id ? { id: o.id } : {}, svg), vjDa = hat(o.vj);
     for (let i = 0; i < n; i++) {
       const cx = links + slot * i + slot / 2, fett = o.fett && o.fett(i) ? "font-weight:bold" : "";
       const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (o.auswahl != null && o.auswahl !== i ? " dk-blass" : "") }, gS);
       const xi = cx - bw / 2 + (vjDa ? 3 : 0), v = o.ist[i], p = o.plan ? o.plan[i] : null;
-      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - o.vj[i] * ks, width: bw, height: o.vj[i] * ks, fill: FARBE.vj }, g);
-      if (v != null) sv("rect", { x: xi, y: basis - v * ks, width: bw, height: Math.max(0.5, v * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
+      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - Math.max(0, o.vj[i]) * ks, width: bw, height: Math.abs(o.vj[i]) * ks, fill: FARBE.vj }, g);
+      if (v != null) sv("rect", { x: xi, y: basis - Math.max(0, v) * ks, width: bw, height: Math.max(0.5, Math.abs(v) * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
       if (p != null) sv("line", { x1: cx - bw / 2 - 6, x2: cx + bw / 2 + 6, y1: basis - p * ks, y2: basis - p * ks, stroke: "#1A1A1A", "stroke-width": 2 }, g);
       const top = Math.max(v ?? 0, p ?? 0, vjDa && o.zahlUeberVj ? o.vj[i] ?? 0 : 0);
-      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: basis - top * ks - 4, "text-anchor": "middle", style: fett }, g, o.fmt(v));
+      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: v < 0 ? basis - Math.min(v, vjDa ? o.vj[i] ?? 0 : 0) * ks + 13 : basis - top * ks - 4, "text-anchor": "middle", style: fett + halo }, g, o.fmt(v));
       if (maxU && o.unten[i] != null) {
         sv("rect", { x: xi, y: basis, width: bw, height: o.unten[i] * ks, fill: "#A9A9A9" }, g);
         sv("text", { x: cx, y: basis + o.unten[i] * ks + 13, "text-anchor": "middle" }, g, (o.fmtUnten || o.fmt)(o.unten[i]));
@@ -326,9 +331,6 @@ const VB = (() => {
       if (o.onClick) hit.addEventListener("click", () => o.onClick(i));
       if (o.tooltip) RAHMEN.tooltip(hit, () => o.tooltip(i));
     }
-    if (o.linie) { const y = basis - o.linie.wert * ks;
-      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
-      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
     sv("line", { x1: links, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: maxU ? "#FFFFFF" : "#8C8C8C", "stroke-width": maxU ? 2 : 1 }, svg);
     return svg;
   }
@@ -486,13 +488,13 @@ const VB = (() => {
     regeln: [
       { nr: 1, ziel: "v-quoten", versatz: [0, 22], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
         text: "Die Sätze nennen die Konditionsquote mit ihrer Veränderung zum Vorjahr, den Netto-Erlös als Anteil am Listenumsatz und den Kunden mit der höchsten Quote – berechnet für Region, Kundentyp, Verkäufer und Auswahl. Das Original hieß „Konditionen in %“." },
-      { nr: 2, ziel: "bu-ges", anker: "links", versatz: [110, -6], regel: "EXPRESS – Passende Darstellung", titel: "Bullet-Charts mit Plan und Vorjahr",
+      { nr: 2, ziel: "bu-ges", anker: "links", versatz: [134, -6], regel: "EXPRESS – Passende Darstellung", titel: "Bullet-Charts mit Plan und Vorjahr",
         text: "Rabatt-, Skonto- und Boniquote stehen als Bullet-Chart (Ist anthrazit, Vorjahr grau, Plan als Strich) mit Abweichungen in %-Pkt. Das Original zeigte drei blaue Säulen ohne Vergleich." },
-      { nr: 3, ziel: "w-saeulen", anker: "links", versatz: [70, -20], regel: "CHECK – Visuelle Integrität", titel: "Wasserfall ab null",
+      { nr: 3, ziel: "v-wasserfall", versatz: [0, 0], regel: "CHECK – Visuelle Integrität", titel: "Wasserfall ab null",
         text: "Der Wasserfall beginnt bei null und führt vom Listenumsatz über Rabatte zum Umsatz und über Skonti und Boni zum Netto-Erlös; Zwischensummen anthrazit, Abzüge grau. Das Original nannte die Stufen VK-Brutto, VK-Netto und Netto-Netto und zeigte eine Legende „Veränderung, Kundengr. 1“." },
-      { nr: 4, ziel: "sp-dkq", anker: "links", versatz: [40, -4], regel: "UNIFY – Semantische Notation", titel: "Abweichung nach Wirkung",
+      { nr: 4, ziel: "sp-dkq", versatz: [0, -4], regel: "UNIFY – Semantische Notation", titel: "Abweichung nach Wirkung",
         text: "Steigende Konditionen schmälern den Erlös und sind rot, sinkende blaugrün, mit einem Maßstab um die Nulllinie. Das Original füllte die Spalte ΔNN-VKB% durchgehend rot, obwohl sie nur den Abstand zum Listenumsatz zeigte." },
-      { nr: 5, ziel: "sp-kq", anker: "links", versatz: [40, -4], regel: "CONDENSE – Informationsdichte", titel: "Quote je Konditionsart",
+      { nr: 5, ziel: "sp-kq", versatz: [0, -4], regel: "CONDENSE – Informationsdichte", titel: "Quote je Konditionsart",
         text: "Ein Klick auf Rabatte, Skonti oder Boni hebt die Art in beiden Diagrammen hervor und stellt die Quotenspalte der Tabelle auf diese Art um." },
       { nr: 6, ziel: "z-kg0", anker: "links", versatz: [230, -2], regel: "STRUCTURE – Inhalte ordnen", titel: "Kundengruppe › Kunde",
         text: "Kundengruppen klappen auf; je Gruppe stehen die sechs umsatzstärksten Kunden, die übrigen in einer Zeile. Key Accounts sind mit (KA) gekennzeichnet." },

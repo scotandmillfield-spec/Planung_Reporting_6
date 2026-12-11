@@ -935,22 +935,27 @@ const VB = (() => {
     const hat = a => a && a.some(v => v != null);
     const maxO = o.max || Math.max(1e-9, ...[...o.ist, ...(o.vj || []), ...(o.plan || []), o.linie ? o.linie.wert : 0].filter(v => v != null));
     const maxU = hat(o.unten) ? Math.max(1e-9, ...o.unten.filter(v => v != null)) : 0;
-    const PH = H - oben - unten - (maxU ? 15 : 0), ks = PH / (maxO + maxU), basis = oben + maxO * ks;
+    const minN = Math.min(0, ...[...o.ist, ...(o.vj || []), ...(o.plan || [])].filter(v => v != null));   // negative Werte
+    const PH = H - oben - unten - (maxU ? 15 : 0) - (minN < 0 ? 14 : 0), ks = PH / (maxO - minN + maxU), basis = oben + maxO * ks;
     const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "Säulendiagramm" }, flaeche);
     if (o.titelOben) sv("text", { x: 0, y: basis - 6, class: "muted" }, svg, o.titelOben);
     if (o.titelUnten) sv("text", { x: 0, y: basis + 16, class: "muted" }, svg, o.titelUnten);
     const yAchse = H - zl.length * 17 - 3;
     zl.forEach((z, j) => sv("text", { x: 0, y: yAchse + 17 * (j + 1), class: "muted", id: z.id || null }, svg, z.titel));
+    if (o.linie) { const y = basis - o.linie.wert * ks;                        // Ziellinie hinter den Säulen
+      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
+      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
+    const halo = o.linie ? ";paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round" : "";
     const gS = sv("g", o.id ? { id: o.id } : {}, svg), vjDa = hat(o.vj);
     for (let i = 0; i < n; i++) {
       const cx = links + slot * i + slot / 2, fett = o.fett && o.fett(i) ? "font-weight:bold" : "";
       const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (o.auswahl != null && o.auswahl !== i ? " dk-blass" : "") }, gS);
       const xi = cx - bw / 2 + (vjDa ? 3 : 0), v = o.ist[i], p = o.plan ? o.plan[i] : null;
-      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - o.vj[i] * ks, width: bw, height: o.vj[i] * ks, fill: FARBE.vj }, g);
-      if (v != null) sv("rect", { x: xi, y: basis - v * ks, width: bw, height: Math.max(0.5, v * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
+      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - Math.max(0, o.vj[i]) * ks, width: bw, height: Math.abs(o.vj[i]) * ks, fill: FARBE.vj }, g);
+      if (v != null) sv("rect", { x: xi, y: basis - Math.max(0, v) * ks, width: bw, height: Math.max(0.5, Math.abs(v) * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
       if (p != null) sv("line", { x1: cx - bw / 2 - 6, x2: cx + bw / 2 + 6, y1: basis - p * ks, y2: basis - p * ks, stroke: "#1A1A1A", "stroke-width": 2 }, g);
       const top = Math.max(v ?? 0, p ?? 0, vjDa && o.zahlUeberVj ? o.vj[i] ?? 0 : 0);
-      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: basis - top * ks - 4, "text-anchor": "middle", style: fett }, g, o.fmt(v));
+      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: v < 0 ? basis - Math.min(v, vjDa ? o.vj[i] ?? 0 : 0) * ks + 13 : basis - top * ks - 4, "text-anchor": "middle", style: fett + halo }, g, o.fmt(v));
       if (maxU && o.unten[i] != null) {
         sv("rect", { x: xi, y: basis, width: bw, height: o.unten[i] * ks, fill: "#A9A9A9" }, g);
         sv("text", { x: cx, y: basis + o.unten[i] * ks + 13, "text-anchor": "middle" }, g, (o.fmtUnten || o.fmt)(o.unten[i]));
@@ -961,9 +966,6 @@ const VB = (() => {
       if (o.onClick) hit.addEventListener("click", () => o.onClick(i));
       if (o.tooltip) RAHMEN.tooltip(hit, () => o.tooltip(i));
     }
-    if (o.linie) { const y = basis - o.linie.wert * ks;
-      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
-      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
     sv("line", { x1: links, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: maxU ? "#FFFFFF" : "#8C8C8C", "stroke-width": maxU ? 2 : 1 }, svg);
     return svg;
   }
@@ -1183,15 +1185,15 @@ const VB = (() => {
     regeln: [
       { nr: 1, ziel: "v-zink", versatz: [0, 22], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
         text: "Die Sätze nennen den eigenen Preis zum Markt, den Abstand der Preiserhöhung zum Zinkpreis und die Zerlegung der Umsatzveränderung in Preis- und Mengeneffekt – berechnet für Region, Kundentyp und Auswahl. Das Original hieß nur „Preisentwicklung“." },
-      { nr: 2, ziel: "i-legende", anker: "links", versatz: [40, -10], regel: "CHECK – Visuelle Integrität", titel: "Index statt Durchschnittspreis",
+      { nr: 2, ziel: "i-legende", anker: "links", versatz: [6, -10], regel: "CHECK – Visuelle Integrität", titel: "Index statt Durchschnittspreis",
         text: "Ein Durchschnittspreis über 60 Artikel von 1,90 € bis 380 € hängt vom Mix ab. Der Index bewertet die Mengen 2026 mit den Preisen des Monats (Ø VK-Netto 2026 = 100); Listen- und Marktpreis stehen auf derselben Basis. Das Original zeigte „VK Brutto 12,7 €“ für das Gesamtsortiment." },
-      { nr: 3, ziel: "z-legende", anker: "links", versatz: [40, -4], regel: "EXPRESS – Passende Darstellung", titel: "Eine Achse statt zwei",
+      { nr: 3, ziel: "z-legende", anker: "links", versatz: [6, 2], regel: "EXPRESS – Passende Darstellung", titel: "Eine Achse statt zwei",
         text: "VK-Netto und Zinkpreis stehen als Veränderung zum Vorjahresmonat nebeneinander auf einer Prozentachse. Das Original mischte Δ % VK-Netto, Δ % Zink und den Zinkpreis in €/t mit zwei Achsen und Monatsachse bis Dezember ohne Werte." },
-      { nr: 4, ziel: "sp-preis", anker: "links", versatz: [70, -4], regel: "CONDENSE – Informationsdichte", titel: "Preis- und Mengeneffekt in Tsd. €",
+      { nr: 4, ziel: "sp-preis", versatz: [0, -4], regel: "CONDENSE – Informationsdichte", titel: "Preis- und Mengeneffekt in Tsd. €",
         text: "Je Knoten eine Zeile: Umsatz, Veränderung und ihre Zerlegung (Preiseffekt + Mengeneffekt = Δ Umsatz), beide Effekte mit einem Maßstab (die Gesamtzeile ist gekappt). Das Original führte je Artikel drei Zeilen (Ø Netto, Menge, Volumen) und bezeichnete den Verkaufsumsatz als „EK-Volumen“." },
-      { nr: 5, ziel: "sp-menge", anker: "links", versatz: [70, -4], regel: "UNIFY – Semantische Notation", titel: "Abweichungen nach Wirkung",
+      { nr: 5, ziel: "sp-menge", versatz: [0, -4], regel: "UNIFY – Semantische Notation", titel: "Abweichungen nach Wirkung",
         text: "Steigende Preise und Mengen sind für den Vertrieb günstig (Blaugrün), sinkende ungünstig (Rot) – einheitlich in allen Spalten. Das Original färbte Preise rot und orange, Mengen magenta und Volumen hellblau." },
-      { nr: 6, ziel: "sp-markt", versatz: [-10, -4], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Leermonate und Gitternetz",
+      { nr: 6, ziel: "sp-markt", versatz: [-10, -26], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Leermonate und Gitternetz",
         text: "Die Diagramme enden im Juni 2027 statt Juli bis Dezember leer zu zeigen; Gitternetz, Achsen und Legendenblöcke entfallen. Firma und Organisation verschwinden aus den Filtern." },
       { nr: 7, ziel: "z-pg5", anker: "links", versatz: [240, -2], regel: "STRUCTURE – Inhalte ordnen", titel: "Hierarchie aufklappbar",
         text: "Produktgruppe und Artikelgruppe klappen per Dreieck auf; ein Klick auf eine Zeile zeigt die Preisindizes dieses Knotens. Artikelpreise in €/Stück stehen in der CSV." },

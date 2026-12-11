@@ -1978,6 +1978,22 @@
    "status": "zur Prüfung",
    "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
    "zeit": "2026-12-11T09:34"
+  },
+  {
+   "id": "2026-12-11-abb-3-171-neu",
+   "schluessel": "abb-3-171",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-11T09:40"
+  },
+  {
+   "id": "2026-12-11-abb-3-172-neu",
+   "schluessel": "abb-3-172",
+   "von": "offen",
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
+   "zeit": "2026-12-11T09:40"
   }
  ],
  "neue_zeilen": [

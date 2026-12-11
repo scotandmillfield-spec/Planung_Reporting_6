@@ -935,22 +935,27 @@ const VB = (() => {
     const hat = a => a && a.some(v => v != null);
     const maxO = o.max || Math.max(1e-9, ...[...o.ist, ...(o.vj || []), ...(o.plan || []), o.linie ? o.linie.wert : 0].filter(v => v != null));
     const maxU = hat(o.unten) ? Math.max(1e-9, ...o.unten.filter(v => v != null)) : 0;
-    const PH = H - oben - unten - (maxU ? 15 : 0), ks = PH / (maxO + maxU), basis = oben + maxO * ks;
+    const minN = Math.min(0, ...[...o.ist, ...(o.vj || []), ...(o.plan || [])].filter(v => v != null));   // negative Werte
+    const PH = H - oben - unten - (maxU ? 15 : 0) - (minN < 0 ? 14 : 0), ks = PH / (maxO - minN + maxU), basis = oben + maxO * ks;
     const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "Säulendiagramm" }, flaeche);
     if (o.titelOben) sv("text", { x: 0, y: basis - 6, class: "muted" }, svg, o.titelOben);
     if (o.titelUnten) sv("text", { x: 0, y: basis + 16, class: "muted" }, svg, o.titelUnten);
     const yAchse = H - zl.length * 17 - 3;
     zl.forEach((z, j) => sv("text", { x: 0, y: yAchse + 17 * (j + 1), class: "muted", id: z.id || null }, svg, z.titel));
+    if (o.linie) { const y = basis - o.linie.wert * ks;                        // Ziellinie hinter den Säulen
+      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
+      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
+    const halo = o.linie ? ";paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round" : "";
     const gS = sv("g", o.id ? { id: o.id } : {}, svg), vjDa = hat(o.vj);
     for (let i = 0; i < n; i++) {
       const cx = links + slot * i + slot / 2, fett = o.fett && o.fett(i) ? "font-weight:bold" : "";
       const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (o.auswahl != null && o.auswahl !== i ? " dk-blass" : "") }, gS);
       const xi = cx - bw / 2 + (vjDa ? 3 : 0), v = o.ist[i], p = o.plan ? o.plan[i] : null;
-      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - o.vj[i] * ks, width: bw, height: o.vj[i] * ks, fill: FARBE.vj }, g);
-      if (v != null) sv("rect", { x: xi, y: basis - v * ks, width: bw, height: Math.max(0.5, v * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
+      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - Math.max(0, o.vj[i]) * ks, width: bw, height: Math.abs(o.vj[i]) * ks, fill: FARBE.vj }, g);
+      if (v != null) sv("rect", { x: xi, y: basis - Math.max(0, v) * ks, width: bw, height: Math.max(0.5, Math.abs(v) * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
       if (p != null) sv("line", { x1: cx - bw / 2 - 6, x2: cx + bw / 2 + 6, y1: basis - p * ks, y2: basis - p * ks, stroke: "#1A1A1A", "stroke-width": 2 }, g);
       const top = Math.max(v ?? 0, p ?? 0, vjDa && o.zahlUeberVj ? o.vj[i] ?? 0 : 0);
-      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: basis - top * ks - 4, "text-anchor": "middle", style: fett }, g, o.fmt(v));
+      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: v < 0 ? basis - Math.min(v, vjDa ? o.vj[i] ?? 0 : 0) * ks + 13 : basis - top * ks - 4, "text-anchor": "middle", style: fett + halo }, g, o.fmt(v));
       if (maxU && o.unten[i] != null) {
         sv("rect", { x: xi, y: basis, width: bw, height: o.unten[i] * ks, fill: "#A9A9A9" }, g);
         sv("text", { x: cx, y: basis + o.unten[i] * ks + 13, "text-anchor": "middle" }, g, (o.fmtUnten || o.fmt)(o.unten[i]));
@@ -961,9 +966,6 @@ const VB = (() => {
       if (o.onClick) hit.addEventListener("click", () => o.onClick(i));
       if (o.tooltip) RAHMEN.tooltip(hit, () => o.tooltip(i));
     }
-    if (o.linie) { const y = basis - o.linie.wert * ks;
-      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
-      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
     sv("line", { x1: links, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: maxU ? "#FFFFFF" : "#8C8C8C", "stroke-width": maxU ? 2 : 1 }, svg);
     return svg;
   }
@@ -1148,11 +1150,11 @@ const VB = (() => {
         text: "Weitergeführte Chancen anthrazit nach oben, ausgeschiedene grau nach unten. Ausscheiden ist kein Fehler, sondern der Zweck eines Trichters; Rot und Blaugrün bewerten nur die Abweichung der Quote zum Vorjahr. Das Original färbte gewonnen grün, verloren rot und die Hitrate-Zellen in Ampelfarben." },
       { nr: 3, ziel: "s-quote", anker: "links", versatz: [96, -14], regel: "CONDENSE – Informationsdichte", titel: "Drei Visuals in einem",
         text: "Übergangsquote, Abweichung zum Vorjahr und Ø Verweildauer stehen als Zeilen unter derselben Stufe. Das Original verteilte Hitrate-Tabelle, Säulendiagramm und einen gestapelten Balken der Verweildauer auf drei Visuals mit eigener Legende." },
-      { nr: 4, ziel: "s-tage", anker: "links", versatz: [96, -14], regel: "CHECK – Visuelle Integrität", titel: "Quoten, die zueinander passen",
+      { nr: 4, ziel: "s-tage", anker: "links", versatz: [96, 2], regel: "CHECK – Visuelle Integrität", titel: "Quoten, die zueinander passen",
         text: "Übergangsquote = Chancen der nächsten Stufe / Chancen der Stufe; das Produkt aller Quoten ergibt die Abschlussquote (Aufträge / aufgenommene Chancen). Im Original passten 700 gewonnene Aufnahmen und 87 % Hitrate nicht zu 300 Selektionen und 100 % beim Auftrag." },
       { nr: 5, ziel: "p-gew", versatz: [-60, -4], regel: "EXPRESS – Passende Darstellung", titel: "Pipeline ergänzt",
         text: "Die offenen Chancen je Stufe zeigen mit dem nach Wahrscheinlichkeit gewichteten Volumen, was noch zu erwarten ist (Anfrage 5 % … Verhandlung 70 %). Im Original fehlte der Bestand offener Chancen." },
-      { nr: 6, ziel: "sp-ab", anker: "links", versatz: [60, -4], regel: "STRUCTURE – Inhalte ordnen", titel: "Stufen in Prozessfolge",
+      { nr: 6, ziel: "sp-ab", versatz: [8, -4], regel: "STRUCTURE – Inhalte ordnen", titel: "Stufen in Prozessfolge",
         text: "Die Stufen stehen in allen Visuals in derselben Reihenfolge des Vertriebsprozesses; die Tabelle ergänzt die Produktgruppen, ein Klick auf eine Zeile filtert die Diagramme." },
       { nr: 7, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Achsen und Legendenblock",
         text: "Wertachse, Gitternetz und die Legenden unter den Diagrammen entfallen; die Werte stehen an den Säulen. Von acht Filterfeldern bleiben Kennzahl, Region und Kundengruppe, der Zeitraum steht im Untertitel." },

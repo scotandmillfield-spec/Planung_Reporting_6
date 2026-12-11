@@ -3424,6 +3424,30 @@
    ],
    "alt": "Cockpitseite Urlaubsanalyse zum Stichtag 30.06.2027: links Verplanungsquote (49,7 %, Ziel 50 %), unverplanter Urlaub, Resturlaub aus 2026 und genommener Urlaub; rechts Urlaubstage je Monat 2027 mit Ist, Erwartung, Plan und Vorjahr. Darunter Urlaubskonten nach Bereichen und Kostenstellen mit Resturlaub, Anspruch, genommenem, beantragtem und unverplantem Urlaub und der Verplanungsquote, für kleine Kostenstellen bis auf Personen. Aussage: Gut die Hälfte des Urlaubs ist zur Jahresmitte noch nicht verplant, der Schwerpunkt liegt im Juli und August."
   },
+  "3.171": {
+   "status": "pruefung",
+   "datei": "Personal_Abwesenheitsanalyse",
+   "kommentare": [
+    "Neu auf den Monatswerten des Basismodells: Abwesenheitsquote Januar–Juni 2027 14,3 % (Plan 12,9 %, Vorjahr 13,5 %; Original 18,6 % (15,0 %) für KST 1010), Krankenquote 6,5 % (Plan 5,0 %, Vorjahr 5,7 %) – Anker wie im Start-Cockpit; Urlaubsstunden stimmen mit der Urlaubsanalyse überein.",
+    "Diagramm Krankheitsstunden (Säulen) mit Prozentlinie auf zweiter Achse und Durchschnittslinie ersetzt durch die Quote je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile; Schalter Krankheit/Abwesenheit.",
+    "Rot-Gelb-Grün-Skala der Quoten ersetzt durch ΔVJ-Balken nach Wirkung (Anstieg ungünstig); Tabelle zerlegt die Abwesenheit in Krankheit, Urlaub, Sonstiges wie im Original.",
+    "Kennzahlen Ausfall durch Krankheit in FTE (74,9) und Urlaubs-/sonstige Quote ergänzt. Filter Mitarbeitergruppe/Qualifikation entfallen (Zeitwirtschaft im Modell je Kostenstelle).",
+    "Hinweis: Die Krankenquote je Kostenstelle ist im Basismodell nur nach gewerblich/angestellt differenziert (Fertigung um 6,7 %, Verwaltung um 4,8 %)."
+   ],
+   "alt": "Cockpitseite Abwesenheitsanalyse: links Abwesenheitsquote (14,3 %, Plan 12,9 %), Krankenquote (6,5 %, Plan 5,0 %), Ausfall durch Krankheit in FTE und Urlaubsquote; rechts die Krankenquote je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile, umschaltbar auf die Abwesenheitsquote. Darunter eine Tabelle nach Bereichen und Kostenstellen mit Soll-, Krankheits-, Urlaubs- und sonstigen Stunden sowie beiden Quoten mit Abweichung zum Vorjahr. Aussage: Der Krankenstand liegt in jedem Monat über Plan und Vorjahr."
+  },
+  "3.172": {
+   "status": "pruefung",
+   "datei": "Personal_Produktivitaetsanalyse",
+   "kommentare": [
+    "Neu auf dem Basismodell (Monatswerte) und dem Bereichsmodul Personal (Ergänzung zeiten_a: erfasste Stunden, Weiterbildung, Nebenzeiten): Chargeable ratio der Fertigung Januar–Juni 2027 78,3 % (Plan 74,2 %; Original 75,5 % für KST 1010), Produktivität 68,3 %, Anwesenheitsquote 94,7 %, Weiterbildungsquote 2,4 % (wie im Original).",
+    "Diagramm Stunden-Säulen mit Prozentlinie auf zweiter Achse und Durchschnitt ersetzt durch Chargeable ratio bzw. Produktivität je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile.",
+    "Tabelle auf die Kostenstellen mit abrechenbaren Stunden beschränkt (fünf Fertigungskostenstellen, Montageservice als eigene Zeile): Lager, Einkauf, Vertrieb, Verwaltung haben im Modell keine produktiven Stunden, ihre Chargeable ratio (Original 81–89 %) ist nicht definiert. Bitte bestätigen.",
+    "Rot-Gelb-Grün-Skala ersetzt durch ΔPL-Balken nach Wirkung (Anstieg günstig); Balkendiagramm der Tätigkeitsarten auf die in der Fertigung vorkommenden Tätigkeiten umgestellt (Produktion, Projekte, Rüsten/Prüfen, Weiterbildung, Nebenzeiten, nicht erfasst).",
+    "Wunsch an das Basismodell: Chargeable ratio ist in allen Fertigungskostenstellen gleich (78,3 %); die Botschaft weicht deshalb auf die Spanne der Produktivität (67,8–68,7 %) aus."
+   ],
+   "alt": "Cockpitseite Produktivitätsanalyse: links Chargeable ratio (78,3 %, Plan 74,2 %), Produktivität (68,3 %), Anwesenheits- und Weiterbildungsquote; rechts die Chargeable ratio je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile, umschaltbar auf die Produktivität. Darunter eine Tabelle der Fertigungskostenstellen und des Montageservice mit Anwesenheit, Erfassungsquote, abrechenbaren Stunden, Chargeable ratio und Produktivität sowie die Zeitverwendung nach Tätigkeitsart als Balken. Aussage: Die Fertigung arbeitet in allen Monaten produktiver als geplant."
+  },
   "3.9.8.a": {
    "status": "pruefung",
    "datei": "Balanced_Chance_and_Cyber-Risk_Card_mit_Kennzahlen_je_Perspektive_und_Fuehrungsebene",

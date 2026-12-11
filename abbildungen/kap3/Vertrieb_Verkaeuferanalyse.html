@@ -942,6 +942,10 @@ const VB = (() => {
     if (o.titelUnten) sv("text", { x: 0, y: basis + 16, class: "muted" }, svg, o.titelUnten);
     const yAchse = H - zl.length * 17 - 3;
     zl.forEach((z, j) => sv("text", { x: 0, y: yAchse + 17 * (j + 1), class: "muted", id: z.id || null }, svg, z.titel));
+    if (o.linie) { const y = basis - o.linie.wert * ks;                        // Ziellinie hinter den Säulen
+      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
+      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
+    const halo = o.linie ? ";paint-order:stroke;stroke:#FFFFFF;stroke-width:4px;stroke-linejoin:round" : "";
     const gS = sv("g", o.id ? { id: o.id } : {}, svg), vjDa = hat(o.vj);
     for (let i = 0; i < n; i++) {
       const cx = links + slot * i + slot / 2, fett = o.fett && o.fett(i) ? "font-weight:bold" : "";
@@ -951,7 +955,7 @@ const VB = (() => {
       if (v != null) sv("rect", { x: xi, y: basis - Math.max(0, v) * ks, width: bw, height: Math.max(0.5, Math.abs(v) * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
       if (p != null) sv("line", { x1: cx - bw / 2 - 6, x2: cx + bw / 2 + 6, y1: basis - p * ks, y2: basis - p * ks, stroke: "#1A1A1A", "stroke-width": 2 }, g);
       const top = Math.max(v ?? 0, p ?? 0, vjDa && o.zahlUeberVj ? o.vj[i] ?? 0 : 0);
-      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: v < 0 ? basis - Math.min(v, vjDa ? o.vj[i] ?? 0 : 0) * ks + 13 : basis - top * ks - 4, "text-anchor": "middle", style: fett }, g, o.fmt(v));
+      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: v < 0 ? basis - Math.min(v, vjDa ? o.vj[i] ?? 0 : 0) * ks + 13 : basis - top * ks - 4, "text-anchor": "middle", style: fett + halo }, g, o.fmt(v));
       if (maxU && o.unten[i] != null) {
         sv("rect", { x: xi, y: basis, width: bw, height: o.unten[i] * ks, fill: "#A9A9A9" }, g);
         sv("text", { x: cx, y: basis + o.unten[i] * ks + 13, "text-anchor": "middle" }, g, (o.fmtUnten || o.fmt)(o.unten[i]));
@@ -962,9 +966,6 @@ const VB = (() => {
       if (o.onClick) hit.addEventListener("click", () => o.onClick(i));
       if (o.tooltip) RAHMEN.tooltip(hit, () => o.tooltip(i));
     }
-    if (o.linie) { const y = basis - o.linie.wert * ks;
-      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
-      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
     sv("line", { x1: links, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: maxU ? "#FFFFFF" : "#8C8C8C", "stroke-width": maxU ? 2 : 1 }, svg);
     return svg;
   }
@@ -1098,13 +1099,13 @@ const VB = (() => {
     regeln: [
       { nr: 1, ziel: "v-kum", versatz: [0, 22], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
         text: "Die Sätze nennen den Monat gegen Plan und Vorjahr, die Hochrechnung 2027 gegen den Jahresplan und die Verkäufer unter Plan – berechnet für Kennzahl, Region, Kundengruppe und Auswahl. Das Original hieß nur „Umsatz Tsd. €“." },
-      { nr: 2, ziel: "m-saeulen", anker: "links", versatz: [60, -10], regel: "UNIFY – Semantische Notation", titel: "Ist, Forecast, Vorjahr, Plan",
+      { nr: 2, ziel: "v-monat", versatz: [12, 100], regel: "UNIFY – Semantische Notation", titel: "Ist, Forecast, Vorjahr, Plan",
         text: "Ist anthrazit, Forecast Juli–Dezember mittelgrau, Vorjahr hellgrau dahinter, Plan als Strich je Monat. Das Original zeigte den Plan als durchgehende blaue Linie bei 100 und ließ die Monate Juli–Dezember nur mit Vorjahreswerten stehen." },
-      { nr: 3, ziel: "sp-dpl", anker: "links", versatz: [60, -4], regel: "CHECK – Visuelle Integrität", titel: "Ein Maßstab, Abweichung nach Wirkung",
+      { nr: 3, ziel: "sp-dpl", anker: "links", versatz: [70, -4], regel: "CHECK – Visuelle Integrität", titel: "Ein Maßstab, Abweichung nach Wirkung",
         text: "ΔVJ und ΔPL in Tsd. € teilen einen Maßstab; Mehrumsatz blaugrün, Minderumsatz rot. Im Original hatten die grünen und roten Balken je Spalte eigene Längen, und der Planvergleich fehlte in der Tabelle." },
       { nr: 4, ziel: "sp-monat", versatz: [0, -4], regel: "CONDENSE – Informationsdichte", titel: "Monat per Klick",
         text: "Ein Klick auf einen Monat im Diagramm stellt die Monatsspalten der Tabelle um; der Filter „Monat/Jahr“ des Originals entfällt." },
-      { nr: 5, ziel: "sp-trend", anker: "links", versatz: [30, -4], regel: "EXPRESS – Passende Darstellung", titel: "Trend als Minisäulen",
+      { nr: 5, ziel: "sp-trend", versatz: [0, -4], regel: "EXPRESS – Passende Darstellung", titel: "Trend als Minisäulen",
         text: "Die Minisäulen zeigen Januar bis Juni, der aktuelle Monat dunkel. Das Original zeichnete blaue Sparklines mit leeren Strichen für fehlende Monate." },
       { nr: 6, ziel: "z-gr0", anker: "links", versatz: [230, -2], regel: "STRUCTURE – Inhalte ordnen", titel: "Gruppen aufklappbar",
         text: "Key Accounts und Gebietsverkauf klappen auf; ein Klick auf einen Verkäufer zeigt seine Monatswerte und die Kumulation in den Diagrammen." },

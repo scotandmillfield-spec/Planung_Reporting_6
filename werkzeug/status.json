@@ -2487,7 +2487,7 @@
     "Umsatzwachstum wird wie im Startmenü (Abb. 3.79) gegen den Plan 2027 (12,3 %) gestellt; das Zielwachstum bis 2030 (5 % p. a.) steht im Tooltip.",
     "Neuer Datenschnitt „Dimension der Nachhaltigkeit“ (wirkt auf beide Visuals); Filter Firma, BU/SGE, Funktionsbereich und Jahr entfallen, weil die Kennzahlen nur für das Unternehmen vorliegen.",
     "Navigation: Analysen 3.98–3.107 aus seiten.json, zusätzlich „Strategische Instrumente“ mit Links auf Abb. 3.2–3.5 (BCR-Card, Projektroadmap, Projektzeitplan, Projektportfolio) wie im Original; „Risikomanagement“ und „ESG-/CSR-Management“ haben keine eigene Seite und entfallen.",
-    "Kurztitel von Abb. 3.106 für die Navigationsspalte auf „Lebenszyklus, Erfahrungskurve“ gekürzt (seiten.json-Titel ist 200 px zu lang und enthält den Tippfehler „Produktlebenzyklus“)."
+    "Kurztitel von Abb. 3.106 für die Navigationsspalte auf „Lebenszyklus, Erfahrungskurve“ gekürzt (Titel ist für die 200 px breite Spalte zu lang)."
    ],
    "alt": "Start-Cockpit der strategischen Leitung zum 30.06.2027. Oben die drei nachhaltigen Ziele (wirtschaftlich, ökologisch, sozial) mit Status quo und Vision 2030 auf einer Skala von 1 bis 10; die größte Lücke besteht bei den sozialen Zielen. Darunter sechs Kennzahlen als Bullet-Charts – ROI, Umsatzwachstum, Energieintensität, CO₂-Emissionen, soziales Engagement und Mitarbeiterzufriedenheit –, die alle Plan bzw. Ziel verfehlen; rechts die Navigation zu den Analysen."
   },
@@ -2608,14 +2608,14 @@
   },
   "3.106": {
    "status": "pruefung",
-   "datei": "Produktlebenzyklus_und_Erfahrungskurve",
+   "datei": "Produktlebenszyklus_und_Erfahrungskurve",
    "kommentare": [
     "Elemente des Originals erhalten: Artikeltabelle (Umsatz, Anteil, Trend, Alter, DB-Bezug, Δ BEP), Produktlebenszyklus des gewählten Produkts (Umsatz und Ergebnis, Ist und Plan) und Erfahrungskurve; Filter Business Unit und Produkt (Standard LT20 Steuerungsmodul Bussystem wie im Original). Neu: Umsatz 2027 nach Lebenszyklusphase und Phase je Artikel.",
     "Umsatz, DB I, Mengen und variable Stückkosten 2024–2027 aus dem Cockpit-Modell (Summe je Business Unit = Modellumsatz, z. B. Hub- und Steuerungsmodule 34,7 Mio. €). Jahre vor 2024 als Anlaufkurve und Stückkosten nach Erfahrungskurve (Lernrate 85 %), Plan 2028–2030 nach Phase; Alter, Phase und Entwicklungskosten im Bereichsmodul festgelegt (LT20: Markteinführung 2022, Original 3,5 Jahre im Jahr 2025).",
     "Δ BEP neu definiert als DB I seit Markteinführung minus Entwicklungskosten (Original: DB minus Entwicklungskosten eines Jahres, ohne Einheit). Bitte prüfen, ob diese Definition dem Buchtext entspricht.",
     "Erfahrungskurve mit Bezug zu Jahren und Produkt: Stückkosten LT20 104 € (2022) → 56 € (2024) → 60 € (2027); seit 2025 wieder steigend (Material) und 36 % über der Lernkurve – Original: glatte Kurve 480 → 150 ohne Jahresbezug.",
     "Die Tabelle zeigt alle 12 Artikel der gewählten Business Unit statt einer Liste mit „…“; der Artikelnummernkreis VT01–VT07 des Originals existiert im Modell nicht.",
-    "Kurztitel im Kopf „Lebenszyklus und Erfahrungskurve“ (seiten.json enthält den Tippfehler „Produktlebenzyklus“ und ist für den Kopf mit Legende zu lang)."
+    "Tippfehler der alten Caption korrigiert: „Produktlebenszyklus“ (Dateiname angepasst). Kurztitel im Kopf „Lebenszyklus und Erfahrungskurve“, weil der volle Titel mit Legende nicht in den Kopf passt."
    ],
    "alt": "Produktlebenszyklus und Erfahrungskurve zum 30.06.2027 für die Business Unit Hub- und Steuerungsmodule. Links eine Tabelle der zwölf Artikel mit Umsatz 2027, Anteil, Umsatztrend 2024–2027, Alter, Lebenszyklusphase und Abstand zum Break-even der Entwicklung, darunter der Umsatz nach Phasen; zwei Drittel des Umsatzes stammen aus Artikeln in der Wachstumsphase. Rechts für das Steuerungsmodul LT20 der Lebenszyklus mit Umsatzsäulen von 2022 bis zum Plan 2030 und dem kumulierten Ergebnis (Break-even 2025) sowie die Erfahrungskurve, in der die Stückkosten seit 2025 wieder steigen und über der Lernkurve liegen."
   },
@@ -3447,6 +3447,69 @@
     "Wunsch an das Basismodell: Chargeable ratio ist in allen Fertigungskostenstellen gleich (78,3 %); die Botschaft weicht deshalb auf die Spanne der Produktivität (67,8–68,7 %) aus."
    ],
    "alt": "Cockpitseite Produktivitätsanalyse: links Chargeable ratio (78,3 %, Plan 74,2 %), Produktivität (68,3 %), Anwesenheits- und Weiterbildungsquote; rechts die Chargeable ratio je Monat 2027 mit Plan, Vorjahr, Forecast und Abweichungszeile, umschaltbar auf die Produktivität. Darunter eine Tabelle der Fertigungskostenstellen und des Montageservice mit Anwesenheit, Erfassungsquote, abrechenbaren Stunden, Chargeable ratio und Produktivität sowie die Zeitverwendung nach Tätigkeitsart als Balken. Aussage: Die Fertigung arbeitet in allen Monaten produktiver als geplant."
+  },
+  "3.173": {
+   "status": "pruefung",
+   "datei": "Personal_Qualifikationsanalyse",
+   "kommentare": [
+    "Neu gebaut im Personal-Cockpit (Bereich, Kostenstelle, Mitarbeitergruppe wie 3.159–3.165); Qualifikationsdaten sind im Basismodell nicht vorhanden und im Bereichsmodul bereich_personal_b.py ergänzt: 14 Qualifikationen in drei Gruppen, Pflichtnachweise mit Gültigkeit, Maßnahmen 2027 mit Status zum 30.06.2027.",
+    "Großzahl „Fehlende/abgelaufene Qualifikation 2“ (KST 1010) wird zur Kennzahlenleiste mit Erfüllungsquote (104 von 2.539 Nachweisen, 95,9 %), Maßnahmen, Prüfungen und Kosten.",
+    "Kreisdiagramm (offen/geplant/durchgeführt) und Säule (bestanden/durchgefallen) zusammengeführt zu „Status der Maßnahmen“ (geplant als Rahmen, durchgeführt anthrazit, überfällig/durchgefallen rot); Balken „Qualifikationen“ zeigt jetzt den Status je Qualifikation.",
+    "Mitarbeiterliste des Originals erscheint, wenn eine Kostenstelle gewählt ist (Personalnummer statt „Mitarbeiter 1“, offene zuerst); ohne Auswahl Tabelle nach Bereich › Kostenstelle. Rote Zellhinterlegungen entfallen.",
+    "Filter Firma, Organisation, Beruf, Q-Typ, Stichtag entfallen (Stichtag im Kopf); Status „offen“ heißt „überfällig“.",
+    "Frage an den Autor: Katalog und Pflichtregeln sind erfunden (plausibel für einen Antriebs- und Beschlaghersteller) – passt die Auswahl, insbesondere Gabelstapler, Kran, Gefahrstoffe?"
+   ],
+   "alt": "Qualifikationsanalyse des Personal-Cockpits: Kennzahlen zeigen 104 fehlende oder abgelaufene Pflichtnachweise (Erfüllung 95,9 %), 2.241 Qualifikationsmaßnahmen 2027, davon 98 überfällig, und deren Kosten. Links eine Tabelle nach Bereichen und Kostenstellen, rechts die Maßnahmen je Qualifikation nach Status und die Statusverteilung zum 30.06.2027. Aussage: Fast alle Lücken liegen in der Produktion, die meisten überfälligen Maßnahmen betreffen die Sicherheitsunterweisung."
+  },
+  "3.174": {
+   "status": "pruefung",
+   "datei": "Personal_Altersstrukturanalyse",
+   "kommentare": [
+    "Auf den Einzelsätzen des Cockpit-Modells neu gebaut (1.192 Köpfe = 1.154,4 FTE am 30.06.2027 wie Start-Cockpit Personal); Altersdurchschnitt 41,8 statt 38,4 Jahre (Original), Bereiche des Cockpits statt „Bereich 1–7“.",
+    "Bullet-Chart „Altersdurchschnitt“ mit gelber Linie ersetzt durch Kennzahlen mit Vorjahr (Ø Alter, Anteil 60+, Rente mit 67 bis 2032, Frauenanteil); Altersklassen-Balken und Geschlechts-Kreisdiagramm zu einer Alterspyramide zusammengeführt.",
+    "Altersstrukturentwicklung: 2024–2027 Ist am 30.06., 2028–2032 Fortschreibung ohne Zugänge mit Austritt bei 67 (Original: 2025–2032 ohne Kennzeichnung); acht Klassen in acht Farben zu vier Altersgruppen verdichtet (Blaugrün-Abstufung, 60+ rot), direkt beschriftet.",
+    "Altersklassen lückenlos (unter 25 … 65 und älter) statt überlappender Grenzen (16–18, 18–25 …); Tabelle mit Ø Alter und Anteil 55+.",
+    "Filter: Bereich, Kostenstelle, Mitarbeitergruppe, Qualifikation, Kennzahl Köpfe/FTE; Firma, Jahr und Betriebszugehörigkeit entfallen (Jahr per Klick auf die Entwicklung).",
+    "Hinweis: Das Modell hat kaum Mitarbeitende über 60 (3,7 %), bis 2032 erreichen nur 25 das Rentenalter – die Botschaft betont deshalb den steigenden Anteil ab 50 Jahren (26,7 % → 41,2 %)."
+   ],
+   "alt": "Altersstrukturanalyse des Personal-Cockpits: Kennzahlen (Ø Alter 41,8 Jahre, Anteil 60 Jahre und älter 3,7 %, 25 Renteneintritte bis 2032, Frauenanteil 32,6 %), eine Alterspyramide nach Geschlecht, die Altersstrukturentwicklung 2024 bis 2032 in vier Altersgruppen (ab 2028 Fortschreibung ohne Zugänge) und eine Tabelle der Altersklassen nach Bereichen. Aussage: Ohne Neueinstellungen steigt der Anteil der Beschäftigten ab 50 Jahren bis 2032 von 27 % auf 41 %."
+  },
+  "3.175": {
+   "status": "pruefung",
+   "datei": "Personal_Betriebszugehoerigkeitsstrukturanalyse",
+   "kommentare": [
+    "Gleicher Aufbau wie 3.174 auf denselben Einzelsätzen; Ø Betriebszugehörigkeit 9,2 statt 10,4 Jahre (Original), 1.192 Köpfe am 30.06.2027.",
+    "Bullet-Chart ersetzt durch Kennzahlen mit Vorjahr (Ø Jahre, Anteil unter 3 Jahren, Anteil 20 Jahre und mehr, Eintritte Jan–Jun); Klassen als Balken in Zeitfolge.",
+    "Klassengrenzen lückenlos (unter 1, 1–2, 3–4, 5–9 …) statt überlappend (0–1, 1–3, 3–5 …).",
+    "Entwicklung 2024–2027 Ist, 2028–2032 Fortschreibung ohne Zugänge (Austritt mit 67), vier Gruppen statt acht Klassen; Anteil 20+ Jahre steigt von 10,6 % auf 21,0 %.",
+    "Filter wie 3.174; Firma und Jahr entfallen."
+   ],
+   "alt": "Betriebszugehörigkeitsanalyse des Personal-Cockpits: Kennzahlen (Ø 9,2 Jahre, 25,4 % unter 3 Jahren, 10,6 % mit 20 und mehr Jahren, 52 Eintritte im ersten Halbjahr), die Zugehörigkeitsklassen als Balken, die Entwicklung 2024 bis 2032 in vier Gruppen (ab 2028 Fortschreibung ohne Zugänge) und eine Tabelle nach Bereichen. Aussage: Ohne Zugänge verdoppelt sich bis 2032 der Anteil langjähriger Beschäftigter; die Verwaltung hat den höchsten Anteil neuer Mitarbeitender."
+  },
+  "3.176": {
+   "status": "pruefung",
+   "datei": "Personal_Berufs-_und_Taetigkeitsanalyse",
+   "kommentare": [
+    "Auf den Einzelsätzen des Cockpit-Modells neu gebaut; Berufe und Tätigkeiten des Modells statt der Originalliste (z. B. Montagehelfer, Zerspanungsmechaniker; Tätigkeit Produktion 63 %).",
+    "Liniendiagramm mit bei 320 abgeschnittener Achse ersetzt durch Säulen ab null: Ist am 30.06.2024–2027, Forecast 31.12.2027 (1.160,3 FTE) und Plan-Neubestand 2028 (1.224,3 FTE) – dieselben Werte wie Vollzeitkräfteanalyse und Bedarfsplanung; Jahre 2021–2029 → 2024–2028.",
+    "Tabelle nach Bereich › Kostenstelle (statt „Kostenstelle 1–16“) mit ΔVJ-Balken; Mitarbeitertyp-Begriffe angeglichen (gewerblich, angestellt, Auszubildende statt „blue collar/white color worker“).",
+    "Berufe als Top 8 mit Sammelzeile „übrige Berufe“; Klick auf Beruf, Tätigkeit oder Gruppe filtert die übrigen Visuals. Forecast und Plan-Neubestand gibt es nur je Kostenstelle – bei Auswahl einer Qualifikation, eines Berufs oder einer Tätigkeit „–“.",
+    "Filter Voll-/Teilzeit und Jahr entfallen (Teilzeit in 3.160)."
+   ],
+   "alt": "Berufs- und Tätigkeitsanalyse des Personal-Cockpits: Säulen zeigen den Personalbestand am 30.06. der Jahre 2024 bis 2027, den Forecast für Dezember 2027 und den Plan-Neubestand 2028 (1.224 FTE), darunter eine Tabelle nach Bereichen. Rechts die Struktur am 30.06.2027 nach Berufen (größte Gruppe Montagehelfer), Tätigkeiten (Produktion 63 %) und Mitarbeitergruppen (85 % gewerblich)."
+  },
+  "3.177": {
+   "status": "pruefung",
+   "datei": "Personalkostenanalyse_Soll-Ist-Vergleich_Struktur_und_Entwicklung",
+   "kommentare": [
+    "Auf dem Cockpit-Modell neu gebaut: Personalkosten Jan–Jun 2027 34,9 Mio. € (+1,4 % zum Soll, +4,6 % zum Vorjahr) wie Start-Cockpit Personal; Originalwerte (Unternehmen 10.319 T€, KST 1010 +9,8 %) ersetzt.",
+    "Personalkostenarten sind im Modell nicht geführt: Zerlegung in bereich_personal_b.py nach Stunden (Anwesenheit, Urlaub, Krankheit), Mehrarbeit, Schichtzuschlägen und Sozialabgaben (Annahme 92 % gesetzlich / 8 % freiwillig); Summe = Personalkosten. Akkordlohn, Weiterbildungs- und Personalbeschaffungskosten des Originals entfallen (nicht im Modell bzw. nicht Teil der Personalkosten).",
+    "Kreisdiagramm Kostenartengruppen und Balken Kostenarten zu einer Tabelle mit Zwischensummen, Ist-Balken, ΔSoll und Anteil zusammengeführt; Aussage: Lohn Mehrarbeit +749 Tsd. € zum Soll.",
+    "Kumulierte Säulen (Ist ab Juli stehend) und Linie mit abgeschnittener Achse ersetzt durch Monatssäulen mit Soll, Vorjahr und Forecast; Leiharbeit (7,5 Mio. €, +33 % zum Soll) als eigene Kennzahl, nicht in den Personalkosten.",
+    "Soll-Ist-Tabelle nach Bereich › Kostenstelle mit ΔSoll-Balken nach Wirkung (Mehrkosten rot) statt grüner Rahmenbalken; Filter Datenquelle, Mitarbeitergruppe, Qualifikation entfallen, Periode als Monat + Zeitraum.",
+    "Frage an den Autor: Ist die Aufteilung 92/8 für gesetzliche/freiwillige Sozialleistungen als Annahme in Ordnung?"
+   ],
+   "alt": "Personalkostenanalyse des Personal-Cockpits: Kennzahlen (Personalkosten Januar bis Juni 2027 34,9 Mio. €, 493 Tsd. € über Soll, Leiharbeit 7,5 Mio. €, Personalkosten je FTE), ein Soll-Ist-Vergleich nach Bereichen mit Abweichungsbalken, die Personalkostenarten nach Löhnen, Gehältern und Sozialabgaben mit Abweichung zum Soll und die Monatswerte 2027 mit Soll, Vorjahr und Forecast. Aussage: Die Überschreitung entsteht vor allem durch Mehrarbeit und Krankheit in der Produktion."
   },
   "3.9.8.a": {
    "status": "pruefung",

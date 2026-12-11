@@ -72,7 +72,7 @@ PEST = [
     ("wechselkurse", "W", "Wechselkurse", "Euro wertet auf", "T", 0.05, 3, 4, (2, 3, 4)),
     ("kaufkraft", "W", "Verfügbare Kaufkraft", "hoch", "O", 0.04, 7, 7, (6, 7, 8)),
     ("demografie", "S", "Demografie", "stabil", None, 0.04, 6, 6, (5, 6, 6)),
-    ("bevoelkerung", "S", "Bevölkerungswachstum", "gering", "T", 0.03, 4, 4, (3, 4, 4)),
+    ("bevoelkerung", "S", "Bevölkerung", "wächst kaum", "T", 0.03, 4, 4, (3, 4, 4)),
     ("bildung", "S", "Bildungsstand", "sehr hoch", "O", 0.04, 9, 9, (8, 9, 9)),
     ("lebensstil", "S", "Kultur, Lebensstil", "Wohnen wichtiger", "O", 0.03, 8, 8, (7, 8, 9)),
     ("karriere", "S", "Karriereerwartungen", "hoch", "O", 0.03, 7, 7, (6, 7, 7)),
@@ -82,7 +82,7 @@ PEST = [
     ("patente", "T", "Neuentwicklungen", "wenige Patente", "T", 0.04, 3, 3, (3, 3, 3)),
     ("patentschutz", "T", "Patentschutz", "hoch", "O", 0.03, 6, 6, (6, 6, 7)),
     ("forschung_staat", "T", "Staatliche Forschung", "mittelmäßig", None, 0.05, 5, 5, (5, 5, 6)),
-    ("forschung_privat", "T", "Private F&E-Ausgaben", "hoch", "O", 0.05, 8, 8, (7, 8, 9)),
+    ("forschung_privat", "T", "Private Forschung", "hohe Ausgaben", "O", 0.05, 8, 8, (7, 8, 9)),
 ]
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -133,7 +133,7 @@ UNTERNEHMEN = [
     ("produktqualitaet", "Absatz", "Produktqualität", "Technologieführer LT20", 0.05, 8, (0, 0, -1, 2, 0, -1), 0, 0,
      (5, 7, 5)),
     ("marke", "Absatz", "Marke, Schutzrechte", "5 Schutzrechte", 0.01, 7, (0, 0, 0, 1, 0, -1), 0, 1, (5, 8, 5)),
-    ("vertriebsorganisation", "Absatz", "Vertriebsorganisation", "3 Länder, 7 Niederlassungen", 0.01, 8,
+    ("vertriebsorganisation", "Absatz", "Vertriebsorganisation", "3 Länder, 7 Standorte", 0.01, 8,
      (0, 0, 0, 0, 0, -1), 0, 0, (2, 4, 3)),
     ("produktalter", "Absatz", "Produktalter", "viele junge Produkte", 0.02, 8, (0, 0, -2, 2, 0, 0), 0, 0, (9, 9, 9)),
     ("vertriebswege", "Absatz", "Vertriebswege, online", "kaum Online-Vertrieb", 0.03, 2, (0, 0, 0, 0, 1, 0), 0, 4,

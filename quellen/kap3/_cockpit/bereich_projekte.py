@@ -342,14 +342,14 @@ def _kommentar(p, r, nl_namen):
                      else "Projekt abgenommen und vollständig bezahlt.")
         if fin["offen"] > 0:
             sätze.append("Schlussrechnung noch offen – Zahlungseingang überwachen.")
-            massnahme("Zahlungseingang der Schlussrechnung klären", "Finanzbuchhaltung", "07/2027", "offen")
+            massnahme("Zahlungseingang Schlussrechnung klären", "Finanzbuchhaltung", "07/2027", "offen")
         if db2_fc < 0:
             sätze.append("Nachkalkulation zeigt einen Verlust nach Gemeinkosten; Ursachen in die Kalkulation übernehmen.")
             massnahme("Nachkalkulation auswerten", PROJEKTCONTROLLER, "08/2027", "in Arbeit")
         return sätze, mass
     if cpi < 0.97:
         ursache = ("Fehllieferungen und fehlender Wareneingangsprüfung" if 0 in kats else
-                   "unklarer Leistungsumfang und spät angemeldete Nachträge" if 4 in kats else
+                   "unklarem Leistungsumfang und spät angemeldeten Nachträgen" if 4 in kats else
                    "Mehraufwand der Montage durch Vorgewerke" if 2 in kats else "Mehrmengen beim Material")
         sätze.append(f"Kosten über Soll (CPI {dez(cpi)}) wegen {ursache}.")
         if 0 in kats:

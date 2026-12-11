@@ -115,7 +115,7 @@ GUV_REL = [
     ("ergebnis_nach_steuern", [("ergebnis_vor_steuern", 1), ("steuern_ee", 1)]),
     ("jahresueberschuss", [("ergebnis_nach_steuern", 1), ("sonstige_steuern", 1)]),
 ]
-GUV_FEST = ("umsatz", "abschreibungen")
+GUV_FEST = ("umsatz", "abschreibungen", "personalaufwand")
 
 
 def guv_werte(M, sz, monate):
@@ -203,7 +203,7 @@ BILANZ_REL = [
 ]
 # Größen, die andere Seiten ungerundet-gerundet zeigen (Kapitalfluss, Working Capital), werden nicht angepasst
 BILANZ_FEST = ("liquide_mittel", "eigenkapital", "gezeichnetes_kapital", "kapitalruecklage", "vorraete",
-               "forderungen_lul", "verbindlichkeiten_lul")
+               "forderungen_lul", "verbindlichkeiten_lul", "bilanzgewinn")
 STICHTAGE = [("q1", "31.03.2027", 38), ("q2", "30.06.2027", 41), ("q3", "30.09.2027", 44), ("q4", "31.12.2027", 47)]
 
 

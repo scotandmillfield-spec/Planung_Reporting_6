@@ -53,3 +53,20 @@ zz = EA["zeilen"](M, X, "hr", range(36, 48))                         # Ist Jan�
 Hinweise: Die Originale nannten 209 T€ EK-Volumen je Mitarbeiter und 8,42 € Kosten je Bestellvorgang – beides passt
 nicht zu einem EK-Volumen von 71 Mio. € im Halbjahr und 10 FTE im Einkauf. Lieferzeit 20,1 Tage (README des
 Basismodells nennt 20,2 Tage aus dem Original; berechnet ergibt sich 20,15 Tage).
+
+## 4 Seiten des Pakets einkauf_a
+
+| Abb. | Seite | Datenschnitte | Inhalt |
+|---|---|---|---|
+| 3.138 | Start-Cockpit | Warengruppe | Bullet-Charts (EK-Volumen je FTE, Saving-Quote, Kosten je Bestellung, Liefertreue, Lieferzeit), EK-Volumen kumuliert mit Forecast, Navigation |
+| 3.139 | Einkaufsanalyse | Einkäufer, Lager, Lieferantenland, Monat | EK-Volumen je Monat und kumuliert; Warengruppe › Einkaufsartikel (Monat und kumuliert) |
+| 3.140 | ABC-Analyse | Kennzahl, Renner/Penner, Zeitraum, XYZ-Klasse, Lager | Ranglisten Einkaufsartikel, Lieferanten, Warengruppen, Einkäufer |
+| 3.141 | XYZ-Analyse | Warengruppe, Lager | je Klasse Monatsverbrauch eines Artikels und Artikelliste mit Variationskoeffizient |
+| 3.142 | Geo- und Strukturanalysen | Kennzahl (Kreuzfilter) | Kachelkarte der Regionen wie 3.112, Warengruppen, Lieferantenklassen A/B/C |
+| 3.143 | Einkäuferanalyse | Warengruppe, Lieferantenland, Monat | EK-Volumen je Monat und kumuliert; Einkäufergruppe › Einkäufer mit Bestellungen und Saving |
+
+Gemeinsame Festlegungen für die Einkaufsseiten: EK-Volumen als Kostenblock (ΔPL/ΔVJ: Anstieg rot); Einheiten T€ in
+Tabellen, Mio. € in Diagrammen; Zeitraum Januar–Juni 2027, Forecast Juli–Dezember aus `zeilen_fc`; Lager über
+`lager` je Einkaufsartikel; Lieferantenklassen über `abc_klassen` (EK-Volumen Januar–Juni 2027).
+Wünsche an das Basismodell: Verbrauchsschwankung nach `xyz_vorgabe` im Modell selbst; Polyamid-Granulat (E06) hat
+keinen Bedarf (in keinem Materialmix); Namensdopplung „Frau Dorn“ (Einkäuferin und Leiterin Kostenstelle 1200).

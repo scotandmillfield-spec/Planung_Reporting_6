@@ -64,7 +64,7 @@ KANAELE = [
     ("Newsletter/Rundmails", True, 10, 0.6, 2, 0),
     ("Empfehlungen", False, 5, 8.0, 0, 1500),
 ]
-KOSTEN_PHASE = [12, 18, 160, 120, 450, 0]     # interne Bearbeitungskosten je erreichter Phase (€, kumulierend)
+KOSTEN_PHASE = [10, 15, 110, 90, 240, 0]     # interne Bearbeitungskosten je erreichter Phase (€, kumulierend)
 PROBEZEIT_TAGE = 183
 BEWERBUNGEN_AB = _G["tag"](_G["dt"].date(2026, 1, 1))        # Seiten zeigen Eingänge ab 01.01.2026
 
@@ -544,6 +544,15 @@ def kennzahlen_personal(M, X, sz="ist", monate=H1_2027, ks=None):
         aktive = [x for x in mit if aktiv(x, a1)]
         k["teilzeitquote"] = q(sum(1 for x in aktive if x["fte"] < 1), len(aktive))
     return k
+
+
+def seiten_basis(M, stem):
+    """Gemeinsamer Kopf der Seitendaten: Rahmen, Kostenstellen (id, name, Bereichsindex, Fertigung) und Bereiche."""
+    K = M["stamm"]["kostenstellen"]
+    return {"rahmen": rahmen_daten(stem),
+            "kst": [{"id": k["id"], "name": k["name"], "b": BEREICHE.index(k["bereich"]),
+                     "fert": k["db_gruppe"] == "FERT"} for k in K],
+            "bereiche": BEREICHE}
 
 
 def rahmen_daten(stem):

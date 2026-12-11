@@ -90,7 +90,7 @@ Ziel-DB = Plan-DB I (kein eigenes Ziel-Szenario).
 | 3.108 | Start-Cockpit | Region | Bullet-Charts (Umsatz, DB I, Umsatz je FTE, Liefertreue, Vertriebskostenquote, Reklamationsquote), Umsatz kumuliert |
 | 3.109 | Umsatzanalyse | Region, Kundengruppe, Kundentyp, Monat | Hierarchie Produktgruppe › Artikelgruppe › Artikel |
 | 3.110 | Erfolgsanalyse | Region, Kundengruppe, Kundentyp, Zeitraum | Brutto-Umsatz bis DB I je Hierarchieebene |
-| 3.111 | Dynamische ABC-Analyse | Kennzahl, Renner/Penner, Zeitraum | Artikel, Kunden, Regionen, Verkäufer |
-| 3.112 | Geo- und Strukturanalyse | Kennzahl, Kundengruppe | Kachelkarte der Regionen, Segmente, Kundengruppen |
-| 3.113 | Neu- und Bestandskundenanalyse | Region, Kundengruppe, Status | Kundenstatus, Kundenentwicklung, Kundenliste |
-| 3.114 | Auftragsanalyse | Region, Kundengruppe | Auftragseingang, -bestand, Reichweite (Produktgeschäft) |
+| 3.111 | Dynamische ABC-Analyse | Kennzahl, Renner/Penner, Zeitraum; Kreuzfilter | Artikel, Kunden, Regionen, Verkäufer (A bis 80 %, B bis 95 %) |
+| 3.112 | Geo- und Strukturanalyse | Kennzahl; Kreuzfilter | Kachelkarte der Regionen, Segmente, Kundengruppen |
+| 3.113 | Neu- und Bestandskundenanalyse | Region, Kundengruppe; Klick auf Status | Kundenstatus, Kundenentwicklung, Kundenliste |
+| 3.114 | Auftragsanalyse | Region | Auftragseingang, Abgang, Bestand, Reichweite in Arbeitstagen = Bestand / Ø Umsatz je Arbeitstag der letzten 6 Monate (Produktgeschäft) |

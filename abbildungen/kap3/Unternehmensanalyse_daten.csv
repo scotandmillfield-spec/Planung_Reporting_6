@@ -1,0 +1,148 @@
+﻿Business_Unit;Bereich;Kriterium;Lage_2027;Staerke_Schwaeche;Gewicht;Bewertung_Ist_2027;Bewertung_Vorjahr_2026;Bewertung_Ziel_2030;Wettbewerber_A;Wettbewerber_B;Wettbewerber_C;Punkte_Ist_2027
+Möbelantriebe;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;;0,10;6,00;7,00;7,00;6;8;4;0,600
+Möbelantriebe;Produktion;Produktion;hohe Produktivität;Stärke;0,20;8,00;8,00;9,00;7;4;5;1,600
+Möbelantriebe;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;8,00;8,00;8,00;5;7;5;0,400
+Möbelantriebe;Absatz;Marke, Schutzrechte;5 Schutzrechte;Stärke;0,01;7,00;7,00;8,00;5;8;5;0,070
+Möbelantriebe;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;8,00;8,00;8,00;2;4;3;0,080
+Möbelantriebe;Absatz;Produktalter;viele junge Produkte;Stärke;0,02;8,00;8,00;8,00;9;9;9;0,160
+Möbelantriebe;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;2,00;2,00;6,00;5;7;5;0,060
+Möbelantriebe;Absatz;After-Sales-Service;schwach, langsam;Schwäche;0,05;3,00;3,00;7,00;4;7;4;0,150
+Möbelantriebe;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;8,00;8,00;8,00;5;9;5;0,400
+Möbelantriebe;Absatz;Lieferbereitschaft;Liefertreue 86 %;;0,02;5,50;8,00;8,00;5;9;4;0,110
+Möbelantriebe;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;2,00;2,00;7,00;6;9;4;0,060
+Möbelantriebe;Absatz;Marktanteil;relativer Anteil 0,81;;0,01;4,40;4,40;4,90;5;9;5;0,044
+Möbelantriebe;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;9,00;9,00;9,00;5;9;3;0,180
+Möbelantriebe;Finanzen;Finanzen;Umsatzrendite 7,6 %;;0,07;6,40;6,80;8,00;7;3;6;0,448
+Möbelantriebe;Personal;Personal;qualifiziert, Stellen offen;Stärke;0,20;7,00;8,00;8,00;8;8;8;1,400
+Möbelantriebe;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;8,00;8,00;9,00;8;6;7;0,400
+Möbelantriebe;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Möbelantriebe;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Möbelantriebe;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Möbelantriebe;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Möbelantriebe;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090
+Klappen- und Öffnungsantriebe;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;;0,10;6,00;7,00;7,00;6;8;4;0,600
+Klappen- und Öffnungsantriebe;Produktion;Produktion;hohe Produktivität;Stärke;0,20;8,00;8,00;9,00;7;4;5;1,600
+Klappen- und Öffnungsantriebe;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;8,00;8,00;8,00;5;7;5;0,400
+Klappen- und Öffnungsantriebe;Absatz;Marke, Schutzrechte;5 Schutzrechte;Stärke;0,01;7,00;7,00;8,00;5;8;5;0,070
+Klappen- und Öffnungsantriebe;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;8,00;8,00;8,00;2;4;3;0,080
+Klappen- und Öffnungsantriebe;Absatz;Produktalter;viele junge Produkte;Stärke;0,02;8,00;8,00;8,00;9;9;9;0,160
+Klappen- und Öffnungsantriebe;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;2,00;2,00;6,00;5;7;5;0,060
+Klappen- und Öffnungsantriebe;Absatz;After-Sales-Service;schwach, langsam;Schwäche;0,05;3,00;3,00;7,00;4;7;4;0,150
+Klappen- und Öffnungsantriebe;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;8,00;8,00;8,00;5;9;5;0,400
+Klappen- und Öffnungsantriebe;Absatz;Lieferbereitschaft;Liefertreue 86 %;;0,02;5,40;7,90;8,00;5;9;4;0,108
+Klappen- und Öffnungsantriebe;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;2,00;2,00;7,00;6;9;4;0,060
+Klappen- und Öffnungsantriebe;Absatz;Marktanteil;relativer Anteil 0,67;Schwäche;0,01;4,00;3,90;4,50;5;9;5;0,040
+Klappen- und Öffnungsantriebe;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;9,00;9,00;9,00;5;9;3;0,180
+Klappen- und Öffnungsantriebe;Finanzen;Finanzen;Umsatzrendite 5,4 %;;0,07;6,00;6,50;8,00;7;3;6;0,420
+Klappen- und Öffnungsantriebe;Personal;Personal;qualifiziert, Stellen offen;Stärke;0,20;7,00;8,00;8,00;8;8;8;1,400
+Klappen- und Öffnungsantriebe;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;8,00;8,00;9,00;8;6;7;0,400
+Klappen- und Öffnungsantriebe;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Klappen- und Öffnungsantriebe;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Klappen- und Öffnungsantriebe;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Klappen- und Öffnungsantriebe;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Klappen- und Öffnungsantriebe;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090
+Auszugssysteme;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;;0,10;5,00;6,00;6,00;6;8;4;0,500
+Auszugssysteme;Produktion;Produktion;hohe Produktivität;Stärke;0,20;7,00;7,00;8,00;7;4;5;1,400
+Auszugssysteme;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;7,00;7,00;7,00;5;7;5;0,350
+Auszugssysteme;Absatz;Marke, Schutzrechte;5 Schutzrechte;Stärke;0,01;7,00;7,00;8,00;5;8;5;0,070
+Auszugssysteme;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;8,00;8,00;8,00;2;4;3;0,080
+Auszugssysteme;Absatz;Produktalter;viele junge Produkte;;0,02;6,00;6,00;6,00;9;9;9;0,120
+Auszugssysteme;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;2,00;2,00;6,00;5;7;5;0,060
+Auszugssysteme;Absatz;After-Sales-Service;schwach, langsam;Schwäche;0,05;3,00;3,00;7,00;4;7;4;0,150
+Auszugssysteme;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;7,00;7,00;7,00;5;9;5;0,350
+Auszugssysteme;Absatz;Lieferbereitschaft;Liefertreue 85 %;;0,02;5,00;7,60;8,00;5;9;4;0,100
+Auszugssysteme;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;2,00;2,00;7,00;6;9;4;0,060
+Auszugssysteme;Absatz;Marktanteil;relativer Anteil 1,20;;0,01;5,60;5,80;6,10;5;9;5;0,056
+Auszugssysteme;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;8,00;8,00;8,00;5;9;3;0,160
+Auszugssysteme;Finanzen;Finanzen;Umsatzrendite −7,4 %;Schwäche;0,07;3,70;4,80;8,00;7;3;6;0,259
+Auszugssysteme;Personal;Personal;qualifiziert, Stellen offen;Stärke;0,20;7,00;8,00;8,00;8;8;8;1,400
+Auszugssysteme;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;7,00;7,00;8,00;8;6;7;0,350
+Auszugssysteme;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Auszugssysteme;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Auszugssysteme;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Auszugssysteme;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Auszugssysteme;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090
+Hub- und Steuerungsmodule;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;;0,10;6,00;7,00;7,00;6;8;4;0,600
+Hub- und Steuerungsmodule;Produktion;Produktion;hohe Produktivität;Stärke;0,20;8,00;8,00;9,00;7;4;5;1,600
+Hub- und Steuerungsmodule;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;10,00;10,00;10,00;5;7;5;0,500
+Hub- und Steuerungsmodule;Absatz;Marke, Schutzrechte;5 Schutzrechte;Stärke;0,01;8,00;8,00;9,00;5;8;5;0,080
+Hub- und Steuerungsmodule;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;8,00;8,00;8,00;2;4;3;0,080
+Hub- und Steuerungsmodule;Absatz;Produktalter;viele junge Produkte;Stärke;0,02;10,00;10,00;10,00;9;9;9;0,200
+Hub- und Steuerungsmodule;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;2,00;2,00;6,00;5;7;5;0,060
+Hub- und Steuerungsmodule;Absatz;After-Sales-Service;schwach, langsam;Schwäche;0,05;3,00;3,00;7,00;4;7;4;0,150
+Hub- und Steuerungsmodule;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;8,00;8,00;8,00;5;9;5;0,400
+Hub- und Steuerungsmodule;Absatz;Lieferbereitschaft;Liefertreue 83 %;;0,02;4,20;7,00;8,00;5;9;4;0,084
+Hub- und Steuerungsmodule;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;2,00;2,00;7,00;6;9;4;0,060
+Hub- und Steuerungsmodule;Absatz;Marktanteil;relativer Anteil 0,72;;0,01;4,20;4,10;4,70;5;9;5;0,042
+Hub- und Steuerungsmodule;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;9,00;9,00;9,00;5;9;3;0,180
+Hub- und Steuerungsmodule;Finanzen;Finanzen;Umsatzrendite 13,0 %;Stärke;0,07;7,30;7,60;8,80;7;3;6;0,511
+Hub- und Steuerungsmodule;Personal;Personal;qualifiziert, Stellen offen;Stärke;0,20;8,00;9,00;9,00;8;8;8;1,600
+Hub- und Steuerungsmodule;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;9,00;9,00;10,00;8;6;7;0,450
+Hub- und Steuerungsmodule;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Hub- und Steuerungsmodule;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Hub- und Steuerungsmodule;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Hub- und Steuerungsmodule;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Hub- und Steuerungsmodule;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090
+Ersatzteile und Nachrüstung;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;Stärke;0,10;7,00;8,00;8,00;6;8;4;0,700
+Ersatzteile und Nachrüstung;Produktion;Produktion;hohe Produktivität;Stärke;0,20;8,00;8,00;9,00;7;4;5;1,600
+Ersatzteile und Nachrüstung;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;8,00;8,00;8,00;5;7;5;0,400
+Ersatzteile und Nachrüstung;Absatz;Marke, Schutzrechte;5 Schutzrechte;Stärke;0,01;7,00;7,00;8,00;5;8;5;0,070
+Ersatzteile und Nachrüstung;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;8,00;8,00;8,00;2;4;3;0,080
+Ersatzteile und Nachrüstung;Absatz;Produktalter;viele junge Produkte;Stärke;0,02;8,00;8,00;8,00;9;9;9;0,160
+Ersatzteile und Nachrüstung;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;3,00;3,00;7,00;5;7;5;0,090
+Ersatzteile und Nachrüstung;Absatz;After-Sales-Service;schwach, langsam;;0,05;6,00;6,00;10,00;4;7;4;0,300
+Ersatzteile und Nachrüstung;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;8,00;8,00;8,00;5;9;5;0,400
+Ersatzteile und Nachrüstung;Absatz;Lieferbereitschaft;Liefertreue 84 %;;0,02;4,80;7,70;8,00;5;9;4;0,096
+Ersatzteile und Nachrüstung;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;3,00;3,00;8,00;6;9;4;0,090
+Ersatzteile und Nachrüstung;Absatz;Marktanteil;relativer Anteil 2,80;Stärke;0,01;10,00;10,00;10,00;5;9;5;0,100
+Ersatzteile und Nachrüstung;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;10,00;10,00;10,00;5;9;3;0,200
+Ersatzteile und Nachrüstung;Finanzen;Finanzen;Umsatzrendite 39,4 %;Stärke;0,07;10,00;10,00;10,00;7;3;6;0,700
+Ersatzteile und Nachrüstung;Personal;Personal;qualifiziert, Stellen offen;Stärke;0,20;7,00;8,00;8,00;8;8;8;1,400
+Ersatzteile und Nachrüstung;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;8,00;8,00;9,00;8;6;7;0,400
+Ersatzteile und Nachrüstung;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Ersatzteile und Nachrüstung;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Ersatzteile und Nachrüstung;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Ersatzteile und Nachrüstung;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Ersatzteile und Nachrüstung;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090
+Objektprojekte;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;;0,10;6,00;7,00;7,00;6;8;4;0,600
+Objektprojekte;Produktion;Produktion;hohe Produktivität;Stärke;0,20;8,00;8,00;9,00;7;4;5;1,600
+Objektprojekte;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;7,00;7,00;7,00;5;7;5;0,350
+Objektprojekte;Absatz;Marke, Schutzrechte;5 Schutzrechte;;0,01;6,00;6,00;7,00;5;8;5;0,060
+Objektprojekte;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;7,00;7,00;7,00;2;4;3;0,070
+Objektprojekte;Absatz;Produktalter;viele junge Produkte;Stärke;0,02;8,00;8,00;8,00;9;9;9;0,160
+Objektprojekte;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;2,00;2,00;6,00;5;7;5;0,060
+Objektprojekte;Absatz;After-Sales-Service;schwach, langsam;Schwäche;0,05;4,00;4,00;8,00;4;7;4;0,200
+Objektprojekte;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;8,00;8,00;8,00;5;9;5;0,400
+Objektprojekte;Absatz;Lieferbereitschaft;Liefertreue 85 %;;0,02;5,00;7,60;8,00;5;9;4;0,100
+Objektprojekte;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;3,00;3,00;8,00;6;9;4;0,090
+Objektprojekte;Absatz;Marktanteil;relativer Anteil 0,50;Schwäche;0,01;3,50;3,40;4,00;5;9;5;0,035
+Objektprojekte;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;8,00;8,00;8,00;5;9;3;0,160
+Objektprojekte;Finanzen;Finanzen;Umsatzrendite −7,4 %;Schwäche;0,07;3,70;2,70;8,00;7;3;6;0,259
+Objektprojekte;Personal;Personal;qualifiziert, Stellen offen;;0,20;6,00;7,00;7,00;8;8;8;1,200
+Objektprojekte;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;7,00;7,00;8,00;8;6;7;0,350
+Objektprojekte;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Objektprojekte;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Objektprojekte;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Objektprojekte;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Objektprojekte;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090
+Unternehmen;Beschaffung;Beschaffung;Lieferanten unzuverlässiger;;0,10;5,77;6,75;6,77;6;8;4;0,577
+Unternehmen;Produktion;Produktion;hohe Produktivität;Stärke;0,20;7,69;7,67;8,69;7;4;5;1,538
+Unternehmen;Absatz;Produktqualität;Technologieführer LT20;Stärke;0,05;7,88;7,88;7,88;5;7;5;0,394
+Unternehmen;Absatz;Marke, Schutzrechte;5 Schutzrechte;Stärke;0,01;7,05;7,08;8,05;5;8;5;0,070
+Unternehmen;Absatz;Vertriebsorganisation;3 Länder, 7 Standorte;Stärke;0,01;7,91;7,95;7,91;2;4;3;0,079
+Unternehmen;Absatz;Produktalter;viele junge Produkte;Stärke;0,02;7,66;7,60;7,66;9;9;9;0,153
+Unternehmen;Absatz;Vertriebswege, online;kaum Online-Vertrieb;Schwäche;0,03;2,08;2,08;6,08;5;7;5;0,062
+Unternehmen;Absatz;After-Sales-Service;schwach, langsam;Schwäche;0,05;3,32;3,30;7,32;4;7;4;0,166
+Unternehmen;Absatz;Preis-Leistung;konkurrenzfähig;Stärke;0,05;7,69;7,67;7,69;5;9;5;0,385
+Unternehmen;Absatz;Lieferbereitschaft;Liefertreue 85 %;;0,02;5,05;7,67;8,00;5;9;4;0,101
+Unternehmen;Absatz;Beschwerdemanagement;nicht vorhanden;Schwäche;0,03;2,17;2,13;7,17;6;9;4;0,065
+Unternehmen;Absatz;Marktanteil;relativer Anteil Ø 1,02;;0,01;5,03;5,15;5,49;5;9;5;0,050
+Unternehmen;Absatz;Kundentreue;sehr gute Kundenbindung;Stärke;0,02;8,68;8,69;8,68;5;9;3;0,174
+Unternehmen;Finanzen;Finanzen;Umsatzrendite 5,0 %;;0,07;5,67;6,23;8,26;7;3;6;0,397
+Unternehmen;Personal;Personal;qualifiziert, Stellen offen;Stärke;0,20;7,05;8,08;8,05;8;8;8;1,410
+Unternehmen;Technologie;Technologie;eigene Antriebstechnik;Stärke;0,05;7,74;7,74;8,74;8;6;7;0,387
+Unternehmen;Planung;Planung;integrierte Planung;;0,01;6,00;6,00;7,00;7;7;5;0,060
+Unternehmen;Kontrolle;Kontrolle;Cockpit monatlich;Stärke;0,02;7,00;7,00;8,00;5;8;7;0,140
+Unternehmen;Organisation;Organisation;hierarchisch, wenig Projekte;;0,03;6,00;6,00;8,00;9;9;9;0,180
+Unternehmen;Informationsmanagement;Informationsmanagement;BI-Cockpit vorhanden;Stärke;0,01;8,00;8,00;8,00;6;9;5;0,080
+Unternehmen;Unternehmenskultur;Unternehmenskultur;offen, lernbereit;Stärke;0,01;9,00;9,00;9,00;4;8;6;0,090

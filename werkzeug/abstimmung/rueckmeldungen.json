@@ -1234,6 +1234,24 @@
    "kommentar": "Rückfrage: Die Abbildung ist bereits unverändert als Screenshot des Stadionmodells aus der 5. Auflage geführt, mit der Unterschrift „Geo-Visualisierung eines Stadions mit Tabelle (Quelle: Cubeware Bildergalerie 2011)“; geändert wurde deshalb nichts. Ist darüber hinaus noch etwas gewünscht (z. B. eine Neuzeichnung im Buchstil oder eine andere Unterschrift), oder kann die Abbildung so freigegeben werden?",
    "auftrag": "b67d789bff90",
    "zeit": "2026-12-10T10:56"
+  },
+  {
+   "id": "2026-12-11-abb-5-1-1",
+   "schluessel": "abb-5-1",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Die Abbildung folgt wieder dem Original von Kemper et al.: Die drei Schichten stehen als Beschriftung links und sind durch gestrichelte Linien klar getrennt, die Blöcke haben ihre ursprüngliche Form und Anordnung, die rote Hervorhebung des Data Warehouse entfällt. Die externen und operativen Systeme sind ein eigener Kasten unterhalb des BI-Rahmens (keine vierte Schicht), mit Datenbankzylindern, Platzhaltern „…“ und den Abkürzungen des Originals; angepasst ist nur die Farbgebung (Grautöne, ohne Schatten). Hinweis: Die Caption lautet weiterhin „In Anlehnung an …“ – bei Bedarf bitte auf „Quelle: …“ zurückstellen.",
+   "auftrag": "a83c8858a8d2",
+   "zeit": "2026-12-11T11:00"
+  },
+  {
+   "id": "2026-12-11-abb-5-6-1",
+   "schluessel": "abb-5-6",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Die Abbildung entspricht wieder dem Original, angepasst ist im Wesentlichen nur die Farbgebung (Grautöne statt Blau, ohne Rot). Zylinder für Datenbanken, der OLAP-Würfel und das Symbol für externe Daten sind beibehalten, ebenso die englische Beschriftung und die Schichtennamen rechts. Die Pfeile sind vollständig nach dem Original gezeichnet, u. a. je ein Pfeil zwischen Frontend und Ausgabeschicht in beide Richtungen; offen bleibt die Frage, ob mit „ODI“ der Operational Data Store (ODS) gemeint ist.",
+   "auftrag": "158371090d40",
+   "zeit": "2026-12-11T11:00"
   }
  ],
  "neue_zeilen": [

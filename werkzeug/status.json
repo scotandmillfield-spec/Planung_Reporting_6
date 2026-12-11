@@ -1581,13 +1581,23 @@
    "status": "pruefung",
    "datei": "BI-Ordnungsrahmen",
    "kommentare": [
-    "Schichten als Bänder mit Titel oben links, Metadaten und Systemintegration als senkrechte Spalten über alle Schichten – gleiche Bildsprache wie Abb. 5.6",
-    "Zylinder, Trapeze, Hohlblockpfeile und Schatten entfernt; Datenbanksymbole als beschriftete Boxen, Quellsysteme box (Abstimmung Kap. 5)",
-    "Data Warehouse (Data Mart, Core Data Warehouse, Operational Data Store) als Schlüsselelement rot – ebenso Core Data Warehouse in Abb. 5.6",
-    "„E-Proc.“ → „E-Procurement“, „Content & Document Mgmt.“ → „Content & Document Management“; Platzhalter „…“ bei den Quellsystemen entfernt",
-    "Copyright-Zeile im Bild entfernt (Quelle nur in der Caption); Caption: ‚Quelle: Kemper et al. 2010‘ → ‚In Anlehnung an Kemper et al. 2010, S. 11‘, da umgestaltet"
+    "Aufbau wie im Original (Revision 12/2026): drei Schichten als Beschriftung links, durch gestrichelte Linien getrennt; Blöcke in Trapezform, Metadaten als Spalte hinter den Blöcken, Systemintegration als Blockpfeil rechts",
+    "Externe und operative Systeme als eigener Kasten unterhalb des BI-Rahmens mit Datenbankzylindern und Platzhaltern „…“ wie im Original; Abkürzungen „E-Proc.“ und „Mgmt.“ wie im Original",
+    "Nur Farbgebung im Buchstil (Grautöne, kein Rot); Schatten, Verläufe und Copyright-Zeile entfernt, Hohlpfeile zwischen den Blöcken als Linienpfeile",
+    "Caption: derzeit ‚In Anlehnung an Kemper et al. 2010, S. 11‘ – da die Abbildung dem Original jetzt wieder weitgehend entspricht, ggf. ‚Quelle: …‘ bzw. ‚Leicht verändert nach …‘ (Entscheidung Autor)"
    ],
-   "alt": "BI-Ordnungsrahmen: Innerhalb des Rahmens Business Intelligence liegen drei Schichten – Informationszugriff (BI-Portal), Informationsgenerierung/-distribution (Analysesysteme, Informationsdistribution) und Datenbereitstellung (Data Mart, Core Data Warehouse, Operational Data Store sowie Content & Document Management). Metadaten und Systemintegration ziehen sich über alle Schichten. Gespeist wird der Rahmen aus externen und operativen Systemen wie SCM, E-Procurement, ERP, CRM, CAx, PPS, MES und PDM/PLM sowie aus externen Daten."
+   "alt": "BI-Ordnungsrahmen: Der Rahmen Business Intelligence gliedert sich in drei Schichten – Informationszugriff (BI-Portal), Informationsgenerierung/-distribution (Analysesysteme, Informationsdistribution) und Datenbereitstellung (Data Mart, Core Data Warehouse, Operational Data Store sowie Content & Document Management). Metadaten und Systemintegration ziehen sich über alle Schichten. Gespeist wird der Rahmen aus externen und operativen Systemen (SCM, E-Procurement, ERP, CRM, CAx, PPS, MES, PDM/PLM und weitere) sowie aus externen Daten.",
+   "revisionen": [
+    {
+     "datum": "11.12.2026",
+     "wunsch": [
+      "13.11.2026 DS: Original belassen, oder hier die 3. Schichten richtig hervorheben. Der untere Block gehört zur Datenverarbeitung? Verfremdung des Originals? Im Buch wollen wir auf andere Autorenmeinungen verweisen.",
+      "10.12.2026 MD: Siehe Kommentar von Dietmar."
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "Die Abbildung folgt wieder dem Original von Kemper et al.: Die drei Schichten stehen als Beschriftung links und sind durch gestrichelte Linien klar getrennt, die Blöcke haben ihre ursprüngliche Form und Anordnung, die rote Hervorhebung des Data Warehouse entfällt. Die externen und operativen Systeme sind ein eigener Kasten unterhalb des BI-Rahmens (keine vierte Schicht), mit Datenbankzylindern, Platzhaltern „…“ und den Abkürzungen des Originals; angepasst ist nur die Farbgebung (Grautöne, ohne Schatten). Hinweis: Die Caption lautet weiterhin „In Anlehnung an …“ – bei Bedarf bitte auf „Quelle: …“ zurückstellen."
+    }
+   ]
   },
   "5.2": {
    "status": "pruefung",
@@ -1650,13 +1660,24 @@
    "status": "pruefung",
    "datei": "Business_Intelligence_Referenzarchitektur_als_Ordnungsrahmen",
    "kommentare": [
-    "Original englisch beschriftet – Texte übertragen (Output/Data storage/Integration layer → Ausgabe-/Datenhaltungs-/Integrationsschicht, Source systems → Quellsysteme, Evaluation Database → Auswertungsdatenbank, Area data → Bereichsdaten, Planning | extrapolation → Planung | Hochrechnung, Load/Transform/Extract → Laden/Transformation/Extraktion, PPC → PPS, Mgmt. Cockpit → Management-Cockpit); bitte prüfen",
-    "Schichtenspalte rechts als Bandtitel wie in Abb. 5.1; Metadaten-, Rechte- und Rollen- sowie Qualitätsmanagement als senkrechte Spalten; Core Data Warehouse rot wie in Abb. 5.1, Datenbanken grau, Quellsysteme box",
-    "Zylinder-, Würfel- und Globussymbole, Schatten und Platzhalter „…“ entfernt; Pfeilpaare auf/ab als Doppelpfeile; Rückfluss von Planung und Core Data Warehouse in die operativen Systeme als Sammelleitung links ohne Knotenpunkt",
+    "Aufbau, Beschriftung (englisch) und Pfeile wie im Original (Revision 12/2026, Entscheidung Autor): Pyramide Frontend, Schichten als gestrichelte Rahmen, Schichtennamen rechts, Querschnittsfunktionen als senkrechte Spalten",
+    "Zylinder für Datenbanken, Würfel für OLAP und Globus für externe Daten beibehalten; Platzhalter „…“ bei den operativen Systemen wie im Original",
+    "Nur Farbgebung im Buchstil: blaue Elemente dunkelgrau, grau gepunktete Elemente hellgrau mit gestrichelter Kontur, Load/Transform/Extract weiß mit dunkler Kontur; kein Rot",
     "Frage: ‚ODI‘ – gemeint ODS (Operational Data Store, vgl. Abb. 5.1)? Sonst bitte Langform nennen",
     "Caption: Tippfehler ‚Referanzarchitektur‘ korrigiert; Durchkopplung ‚Business-Intelligence-Referenzarchitektur als Ordnungsrahmen‘? (Datei- und Labelname würde sich mitändern); Zusatz ‚(eigene Darstellung)‘ entfällt"
    ],
-   "alt": "Referenzarchitektur in fünf Schichten: Quellsysteme (operative Anwendungssysteme wie ERP, PPS und CRM sowie externe Daten), Integrationsschicht (Staging Area mit Extraktion, Transformation und Laden), Datenhaltungsschicht (Core Data Warehouse, ODI), Ausgabeschicht (Auswertungsdatenbank mit Bereichsdaten, Aggregationen und OLAP sowie Planung) und Frontend (Reporting | Analyse, Planung | Hochrechnung, Management-Cockpit). Metadaten-, Rechte- und Rollen- sowie Qualitätsmanagement wirken über alle Schichten; Planungsdaten fließen in das Core Data Warehouse und in die operativen Systeme zurück."
+   "alt": "Referenzarchitektur in fünf Schichten: Source systems (Operational Application Systems wie ERP, PPC und CRM sowie External Data), Integration layer (Staging Area mit Extract, Transform, Load), Data storage layer (Core Data Warehouse, ODI), Output layer (Evaluation Database mit Area data, Aggregations und OLAP sowie Planning) und Frontend (Reporting | analysis, Planning | extrapolation, Mgmt. Cockpit). Metadata Management, Rights and Roles Management und Quality Management wirken über alle Schichten; Planungsdaten fließen in das Core Data Warehouse und in die operativen Systeme zurück.",
+   "revisionen": [
+    {
+     "datum": "11.12.2026",
+     "wunsch": [
+      "24.11.2026 DS: Maik, wie findest Du die Umsetzung? Sollten die Zylinder für Datenbanken oder der Würfel bei OLAP beibehalten werden? Sprache Deutsch versus englisch? Einige Pfeile sind unvollständig oder ungenau, z.B. Frontend zur Ausgabeschicht.",
+      "10.12.2026 MD: Behalte das original und passe im wesentlichen die Farbgebung an. Die Shaped für Datenbanken und Würfel müssen beibehalten bleiben"
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "Die Abbildung entspricht wieder dem Original, angepasst ist im Wesentlichen nur die Farbgebung (Grautöne statt Blau, ohne Rot). Zylinder für Datenbanken, der OLAP-Würfel und das Symbol für externe Daten sind beibehalten, ebenso die englische Beschriftung und die Schichtennamen rechts. Die Pfeile sind vollständig nach dem Original gezeichnet, u. a. je ein Pfeil zwischen Frontend und Ausgabeschicht in beide Richtungen; offen bleibt die Frage, ob mit „ODI“ der Operational Data Store (ODS) gemeint ist."
+    }
+   ]
   },
   "5.7": {
    "status": "pruefung",

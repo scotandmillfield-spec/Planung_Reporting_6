@@ -1227,38 +1227,6 @@
    "zeit": "2026-12-03T10:57"
   },
   {
-   "id": "2026-12-10-abb-3-101-neu",
-   "schluessel": "abb-3-101",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T11:08"
-  },
-  {
-   "id": "2026-12-10-abb-3-126-neu",
-   "schluessel": "abb-3-126",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T11:08"
-  },
-  {
-   "id": "2026-12-10-abb-3-84-neu",
-   "schluessel": "abb-3-84",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T11:08"
-  },
-  {
-   "id": "2026-12-10-abb-3-9X-neu",
-   "schluessel": "abb-3-9X",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T11:08"
-  },
-  {
    "id": "2026-12-10-abb-3-31-1",
    "schluessel": "abb-3-31",
    "von": "Revision",
@@ -1266,786 +1234,18 @@
    "kommentar": "Rückfrage: Die Abbildung ist bereits unverändert als Screenshot des Stadionmodells aus der 5. Auflage geführt, mit der Unterschrift „Geo-Visualisierung eines Stadions mit Tabelle (Quelle: Cubeware Bildergalerie 2011)“; geändert wurde deshalb nichts. Ist darüber hinaus noch etwas gewünscht (z. B. eine Neuzeichnung im Buchstil oder eine andere Unterschrift), oder kann die Abbildung so freigegeben werden?",
    "auftrag": "b67d789bff90",
    "zeit": "2026-12-10T10:56"
-  },
-  {
-   "id": "2026-12-10-abb-3-79-neu",
-   "schluessel": "abb-3-79",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T12:02"
-  },
-  {
-   "id": "2026-12-10-abb-3-80-neu",
-   "schluessel": "abb-3-80",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T12:02"
-  },
-  {
-   "id": "2026-12-10-abb-3-108-neu",
-   "schluessel": "abb-3-108",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-109-neu",
-   "schluessel": "abb-3-109",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-110-neu",
-   "schluessel": "abb-3-110",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-123-neu",
-   "schluessel": "abb-3-123",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-124-neu",
-   "schluessel": "abb-3-124",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-125-neu",
-   "schluessel": "abb-3-125",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-138-neu",
-   "schluessel": "abb-3-138",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-139-neu",
-   "schluessel": "abb-3-139",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-140-neu",
-   "schluessel": "abb-3-140",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-85-neu",
-   "schluessel": "abb-3-85",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-88-neu",
-   "schluessel": "abb-3-88",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-97-neu",
-   "schluessel": "abb-3-97",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-98-neu",
-   "schluessel": "abb-3-98",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:28"
-  },
-  {
-   "id": "2026-12-10-abb-3-111-neu",
-   "schluessel": "abb-3-111",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:39"
-  },
-  {
-   "id": "2026-12-10-abb-3-112-neu",
-   "schluessel": "abb-3-112",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:39"
-  },
-  {
-   "id": "2026-12-10-abb-3-113-neu",
-   "schluessel": "abb-3-113",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:39"
-  },
-  {
-   "id": "2026-12-10-abb-3-114-neu",
-   "schluessel": "abb-3-114",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-10T17:39"
-  },
-  {
-   "id": "2026-12-11-abb-3-100-neu",
-   "schluessel": "abb-3-100",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-127-neu",
-   "schluessel": "abb-3-127",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-141-neu",
-   "schluessel": "abb-3-141",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-142-neu",
-   "schluessel": "abb-3-142",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-143-neu",
-   "schluessel": "abb-3-143",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-150-neu",
-   "schluessel": "abb-3-150",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-151-neu",
-   "schluessel": "abb-3-151",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-152-neu",
-   "schluessel": "abb-3-152",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-153-neu",
-   "schluessel": "abb-3-153",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-154-neu",
-   "schluessel": "abb-3-154",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-160-neu",
-   "schluessel": "abb-3-160",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-161-neu",
-   "schluessel": "abb-3-161",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-99-neu",
-   "schluessel": "abb-3-99",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T08:58"
-  },
-  {
-   "id": "2026-12-11-abb-3-81-neu",
-   "schluessel": "abb-3-81",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-82-neu",
-   "schluessel": "abb-3-82",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-83-neu",
-   "schluessel": "abb-3-83",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-86-neu",
-   "schluessel": "abb-3-86",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-87-neu",
-   "schluessel": "abb-3-87",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-102-neu",
-   "schluessel": "abb-3-102",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-128-neu",
-   "schluessel": "abb-3-128",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-129-neu",
-   "schluessel": "abb-3-129",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-155-neu",
-   "schluessel": "abb-3-155",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-159-neu",
-   "schluessel": "abb-3-159",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-90-neu",
-   "schluessel": "abb-3-90",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-92-neu",
-   "schluessel": "abb-3-92",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-95-neu",
-   "schluessel": "abb-3-95",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:07"
-  },
-  {
-   "id": "2026-12-11-abb-3-103-neu",
-   "schluessel": "abb-3-103",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-104-neu",
-   "schluessel": "abb-3-104",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-105-neu",
-   "schluessel": "abb-3-105",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-115-neu",
-   "schluessel": "abb-3-115",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-116-neu",
-   "schluessel": "abb-3-116",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-117-neu",
-   "schluessel": "abb-3-117",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-130-neu",
-   "schluessel": "abb-3-130",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-131-neu",
-   "schluessel": "abb-3-131",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-132-neu",
-   "schluessel": "abb-3-132",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-133-neu",
-   "schluessel": "abb-3-133",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-144-neu",
-   "schluessel": "abb-3-144",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-145-neu",
-   "schluessel": "abb-3-145",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-146-neu",
-   "schluessel": "abb-3-146",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-147-neu",
-   "schluessel": "abb-3-147",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-156-neu",
-   "schluessel": "abb-3-156",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-157-neu",
-   "schluessel": "abb-3-157",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-158-neu",
-   "schluessel": "abb-3-158",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-162-neu",
-   "schluessel": "abb-3-162",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-163-neu",
-   "schluessel": "abb-3-163",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-164-neu",
-   "schluessel": "abb-3-164",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-165-neu",
-   "schluessel": "abb-3-165",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-91-neu",
-   "schluessel": "abb-3-91",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-94-neu",
-   "schluessel": "abb-3-94",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:20"
-  },
-  {
-   "id": "2026-12-11-abb-3-118-neu",
-   "schluessel": "abb-3-118",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-166-neu",
-   "schluessel": "abb-3-166",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-89-neu",
-   "schluessel": "abb-3-89",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-93-neu",
-   "schluessel": "abb-3-93",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-96-neu",
-   "schluessel": "abb-3-96",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-107-neu",
-   "schluessel": "abb-3-107",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-134-neu",
-   "schluessel": "abb-3-134",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-148-neu",
-   "schluessel": "abb-3-148",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-149-neu",
-   "schluessel": "abb-3-149",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:23"
-  },
-  {
-   "id": "2026-12-11-abb-3-106-neu",
-   "schluessel": "abb-3-106",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-119-neu",
-   "schluessel": "abb-3-119",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-120-neu",
-   "schluessel": "abb-3-120",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-135-neu",
-   "schluessel": "abb-3-135",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-136-neu",
-   "schluessel": "abb-3-136",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-167-neu",
-   "schluessel": "abb-3-167",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-168-neu",
-   "schluessel": "abb-3-168",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:30"
-  },
-  {
-   "id": "2026-12-11-abb-3-121-neu",
-   "schluessel": "abb-3-121",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:34"
-  },
-  {
-   "id": "2026-12-11-abb-3-122-neu",
-   "schluessel": "abb-3-122",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:34"
-  },
-  {
-   "id": "2026-12-11-abb-3-137-neu",
-   "schluessel": "abb-3-137",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:34"
-  },
-  {
-   "id": "2026-12-11-abb-3-169-neu",
-   "schluessel": "abb-3-169",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:34"
-  },
-  {
-   "id": "2026-12-11-abb-3-170-neu",
-   "schluessel": "abb-3-170",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:34"
-  },
-  {
-   "id": "2026-12-11-abb-3-171-neu",
-   "schluessel": "abb-3-171",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:40"
-  },
-  {
-   "id": "2026-12-11-abb-3-172-neu",
-   "schluessel": "abb-3-172",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:40"
-  },
-  {
-   "id": "2026-12-11-abb-3-173-neu",
-   "schluessel": "abb-3-173",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:49"
-  },
-  {
-   "id": "2026-12-11-abb-3-174-neu",
-   "schluessel": "abb-3-174",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:49"
-  },
-  {
-   "id": "2026-12-11-abb-3-175-neu",
-   "schluessel": "abb-3-175",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:49"
-  },
-  {
-   "id": "2026-12-11-abb-3-176-neu",
-   "schluessel": "abb-3-176",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:49"
-  },
-  {
-   "id": "2026-12-11-abb-3-177-neu",
-   "schluessel": "abb-3-177",
-   "von": "offen",
-   "status": "zur Prüfung",
-   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9); Hinweise und Rückfragen in der Inventur.",
-   "zeit": "2026-12-11T09:49"
   }
  ],
  "neue_zeilen": [
   {
    "schluessel": "abb-3-79",
-   "nach": "folie-092",
+   "nach": "abb-3-78",
    "kapitel": "3",
    "abbildung": "Abb. 3.79",
    "titel": "Startmenü des BI-gestützten Controlling-Cockpits",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-80",
@@ -2054,8 +1254,8 @@
    "abbildung": "Abb. 3.80",
    "titel": "Start-Cockpit für die Leitung (operatives Controlling)",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-81",
@@ -2064,8 +1264,8 @@
    "abbildung": "Abb. 3.81",
    "titel": "Kacheloptik für das Start-Cockpit",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-82",
@@ -2074,8 +1274,8 @@
    "abbildung": "Abb. 3.82",
    "titel": "Rentabilitäts-Kennzahlen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-83",
@@ -2084,8 +1284,8 @@
    "abbildung": "Abb. 3.83",
    "titel": "ROI-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-84",
@@ -2094,8 +1294,8 @@
    "abbildung": "Abb. 3.84",
    "titel": "Ergebnisobjekthierarchien (In Anlehnung an Schön (1999, S. 63))",
    "art": "Diagramm",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-85",
@@ -2104,8 +1304,8 @@
    "abbildung": "Abb. 3.85",
    "titel": "Erfolgsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-86",
@@ -2114,8 +1314,8 @@
    "abbildung": "Abb. 3.86",
    "titel": "Business-Unit-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-87",
@@ -2124,8 +1324,8 @@
    "abbildung": "Abb. 3.87",
    "titel": "Umsatz-, DB- und Auftrags-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-88",
@@ -2134,8 +1334,8 @@
    "abbildung": "Abb. 3.88",
    "titel": "Betriebswirtschaftliche Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-89",
@@ -2144,8 +1344,8 @@
    "abbildung": "Abb. 3.89",
    "titel": "Kostenstellenanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-90",
@@ -2154,8 +1354,8 @@
    "abbildung": "Abb. 3.90",
    "titel": "Finanz-Kennzahlen-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-91",
@@ -2164,8 +1364,8 @@
    "abbildung": "Abb. 3.91",
    "titel": "Cash-Flow-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-92",
@@ -2174,8 +1374,8 @@
    "abbildung": "Abb. 3.92",
    "titel": "Working-Capital-Management-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-93",
@@ -2184,8 +1384,8 @@
    "abbildung": "Abb. 3.93",
    "titel": "Cash-to-Cash-Cycle-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-94",
@@ -2194,8 +1394,8 @@
    "abbildung": "Abb. 3.94",
    "titel": "Bilanz",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-95",
@@ -2204,8 +1404,8 @@
    "abbildung": "Abb. 3.95",
    "titel": "Gewinn- und Verlustrechnung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-96",
@@ -2214,8 +1414,8 @@
    "abbildung": "Abb. 3.96",
    "titel": "Einzel-Kennzahlen-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-97",
@@ -2224,8 +1424,8 @@
    "abbildung": "Abb. 3.97",
    "titel": "Strategische Planung – Start-Cockpit",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-9X",
@@ -2234,8 +1434,8 @@
    "abbildung": "Abb. 3.9X",
    "titel": "Die Sustainable Development Goals – UN SDGs (In Anlehnung an United Nations 2024)",
    "art": "Diagramm",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-98",
@@ -2244,8 +1444,8 @@
    "abbildung": "Abb. 3.98",
    "titel": "Strategische Planung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-99",
@@ -2254,8 +1454,8 @@
    "abbildung": "Abb. 3.99",
    "titel": "Umweltanalyse in Form der Pest-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-100",
@@ -2264,8 +1464,8 @@
    "abbildung": "Abb. 3.100",
    "titel": "Marktanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-101",
@@ -2274,8 +1474,8 @@
    "abbildung": "Abb. 3.101",
    "titel": "Ansatz des strategischen Managements nach Wertketten (In Anlehnung an Porter 1985 sowie Bea und Haas 2013, S. 129)",
    "art": "Diagramm",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "folie-1025",
@@ -2294,8 +1494,8 @@
    "abbildung": "Abb. 3.102",
    "titel": "Unternehmensanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-103",
@@ -2304,8 +1504,8 @@
    "abbildung": "Abb. 3.103",
    "titel": "SWOT-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-104",
@@ -2314,8 +1514,8 @@
    "abbildung": "Abb. 3.104",
    "titel": "Marktwachstum-Marktanteil-Matrix (BCG-Matrix)",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-105",
@@ -2324,18 +1524,18 @@
    "abbildung": "Abb. 3.105",
    "titel": "Marktattraktivität-Wettbewerbsstärke-Matrix (McKinsey-Matrix)",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-106",
    "nach": "abb-3-105",
    "kapitel": "3",
    "abbildung": "Abb. 3.106",
-   "titel": "Produktlebenzyklus und Erfahrungskurve",
+   "titel": "Produktlebenszyklus und Erfahrungskurve",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-107",
@@ -2344,8 +1544,8 @@
    "abbildung": "Abb. 3.107",
    "titel": "Kommentare und Maßnahmen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-108",
@@ -2354,8 +1554,8 @@
    "abbildung": "Abb. 3.108",
    "titel": "Vertrieb: Start-Cockpit",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-109",
@@ -2364,8 +1564,8 @@
    "abbildung": "Abb. 3.109",
    "titel": "Vertrieb: Umsatzanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-110",
@@ -2374,8 +1574,8 @@
    "abbildung": "Abb. 3.110",
    "titel": "Vertrieb: Erfolgsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-111",
@@ -2384,8 +1584,8 @@
    "abbildung": "Abb. 3.111",
    "titel": "Vertrieb: Dynamische ABC-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-112",
@@ -2394,8 +1594,8 @@
    "abbildung": "Abb. 3.112",
    "titel": "Vertrieb: Geo- und Strukturanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-113",
@@ -2404,8 +1604,8 @@
    "abbildung": "Abb. 3.113",
    "titel": "Vertrieb: Neu- und Bestandskundenanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-114",
@@ -2414,8 +1614,8 @@
    "abbildung": "Abb. 3.114",
    "titel": "Vertrieb: Auftragsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-115",
@@ -2424,8 +1624,8 @@
    "abbildung": "Abb. 3.115",
    "titel": "Vertrieb: Angebotsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-116",
@@ -2434,8 +1634,8 @@
    "abbildung": "Abb. 3.116",
    "titel": "Vertrieb: Verkaufschancen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-117",
@@ -2444,8 +1644,8 @@
    "abbildung": "Abb. 3.117",
    "titel": "Vertrieb: Verkaufspreisanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-118",
@@ -2454,8 +1654,8 @@
    "abbildung": "Abb. 3.118",
    "titel": "Vertrieb: Konditionen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-119",
@@ -2464,8 +1664,8 @@
    "abbildung": "Abb. 3.119",
    "titel": "Vertrieb: Verkäuferanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-120",
@@ -2474,8 +1674,8 @@
    "abbildung": "Abb. 3.120",
    "titel": "Vertrieb: Liefertreue Versand",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-121",
@@ -2484,8 +1684,8 @@
    "abbildung": "Abb. 3.121",
    "titel": "Vertrieb: Lieferqualität",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-122",
@@ -2494,8 +1694,8 @@
    "abbildung": "Abb. 3.122",
    "titel": "Forderungsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-123",
@@ -2504,8 +1704,8 @@
    "abbildung": "Abb. 3.123",
    "titel": "Start-Cockpit des operativen Produktions-Controllings",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-124",
@@ -2514,8 +1714,8 @@
    "abbildung": "Abb. 3.124",
    "titel": "Produktionsprogrammanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-125",
@@ -2524,8 +1724,8 @@
    "abbildung": "Abb. 3.125",
    "titel": "Produktionsprogrammplanung – 3-Monats-Forecast",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-126",
@@ -2534,8 +1734,8 @@
    "abbildung": "Abb. 3.126",
    "titel": "Abweichungen in der flexiblen Plankostenrechnung auf Vollkostenbasis",
    "art": "Diagramm",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-127",
@@ -2544,8 +1744,8 @@
    "abbildung": "Abb. 3.127",
    "titel": "Werksergebnis/Fertigungskostenstellenanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-128",
@@ -2554,8 +1754,8 @@
    "abbildung": "Abb. 3.128",
    "titel": "Produktivität",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-129",
@@ -2564,8 +1764,8 @@
    "abbildung": "Abb. 3.129",
    "titel": "Gesamtanlageneffektivität",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-130",
@@ -2574,8 +1774,8 @@
    "abbildung": "Abb. 3.130",
    "titel": "Anlagenauslastung – Nutzzeiten",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-131",
@@ -2584,8 +1784,8 @@
    "abbildung": "Abb. 3.131",
    "titel": "Anlagenauslastung – Leerzeiten und Instandhaltung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-132",
@@ -2594,8 +1794,8 @@
    "abbildung": "Abb. 3.132",
    "titel": "Anlagenauslastung – Anlagekosten zur Auslastung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-133",
@@ -2604,8 +1804,8 @@
    "abbildung": "Abb. 3.133",
    "titel": "Fertigungsmitarbeiter",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-134",
@@ -2614,8 +1814,8 @@
    "abbildung": "Abb. 3.134",
    "titel": "Bestandsmanagement",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-135",
@@ -2624,8 +1824,8 @@
    "abbildung": "Abb. 3.135",
    "titel": "Termineinhaltung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-136",
@@ -2634,8 +1834,8 @@
    "abbildung": "Abb. 3.136",
    "titel": "Qualitäts-Cockpit – PFQ Ausschuss, 2. Wahl und Reklamation",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-137",
@@ -2644,8 +1844,8 @@
    "abbildung": "Abb. 3.137",
    "titel": "Qualitäts-Cockpit – Fehlerart/Fehlergrund",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-138",
@@ -2654,8 +1854,8 @@
    "abbildung": "Abb. 3.138",
    "titel": "Einkauf: Start-Cockpit",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-139",
@@ -2664,8 +1864,8 @@
    "abbildung": "Abb. 3.139",
    "titel": "Einkauf: Einkaufsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-140",
@@ -2674,8 +1874,8 @@
    "abbildung": "Abb. 3.140",
    "titel": "Einkauf: ABC-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-141",
@@ -2684,8 +1884,8 @@
    "abbildung": "Abb. 3.141",
    "titel": "Einkauf: XYZ-Analyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-142",
@@ -2694,8 +1894,8 @@
    "abbildung": "Abb. 3.142",
    "titel": "Einkauf: Geo- und Strukturanalysen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-143",
@@ -2704,8 +1904,8 @@
    "abbildung": "Abb. 3.143",
    "titel": "Einkauf: Einkäuferanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-144",
@@ -2714,8 +1914,8 @@
    "abbildung": "Abb. 3.144",
    "titel": "Einkauf: Einkaufspreisanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-145",
@@ -2724,8 +1924,8 @@
    "abbildung": "Abb. 3.145",
    "titel": "Einkauf: Konditionenanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-146",
@@ -2734,8 +1934,8 @@
    "abbildung": "Abb. 3.146",
    "titel": "Einkauf: Lieferantenanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-147",
@@ -2744,8 +1944,8 @@
    "abbildung": "Abb. 3.147",
    "titel": "Einkauf: Lageranalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-148",
@@ -2754,8 +1954,8 @@
    "abbildung": "Abb. 3.148",
    "titel": "Einkauf: Liefertreue",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-149",
@@ -2764,8 +1964,8 @@
    "abbildung": "Abb. 3.149",
    "titel": "Einkauf: Lieferqualität",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-150",
@@ -2774,8 +1974,8 @@
    "abbildung": "Abb. 3.150",
    "titel": "Projekte Start-Cockpit",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-151",
@@ -2784,8 +1984,8 @@
    "abbildung": "Abb. 3.151",
    "titel": "Projektübersicht",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-152",
@@ -2794,8 +1994,8 @@
    "abbildung": "Abb. 3.152",
    "titel": "Projektübersicht mit Kontextmenü",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-153",
@@ -2804,8 +2004,8 @@
    "abbildung": "Abb. 3.153",
    "titel": "Projektinformationen/Kommentare/Maßnahmen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-154",
@@ -2814,8 +2014,8 @@
    "abbildung": "Abb. 3.154",
    "titel": "Projekterfolg",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-155",
@@ -2824,8 +2024,8 @@
    "abbildung": "Abb. 3.155",
    "titel": "Projekttermine",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-156",
@@ -2834,8 +2034,8 @@
    "abbildung": "Abb. 3.156",
    "titel": "Projekt-Finanzen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-157",
@@ -2844,8 +2044,8 @@
    "abbildung": "Abb. 3.157",
    "titel": "Projekt-Risiken",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-158",
@@ -2854,8 +2054,8 @@
    "abbildung": "Abb. 3.158",
    "titel": "Projekt Ressourcen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-159",
@@ -2864,8 +2064,8 @@
    "abbildung": "Abb. 3.159",
    "titel": "Personal: Start Cockpit",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-160",
@@ -2874,8 +2074,8 @@
    "abbildung": "Abb. 3.160",
    "titel": "Vollzeitkräfteanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-161",
@@ -2884,8 +2084,8 @@
    "abbildung": "Abb. 3.161",
    "titel": "Austrittsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-162",
@@ -2894,8 +2094,8 @@
    "abbildung": "Abb. 3.162",
    "titel": "Personal: Bestandsplanung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-163",
@@ -2904,8 +2104,8 @@
    "abbildung": "Abb. 3.163",
    "titel": "Personal: Bedarfsplanung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-164",
@@ -2914,8 +2114,8 @@
    "abbildung": "Abb. 3.164",
    "titel": "Personalgewinnung – Kanal",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-165",
@@ -2924,8 +2124,8 @@
    "abbildung": "Abb. 3.165",
    "titel": "Personalgewinnung – Phasen",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-166",
@@ -2934,8 +2134,8 @@
    "abbildung": "Abb. 3.166",
    "titel": "Personal: Ausleihanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-167",
@@ -2944,8 +2144,8 @@
    "abbildung": "Abb. 3.167",
    "titel": "Personal: Schichtanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-168",
@@ -2954,8 +2154,8 @@
    "abbildung": "Abb. 3.168",
    "titel": "Personal: Fremdeinsatzanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-169",
@@ -2964,8 +2164,8 @@
    "abbildung": "Abb. 3.169",
    "titel": "Personal: Mehrarbeitsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-170",
@@ -2974,8 +2174,8 @@
    "abbildung": "Abb. 3.170",
    "titel": "Personal: Urlaubsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-171",
@@ -2984,8 +2184,8 @@
    "abbildung": "Abb. 3.171",
    "titel": "Personal: Abwesenheitsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-172",
@@ -2994,8 +2194,8 @@
    "abbildung": "Abb. 3.172",
    "titel": "Personal: Produktivitätsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-173",
@@ -3004,8 +2204,8 @@
    "abbildung": "Abb. 3.173",
    "titel": "Personal: Qualifikationsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-174",
@@ -3014,8 +2214,8 @@
    "abbildung": "Abb. 3.174",
    "titel": "Personal: Altersstrukturanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-175",
@@ -3024,8 +2224,8 @@
    "abbildung": "Abb. 3.175",
    "titel": "Personal: Betriebszugehörigkeitsstrukturanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-176",
@@ -3034,8 +2234,8 @@
    "abbildung": "Abb. 3.176",
    "titel": "Personal: Berufs- und Tätigkeitsanalyse",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-177",
@@ -3044,12 +2244,12 @@
    "abbildung": "Abb. 3.177",
    "titel": "Personalkostenanalyse: Soll-Ist-Vergleich, Struktur und Entwicklung",
    "art": "Dashboard/Visual",
-   "status": "offen",
-   "kommentar": "Neu aufgenommen aus der Datei zu Kap. 3.9 (5. Auflage); Neubau im Buchstil folgt."
+   "status": "zur Prüfung",
+   "kommentar": "Neu im Buchstil gebaut (Cockpit Kap. 3.9, gemeinsames Unternehmensmodell, Stand 30.06.2027); Hinweise und Rückfragen in der Inventur."
   },
   {
    "schluessel": "abb-3-9-8-a",
-   "nach": "folie-092",
+   "nach": "abb-3-177",
    "kapitel": "3",
    "abbildung": "Abb. 3.9.8.a",
    "titel": "Balanced Chance and Cyber-Risk Card mit Kennzahlen je Perspektive und Führungsebene",

@@ -796,7 +796,7 @@ for(const btn of $$('.abst-speichern')) btn.addEventListener('click',async()=>{
     const j=await senden({aktion:'speichern',schluessel:k.id,status:STATUSTEXT[key],kommentar:text,autor:nutzer.name,passwort:nutzer.pw});
     if(!j.ok) throw new Error(j.fehler||'Fehler');
     eintragZeigen(k.id,j.eintrag); $('.abst-text',k).value=''; m.textContent='gespeichert'; zaehlen();
-  }catch(e){m.className='abst-meldung fehler'; m.textContent='nicht gespeichert: '+e.message;}
+  }catch(e){m.className='abst-meldung fehler'; m.textContent='nicht gespeichert: '+e.message+(/nicht in der Tabelle/.test(e.message)?' – die Zeile legt der automatische Abgleich an (alle 5 Minuten); den Text bitte kopieren und später erneut speichern.':'');}
   finally{btn.disabled=false;}
 });
 if(!WEBAPP){$('#abst-login').disabled=true; $('#abst-login').title='Die Web-App ist noch nicht eingerichtet';}

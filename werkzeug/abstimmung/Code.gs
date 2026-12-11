@@ -39,6 +39,7 @@ const STATUSWERTE = ['offen', 'zur Prüfung', 'Revision', 'Nächste Version', 'K
 const UMSTELLUNG = { 'in Arbeit': 'offen', 'Änderung nötig': 'Revision' };
 const SP = { schluessel: 1, status: 6, kommentare: 7, von: 8, am: 9 };   // Spalten, 1-basiert
 const ZONE = 'Europe/Berlin';
+const LAUFZEIT_MS = 240000;              // Zeilenanlage je Lauf höchstens 4 Minuten (Grenze 6 Minuten)
 
 /* ---------------- Web-App ---------------- */
 
@@ -167,44 +168,51 @@ function rueckmeldungenUebernehmen() {
         }
         blatt.getRange(zeile, SP.von).setValue('Claude');
         blatt.getRange(zeile, SP.am).setValue(new Date());
+        erledigt.push(r.id);            // nur wenn die Zeile existiert – sonst beim nächsten Lauf erneut
       }
-      erledigt.push(r.id);
     });
     SpreadsheetApp.flush();
   } finally {
     sperre.releaseLock();
+    merken();                           // auch nach einem Fehler: Erledigtes nicht doppelt eintragen
   }
-  merken();
 }
 
 // Neue Abbildungen (z. B. 3.9.8.a): Zeile anlegen, wenn der Schlüssel noch fehlt – hinter der Zeile „nach“
 // (sonst am Ende); Format und Auswahlliste kommen von der Zeile darüber. Wiederholt unschädlich.
+// Schlüssel einmal lesen, Zeilen der Reihe nach einfügen; nach LAUFZEIT_MS abbrechen, der Rest folgt beim nächsten
+// Lauf (Grenze für ein Skript: 6 Minuten). Fehlt die Zeile „nach“ (noch) in der Tabelle, kommt die neue ans Ende.
 function zeilenAnlegen_(liste) {
   if (!liste.length) return;
+  const start = Date.now();
   const sperre = LockService.getScriptLock();
   if (!sperre.tryLock(20000)) return;
+  let angelegt = 0;
   try {
     const blatt = blatt_();
     const heute = Utilities.formatDate(new Date(), ZONE, 'dd.MM.yyyy');
-    liste.forEach(r => {
-      if (!r || !r.schluessel) return;
-      const n = blatt.getLastRow() - 1;
-      const schluessel = n > 0 ? blatt.getRange(2, SP.schluessel, n, 1).getValues().map(z => String(z[0])) : [];
-      if (schluessel.indexOf(String(r.schluessel)) >= 0) return;
+    const n = blatt.getLastRow() - 1;
+    const schluessel = n > 0 ? blatt.getRange(2, SP.schluessel, n, 1).getValues().map(z => String(z[0])) : [];
+    for (const r of liste) {
+      if (Date.now() - start > LAUFZEIT_MS) break;
+      if (!r || !r.schluessel || schluessel.indexOf(String(r.schluessel)) >= 0) continue;
       const i = r.nach ? schluessel.indexOf(String(r.nach)) : -1;
-      const nach = i >= 0 ? i + 2 : blatt.getLastRow();
+      const nach = i >= 0 ? i + 2 : schluessel.length + 1;         // Zeilennummer der Vorgängerzeile
       blatt.insertRowAfter(nach);
       const zeile = nach + 1;
+      schluessel.splice(zeile - 2, 0, String(r.schluessel));
       const status = STATUSWERTE.indexOf(r.status) >= 0 ? r.status : 'offen';
       const text = bereinigen_(r.kommentar).replace(/\s+/g, ' ').slice(0, 2000);
       const kapitel = /^\d+$/.test(String(r.kapitel)) ? Number(r.kapitel) : bereinigen_(r.kapitel);
       blatt.getRange(zeile, 1, 1, SP.am).setValues([[String(r.schluessel), kapitel, bereinigen_(r.abbildung),
         bereinigen_(r.titel), bereinigen_(r.art), status, text ? heute + ' Claude: ' + text : '', 'Claude', new Date()]]);
       vormerken_(blatt, zeile, status, text, 'Claude');
-    });
+      angelegt++;
+    }
     SpreadsheetApp.flush();
   } finally {
     sperre.releaseLock();
+    if (angelegt) console.log('Neue Zeilen angelegt: ' + angelegt);
   }
 }
 
@@ -236,15 +244,28 @@ function mailAn_() {
 // Neue Fassung in die Warteschlange (Skripteigenschaft) legen; je Abbildung zählt der letzte Stand.
 function vormerken_(blatt, zeile, status, text, wer) {
   if (MAIL_STATUS.indexOf(status) < 0 || !mailAn_()) return;
-  const kopf = blatt.getRange(1, 1, 1, blatt.getLastColumn()).getValues()[0].map(String);
-  const werte = blatt.getRange(zeile, 1, 1, blatt.getLastColumn()).getValues()[0];
-  const feld = name => { const i = kopf.indexOf(name); return i >= 0 ? String(werte[i] || '') : ''; };
-  const eigenschaften = PropertiesService.getScriptProperties();
-  const liste = JSON.parse(eigenschaften.getProperty('mail_warteschlange') || '[]')
-    .filter(x => x.schluessel !== String(werte[SP.schluessel - 1]));
-  liste.push({ schluessel: String(werte[SP.schluessel - 1]), abbildung: feld('Abbildung'), titel: feld('Titel'),
-               status: status, text: String(text || '').slice(0, 600), wer: wer, zeit: Date.now() });
-  eigenschaften.setProperty('mail_warteschlange', JSON.stringify(liste.slice(-60)));
+  try {                                 // die Benachrichtigung darf das Speichern nie verhindern
+    const kopf = blatt.getRange(1, 1, 1, blatt.getLastColumn()).getValues()[0].map(String);
+    const werte = blatt.getRange(zeile, 1, 1, blatt.getLastColumn()).getValues()[0];
+    const feld = name => { const i = kopf.indexOf(name); return i >= 0 ? String(werte[i] || '') : ''; };
+    const eigenschaften = PropertiesService.getScriptProperties();
+    const liste = JSON.parse(eigenschaften.getProperty('mail_warteschlange') || '[]')
+      .filter(x => x.schluessel !== String(werte[SP.schluessel - 1]));
+    liste.push({ schluessel: String(werte[SP.schluessel - 1]), abbildung: feld('Abbildung'),
+                 titel: feld('Titel').slice(0, 90), status: status, text: String(text || '').slice(0, 200), wer: wer,
+                 zeit: Date.now() });
+    // Eine Skripteigenschaft fasst höchstens 9 KB (Bytes, Umlaute zählen doppelt): Älteste Einträge fallen
+    // heraus und zählen in der Mail nur noch als „weitere Abbildungen“.
+    let weitere = Number(eigenschaften.getProperty('mail_weitere') || 0);
+    while (liste.length > 1 && Utilities.newBlob(JSON.stringify(liste)).getBytes().length > 8000) {
+      liste.shift();
+      weitere++;
+    }
+    eigenschaften.setProperty('mail_warteschlange', JSON.stringify(liste));
+    eigenschaften.setProperty('mail_weitere', String(weitere));
+  } catch (err) {
+    console.error(err);
+  }
 }
 
 // Gesammelte Mail verschicken, sobald MAIL_RUHE_MIN Minuten lang nichts Neues dazugekommen ist (sofort = true: gleich).
@@ -253,34 +274,37 @@ function benachrichtigen_(sofort) {
   const eigenschaften = PropertiesService.getScriptProperties();
   const liste = JSON.parse(eigenschaften.getProperty('mail_warteschlange') || '[]');
   if (!liste.length) return;
-  if (!an) { eigenschaften.deleteProperty('mail_warteschlange'); return; }
+  if (!an) { eigenschaften.deleteProperty('mail_warteschlange'); eigenschaften.deleteProperty('mail_weitere'); return; }
   const juengste = Math.max.apply(null, liste.map(x => x.zeit || 0));
   if (!sofort && Date.now() - juengste < MAIL_RUHE_MIN * 60000) return;
   if (MailApp.getRemainingDailyQuota() < 1) return;
 
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   liste.sort((a, b) => String(a.abbildung).localeCompare(String(b.abbildung), 'de', { numeric: true }));
-  const betreff = liste.length === 1
+  const weitere = Number(eigenschaften.getProperty('mail_weitere') || 0);
+  const betreff = liste.length + weitere === 1
     ? `${liste[0].abbildung || liste[0].schluessel}: ${liste[0].status === 'Nächste Version' ? 'überarbeitete' : 'neue'} Fassung zur Durchsicht`
-    : `${liste.length} Abbildungen zur Durchsicht`;
+    : `${liste.length + weitere} Abbildungen zur Durchsicht`;
   const zeilenText = liste.map(x => `- ${x.abbildung || x.schluessel} ${x.titel} – ${x.status}` +
     (x.text ? `\n  ${x.wer}: ${x.text}` : '') + `\n  ${INVENTUR}#${x.schluessel}`);
   const zeilenHtml = liste.map(x => `<li style="margin:0 0 10px"><a href="${INVENTUR}#${encodeURIComponent(x.schluessel)}">` +
     `<b>${esc(x.abbildung || x.schluessel)}</b> ${esc(x.titel)}</a> – ${esc(x.status)}` +
     (x.text ? `<br><span style="color:#5A5F64">${esc(x.wer)}: ${esc(x.text)}</span>` : '') + '</li>');
+  const mehr = weitere ? `Dazu ${weitere} weitere Abbildungen – alle in der Inventur.` : '';
   const fuss = 'Durchsicht und Kommentare in der Inventur (Bearbeiten) oder in der Tabelle. ' +
     'Änderungswünsche als Kommentar schreiben und den Status auf „Revision“ setzen.';
   MailApp.sendEmail({
     to: an,
     subject: '[Abbildungsinventur 6. Auflage] ' + betreff,
     name: 'Abbildungsinventur 6. Auflage',
-    body: 'Neue Fassungen in der Abbildungsinventur:\n\n' + zeilenText.join('\n\n') + '\n\n' + fuss + '\n' + INVENTUR,
+    body: 'Neue Fassungen in der Abbildungsinventur:\n\n' + zeilenText.join('\n\n') + (mehr ? '\n\n' + mehr : '') + '\n\n' + fuss + '\n' + INVENTUR,
     htmlBody: '<div style="font-family:Arial,sans-serif;font-size:14px;color:#1A1A1A">' +
       '<p>Neue Fassungen in der <a href="' + INVENTUR + '">Abbildungsinventur der 6. Auflage</a>:</p>' +
-      '<ul style="padding-left:18px">' + zeilenHtml.join('') + '</ul>' +
+      '<ul style="padding-left:18px">' + zeilenHtml.join('') + '</ul>' + (mehr ? '<p>' + esc(mehr) + '</p>' : '') +
       '<p style="color:#5A5F64;font-size:13px">' + esc(fuss) + '</p></div>',
   });
   eigenschaften.deleteProperty('mail_warteschlange');
+  eigenschaften.deleteProperty('mail_weitere');
 }
 
 // Gesammelte Benachrichtigung sofort schicken, ohne die Ruhezeit abzuwarten (Funktion auswählen und ausführen).

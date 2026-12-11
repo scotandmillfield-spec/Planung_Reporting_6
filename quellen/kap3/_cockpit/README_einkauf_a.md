@@ -54,7 +54,22 @@ Hinweise: Die Originale nannten 209 T€ EK-Volumen je Mitarbeiter und 8,42 € 
 nicht zu einem EK-Volumen von 71 Mio. € im Halbjahr und 10 FTE im Einkauf. Lieferzeit 20,1 Tage (README des
 Basismodells nennt 20,2 Tage aus dem Original; berechnet ergibt sich 20,15 Tage).
 
-## 4 Seiten des Pakets einkauf_a
+## 4 Ergänzungen für einkauf_b (3.144–3.149, im selben Modul)
+
+- `KALK_ZINS` = 8 % p. a. (kalkulatorischer Zinssatz für Kapitalbindungskosten), `ZIELE_EINKAUF` = Reklamationsquote
+  Lieferanten 10 %, Rücklaufquote 2 % (Annahmen; das Basismodell hat dafür keine Ziele).
+- `kennzahlen_einkauf` liefert im Ist/Vorjahr zusätzlich `lieferungen`, `reklamationen`, `reklamationsquote`
+  (reklamierte / alle Lieferungen), `gutschrift` (= Wert der Rücklieferungen zu EK-Netto) und `ruecklaufquote`
+  (Gutschrift / EK-Volumen). Jan–Jun 2027: 17,9 % und 3,3 % (Vorjahr 15,6 % und 2,5 %).
+- `lager_kennzahlen(M, X, sz, monate, lager=None, wg=None, artikel=None)` – RHB-Bestand der Artikel mit Lager:
+  Bestand Ende/Anfang/Ø (T€, = Bilanz RHB im Ist), Verbrauchs- und Zugangswert, Umschlag (annualisiert), Lagerdauer
+  (365 / Umschlag), Reichweite (Bestand / Verbrauchswert des letzten Monats × Kalendertage), Kapitalbindungskosten.
+  Jan–Jun 2027: Ende 7.815 T€, Ø 9.143 T€, Umschlag 9,4, Lagerdauer 38,7 Tage, Reichweite 33,3 Tage, 366 T€ (Plan 349).
+- Gutschriftenquote (Seite 3.149) = Gutschriften / Bestellwert der reklamierten Lieferungen (einkauf.bestellungen) =
+  18,9 %; Preis-/Mengeneffekt (3.144) je Artikel: Mengeneffekt = Δ Menge × Vergleichspreis, Preiseffekt = Δ Preis ×
+  Ist-Menge (Summe = Δ EK-Volumen).
+
+## 5 Seiten der Pakete einkauf_a und einkauf_b
 
 | Abb. | Seite | Datenschnitte | Inhalt |
 |---|---|---|---|
@@ -64,9 +79,16 @@ Basismodells nennt 20,2 Tage aus dem Original; berechnet ergibt sich 20,15 Tage)
 | 3.141 | XYZ-Analyse | Warengruppe, Lager | je Klasse Monatsverbrauch eines Artikels und Artikelliste mit Variationskoeffizient |
 | 3.142 | Geo- und Strukturanalysen | Kennzahl (Kreuzfilter) | Kachelkarte der Regionen wie 3.112, Warengruppen, Lieferantenklassen A/B/C |
 | 3.143 | Einkäuferanalyse | Warengruppe, Lieferantenland, Monat | EK-Volumen je Monat und kumuliert; Einkäufergruppe › Einkäufer mit Bestellungen und Saving |
+| 3.144 | Einkaufspreisanalyse | Einkäufer, Lieferantenland, Vergleich, Artikel | Ø EK-Netto-Preis je Monat (Zink mit Börsenpreis), Brücke Menge/Preis, Warengruppe › Artikel |
+| 3.145 | Konditionenanalyse | Einkäufer, Lieferantenland, Zeitraum | Wasserfall Saving/Skonto/Bonus, Quoten als Bullet-Charts, Warengruppe › Lieferant |
+| 3.146 | Lieferantenanalyse | Warengruppe, Einkäufer, Lieferantenland, Monat | EK-Volumen kumuliert, Portfolio Liefertreue/Reklamationsquote, Lieferanten mit Drill-down |
+| 3.147 | Lageranalyse | Lager, Warengruppe, Stichtag | RHB-Bestand und Reichweite je Monat, Lagerkennzahlen, Warengruppe › Artikel |
+| 3.148 | Liefertreue | Warengruppe, Einkäufer, Lieferant, Monat | Bullet-Charts, Liefertreue je Monat, Bestellungen (Einzelsätze) |
+| 3.149 | Lieferqualität | Warengruppe, Einkäufer, Lieferantenland | Reklamations-, Rücklauf-, Gutschriftenquote je Monat, Lieferanten |
 
 Gemeinsame Festlegungen für die Einkaufsseiten: EK-Volumen als Kostenblock (ΔPL/ΔVJ: Anstieg rot); Einheiten T€ in
 Tabellen, Mio. € in Diagrammen; Zeitraum Januar–Juni 2027, Forecast Juli–Dezember aus `zeilen_fc`; Lager über
 `lager` je Einkaufsartikel; Lieferantenklassen über `abc_klassen` (EK-Volumen Januar–Juni 2027).
 Wünsche an das Basismodell: Verbrauchsschwankung nach `xyz_vorgabe` im Modell selbst; Polyamid-Granulat (E06) hat
-keinen Bedarf (in keinem Materialmix); Namensdopplung „Frau Dorn“ (Einkäuferin und Leiterin Kostenstelle 1200).
+keinen Bedarf (in keinem Materialmix); Namensdopplung „Frau Dorn“ (Einkäuferin und Leiterin Kostenstelle 1200);
+Plan-Bestand je Artikel (30.06.: 7,83 Mio. €) ≠ Plan-Bilanz RHB (7,45 Mio. €); keine offenen Bestellungen zum Stichtag.

@@ -37,6 +37,10 @@ REGION_LAENDER = {0: ["SH", "HH", "HB", "NI", "MV"], 1: ["NW"], 2: ["HE", "RP", 
 # Lage der Regionen in einer Kachelkarte (Zeile, Spalte) – grob geografisch, DACH
 REGION_KACHEL = {0: (0, 1), 1: (1, 0), 2: (1, 1), 3: (1, 2), 4: (2, 1), 5: (3, 2), 6: (3, 0)}
 
+# Ergänzungen für die Seiten 3.144–3.149 (Paket einkauf_b, im selben Modul)
+KALK_ZINS = 0.08                    # kalkulatorischer Zinssatz p. a. für Kapitalbindungskosten der RHB-Bestände
+ZIELE_EINKAUF = {"reklamationsquote_lieferanten": 0.10, "ruecklaufquote": 0.02}   # Annahmen, Ziele 2027
+
 SPALTEN_FC = ["szenario", "monat", "lieferant", "einkaufsartikel", "menge", "verhandlungsbasis", "ek_netto", "skonto",
               "bonus", "ek_nn"]
 # Streuung der Lagerentnahmen um den Bedarf je XYZ-Verhalten der Stammdaten (xyz_vorgabe)
@@ -216,6 +220,11 @@ def kennzahlen_einkauf(M, X, sz="ist", monate=range(36, 42), wg=None, einkaeufer
     if ist_zeilen and zz:
         k["liefertreue"] = sum(z[12] for z in zz) / sum(z[11] for z in zz)
         k["lieferzeit"] = sum(z[13] for z in zz) / sum(z[11] for z in zz)
+        k["lieferungen"] = sum(z[11] for z in zz)
+        k["reklamationen"] = sum(z[14] for z in zz)
+        k["reklamationsquote"] = k["reklamationen"] / k["lieferungen"]
+        k["gutschrift"] = sum(z[16] for z in zz)                    # = Wert der Rücklieferungen zu EK-Netto
+        k["ruecklaufquote"] = k["gutschrift"] / k["ek_volumen"] if k["ek_volumen"] else None
     if fw is None and fb is None and fl is None and fa is None:
         ms = [m - 12 for m in monate] if sz == "vj" else list(monate)
         r = "plan" if sz == "plan" else "ist"
@@ -223,6 +232,35 @@ def kennzahlen_einkauf(M, X, sz="ist", monate=range(36, 42), wg=None, einkaeufer
         k["fte_einkauf"] = sum(X["fte_einkauf"][r][m] for m in ms) / len(ms)
         k["ek_volumen_je_fte"] = k["ek_volumen"] / k["fte_einkauf"]
         k["kosten_je_bestellung"] = k["kosten_einkauf"] * 1000 / k["bestellungen"] if k["bestellungen"] else None
+    return k
+
+
+def lager_kennzahlen(M, X, sz="ist", monate=range(36, 42), lager=None, wg=None, artikel=None):
+    """RHB-Bestand (nur Einkaufsartikel mit Lager) eines Zeitraums. sz: 'ist' (inkl. Forecast ab Juli 2027 in
+    denselben Reihen), 'plan', 'vj'. Bestand = Monatsende zu EK-NN (T€) wie im Basismodell (= Bilanzposition RHB im
+    Ist); Verbrauchswert = Verbrauch × EK-NN-Preis des Monats. Umschlagshäufigkeit annualisiert, Lagerdauer = 365 /
+    Umschlag, Reichweite = Bestand Ende / Verbrauchswert des letzten Monats × Kalendertage, Kapitalbindungskosten =
+    Ø Bestand × KALK_ZINS × Monate / 12. Filter: Lager-Index, Warengruppe, Einkaufsartikel (Index oder Liste)."""
+    S, E = M["stamm"], M["einkauf"]
+    ms = [m - 12 for m in monate] if sz == "vj" else list(monate)
+    r = "plan" if sz == "plan" else "ist"
+    lst = lambda x: None if x is None else ({x} if isinstance(x, int) else set(x))
+    fl, fw, fa = lst(lager), lst(wg), lst(artikel)
+    arts = [e for e, a in enumerate(S["einkaufsartikel"]) if X["lager"][e] is not None
+            and (fl is None or X["lager"][e] in fl) and (fw is None or a["wg"] in fw) and (fa is None or e in fa)]
+    bw, V, P = E["bestand_wert"][r], E["verbrauch"][r], E["preis_ek_nn"][r]
+    ende = sum(bw[e][ms[-1]] for e in arts)
+    anfang = sum(bw[e][ms[0] - 1] for e in arts) if ms[0] > 0 else sum(bw[e][ms[0]] for e in arts)
+    oe = (anfang + sum(bw[e][m] for e in arts for m in ms)) / (len(ms) + 1)
+    vw = sum(V[e][m] * P[e][m] / 1000 for e in arts for m in ms)
+    vw_letzt = sum(V[e][ms[-1]] * P[e][ms[-1]] / 1000 for e in arts)
+    zu = sum(E["zugang"][r][e][m] * P[e][m] / 1000 for e in arts for m in ms)
+    k = {"artikel": arts, "bestand_ende": ende, "bestand_anfang": anfang, "bestand_oe": oe, "verbrauchswert": vw, "zugangswert": zu,
+         "bestand_menge_ende": {e: E["bestand_menge"][r][e][ms[-1]] for e in arts}}
+    k["umschlag"] = vw * 12 / len(ms) / oe if oe else None
+    k["lagerdauer"] = 365 / k["umschlag"] if k["umschlag"] else None
+    k["reichweite"] = ende / vw_letzt * _G["kalendertage"](ms[-1]) if vw_letzt else None
+    k["kapitalbindungskosten"] = oe * KALK_ZINS * len(ms) / 12
     return k
 
 
@@ -269,3 +307,10 @@ if __name__ == "__main__":
             print(f"  {ea['id']} {ea['name'][:26]:26s} VK {f(x['vk'] * 100):>6s} % {x['klasse']} (Vorgabe {ea['xyz_vorgabe']}) "
                   f"Lager {X['lager'][e]}")
     print("Lager je Einkaufsartikel:", Counter(X["lager"]))
+    for sz in ("ist", "plan", "vj"):
+        lk = lager_kennzahlen(M, X, sz, range(36, 42))
+        k = kennzahlen_einkauf(M, X, sz, range(36, 42))
+        print(f"{sz:4s} RHB 30.06.: {f(lk['bestand_ende'], 0)} T€, Ø {f(lk['bestand_oe'], 0)}, Umschlag {f(lk['umschlag'], 1)}, "
+              f"Lagerdauer {f(lk['lagerdauer'], 1)} Tage, Reichweite {f(lk['reichweite'], 1)} Tage, Kapitalbindungskosten "
+              f"{f(lk['kapitalbindungskosten'], 0)} T€" + (f"; Reklamationsquote {f(k['reklamationsquote'] * 100)} %, "
+              f"Rücklaufquote {f(k['ruecklaufquote'] * 100, 2)} %" if "reklamationsquote" in k else ""))

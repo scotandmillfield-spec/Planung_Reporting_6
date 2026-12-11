@@ -44,22 +44,58 @@ def monatserster_tag(m):
 
 
 # =====================================================================================================
+# Angebote, fortgeschrieben über den Stichtag (Abb. 3.115, 3.116)
+# =====================================================================================================
+def angebote():
+    """Angebote aus bereich_vertrieb_a.angebote() plus offene Angebote, die dort fehlen: Gewonnene Angebote entstehen
+    in Teil a aus Kundenaufträgen, und Aufträge mit Eingang nach dem Stichtag gibt es im Basismodell nicht. Ohne
+    Ergänzung fielen Angebotseingang im Juni 2027 und offene Angebote am 30.06.2027 auf etwa ein Viertel. Ergänzt
+    werden Angebote des Vorjahres, die am 30.06.2026 offen waren (Angebotsdatum ≤ Stichtag − 365 < Entscheidung),
+    um 365 Tage verschoben, Wert × 1,06, nur für Kunden, die im Juni 2027 noch Kunde sind, zufällig ausgedünnt, so
+    dass der offene Bestand am 30.06.2027 (mit den offenen Angeboten aus Teil a) dem Bestand am 30.06.2026 entspricht;
+    Status offen, Phase und Wahrscheinlichkeit wie in Teil a. Spalten wie in Teil a; Nummern ab 900001."""
+    if "A" in _C:
+        return _C["A"]
+    MM = M()
+    st = MM["zeit"]["stichtag_tag"]
+    K = MM["stamm"]["kunden"]
+    basis = V["angebote"]()
+    r = rng("angebote_fortschreibung")
+    vj = [z for z in basis["zeilen"] if z[7] is not None and z[4] <= st - 365 < z[7]]
+    n_offen = sum(1 for z in basis["zeilen"] if z[6] == "offen")
+    p = max(0.0, (len(vj) - n_offen) / len(vj))      # offener Bestand am Stichtag = Bestand am Vorjahresstichtag
+    neu = []
+    for z in vj:
+        nr, ki, vk, ag, datum, betrag, status, ent = z[:8]
+        if r.random() >= p or (K[ki]["ende"] is not None and K[ki]["ende"] <= IST - 1):
+            continue
+        alter = st - (datum + 365)
+        ph = 0 if alter < 7 else r.choices(range(3), weights=[1, 4, 5])[0]
+        neu.append([900001 + len(neu), ki, vk, ag, datum + 365, round(betrag * 1.06, 3), "offen", None, 0.0, None, None,
+                    *V["PHASEN"][ph]])
+    zeilen = sorted(basis["zeilen"] + neu, key=lambda z: (z[4], z[1], z[3]))
+    _C["A"] = {"spalten": basis["spalten"], "zeilen": zeilen, "ergaenzt": len(neu)}
+    return _C["A"]
+
+
+# =====================================================================================================
 # Verkaufschancen (Abb. 3.116)
 # =====================================================================================================
 def verkaufschancen():
-    """Verkaufschancen (Produktgeschäft) als Einzelsätze, Beginn ab etwa Mai 2026. Jedes Angebot aus angebote()
-    mit Datum ab 01.07.2026 ist eine Chance, die mindestens die Stufe Angebot erreicht hat (gewonnen = Stufe
+    """Verkaufschancen (Produktgeschäft) als Einzelsätze, Beginn ab etwa September 2025 (vollständig für Abschlüsse ab
+    Januar 2026). Jedes Angebot aus angebote() mit Datum ab 01.11.2025 ist eine Chance, die mindestens die Stufe Angebot erreicht hat (gewonnen = Stufe
     Auftrag, Σ Auftragswert der im Zeitraum gewonnenen Chancen = Auftragseingang). Dazu kommen Chancen, die schon
     in Aufnahme, Selektion oder Projektierung ausscheiden. Am Stichtag noch laufende Chancen sind offen.
     Spalten: nr, kunde, verkaeufer, artikelgruppe, wert (T€), beginn (Tag), stufe (Index der letzten erreichten
     Stufe), status ('gewonnen' | 'verloren' | 'offen'), ende (Tag | None), tage (Verweildauer je Stufe 0–4, None =
-    nicht erreicht), grund, angebot (nr | None), auftragswert (T€, nur gewonnen)."""
+    nicht erreicht), grund, angebot (nr | None), auftragswert (T€, nur gewonnen). Offene Chancen in Aufnahme und
+    Selektion am Stichtag: wie am Vorjahresstichtag (verschoben um 365 Tage, Wert × 1,06)."""
     if "VC" in _C:
         return _C["VC"]
     MM = M()
     AG = MM["stamm"]["artikelgruppen"]
     st = MM["zeit"]["stichtag_tag"]
-    start = monatserster_tag(30)
+    start = monatserster_tag(22)
     r = rng("chancen")
     out = []
 
@@ -67,7 +103,7 @@ def verkaufschancen():
         lang = 14 if AG[ag]["pg"] in (6, 7) else 0          # Linear- und Steuerungsmodule: längere Projektierung
         return [r.randint(1, 8), r.randint(3, 15), r.randint(4, 20) + lang]
 
-    for z in V["angebote"]()["zeilen"]:
+    for z in angebote()["zeilen"]:
         nr, ki, vk, ag, datum, betrag, status, ent, ae, grund = z[:10]
         if datum < start:
             continue
@@ -115,6 +151,27 @@ def verkaufschancen():
             else:
                 out.append([ki, vk, ag, wert, beginn, stufe, "verloren", t, tage,
                             FRUEHE_GRUENDE[r.choices(range(5), weights=[3, 2, 2, 2, 3])[0]], None, 0.0])
+    # offene Chancen der frühen Stufen am Stichtag: Chancen, die am Vorjahresstichtag in Aufnahme oder Selektion
+    # standen, um 365 Tage verschoben (ihre Angebote lägen nach dem Stichtag und fehlen deshalb oben)
+    K = MM["stamm"]["kunden"]
+    t1, zus = st - 365, []
+    for x in out:
+        ki, vk, ag, wert, beginn, stufe, status, ende, tage = x[:9]
+        if beginn > t1 or (ende is not None and ende <= t1) or (K[ki]["ende"] is not None and K[ki]["ende"] <= IST - 1):
+            continue
+        t, pos = beginn, None
+        for sx in range(5):
+            if tage[sx] is None:
+                break
+            if t + tage[sx] > t1:
+                pos = sx
+                break
+            t += tage[sx]
+        if pos not in (0, 1):
+            continue
+        neu_t = [*tage[:pos], max(1, t1 - t)] + [None] * (4 - pos)
+        zus.append([ki, vk, ag, round(wert * 1.06, 3), beginn + 365, pos, "offen", None, neu_t, None, None, 0.0])
+    out += zus
     out.sort(key=lambda x: (x[4], x[0], x[2]))
     _C["VC"] = {"spalten": ["nr", "kunde", "verkaeufer", "artikelgruppe", "wert", "beginn", "stufe", "status", "ende",
                             "tage", "grund", "angebot", "auftragswert"],
@@ -262,16 +319,16 @@ def klasse(tage):
     return next(i for i, (a, b, _) in enumerate(KLASSEN) if a <= tage <= b)
 
 
-def offene_posten():
-    """Offene Rechnungen am 30.06.2027 (Rechnungsdatum ≤ Stichtag, Zahlung offen oder nach dem Stichtag); Σ Betrag =
-    Forderungen aus Lieferungen und Leistungen der Bilanz. Warenrechnungen (WR) aus den Kundenaufträgen (Rechnung =
-    Lieferung), Teilschluss- und Schlussrechnungen (TS, SR) der Objektprojekte.
-    Spalten: typ, nummer, kunde, datum, faellig, betrag (T€), tage (über Fälligkeit, ≤ 0 = nicht fällig),
-    mahnstufe, projekt (Index | None)."""
-    if "OP" in _C:
-        return _C["OP"]
+def offene_posten(stichtag=None):
+    """Offene Rechnungen an einem Stichtag (Tag; Standard 30.06.2027): Rechnungsdatum ≤ Stichtag, Zahlung offen oder
+    nach dem Stichtag. Am 30.06.2027 gilt Σ Betrag = Forderungen aus Lieferungen und Leistungen der Bilanz.
+    Warenrechnungen (WR) aus den Kundenaufträgen (Rechnung = Lieferung), Teilschluss- und Schlussrechnungen (TS, SR)
+    der Objektprojekte. Spalten: typ, nummer, kunde, datum, faellig, betrag (T€), tage (über Fälligkeit, ≤ 0 = nicht
+    fällig), mahnstufe, projekt (Index | None)."""
     MM = M()
-    st = MM["zeit"]["stichtag_tag"]
+    st = MM["zeit"]["stichtag_tag"] if stichtag is None else stichtag
+    if ("OP", st) in _C:
+        return _C[("OP", st)]
     out = []
     for x in MM["vertrieb"]["auftraege"]["zeilen"]:
         if x[8] <= st and (x[10] is None or x[10] > st):
@@ -286,9 +343,38 @@ def offene_posten():
             out.append(["TS" if x[1] == "TSR" else "SR", f"{p['id']}-{lfd[x[0]]:02d}", p["kunde"], x[3], x[4], x[2], t,
                         mahnstufe(t), x[0]])
     out.sort(key=lambda z: (z[2], z[4], z[1]))
-    _C["OP"] = {"spalten": ["typ", "nummer", "kunde", "datum", "faellig", "betrag", "tage", "mahnstufe", "projekt"],
-                "zeilen": out}
-    return _C["OP"]
+    _C[("OP", st)] = {"spalten": ["typ", "nummer", "kunde", "datum", "faellig", "betrag", "tage", "mahnstufe",
+                                  "projekt"], "zeilen": out}
+    return _C[("OP", st)]
+
+
+def forderungen_kunde():
+    """Forderungen aus Lieferungen und Leistungen je Kunde zum Monatsende, Monat 0 … 41 (T€): {kunde: [42 Werte]}.
+    Σ über die Kunden = M["vertrieb"]["forderungen"] (Rechnungen vor 2024 im Anfangsbestand wie im Basismodell)."""
+    if "FK" in _C:
+        return _C["FK"]
+    MM = M()
+    st = MM["zeit"]["stichtag_tag"]
+    posten = [(x[1], x[8], x[10], x[4]) for x in MM["vertrieb"]["auftraege"]["zeilen"] if x[8] <= st] + \
+             [(MM["projekte"][x[0]]["kunde"], x[3], x[5], x[2]) for x in MM["vertrieb"]["projektrechnungen"]["zeilen"]]
+    delta = {}
+    for k, rd, zd, b in posten:
+        mr, mz = monat_von_tag(rd), (monat_von_tag(zd) if zd is not None else N)
+        if mr < 0 and mz < 0:                         # vor 2024 gestellt und bezahlt
+            continue
+        d = delta.setdefault(k, [0.0] * (N + 1))
+        d[max(0, mr)] += b                            # vor 2024 gestellt: Anfangsbestand
+        if mz < N:
+            d[max(0, mz)] -= b
+    out = {}
+    for k, d in delta.items():
+        s, r = 0.0, []
+        for m in range(IST):
+            s += d[m]
+            r.append(round(s, 3))
+        out[k] = r
+    _C["FK"] = out
+    return out
 
 
 def zahlungen():
@@ -329,6 +415,9 @@ def kontrollen():
     soll = sum(int(round(RKM[a][m])) for a in range(len(RKM)) for m in range(36, 42))
     out["abw_reklamationsmenge_2027h1"] = sum(z[6] for z in reklamationen()["zeilen"] if 36 <= z[3] <= 41) - soll
     out["abw_offene_posten_bilanz"] = round(sum(z[5] for z in offene_posten()["zeilen"]) - MM["vertrieb"]["forderungen"][41], 3)
+    FK = forderungen_kunde()
+    out["max_abw_forderungen_kunden"] = round(max(abs(sum(v[m] for v in FK.values()) - MM["vertrieb"]["forderungen"][m])
+                                                  for m in range(IST)), 3)
     return out
 
 
@@ -336,6 +425,10 @@ if __name__ == "__main__":
     import collections
     MM = M()
     print("Kontrollen:", kontrollen())
+    AA = angebote()
+    print(f"Angebote ergänzt {AA['ergaenzt']}; offen 30.06.2027 {sum(1 for z in AA['zeilen'] if z[6] == 'offen')} "
+          f"({sum(z[5] for z in AA['zeilen'] if z[6] == 'offen'):.0f} T€); Eingang Juni 2027 "
+          f"{sum(1 for z in AA['zeilen'] if monat_von_tag(z[4]) == 41)}, Mai {sum(1 for z in AA['zeilen'] if monat_von_tag(z[4]) == 40)}")
     VC = verkaufschancen()["zeilen"]
     e0, e1 = monatserster_tag(36), monatsende_tag(41)
     zu = [z for z in VC if z[7] != "offen" and e0 <= z[8] <= e1]

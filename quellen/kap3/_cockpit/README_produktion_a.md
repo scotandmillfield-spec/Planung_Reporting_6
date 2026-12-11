@@ -95,3 +95,26 @@ Produktionsbedarf = Absatz Forecast + Mindestbestand − Anfangsbestand.
 Produktivquote 72,1 %, Fehlerquote 1,6 % = Anker). Die Qualitätsrate je Anlage ist die des Unternehmens im Monat
 (Basismodell). Werkszuordnung: Artikel nach Endmontage (Antriebe Werk Süd, übrige Werk Nord), Anlagen und
 Kostenstellen nach Standort – Antriebe nutzen Druckguss und Mechanik in Werk Nord.
+
+## 7 Instandhaltung `P["instandhaltung"]` (Abb. 3.131)
+
+`typen` (sechs Wartungstypen), `anlagen[ai]`: `typen` (Anteile der Wartungs- und Inspektionsstunden je Typ),
+`ist`/`plan` je Monat (h): `wartung`, `inspektion` (zusammen = geplante Instandhaltung `wartung` des Basismodells,
+Inspektion 20–32 %), `reparatur` (ungeplant, ≈ 45 % der Störzeit), `stoerzeit`, `stoerungen` (Anzahl), `leerzeit`,
+`schicht`, `plankap`, `belegung`. Störungs- und Instandhaltungsquote = (Störzeit + geplante Instandhaltung) /
+Schichtkapazität (Jan–Jun 2027: 13,4 %).
+
+## 8 Anlagenkosten `P["anlagenkosten"]["anlagen"][ai][sz][art][m]` (T€, Abb. 3.132)
+
+`afa` (Abschreibung der Anlage, Basismodell), `energie` (Energiekosten der Kostenstelle nach kW × Laufzeit),
+`betrieb` (Hilfs- und Betriebsstoffe + Werkzeuge nach Belegungszeit), `instandhaltung` (Fremdinstandhaltung + ILV
+Instandhaltung nach Wartungs-, Inspektions- und Reparaturstunden). Summen je Kostenstelle = Kostenstellenrechnung
+(Abschnitt 3). Jan–Jun 2027: 5,5 Mio. € = 135 € je Belegungsstunde.
+
+## 9 Fehlerfälle `P["fehler"]` (Abb. 3.137)
+
+`kategorien` (Fehlbedienung, Schlechtes Einsatzmaterial, Fehlerhafter Auftrag, Maschineller Fehler), `gruende`
+(neun Fehlergründe mit Kategorie), `zeilen` [monat, produktgruppe, fehlerart (ausschuss, zweite_wahl,
+reklamation), grund, menge (Stück), faelle (Anzahl Fehlermeldungen)] Januar 2026 – Juni 2027. Summe der Mengen je
+Monat, Produktgruppe und Fehlerart = Mengen des Basismodells (Jan–Jun 2027: 162.161 Stück, 1.978 Meldungen).
+2027 mehr Materialfehler (März–Mai) und Störungen von Druckgießzelle und Bearbeitungszentrum.

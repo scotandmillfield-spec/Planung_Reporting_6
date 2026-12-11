@@ -235,6 +235,11 @@ def produktion(M):
                    "hoechstbestand": int(round(A[a]["hoechstbestand_tage"] * ab6 / 30.4)),
                    "losgroesse": A[a]["losgroesse"], "lose": lose[a]})
     out["forecast_q3"] = q3
+
+    # ---------------------------------------------------------------- Erweiterung für Abb. 3.131–3.137
+    out["instandhaltung"] = _instandhaltung(M, seed)
+    out["anlagenkosten"] = _anlagenkosten(M, kosten, ilv, out["instandhaltung"])
+    out["fehler"] = _fehler(M, seed)
     _CACHE[id(M)] = out
     return out
 
@@ -340,6 +345,136 @@ def _fertigungsauftraege(M, seed):
         zeilen.append([f"FA-{jahr % 100}-{nr[jahr]:05d}", a, menge, kst, ai, start, wunsch, ende,
                        start if start <= st else None, ist_ende, fz, fz_i, uz, uz_i, m, status])
     return {"spalten": SPALTEN_FA, "zeilen": zeilen, "ziel_termintreue": TERMINTREUE_ZIEL}
+
+
+# =====================================================================================================
+# Instandhaltung je Anlage (Abb. 3.131): geplante Instandhaltung = Wartung + Inspektion, Reparatur = ungeplant
+# =====================================================================================================
+WARTUNGSTYPEN = ["Reinigungsarbeiten", "Pflegearbeiten", "Erfassen von Messwerten", "Überprüfung von Füllständen",
+                 "Prüfung von Anlagenteilen", "Sonstiges"]
+WARTUNGSTYP_GRUPPE = {0: [.18, .16, .14, .14, .28, .10], 1: [.24, .20, .12, .10, .24, .10], 2: [.30, .18, .16, .10, .16, .10],
+                      3: [.22, .24, .10, .08, .26, .10], 4: [.22, .24, .10, .08, .26, .10], 5: [.12, .10, .34, .06, .28, .10]}
+REPARATUR_ANTEIL = 0.45            # Anteil der Reparatur an der Störzeit (Rest: Warten auf Instandhalter, Material, Anlauf)
+
+
+def _instandhaltung(M, seed):
+    """Je Anlage und Monat (h): wartung, inspektion (= geplante Instandhaltung des Basismodells, Feld 'wartung'),
+    reparatur (= 45 % der Störzeit, je Anlage leicht gestreut), stoerzeit, stoerungen, leerzeit; 'ist' Monat 0–47
+    (ab 42 Forecast), 'plan' 0–47. Wartungstypen: Anteile der Wartungs- und Inspektionsstunden je Anlage."""
+    S = M["stamm"]
+    AZ = M["produktion"]["anlagen"]
+    r = _rng("instandhaltung", seed)
+    out = {"typen": WARTUNGSTYPEN, "anlagen": []}
+    for ai, an in enumerate(S["anlagen"]):
+        insp = 0.26 + r.uniform(-0.06, 0.06)
+        rep = REPARATUR_ANTEIL * (1 + r.uniform(-0.12, 0.12))
+        basis = WARTUNGSTYP_GRUPPE[an["gruppe"]]
+        w = [max(0.02, b * (1 + r.uniform(-0.2, 0.2))) for b in basis]
+        typen = [round(x / sum(w), 4) for x in w]
+        e = {"typen": typen}
+        for sz in ("ist", "plan"):
+            T = AZ[sz]
+            e[sz] = {"wartung": [round(T["wartung"][ai][m] * (1 - insp), 2) for m in range(len(T["wartung"][ai]))],
+                     "inspektion": [round(T["wartung"][ai][m] * insp, 2) for m in range(len(T["wartung"][ai]))],
+                     "reparatur": [round(T["stoerzeit"][ai][m] * rep, 2) for m in range(len(T["wartung"][ai]))],
+                     "stoerzeit": [round(v, 2) for v in T["stoerzeit"][ai]], "stoerungen": list(T["stoerungen"][ai]),
+                     "leerzeit": [round(v, 2) for v in T["leerzeit"][ai]], "schicht": [round(v, 2) for v in T["schicht"][ai]],
+                     "plankap": [round(v, 2) for v in T["plankap"][ai]], "belegung": [round(v, 2) for v in T["belegung"][ai]]}
+        out["anlagen"].append(e)
+    return out
+
+
+# =====================================================================================================
+# Anlagenkosten je Anlage (Abb. 3.132): Abschreibung, Energie, Betriebsstoffe/Werkzeuge, Instandhaltung
+# =====================================================================================================
+def _anlagenkosten(M, kosten, ilv, ih):
+    """Je Anlage und Monat (T€), 'ist' (ab Juli 2027 Forecast) und 'plan': afa (Anlagenabschreibung des Basismodells),
+    energie (Energiekosten der Kostenstelle nach kW × Laufzeit), betrieb (Hilfs- und Betriebsstoffe, Werkzeuge nach
+    Belegungszeit), instandhaltung (Fremdinstandhaltung der Kostenstelle + ILV Instandhaltung nach Wartungs- +
+    Reparaturstunden). Summen je Kostenstelle = Kostenstellenrechnung (Kostenarten EN, BS, WZ, IH, ILV ih)."""
+    S = M["stamm"]
+    AN = S["anlagen"]
+    AZ = M["produktion"]["anlagen"]
+    afa = M["produktion"]["afa_anlagen"]
+    N = len(M["zeit"]["monate"])
+    out = {"anlagen": [{sz: {k: [0.0] * N for k in ("afa", "energie", "betrieb", "instandhaltung")} for sz in ("ist", "plan")}
+                       for _ in AN]}
+    for sz in ("ist", "plan"):
+        for kst in FERT_KST:
+            ais = [ai for ai, an in enumerate(AN) if an["kst"] == kst]
+            K = kosten[sz][kst]
+            for m in range(N):
+                summe = lambda ka: sum(K[ka][m]) if ka in K else 0.0
+                schl = {"energie": [AN[ai]["kw"] * AZ[sz]["laufzeit"][ai][m] for ai in ais],
+                        "betrieb": [AZ[sz]["belegung"][ai][m] for ai in ais],
+                        "instandhaltung": [ih["anlagen"][ai][sz]["wartung"][m] + ih["anlagen"][ai][sz]["inspektion"][m] +
+                                           ih["anlagen"][ai][sz]["reparatur"][m] for ai in ais]}
+                betrag = {"energie": summe("EN"), "betrieb": summe("BS") + summe("WZ"),
+                          "instandhaltung": summe("IH") + ilv[sz][kst]["ih"][m]}
+                for k, sl in schl.items():
+                    s = sum(sl)
+                    for j, ai in enumerate(ais):
+                        out["anlagen"][ai][sz][k][m] = betrag[k] * sl[j] / s if s else 0.0
+                for ai in ais:
+                    out["anlagen"][ai][sz]["afa"][m] = afa[ai][m]
+    for e in out["anlagen"]:
+        for sz in e:
+            for k in e[sz]:
+                e[sz][k] = [round(v, 3) for v in e[sz][k]]
+    return out
+
+
+# =====================================================================================================
+# Fehlerfälle (Abb. 3.137): fehlerhafte Mengen je Produktgruppe, Monat, Fehlerart und Fehlergrund
+# =====================================================================================================
+FEHLERKATEGORIEN = [("Fehlbedienung", ["Teil falsch eingesetzt", "Vorgang zu spät beendet", "Fehlende Eingangskontrolle"]),
+                    ("Schlechtes Einsatzmaterial", ["Vorgang zu schnell ausgelöst", "Lieferantenproblem"]),
+                    ("Fehlerhafter Auftrag", ["Fehlende Information"]),
+                    ("Maschineller Fehler", ["Störung Druckgießzelle", "Störung Bearbeitungszentrum", "Stromausfall"])]
+# Grundgewicht je Fehlerart (Ausschuss, 2. Wahl, Reklamation) und Fehlergrund (Reihenfolge wie oben, 9 Gründe)
+FEHLER_GEWICHT = {"ausschuss": [.10, .06, .04, .16, .14, .02, .22, .18, .08],
+                  "zweite_wahl": [.16, .12, .06, .14, .16, .04, .14, .14, .04],
+                  "reklamation": [.18, .08, .16, .06, .12, .22, .08, .08, .02]}
+
+
+def _fehler(M, seed):
+    """Zeilen [monat, produktgruppe, fehlerart, grund, menge, faelle]: Ausschuss, 2. Wahl und Reklamationen (Stück) der
+    Artikel einer Produktgruppe je Monat (Januar 2026 – Juni 2027), verteilt auf neun Fehlergründe; Summe je Monat,
+    Produktgruppe und Fehlerart = Mengen des Basismodells. 2027 steigen Materialfehler (Zink, März–Mai) und Störungen
+    der Druckgießzelle 2 und des Bearbeitungszentrums 1. faelle = Anzahl Fehlermeldungen (Menge / Ø Stück je Meldung)."""
+    S = M["stamm"]
+    A = S["artikel"]
+    Q = M["produktion"]["mengen"]["ist"]
+    r = _rng("fehler", seed)
+    gruende = [(ki, g) for ki, (_, gs) in enumerate(FEHLERKATEGORIEN) for g in gs]
+    zeilen = []
+    for m in range(24, 42):
+        jahr, mo = 2024 + m // 12, m % 12
+        for pg in range(len(S["produktgruppen"])):
+            arts = [a for a in range(len(A)) if A[a]["pg"] == pg]
+            for fa, gew in FEHLER_GEWICHT.items():
+                menge = sum(Q[fa][a][m] for a in arts)
+                if menge <= 0:
+                    continue
+                w = list(gew)
+                if jahr == 2027:
+                    w[3] *= 1.0 + (1.2 if 2 <= mo <= 4 else 0.4)       # Vorgang zu schnell ausgelöst (Zinklegierung)
+                    w[4] *= 1.5                                          # Lieferantenproblem
+                    w[6] *= 1.0 + (1.0 if mo >= 3 else 0.3)             # Störung Druckgießzelle 2
+                    w[7] *= 1.4
+                w = [x * (1 + r.uniform(-0.25, 0.25)) for x in w]
+                s = sum(w)
+                rest = menge
+                stueck = max(1.0, sum(A[a]["losgroesse"] for a in arts) / len(arts) * 0.04)
+                for j, (ki, g) in enumerate(gruende):
+                    q = rest if j == len(gruende) - 1 else int(round(menge * w[j] / s))
+                    q = max(0, min(q, rest))
+                    rest -= q
+                    if q:
+                        zeilen.append([m, pg, fa, j, q, max(1, int(round(q / stueck)))])
+    return {"kategorien": [k for k, _ in FEHLERKATEGORIEN], "gruende": [{"kategorie": ki, "name": g} for ki, g in gruende],
+            "fehlerarten": {"ausschuss": "Ausschuss", "zweite_wahl": "2. Wahl", "reklamation": "Reklamation"},
+            "spalten": ["monat", "produktgruppe", "fehlerart", "grund", "menge", "faelle"], "zeilen": zeilen}
 
 
 # =====================================================================================================

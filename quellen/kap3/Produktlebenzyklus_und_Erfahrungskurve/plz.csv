@@ -1,0 +1,681 @@
+﻿Business_Unit;Artikel;Bezeichnung;Phase;Alter_Jahre;Markteinfuehrung;Entwicklungskosten_TEUR;Jahr;Art;Umsatz_TEUR;DB_I_TEUR;Menge_kumuliert_Stueck;Ergebnis_kumuliert_TEUR;Stueckkosten_variabel_EUR;Lernkurve_85_EUR
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2021;Ist (Anlaufkurve);130,2;16,4;1102;-2785,7;245,09;245,09
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2022;Ist (Anlaufkurve);1578,8;198,3;14458;-2587,4;134,02;134,02
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2023;Ist (Anlaufkurve);3887,6;732,2;47347;-1855,2;101,48;101,48
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2024;Ist;6585,6;1378,3;103226;-476,9;84,53;84,53
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2025;Ist;6391,9;1444,6;157135;967,8;85,22;76,60
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2026;Ist;7398,6;1682,8;216583;2650,5;87,27;71,05
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2027;Ist Jan–Jun + Forecast;7718,0;1593,5;278090;4244,0;92,65;67,00
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2028;Plan;8489,9;1995,4;349914;6239,4;;
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2029;Plan;9338,8;2194,9;428920;8434,4;;
+Möbelantriebe;AT10;Hubsäule zweistufig;Wachstum;6,0;2021,5;2802,0;2030;Plan;10272,7;2414,4;515826;10848,8;;
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2019;Ist (Anlaufkurve);185,5;24,3;1193;-1496,0;298,05;298,05
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2020;Ist (Anlaufkurve);773,6;101,5;6168;-1394,5;202,76;202,76
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2021;Ist (Anlaufkurve);1503,0;295,9;15833;-1098,6;162,55;162,55
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2022;Ist (Anlaufkurve);2327,7;458,2;30801;-640,4;139,06;139,06
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2023;Ist (Anlaufkurve);3227,0;635,3;51553;-5,1;123,24;123,24
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2024;Ist;4188,9;916,3;78773;911,2;111,58;111,58
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2025;Ist;4326,1;1001,9;106161;1913,0;112,66;104,04
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2026;Ist;4509,2;1032,0;134085;2945,1;115,50;98,50
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2027;Ist Jan–Jun + Forecast;4631,7;959,8;162340;3904,9;122,47;94,18
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2028;Plan;4724,3;1117,5;192720;5022,3;;
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2029;Plan;4818,8;1139,8;223707;6162,1;;
+Möbelantriebe;AT11;Hubsäule dreistufig;Reife;8,5;2019,0;1520,3;2030;Plan;4915,2;1162,6;255315;7324,7;;
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2018;Ist (Anlaufkurve);139,9;14,3;1473;-1061,2;210,73;210,73
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2019;Ist (Anlaufkurve);583,5;59,9;7619;-1001,4;143,36;143,36
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2020;Ist (Anlaufkurve);1133,5;174,4;19558;-827,0;114,93;114,93
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2021;Ist (Anlaufkurve);1755,5;270,1;38048;-556,9;98,32;98,32
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2022;Ist (Anlaufkurve);2433,8;374,4;63682;-182,4;87,14;87,14
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2023;Ist (Anlaufkurve);3159,2;486,1;96957;303,6;78,96;78,96
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2024;Ist;3925,4;671,0;138847;974,7;72,58;72,58
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2025;Ist;3942,8;739,2;179907;1713,9;73,08;68,31
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2026;Ist;4205,0;783,3;222340;2497,2;74,81;65,00
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2027;Ist Jan–Jun + Forecast;4335,1;695,0;265387;3192,2;79,45;62,36
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2028;Plan;4421,8;839,3;311961;4031,5;;
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2029;Plan;4510,2;856,1;359466;4887,6;;
+Möbelantriebe;AT12;Hubsäule kompakt;Reife;9,5;2018,0;1075,5;2030;Plan;4600,4;873,2;407922;5760,8;;
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2018;Ist (Anlaufkurve);129,2;15,8;2673;-1214,8;104,45;104,45
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2019;Ist (Anlaufkurve);538,9;65,8;13823;-1149,1;71,05;71,05
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2020;Ist (Anlaufkurve);1046,9;191,6;35484;-957,5;56,96;56,96
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2021;Ist (Anlaufkurve);1621,3;296,8;69029;-660,7;48,73;48,73
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2022;Ist (Anlaufkurve);2247,8;411,5;115537;-249,2;43,19;43,19
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2023;Ist (Anlaufkurve);2917,7;534,1;175907;284,9;39,14;39,14
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2024;Ist;3625,5;737,4;251899;1022,3;35,98;35,98
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2025;Ist;3600,1;785,2;325019;1807,5;36,19;33,89
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2026;Ist;3659,7;790,5;397959;2598,0;37,09;32,32
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2027;Ist Jan–Jun + Forecast;3483,0;656,2;465828;3254,2;39,35;31,15
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2028;Plan;3413,4;752,6;536453;4006,9;;
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2029;Plan;3345,1;737,6;605665;4744,4;;
+Möbelantriebe;AT13;Steuerbox Basis;Sättigung;9,5;2018,0;1230,6;2030;Plan;3278,2;722,8;673494;5467,2;;
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2019;Ist (Anlaufkurve);51,9;7,3;729;-1109,8;184,27;184,27
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2020;Ist (Anlaufkurve);629,0;89,0;9563;-1020,8;100,76;100,76
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2021;Ist (Anlaufkurve);1548,8;328,5;31316;-692,3;76,30;76,30
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2022;Ist (Anlaufkurve);2623,7;556,5;68166;-135,7;63,58;63,58
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2023;Ist (Anlaufkurve);3813,5;809,0;121728;673,2;55,50;55,50
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2024;Ist;5096,9;1201,3;193852;1874,6;49,76;49,76
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2025;Ist;5133,8;1277,4;265309;3152,0;50,21;46,23
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2026;Ist;5396,0;1332,2;337925;4484,1;51,47;43,68
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2027;Ist Jan–Jun + Forecast;5319,8;1191,4;408410;5675,6;54,64;41,78
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2028;Plan;5426,2;1376,9;484623;7052,5;;
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2029;Plan;5534,8;1404,5;562360;8456,9;;
+Möbelantriebe;AT14;Steuerbox Memory;Reife;8,0;2019,5;1117,1;2030;Plan;5645,5;1432,5;641653;9889,5;;
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2023;Ist (Anlaufkurve);151,9;20,1;4724;-541,7;42,28;42,28
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2024;Ist;1841,5;406,8;62445;-134,9;23,08;23,08
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2025;Ist;1954,1;462,8;123062;327,9;23,23;19,69
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2026;Ist;2256,2;539,2;190252;867,1;23,81;17,77
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2027;Ist Jan–Jun + Forecast;2365,2;515,1;259260;1382,2;25,27;16,53
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2028;Plan;2601,7;632,0;340191;2014,2;;
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2029;Plan;2861,9;695,2;429215;2709,4;;
+Möbelantriebe;AT15;Handschalter mit Display;Wachstum;4,0;2023,5;561,8;2030;Plan;3148,1;764,7;527142;3474,1;;
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2018;Ist (Anlaufkurve);54,4;5,4;521;-2225,5;323,72;323,72
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2019;Ist (Anlaufkurve);659,1;65,8;6835;-2159,7;177,01;177,01
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2020;Ist (Anlaufkurve);1623,0;243,2;22384;-1916,5;134,03;134,03
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2021;Ist (Anlaufkurve);2749,4;412,0;48724;-1504,5;111,69;111,69
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2022;Ist (Anlaufkurve);3996,2;598,8;87009;-905,7;97,49;97,49
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2023;Ist (Anlaufkurve);5341,2;800,4;138179;-105,3;87,47;87,47
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2024;Ist;6769,7;1127,1;203789;1021,8;79,86;79,86
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2025;Ist;6934,5;1256,3;269308;2278,1;80,54;74,80
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2026;Ist;7160,9;1285,0;335488;3563,1;82,55;71,05
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2027;Ist Jan–Jun + Forecast;7635,4;1202,1;404182;4765,2;87,53;68,01
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2028;Plan;8399,0;1577,9;484646;6343,1;;
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2029;Plan;9238,9;1735,7;573157;8078,8;;
+Möbelantriebe;AT20;Doppelantrieb Standard;Wachstum;9,0;2018,5;2231,0;2030;Plan;10162,7;1909,2;670519;9988,0;;
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2019;Ist (Anlaufkurve);238,0;27,3;1656;-1172,8;287,60;287,60
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2020;Ist (Anlaufkurve);992,8;113,8;8563;-1058,9;195,65;195,65
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2021;Ist (Anlaufkurve);1928,7;331,6;21983;-727,3;156,85;156,85
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2022;Ist (Anlaufkurve);2987,0;513,6;42765;-213,7;134,19;134,19
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2023;Ist (Anlaufkurve);4141,2;712,1;71577;498,4;118,93;118,93
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2024;Ist;5375,5;1027,0;109227;1525,4;107,71;107,71
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2025;Ist;5399,4;1110,8;146478;2636,2;108,74;100,54
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2026;Ist;5687,4;1160,4;184388;3796,7;111,44;95,26
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2027;Ist Jan–Jun + Forecast;5838,9;1057,9;222702;4854,5;118,24;91,14
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2028;Plan;5955,7;1260,7;264139;6115,2;;
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2029;Plan;6074,9;1285,9;306404;7401,2;;
+Möbelantriebe;AT21;Doppelantrieb Pflege;Reife;8,5;2019,0;1200,0;2030;Plan;6196,3;1311,7;349515;8712,8;;
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2021;Ist (Anlaufkurve);134,5;13,0;764;-2116,4;391,65;391,65
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2022;Ist (Anlaufkurve);1631,0;157,9;10032;-1958,5;214,16;214,16
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2023;Ist (Anlaufkurve);4016,1;583,3;32852;-1375,1;162,16;162,16
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2024;Ist;6803,3;1098,0;71744;-277,2;135,03;135,03
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2025;Ist;6918,5;1229,4;110257;952,2;135,81;122,08
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2026;Ist;7532,0;1329,5;151474;2281,7;139,42;113,32
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2027;Ist Jan–Jun + Forecast;7866,0;1228,6;193812;3510,3;147,76;106,96
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2028;Plan;8652,6;1588,4;242977;5098,6;;
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2029;Plan;9517,8;1747,2;297058;6845,9;;
+Möbelantriebe;AT22;Doppelantrieb mit Akku;Wachstum;6,0;2021,5;2129,4;2030;Plan;10469,6;1921,9;356547;8767,8;;
+Möbelantriebe;AT23;Sesselantrieb;Einführung;1,5;2026,0;888,6;2026;Ist;3311,9;796,4;52886;-92,3;44,81;44,81
+Möbelantriebe;AT23;Sesselantrieb;Einführung;1,5;2026,0;888,6;2027;Ist Jan–Jun + Forecast;3654,6;816,9;109994;724,6;47,55;37,74
+Möbelantriebe;AT23;Sesselantrieb;Einführung;1,5;2026,0;888,6;2028;Plan;4568,2;1139,6;186700;1864,2;;
+Möbelantriebe;AT23;Sesselantrieb;Einführung;1,5;2026,0;888,6;2029;Plan;5710,3;1424,5;282583;3288,7;;
+Möbelantriebe;AT23;Sesselantrieb;Einführung;1,5;2026,0;888,6;2030;Plan;7137,9;1780,6;402436;5069,3;;
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2020;Ist (Anlaufkurve);302,6;29,0;5425;-1517,0;104,83;104,83
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2021;Ist (Anlaufkurve);1262,3;120,8;28053;-1396,2;71,31;71,31
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2022;Ist (Anlaufkurve);2452,2;352,0;72013;-1044,2;57,17;57,17
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2023;Ist (Anlaufkurve);3797,7;545,1;140093;-499,1;48,91;48,91
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2024;Ist;5265,2;839,8;235229;340,7;43,31;43,31
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2025;Ist;5419,4;956,1;331505;1296,8;43,64;39,97
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2026;Ist;5833,1;1015,5;432478;2312,4;44,71;37,55
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2027;Ist Jan–Jun + Forecast;5990,1;920,9;532726;3233,3;47,39;35,76
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2028;Plan;6589,2;1201,3;650846;4434,6;;
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2029;Plan;7248,1;1321,4;780779;5755,9;;
+Möbelantriebe;AT24;Kopfteilantrieb;Wachstum;7,5;2020,0;1546,0;2030;Plan;7972,9;1453,5;923705;7209,5;;
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2024;Ist;2216,1;537,6;83325;-108,5;19,03;19,03
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2025;Ist;2312,0;594,4;168798;485,9;19,16;16,13
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2026;Ist;2771,2;715,2;267822;1201,0;19,64;14,47
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2027;Ist Jan–Jun + Forecast;2900,6;699,6;369000;1900,7;20,83;13,43
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2028;Plan;3190,7;857,6;487412;2758,3;;
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2029;Plan;3509,7;943,4;617664;3701,7;;
+Möbelantriebe;AT25;Funk-Handsender;Wachstum;3,0;2024,5;646,2;2030;Plan;3860,7;1037,7;760942;4739,4;;
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2018;Ist (Anlaufkurve);18,9;2,1;488;-520,0;113,77;113,77
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2019;Ist (Anlaufkurve);229,4;26,1;6406;-493,9;62,21;62,21
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2020;Ist (Anlaufkurve);564,9;96,5;20977;-397,4;47,11;47,11
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2021;Ist (Anlaufkurve);957,0;163,5;45660;-233,9;39,25;39,25
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2022;Ist (Anlaufkurve);1391,0;237,6;81538;3,7;34,26;34,26
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2023;Ist (Anlaufkurve);1859,1;317,6;129491;321,2;30,74;30,74
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2024;Ist;2356,4;447,2;190322;768,4;28,09;28,09
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2025;Ist;2232,1;450,7;247833;1219,1;28,37;26,40
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2026;Ist;2347,3;470,5;305366;1689,6;29,13;25,14
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2027;Ist Jan–Jun + Forecast;2366,3;413,4;363166;2103,0;31,05;24,14
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2028;Plan;2413,6;496,9;425420;2599,9;;
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2029;Plan;2461,9;506,8;488919;3106,7;;
+Klappen- und Öffnungsantriebe;AT30;Klappenantrieb leicht;Reife;9,0;2018,5;522,1;2030;Plan;2511,1;517,0;553688;3623,7;;
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2021;Ist (Anlaufkurve);60,3;7,9;1029;-1034,2;119,71;119,71
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2022;Ist (Anlaufkurve);731,3;96,1;13512;-938,0;65,46;65,46
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2023;Ist (Anlaufkurve);1800,8;354,9;44249;-583,1;49,56;49,56
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2024;Ist;3050,5;668,0;96373;84,9;41,30;41,30
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2025;Ist;3080,8;698,1;148779;783,0;41,83;37,30
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2026;Ist;3336,8;750,1;203726;1533,1;42,94;34,65
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2027;Ist Jan–Jun + Forecast;3494,0;692,2;260276;2225,4;45,79;32,71
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2028;Plan;3843,4;893,0;325877;3118,4;;
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2029;Plan;4227,8;982,4;398039;4100,8;;
+Klappen- und Öffnungsantriebe;AT31;Klappenantrieb schwer;Wachstum;6,0;2021,5;1042,1;2030;Plan;4650,6;1080,6;477417;5181,4;;
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2018;Ist (Anlaufkurve);84,3;9,4;1192;-492,3;150,54;150,54
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2019;Ist (Anlaufkurve);351,7;39,2;6165;-453,1;102,41;102,41
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2020;Ist (Anlaufkurve);683,2;114,3;15825;-338,8;82,10;82,10
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2021;Ist (Anlaufkurve);1058,0;177,0;30785;-161,9;70,24;70,24
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2022;Ist (Anlaufkurve);1466,9;245,3;51527;83,5;62,25;62,25
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2023;Ist (Anlaufkurve);1904,1;318,5;78450;401,9;56,40;56,40
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2024;Ist;2365,9;439,7;112180;841,6;51,87;51,87
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2025;Ist;2298,2;439,7;144316;1281,3;52,54;48,89
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2026;Ist;2268,9;426,1;175254;1707,4;53,91;46,72
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2027;Ist Jan–Jun + Forecast;2339,3;376,1;206370;2083,5;57,53;44,96
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2028;Plan;2292,5;446,4;238786;2529,9;;
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2029;Plan;2246,7;437,5;270554;2967,4;;
+Klappen- und Öffnungsantriebe;AT32;Faltklappenantrieb;Sättigung;9,5;2018,0;501,7;2030;Plan;2201,7;428,8;301687;3396,2;;
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2020;Ist (Anlaufkurve);237,5;26,5;1820;-1532,5;230,86;230,86
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2021;Ist (Anlaufkurve);990,6;110,4;9410;-1422,1;157,05;157,05
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2022;Ist (Anlaufkurve);1924,5;321,7;24155;-1100,5;125,91;125,91
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2023;Ist (Anlaufkurve);2980,4;498,2;46990;-602,3;107,72;107,72
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2024;Ist;4132,1;767,4;79030;165,1;95,36;95,36
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2025;Ist;4110,6;803,9;110164;969,0;96,76;88,21
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2026;Ist;4442,1;858,7;142685;1827,7;99,27;83,02
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2027;Ist Jan–Jun + Forecast;4513,0;757,1;175353;2584,8;105,84;79,10
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2028;Plan;4603,3;929,1;210622;3513,9;;
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2029;Plan;4695,4;947,7;246597;4461,6;;
+Klappen- und Öffnungsantriebe;AT33;Oberschranklift;Reife;7,5;2020,0;1559,0;2030;Plan;4789,3;966,6;283292;5428,2;;
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2020;Ist (Anlaufkurve);38,1;3,5;204;-1092,6;470,07;470,07
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2021;Ist (Anlaufkurve);461,6;42,7;2672;-1049,9;257,04;257,04
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2022;Ist (Anlaufkurve);1136,6;157,6;8750;-892,3;194,63;194,63
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2023;Ist (Anlaufkurve);1925,5;267,0;19045;-625,3;162,18;162,18
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2024;Ist;2798,7;431,2;34158;-194,1;141,42;141,42
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2025;Ist;2844,6;470,6;49208;276,5;143,47;129,82
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2026;Ist;3252,0;537,4;65964;813,9;147,30;121,20
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2027;Ist Jan–Jun + Forecast;3319,5;451,6;82647;1265,6;157,27;114,96
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2028;Plan;3651,5;634,0;102172;1899,6;;
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2029;Plan;4016,6;697,4;123649;2597,0;;
+Klappen- und Öffnungsantriebe;AT34;Arbeitsplattenlift;Wachstum;7,0;2020,5;1096,1;2030;Plan;4418,3;767,2;147274;3364,2;;
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2020;Ist (Anlaufkurve);230,7;22,4;1459;-1009,1;290,33;290,33
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2021;Ist (Anlaufkurve);962,1;93,6;7547;-915,5;197,50;197,50
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2022;Ist (Anlaufkurve);1869,1;272,8;19373;-642,8;158,34;158,34
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2023;Ist (Anlaufkurve);2894,7;422,4;37688;-220,3;135,46;135,46
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2024;Ist;4013,1;650,7;63413;430,4;119,90;119,90
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2025;Ist;4104,6;707,7;88901;1138,1;121,28;110,77
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2026;Ist;4378,8;738,3;115847;1876,4;124,54;104,11
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2027;Ist Jan–Jun + Forecast;4381,5;626,2;141846;2502,6;132,86;99,28
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2028;Plan;4469,2;792,6;170124;3295,2;;
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2029;Plan;4558,6;808,5;198966;4103,6;;
+Klappen- und Öffnungsantriebe;AT35;Hängeschranklift;Reife;7,5;2020,0;1031,6;2030;Plan;4649,7;824,6;228386;4928,2;;
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2021;Ist (Anlaufkurve);136,8;12,9;4711;-360,3;47,03;47,03
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2022;Ist (Anlaufkurve);570,4;53,9;24364;-306,4;31,99;31,99
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2023;Ist (Anlaufkurve);1108,2;157,1;62541;-149,3;25,65;25,65
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2024;Ist;1716,3;270,2;122342;120,9;21,92;21,92
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2025;Ist;1714,9;304,1;180346;425,0;21,98;20,01
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2026;Ist;1783,9;316,3;239636;741,3;22,48;18,72
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2027;Ist Jan–Jun + Forecast;1945,6;305,9;302715;1047,2;23,82;17,72
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2028;Plan;2140,2;388,1;376445;1435,3;;
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2029;Plan;2354,2;426,9;457547;1862,2;;
+Klappen- und Öffnungsantriebe;AT40;Öffnungsantrieb Schubkasten;Wachstum;6,5;2021,0;373,2;2030;Plan;2589,6;469,6;546760;2331,7;;
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2019;Ist (Anlaufkurve);129,0;12,4;3640;-854,4;72,14;72,14
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2020;Ist (Anlaufkurve);538,2;51,7;18821;-802,7;49,07;49,07
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2021;Ist (Anlaufkurve);1045,6;150,6;48313;-652,1;39,34;39,34
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2022;Ist (Anlaufkurve);1619,3;233,3;93987;-418,8;33,66;33,66
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2023;Ist (Anlaufkurve);2245,0;323,4;157310;-95,4;29,83;29,83
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2024;Ist;2914,1;466,5;240651;371,1;27,00;27,00
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2025;Ist;2868,9;506,7;320555;877,8;27,16;25,24
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2026;Ist;3104,1;552,3;404732;1430,1;27,79;23,90
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2027;Ist Jan–Jun + Forecast;3136,5;491,4;487696;1921,5;29,45;22,88
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2028;Plan;3199,2;590,3;577936;2511,8;;
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2029;Plan;3263,2;602,1;669980;3113,9;;
+Klappen- und Öffnungsantriebe;AT41;Öffnungsantrieb breit;Reife;8,5;2019,0;866,8;2030;Plan;3328,5;614,1;763865;3728,0;;
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2019;Ist (Anlaufkurve);90,8;10,1;6236;-590,1;28,43;28,43
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2020;Ist (Anlaufkurve);378,9;42,0;32247;-548,0;19,34;19,34
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2021;Ist (Anlaufkurve);736,0;122,5;82778;-425,5;15,50;15,50
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2022;Ist (Anlaufkurve);1139,8;189,8;161036;-235,7;13,26;13,26
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2023;Ist (Anlaufkurve);1580,3;263,1;269533;27,4;11,75;11,75
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2024;Ist;2051,3;379,4;412555;406,8;10,64;10,64
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2025;Ist;2009,8;408,1;548268;814,9;10,64;9,95
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2026;Ist;2128,9;434,2;689253;1249,1;10,89;9,43
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2027;Ist Jan–Jun + Forecast;2323,2;427,9;839796;1676,9;11,53;9,01
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2028;Plan;2555,6;529,8;1015251;2206,8;;
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2029;Plan;2811,1;582,8;1208253;2789,6;;
+Klappen- und Öffnungsantriebe;AT42;Sensortaster;Wachstum;8,5;2019,0;600,1;2030;Plan;3092,2;641,1;1420554;3430,7;;
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2019;Ist (Anlaufkurve);29,9;2,9;403;-1323,6;205,09;205,09
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2020;Ist (Anlaufkurve);362,8;35,7;5295;-1287,9;112,15;112,15
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2021;Ist (Anlaufkurve);893,3;131,8;17339;-1156,1;84,92;84,92
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2022;Ist (Anlaufkurve);1513,3;223,3;37741;-932,8;70,76;70,76
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2023;Ist (Anlaufkurve);2199,6;324,6;67397;-608,2;61,77;61,77
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2024;Ist;2939,8;482,0;107066;-126,2;55,41;55,41
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2025;Ist;3011,0;552,1;147289;425,9;55,42;51,42
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2026;Ist;3256,8;609,9;189117;1035,8;56,70;48,49
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2027;Ist Jan–Jun + Forecast;3419,5;569,2;233097;1605,0;60,13;46,17
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2028;Plan;3761,5;710,9;283810;2315,9;;
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2029;Plan;4137,6;782,0;339595;3097,9;;
+Klappen- und Öffnungsantriebe;AT43;Drehtürantrieb;Wachstum;8,0;2019,5;1326,5;2030;Plan;4551,4;860,2;400958;3958,1;;
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2017;Ist (Anlaufkurve);17,8;1,6;179;-956,5;338,07;338,07
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2018;Ist (Anlaufkurve);215,8;18,9;2346;-937,6;184,86;184,86
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2019;Ist (Anlaufkurve);531,2;69,8;7682;-867,8;139,98;139,98
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2020;Ist (Anlaufkurve);900,0;118,3;16721;-749,6;116,64;116,64
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2021;Ist (Anlaufkurve);1308,1;171,9;29859;-577,7;101,82;101,82
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2022;Ist (Anlaufkurve);1748,3;229,7;47419;-347,9;91,35;91,35
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2023;Ist (Anlaufkurve);2215,9;291,2;69675;-56,8;83,47;83,47
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2024;Ist;2707,6;395,3;97283;338,6;77,19;77,19
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2025;Ist;2659,8;441,6;123479;780,1;77,35;72,99
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2026;Ist;2782,2;465,0;150466;1245,1;79,09;69,68
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2027;Ist Jan–Jun + Forecast;2868,9;416,1;177500;1661,2;83,86;67,04
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2028;Plan;2926,3;496,5;206891;2157,7;;
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2029;Plan;2984,8;506,4;236870;2664,1;;
+Klappen- und Öffnungsantriebe;AT44;Schiebetürantrieb;Reife;10,0;2017,5;958,1;2030;Plan;3044,5;516,5;267449;3180,6;;
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2019;Ist (Anlaufkurve);84,4;9,9;3949;-475,2;42,19;42,19
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2020;Ist (Anlaufkurve);352,2;41,2;20420;-434,0;28,70;28,70
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2021;Ist (Anlaufkurve);684,2;120,0;52418;-314,0;23,01;23,01
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2022;Ist (Anlaufkurve);1059,6;185,9;101974;-128,2;19,69;19,69
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2023;Ist (Anlaufkurve);1469,0;257,7;170678;129,5;17,45;17,45
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2024;Ist;1906,9;371,6;261074;501,2;15,79;15,79
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2025;Ist;1911,0;400,1;349583;901,3;15,89;14,75
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2026;Ist;2094,3;437,1;443379;1338,4;16,27;13,95
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2027;Ist Jan–Jun + Forecast;2157,2;402,1;539201;1740,5;17,25;13,32
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2028;Plan;2372,9;511,8;650175;2252,3;;
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2029;Plan;2610,2;563,0;772246;2815,3;;
+Klappen- und Öffnungsantriebe;AT45;Türdämpfer elektrisch;Wachstum;8,5;2019,0;485,1;2030;Plan;2871,2;619,3;906524;3434,6;;
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2017;Ist (Anlaufkurve);46,0;3,7;3965;-1258,7;39,84;39,84
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2018;Ist (Anlaufkurve);557,2;45,4;52047;-1213,2;21,79;21,79
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2019;Ist (Anlaufkurve);1371,9;167,7;170439;-1045,5;16,50;16,50
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2020;Ist (Anlaufkurve);2324,1;284,1;370996;-761,5;13,75;13,75
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2021;Ist (Anlaufkurve);3378,1;412,9;662510;-348,5;12,00;12,00
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2022;Ist (Anlaufkurve);4515,0;551,9;1052131;203,4;10,77;10,77
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2023;Ist (Anlaufkurve);5722,6;699,5;1545962;902,9;9,84;9,84
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2024;Ist;6992,3;949,7;2155054;1852,7;9,10;9,10
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2025;Ist;7003,3;932,3;2752671;2785,0;9,38;8,59
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2026;Ist;7391,6;927,0;3366425;3712,0;9,69;8,20
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2027;Ist Jan–Jun + Forecast;6896,1;638,3;3924634;4350,3;10,35;7,91
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2028;Plan;6758,2;892,7;4507837;5243,0;;
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2029;Plan;6623,0;874,9;5079375;6117,9;;
+Auszugssysteme;LT10;Vollauszug 30 kg;Sättigung;10,0;2017,5;1262,4;2030;Plan;6490,6;857,4;5639483;6975,3;;
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2017;Ist (Anlaufkurve);263,3;26,4;17349;-1539,1;35,75;35,75
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2018;Ist (Anlaufkurve);1098,4;110,1;89717;-1429,0;24,32;24,32
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2019;Ist (Anlaufkurve);2133,8;320,9;230304;-1108,1;19,50;19,50
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2020;Ist (Anlaufkurve);3304,6;497,0;448031;-611,1;16,68;16,68
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2021;Ist (Anlaufkurve);4581,4;689,0;749887;77,9;14,78;14,78
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2022;Ist (Anlaufkurve);5947,0;894,4;1141715;972,2;13,40;13,40
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2023;Ist (Anlaufkurve);7389,5;1111,3;1628583;2083,5;12,33;12,33
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2024;Ist;8900,3;1487,2;2219933;3570,7;11,46;11,46
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2025;Ist;8691,2;1446,0;2783964;5016,7;11,80;10,87
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2026;Ist;9021,7;1429,9;3355896;6446,6;12,20;10,40
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2027;Ist Jan–Jun + Forecast;8684,1;1110,3;3894555;7556,9;13,04;10,05
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2028;Plan;8510,5;1412,7;4455282;8969,6;;
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2029;Plan;8340,2;1384,4;5004795;10354,0;;
+Auszugssysteme;LT11;Vollauszug 50 kg;Sättigung;10,5;2017,0;1565,5;2030;Plan;8173,4;1356,7;5543317;11710,7;;
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2017;Ist (Anlaufkurve);278,9;23,6;14141;-3440,7;48,06;48,06
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2018;Ist (Anlaufkurve);1163,5;98,4;73125;-3342,3;32,69;32,69
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2019;Ist (Anlaufkurve);2260,3;286,8;187712;-3055,5;26,21;26,21
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2020;Ist (Anlaufkurve);3500,6;444,1;365174;-2611,4;22,42;22,42
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2021;Ist (Anlaufkurve);4853,2;615,7;611206;-1995,7;19,87;19,87
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2022;Ist (Anlaufkurve);6299,8;799,2;930571;-1196,5;18,01;18,01
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2023;Ist (Anlaufkurve);7827,8;993,1;1327399;-203,4;16,57;16,57
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2024;Ist;9428,3;1329,0;1810491;1125,6;15,41;15,41
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2025;Ist;9274,2;1316,0;2272183;2441,7;15,81;14,61
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2026;Ist;9850,0;1331,1;2754439;3772,8;16,34;13,96
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2027;Ist Jan–Jun + Forecast;9535,6;978,6;3206448;4751,4;17,48;13,47
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2028;Plan;9726,4;1369,3;3699524;6120,7;;
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2029;Plan;9920,9;1396,7;4202462;7517,5;;
+Auszugssysteme;LT12;Vollauszug 70 kg;Reife;10,5;2017,0;3464,3;2030;Plan;10119,3;1424,7;4715458;8942,1;;
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2020;Ist (Anlaufkurve);60,6;6,5;8986;-1284,7;16,84;16,84
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2021;Ist (Anlaufkurve);734,4;78,6;117942;-1206,1;9,21;9,21
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2022;Ist (Anlaufkurve);1808,2;290,4;386226;-915,7;6,97;6,97
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2023;Ist (Anlaufkurve);3063,1;491,9;840703;-423,8;5,81;5,81
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2024;Ist;4452,3;794,4;1505427;370,6;5,07;5,07
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2025;Ist;4473,0;786,4;2162312;1157,0;5,22;4,66
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2026;Ist;4789,6;807,5;2844533;1964,4;5,40;4,37
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2027;Ist Jan–Jun + Forecast;4843,2;676,6;3521881;2641,1;5,77;4,15
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2028;Plan;4940,1;882,8;4254836;3523,8;;
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2029;Plan;5038,9;900,4;5002449;4424,3;;
+Auszugssysteme;LT13;Teilauszug 25 kg;Reife;7,0;2020,5;1291,2;2030;Plan;5139,6;918,4;5765015;5342,7;;
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2016;Ist (Anlaufkurve);28,2;2,5;3162;-1642,0;32,47;32,47
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2017;Ist (Anlaufkurve);342,1;30,2;41508;-1611,8;17,76;17,76
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2018;Ist (Anlaufkurve);842,5;111,5;135925;-1500,3;13,45;13,45
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2019;Ist (Anlaufkurve);1427,2;188,8;295870;-1311,5;11,20;11,20
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2020;Ist (Anlaufkurve);2074,4;274,4;528352;-1037,1;9,78;9,78
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2021;Ist (Anlaufkurve);2772,6;366,8;839075;-670,3;8,78;8,78
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2022;Ist (Anlaufkurve);3514,1;464,9;1232905;-205,3;8,02;8,02
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2023;Ist (Anlaufkurve);4293,9;568,1;1714121;362,7;7,42;7,42
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2024;Ist;5107,9;750,9;2292741;1113,6;6,93;6,93
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2025;Ist;4961,8;732,4;2839256;1846,0;7,13;6,59
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2026;Ist;5217,1;733,9;3400204;2579,8;7,37;6,32
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2027;Ist Jan–Jun + Forecast;5055,6;556,1;3932835;3135,9;7,88;6,11
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2028;Plan;4954,5;737,0;4488083;3872,9;;
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2029;Plan;4855,4;722,3;5032226;4595,2;;
+Auszugssysteme;LT14;Teilauszug mit Dämpfung;Sättigung;11,0;2016,5;1644,5;2030;Plan;4758,3;707,9;5565486;5303,1;;
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2019;Ist (Anlaufkurve);81,5;9,3;14846;-2546,2;14,92;14,92
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2020;Ist (Anlaufkurve);987,6;113,3;194866;-2432,8;8,16;8,16
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2021;Ist (Anlaufkurve);2431,7;418,6;638127;-2014,2;6,18;6,18
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2022;Ist (Anlaufkurve);4119,4;709,1;1389020;-1305,1;5,15;5,15
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2023;Ist (Anlaufkurve);5987,6;1030,8;2480456;-274,4;4,49;4,49
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2024;Ist;8002,7;1530,7;3945410;1256,4;4,03;4,03
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2025;Ist;7858,7;1502,9;5369176;2759,3;4,14;3,75
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2026;Ist;8310,8;1536,5;6822184;4295,8;4,28;3,54
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2027;Ist Jan–Jun + Forecast;8301,4;1280,3;8241642;5576,1;4,58;3,39
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2028;Plan;8467,4;1628,5;9785114;7204,5;;
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2029;Plan;8636,8;1661,0;11359455;8865,6;;
+Auszugssysteme;LT15;Rollschubführung;Reife;8,0;2019,5;2555,5;2030;Plan;8809,5;1694,3;12965283;10559,8;;
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2017;Ist (Anlaufkurve);28,1;1,4;12113;-845,8;8,50;8,50
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2018;Ist (Anlaufkurve);340,8;16,5;158986;-829,3;4,65;4,65
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2019;Ist (Anlaufkurve);839,3;61,0;520631;-768,3;3,52;3,52
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2020;Ist (Anlaufkurve);1421,7;103,3;1133265;-665,0;2,93;2,93
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2021;Ist (Anlaufkurve);2066,5;150,2;2023740;-514,8;2,56;2,56
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2022;Ist (Anlaufkurve);2762,0;200,7;3213898;-314,1;2,30;2,30
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2023;Ist (Anlaufkurve);3500,7;254,4;4722380;-59,7;2,10;2,10
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2024;Ist;4277,4;345,4;6576564;285,7;1,94;1,94
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2025;Ist;4261,3;289,4;8390254;575,0;2,02;1,83
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2026;Ist;4400,9;252,6;10205683;827,6;2,10;1,75
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2027;Ist Jan–Jun + Forecast;4442,3;-110,3;12006773;717,3;2,37;1,69
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2028;Plan;4531,1;286,6;13959280;1003,9;;
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2029;Plan;4621,7;292,4;15950836;1296,3;;
+Auszugssysteme;LT30;Topfscharnier 110°;Reife;10,0;2017,5;847,2;2030;Plan;4714,2;298,2;17982224;1594,5;;
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2016;Ist (Anlaufkurve);30,5;0,6;8360;-1334,4;15,25;15,25
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2017;Ist (Anlaufkurve);369,9;7,6;109725;-1326,8;8,34;8,34
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2018;Ist (Anlaufkurve);910,9;28,0;359316;-1298,8;6,31;6,31
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2019;Ist (Anlaufkurve);1543,1;47,4;782127;-1251,4;5,26;5,26
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2020;Ist (Anlaufkurve);2242,9;68,9;1396692;-1182,5;4,59;4,59
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2021;Ist (Anlaufkurve);2997,7;92,1;2218084;-1090,5;4,12;4,12
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2022;Ist (Anlaufkurve);3799,5;116,7;3259168;-973,8;3,76;3,76
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2023;Ist (Anlaufkurve);4642,6;142,6;4531255;-831,2;3,48;3,48
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2024;Ist;5522,6;188,5;6061367;-642,7;3,26;3,26
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2025;Ist;5455,1;117,2;7534495;-525,4;3,39;3,09
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2026;Ist;5524,2;41,7;8975890;-483,7;3,52;2,97
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2027;Ist Jan–Jun + Forecast;5187,3;-436,9;10321081;-920,6;3,98;2,87
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2028;Plan;5083,5;55,6;11713999;-865,0;;
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2029;Plan;4981,9;54,5;13079059;-810,5;;
+Auszugssysteme;LT31;Topfscharnier 165°;Sättigung;11,0;2016,5;1335,0;2030;Plan;4882,2;53,4;14416817;-757,1;;
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2015;Ist (Anlaufkurve);21,9;1,2;3413;-1019,6;26,48;26,48
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2016;Ist (Anlaufkurve);265,0;14,5;44797;-1005,1;14,48;14,48
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2017;Ist (Anlaufkurve);652,6;53,5;146696;-951,6;10,96;10,96
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2018;Ist (Anlaufkurve);1105,5;90,7;319314;-860,9;9,13;9,13
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2019;Ist (Anlaufkurve);1606,9;131,8;570219;-729,0;7,97;7,97
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2020;Ist (Anlaufkurve);2147,7;176,2;905564;-552,8;7,15;7,15
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2021;Ist (Anlaufkurve);2722,1;223,3;1330601;-329,5;6,54;6,54
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2022;Ist (Anlaufkurve);3326,1;272,9;1849948;-56,6;6,05;6,05
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2023;Ist (Anlaufkurve);3956,7;324,6;2467748;268,0;5,66;5,66
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2024;Ist;4611,3;420,4;3197670;688,4;5,32;5,32
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2025;Ist;4338,9;329,3;3860312;1017,7;5,56;5,09
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2026;Ist;4428,8;276,0;4523158;1293,7;5,77;4,91
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2027;Ist Jan–Jun + Forecast;4369,9;-80,3;5172724;1213,5;6,49;4,75
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2028;Plan;4282,5;308,2;5841403;1521,6;;
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2029;Plan;4196,9;302,0;6496709;1823,6;;
+Auszugssysteme;LT32;Glastürscharnier;Sättigung;12,0;2015,5;1020,8;2030;Plan;4112,9;296,0;7138908;2119,6;;
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2019;Ist (Anlaufkurve);52,3;2,6;10079;-1452,6;16,28;16,28
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2020;Ist (Anlaufkurve);634,3;31,4;132294;-1421,1;8,90;8,90
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2021;Ist (Anlaufkurve);1561,9;116,1;433221;-1305,0;6,74;6,74
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2022;Ist (Anlaufkurve);2645,9;196,7;942999;-1108,3;5,62;5,62
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2023;Ist (Anlaufkurve);3845,9;285,9;1683970;-822,4;4,90;4,90
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2024;Ist;5140,2;424,6;2685414;-397,9;4,39;4,39
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2025;Ist;5174,0;348,9;3667436;-49,0;4,59;4,08
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2026;Ist;5552,5;313,3;4692651;264,3;4,77;3,86
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2027;Ist Jan–Jun + Forecast;5396,3;-137,5;5675761;126,8;5,37;3,69
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2028;Plan;5504,2;360,6;6736226;487,4;;
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2029;Plan;5614,3;367,8;7817901;855,1;;
+Auszugssysteme;LT33;Bügelgriff;Reife;8,0;2019,5;1455,2;2030;Plan;5726,6;375,1;8921208;1230,2;;
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2016;Ist (Anlaufkurve);43,6;0,2;13051;-3130,1;14,30;14,30
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2017;Ist (Anlaufkurve);528,2;2,4;171301;-3127,7;7,82;7,82
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2018;Ist (Anlaufkurve);1300,7;8,9;560959;-3118,8;5,92;5,92
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2019;Ist (Anlaufkurve);2203,3;15,1;1221048;-3103,7;4,93;4,93
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2020;Ist (Anlaufkurve);3202,6;22,0;2180499;-3081,7;4,31;4,31
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2021;Ist (Anlaufkurve);4280,4;29,4;3462846;-3052,3;3,86;3,86
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2022;Ist (Anlaufkurve);5425,3;37,3;5088176;-3015,0;3,53;3,53
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2023;Ist (Anlaufkurve);6629,1;45,5;7074143;-2969,5;3,27;3,27
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2024;Ist;7885,7;60,2;9469555;-2909,3;3,05;3,05
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2025;Ist;7837,0;-42,0;11776147;-2951,3;3,19;2,90
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2026;Ist;8091,9;-147,8;14107069;-3099,2;3,31;2,78
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2027;Ist Jan–Jun + Forecast;8067,9;-861,5;16372924;-3960,7;3,73;2,68
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2028;Plan;8229,2;-89,1;18838289;-4049,8;;
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2029;Plan;8393,8;-90,9;21352961;-4140,7;;
+Auszugssysteme;LT34;Muschelgriff;Reife;11,0;2016,5;3130,3;2030;Plan;8561,7;-92,7;23917927;-4233,4;;
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2017;Ist (Anlaufkurve);43,9;1,9;34495;-2379,8;4,73;4,73
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2018;Ist (Anlaufkurve);532,3;23,0;452770;-2356,8;2,59;2,59
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2019;Ist (Anlaufkurve);1310,6;84,9;1482684;-2271,9;1,96;1,96
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2020;Ist (Anlaufkurve);2220,2;143,8;3227379;-2128,1;1,63;1,63
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2021;Ist (Anlaufkurve);3227,1;209,1;5763325;-1919,0;1,43;1,43
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2022;Ist (Anlaufkurve);4313,2;279,4;9152726;-1639,6;1,28;1,28
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2023;Ist (Anlaufkurve);5466,8;354,1;13448669;-1285,5;1,17;1,17
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2024;Ist;6679,8;480,8;18763435;-804,6;1,08;1,08
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2025;Ist;6561,9;395,4;23833310;-409,2;1,13;1,02
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2026;Ist;6991,2;332,4;29114462;-76,8;1,17;0,97
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2027;Ist Jan–Jun + Forecast;6620,2;-246,8;34017981;-323,6;1,32;0,94
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2028;Plan;6487,8;352,2;39116246;28,6;;
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2029;Plan;6358,1;345,2;44112545;373,8;;
+Auszugssysteme;LT35;Möbelverbinder;Sättigung;10,0;2017,5;2381,7;2030;Plan;6230,9;338,3;49008918;712,1;;
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2019;Ist (Anlaufkurve);138,9;20,6;794;-1172,4;323,17;323,17
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2020;Ist (Anlaufkurve);579,3;86,0;4107;-1086,4;219,85;219,85
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2021;Ist (Anlaufkurve);1125,4;250,5;10542;-836,0;176,25;176,25
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2022;Ist (Anlaufkurve);1742,9;387,9;20509;-448,1;150,79;150,79
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2023;Ist (Anlaufkurve);2416,3;537,8;34326;89,7;133,63;133,63
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2024;Ist;3136,5;775,6;52590;865,3;120,91;120,91
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2025;Ist;3083,7;774,4;69900;1639,7;123,57;113,11
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2026;Ist;3298,1;809,1;87885;2448,8;127,29;107,20
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2027;Ist Jan–Jun + Forecast;3424,4;786,1;106456;3234,9;134,52;102,49
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2028;Plan;3492,9;899,9;126430;4134,8;;
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2029;Plan;3562,8;917,9;146803;5052,6;;
+Hub- und Steuerungsmodule;LT40;Linearachse 300 mm;Reife;8,5;2019,0;1193,0;2030;Plan;3634,0;936,2;167584;5988,8;;
+Hub- und Steuerungsmodule;LT41;Linearachse 600 mm;Einführung;1,5;2026,0;1528,9;2026;Ist;2580,7;489,5;10808;-1039,4;182,53;182,53
+Hub- und Steuerungsmodule;LT41;Linearachse 600 mm;Einführung;1,5;2026,0;1528,9;2027;Ist Jan–Jun + Forecast;2942,8;521,6;22758;-517,8;193,27;153,29
+Hub- und Steuerungsmodule;LT41;Linearachse 600 mm;Einführung;1,5;2026,0;1528,9;2028;Plan;3678,6;739,6;38810;221,8;;
+Hub- und Steuerungsmodule;LT41;Linearachse 600 mm;Einführung;1,5;2026,0;1528,9;2029;Plan;4598,2;924,5;58875;1146,2;;
+Hub- und Steuerungsmodule;LT41;Linearachse 600 mm;Einführung;1,5;2026,0;1528,9;2030;Plan;5747,8;1155,6;83956;2301,8;;
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2024;Ist;1826,9;465,1;6692;-812,3;191,92;191,92
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2025;Ist;1894,4;496,6;13364;-315,7;195,39;163,19
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2026;Ist;2172,0;559,3;20924;243,6;201,16;146,91
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2027;Ist Jan–Jun + Forecast;2416,6;586,3;29124;829,9;212,78;135,95
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2028;Plan;2658,3;723,3;38687;1553,2;;
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2029;Plan;2924,1;795,6;49206;2348,9;;
+Hub- und Steuerungsmodule;LT42;Teleskopachse;Wachstum;3,5;2024,0;1277,4;2030;Plan;3216,5;875,2;60777;3224,1;;
+Hub- und Steuerungsmodule;LT43;Hubmodul Waschtisch;Einführung;1,5;2026,0;1331,7;2026;Ist;1938,7;526,3;5294;-805,4;256,20;256,20
+Hub- und Steuerungsmodule;LT43;Hubmodul Waschtisch;Einführung;1,5;2026,0;1331,7;2027;Ist Jan–Jun + Forecast;2264,4;578,8;11338;-226,6;271,00;214,30
+Hub- und Steuerungsmodule;LT43;Hubmodul Waschtisch;Einführung;1,5;2026,0;1331,7;2028;Plan;2830,5;798,6;19332;572,0;;
+Hub- und Steuerungsmodule;LT43;Hubmodul Waschtisch;Einführung;1,5;2026,0;1331,7;2029;Plan;3538,1;998,3;29324;1570,3;;
+Hub- und Steuerungsmodule;LT43;Hubmodul Waschtisch;Einführung;1,5;2026,0;1331,7;2030;Plan;4422,6;1247,9;41815;2818,2;;
+Hub- und Steuerungsmodule;LT44;Hubmodul WC;Einführung;1,5;2026,0;610,9;2026;Ist;1002,5;292,5;3014;-318,4;231,36;231,36
+Hub- und Steuerungsmodule;LT44;Hubmodul WC;Einführung;1,5;2026,0;610,9;2027;Ist Jan–Jun + Forecast;1356,3;373,6;6974;55,2;244,71;190,05
+Hub- und Steuerungsmodule;LT44;Hubmodul WC;Einführung;1,5;2026,0;610,9;2028;Plan;1695,4;512,0;12211;567,2;;
+Hub- und Steuerungsmodule;LT44;Hubmodul WC;Einführung;1,5;2026,0;610,9;2029;Plan;2119,2;640,0;18757;1207,3;;
+Hub- und Steuerungsmodule;LT44;Hubmodul WC;Einführung;1,5;2026,0;610,9;2030;Plan;2649,1;800,0;26940;2007,3;;
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2019;Ist (Anlaufkurve);62,3;8,6;287;-755,7;414,72;414,72
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2020;Ist (Anlaufkurve);260,0;36,0;1483;-719,8;282,12;282,12
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2021;Ist (Anlaufkurve);505,1;104,8;3806;-615,0;226,17;226,17
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2022;Ist (Anlaufkurve);782,2;162,3;7404;-452,6;193,50;193,50
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2023;Ist (Anlaufkurve);1084,5;225,1;12392;-227,6;171,49;171,49
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2024;Ist;1407,7;324,6;18959;97,0;155,22;155,22
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2025;Ist;1385,1;328,6;25239;425,6;157,98;145,14
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2026;Ist;1506,5;346,6;31942;772,2;162,56;137,35
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2027;Ist Jan–Jun + Forecast;1515,8;312,0;38511;1084,2;171,79;131,45
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2028;Plan;1546,2;368,2;45623;1452,5;;
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2029;Plan;1577,1;375,6;52877;1828,1;;
+Hub- und Steuerungsmodule;LT45;Hubmodul Spiegelschrank;Reife;8,5;2019,0;764,4;2030;Plan;1608,6;383,1;60276;2211,2;;
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2022;Ist (Anlaufkurve);374,7;53,0;4701;-1357,8;103,75;103,75
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2023;Ist (Anlaufkurve);1562,8;221,0;24309;-1136,7;70,58;70,58
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2024;Ist;3035,9;715,7;63076;-421,1;56,44;56,44
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2025;Ist;3071,7;793,9;100836;372,9;56,10;50,56
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2026;Ist;3302,4;868,7;140862;1241,6;57,23;46,75
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2027;Ist Jan–Jun + Forecast;3562,6;903,3;182999;2144,8;59,80;43,97
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2028;Plan;3918,8;1052,1;232170;3196,9;;
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2029;Plan;4310,7;1157,3;286257;4354,3;;
+Hub- und Steuerungsmodule;LT20;Steuerungsmodul Bussystem;Wachstum;5,5;2022,0;1410,8;2030;Plan;4741,8;1273,1;345754;5627,4;;
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2023;Ist (Anlaufkurve);606,2;83,9;11071;-1749,4;58,65;58,65
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2024;Ist;2528,6;583,3;57240;-1166,2;39,90;39,90
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2025;Ist;2553,0;656,3;103713;-509,9;39,59;34,71
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2026;Ist;2862,7;743,5;153744;233,6;40,33;31,65
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2027;Ist Jan–Jun + Forecast;3265,2;832,2;210031;1065,8;42,13;29,42
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2028;Plan;3591,7;957,2;275628;2023,0;;
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2029;Plan;3950,9;1053,0;347784;3076,0;;
+Hub- und Steuerungsmodule;LT21;Funkgateway;Wachstum;4,5;2023,0;1833,3;2030;Plan;4346,0;1158,2;427157;4234,2;;
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2020;Ist (Anlaufkurve);72,8;9,1;1836;-2910,7;95,09;95,09
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2021;Ist (Anlaufkurve);882,5;110,1;24105;-2800,6;52,00;52,00
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2022;Ist (Anlaufkurve);2173,1;406,7;78937;-2393,9;39,37;39,37
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2023;Ist (Anlaufkurve);3681,3;689,0;171823;-1704,9;32,81;32,81
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2024;Ist;5350,8;1112,8;308265;-592,1;28,61;28,61
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2025;Ist;5561,2;1278,8;446150;686,7;28,57;26,23
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2026;Ist;5963,4;1387,5;591072;2074,2;29,10;24,56
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2027;Ist Jan–Jun + Forecast;6300,8;1408,5;741321;3482,7;30,44;23,29
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2028;Plan;6930,9;1674,7;916203;5157,4;;
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2029;Plan;7624,0;1842,1;1108573;6999,5;;
+Hub- und Steuerungsmodule;LT22;App-Modul;Wachstum;7,0;2020,5;2919,8;2030;Plan;8386,4;2026,3;1320180;9025,9;;
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2024;Ist;1914,0;469,5;103954;-847,7;13,23;13,23
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2025;Ist;1871,9;500,3;203269;-347,4;13,19;11,30
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2026;Ist;2027,9;548,6;308754;201,3;13,45;10,25
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2027;Ist Jan–Jun + Forecast;2430,4;652,6;431875;853,9;14,07;9,47
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2028;Plan;2673,5;743,0;576001;1596,9;;
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2029;Plan;2940,8;817,3;734540;2414,2;;
+Hub- und Steuerungsmodule;LT23;Kollisionssensor;Wachstum;3,5;2024,0;1317,2;2030;Plan;3234,9;899,1;908932;3313,3;;
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2020;Ist (Anlaufkurve);27,8;3,2;1192;-989,4;58,24;58,24
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2021;Ist (Anlaufkurve);337,1;38,4;15649;-951,0;31,84;31,84
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2022;Ist (Anlaufkurve);830,0;141,9;51245;-809,1;24,11;24,11
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2023;Ist (Anlaufkurve);1406,0;240,4;111546;-568,7;20,09;20,09
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2024;Ist;2043,7;388,2;200214;-180,5;17,52;17,52
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2025;Ist;2271,1;486,4;296520;305,8;17,42;15,98
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2026;Ist;2361,6;512,7;393000;818,6;17,76;14,96
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2027;Ist Jan–Jun + Forecast;2464,3;502,4;492964;1321,0;18,57;14,18
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2028;Plan;2710,8;599,6;609222;1920,6;;
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2029;Plan;2981,9;659,6;737106;2580,2;;
+Hub- und Steuerungsmodule;LT24;Positionssensor;Wachstum;7,0;2020,5;992,6;2030;Plan;3280,1;725,6;877778;3305,8;;
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2021;Ist (Anlaufkurve);45,1;6,4;1564;-867,1;59,81;59,81
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2022;Ist (Anlaufkurve);546,6;77,7;20524;-789,4;32,70;32,70
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2023;Ist (Anlaufkurve);1345,8;286,9;67208;-502,5;24,76;24,76
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2024;Ist;2279,9;540,1;147416;37,6;20,60;20,60
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2025;Ist;2361,7;614,5;228025;652,1;20,50;18,60
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2026;Ist;2551,0;670,1;313518;1322,1;20,92;17,26
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2027;Ist Jan–Jun + Forecast;2787,5;701,1;404494;2023,3;21,89;16,26
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2028;Plan;3066,3;824,3;510858;2847,6;;
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2029;Plan;3372,9;906,7;627859;3754,3;;
+Hub- und Steuerungsmodule;LT25;Lastsensor;Wachstum;6,0;2021,5;873,5;2030;Plan;3710,2;997,4;756559;4751,7;;
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2019;Ist (Anlaufkurve);27,8;8,1;666;-633,4;74,44;74,44
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2020;Ist (Anlaufkurve);337,2;98,2;8737;-535,2;40,70;40,70
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2021;Ist (Anlaufkurve);830,2;362,8;28611;-172,4;30,82;30,82
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2022;Ist (Anlaufkurve);1406,5;614,6;62278;442,2;25,68;25,68
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2023;Ist (Anlaufkurve);2044,3;893,3;111213;1335,4;22,42;22,42
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2024;Ist;2732,3;1326,6;177329;2662,0;20,09;20,09
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2025;Ist;2737,0;1341,9;242172;4003,9;20,46;18,68
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2026;Ist;2924,6;1427,9;309532;5431,7;21,03;17,63
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2027;Ist Jan–Jun + Forecast;3109,5;1463,2;379554;6894,9;22,42;16,81
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2028;Plan;3420,5;1690,4;461431;8585,4;;
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2029;Plan;3762,6;1859,5;551497;10444,8;;
+Ersatzteile und Nachrüstung;SE10;Motoreinheit;Wachstum;8,0;2019,5;641,5;2030;Plan;4138,8;2045,4;650569;12490,3;;
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2014;Ist (Anlaufkurve);7,5;2,1;226;-285,7;83,21;83,21
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2015;Ist (Anlaufkurve);90,9;26,1;2961;-259,6;45,50;45,50
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2016;Ist (Anlaufkurve);223,8;96,4;9697;-163,1;34,45;34,45
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2017;Ist (Anlaufkurve);379,1;163,4;21108;0,2;28,71;28,71
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2018;Ist (Anlaufkurve);551,0;237,5;37694;237,7;25,06;25,06
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2019;Ist (Anlaufkurve);736,4;317,4;59862;555,1;22,48;22,48
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2020;Ist (Anlaufkurve);933,4;402,3;87959;957,4;20,54;20,54
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2021;Ist (Anlaufkurve);1140,5;491,5;122291;1448,9;19,02;19,02
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2022;Ist (Anlaufkurve);1356,7;584,7;163131;2033,7;17,77;17,77
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2023;Ist (Anlaufkurve);1581,2;681,5;210728;2715,1;16,74;16,74
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2024;Ist;1813,3;868,3;265808;3583,5;15,85;15,85
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2025;Ist;1559,1;757,6;311027;4341,0;16,13;15,28
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2026;Ist;1494,4;726,3;354086;5067,3;16,61;14,82
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2027;Ist Jan–Jun + Forecast;1548,9;733,0;397440;5800,3;17,69;14,42
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2028;Plan;1425,0;703,8;440335;6504,1;;
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2029;Plan;1311,0;647,5;479799;7151,5;;
+Ersatzteile und Nachrüstung;SE11;Getriebeeinheit;Rückgang;13,0;2014,5;287,8;2030;Plan;1206,1;595,7;516106;7747,2;;
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2021;Ist (Anlaufkurve);6,4;1,8;256;-87,2;34,88;34,88
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2022;Ist (Anlaufkurve);77,4;22,0;3366;-65,2;19,07;19,07
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2023;Ist (Anlaufkurve);190,5;81,2;11022;16,0;14,44;14,44
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2024;Ist;322,7;152,9;24178;169,0;12,01;12,01
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2025;Ist;327,0;157,3;36934;326,3;12,16;10,88
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2026;Ist;360,4;172,3;51002;498,6;12,52;10,08
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2027;Ist Jan–Jun + Forecast;375,0;173,0;65172;671,6;13,37;9,52
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2028;Plan;412,4;198,4;81747;870,0;;
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2029;Plan;453,7;218,2;99980;1088,2;;
+Ersatzteile und Nachrüstung;SE12;Netzteil;Wachstum;6,0;2021,5;89,0;2030;Plan;499,1;240,0;120036;1328,2;;
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2023;Ist (Anlaufkurve);54,6;15,0;6631;-263,8;7,37;7,37
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2024;Ist;662,3;303,4;88377;39,6;4,01;4,01
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2025;Ist;642,7;297,0;165032;336,7;4,08;3,47
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2026;Ist;718,1;331,9;249229;668,6;4,20;3,15
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2027;Ist Jan–Jun + Forecast;891,0;402,2;350949;1070,8;4,48;2,90
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2028;Plan;980,1;464,4;469938;1535,3;;
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2029;Plan;1078,2;510,9;600826;2046,1;;
+Ersatzteile und Nachrüstung;SE13;Führungsschiene;Wachstum;4,0;2023,5;278,8;2030;Plan;1186,0;562,0;744803;2608,1;;
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2024;Ist;1470,0;698,1;143445;55,1;4,93;4,93
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2025;Ist;1498,2;719,1;286154;774,2;5,02;4,20
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2026;Ist;1555,4;744,7;431477;1519,0;5,16;3,81
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2027;Ist Jan–Jun + Forecast;1870,9;879,2;599616;2398,1;5,50;3,53
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2028;Plan;2058,0;999,7;797884;3397,9;;
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2029;Plan;2263,8;1099,7;1015980;4497,6;;
+Ersatzteile und Nachrüstung;SE14;Dämpfereinheit;Wachstum;3,5;2024,0;642,9;2030;Plan;2490,2;1209,7;1255885;5707,3;;
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2019;Ist (Anlaufkurve);18,4;5,3;5518;-334,1;5,97;5,97
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2020;Ist (Anlaufkurve);222,9;64,5;72430;-269,6;3,26;3,26
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2021;Ist (Anlaufkurve);548,9;238,2;237186;-31,3;2,47;2,47
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2022;Ist (Anlaufkurve);929,9;403,6;516285;372,3;2,06;2,06
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2023;Ist (Anlaufkurve);1351,6;586,6;921962;958,9;1,80;1,80
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2024;Ist;1806,4;871,2;1471304;1830,1;1,61;1,61
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2025;Ist;1771,4;864,5;1997875;2694,6;1,64;1,50
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2026;Ist;1926,1;934,9;2549134;3629,5;1,68;1,42
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2027;Ist Jan–Jun + Forecast;1878,6;885,8;3079089;4515,3;1,79;1,35
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2028;Plan;1916,2;944,4;3654239;5459,7;;
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2029;Plan;1954,5;963,3;4240892;6423,0;;
+Ersatzteile und Nachrüstung;SE15;Scharnierarm;Reife;8,0;2019,5;339,4;2030;Plan;1993,6;982,6;4839279;7405,6;;
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2021;Ist (Anlaufkurve);63,8;19,1;1198;-158,5;52,55;52,55
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2022;Ist (Anlaufkurve);266,1;79,8;6195;-78,7;35,75;35,75
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2023;Ist (Anlaufkurve);516,9;232,7;15903;154,0;28,66;28,66
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2024;Ist;800,5;400,4;31109;554,4;24,49;24,49
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2025;Ist;796,7;403,2;46044;957,6;24,82;22,34
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2026;Ist;815,5;410,0;60629;1367,6;25,54;20,94
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2027;Ist Jan–Jun + Forecast;894,6;438,9;76379;1806,5;27,20;19,84
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2028;Plan;912,5;464,9;93517;2271,4;;
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2029;Plan;930,7;474,2;110997;2745,6;;
+Ersatzteile und Nachrüstung;SE20;Nachrüstsatz Klappe;Reife;6,5;2021,0;177,6;2030;Plan;949,3;483,7;128827;3229,2;;
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2016;Ist (Anlaufkurve);15,8;4,5;481;-963,9;73,97;73,97
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2017;Ist (Anlaufkurve);191,1;55,0;6314;-908,9;40,45;40,45
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2018;Ist (Anlaufkurve);470,6;203,1;20676;-705,8;30,63;30,63
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2019;Ist (Anlaufkurve);797,2;344,0;45006;-361,8;25,52;25,52
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2020;Ist (Anlaufkurve);1158,8;500,1;80370;138,3;22,28;22,28
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2021;Ist (Anlaufkurve);1548,8;668,4;127635;806,6;19,99;19,99
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2022;Ist (Anlaufkurve);1963,1;847,1;187542;1653,8;18,26;18,26
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2023;Ist (Anlaufkurve);2398,7;1035,1;260742;2688,8;16,90;16,90
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2024;Ist;2853,4;1368,1;348551;4056,9;15,79;15,79
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2025;Ist;2780,2;1349,3;432649;5406,2;16,03;15,01
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2026;Ist;2821,2;1361,2;514378;6767,4;16,50;14,42
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2027;Ist Jan–Jun + Forecast;2782,3;1312,9;594376;8080,4;17,54;13,93
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2028;Plan;2726,7;1325,4;677585;9405,8;;
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2029;Plan;2672,1;1298,9;759130;10704,6;;
+Ersatzteile und Nachrüstung;SE21;Nachrüstsatz Auszug;Sättigung;11,0;2016,5;968,4;2030;Plan;2618,7;1272,9;839044;11977,6;;
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2012;Ist (Anlaufkurve);5,0;1,5;106;-444,5;127,66;127,66
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2013;Ist (Anlaufkurve);61,3;18,4;1385;-426,1;69,81;69,81
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2014;Ist (Anlaufkurve);150,9;67,8;4537;-358,2;52,86;52,86
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2015;Ist (Anlaufkurve);255,6;114,9;9875;-243,3;44,04;44,04
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2016;Ist (Anlaufkurve);371,5;167,1;17634;-76,2;38,45;38,45
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2017;Ist (Anlaufkurve);496,5;223,3;28005;147,0;34,49;34,49
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2018;Ist (Anlaufkurve);629,3;283,0;41149;430,0;31,52;31,52
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2019;Ist (Anlaufkurve);769,0;345,8;57210;775,9;29,18;29,18
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2020;Ist (Anlaufkurve);914,7;411,4;76315;1187,2;27,27;27,27
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2021;Ist (Anlaufkurve);1066,1;479,4;98582;1666,6;25,68;25,68
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2022;Ist (Anlaufkurve);1222,6;549,8;124117;2216,4;24,33;24,33
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2023;Ist (Anlaufkurve);1383,8;622,3;153020;2838,7;23,16;23,16
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2024;Ist;1549,6;774,3;185786;3613,0;22,13;22,13
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2025;Ist;1543,3;778,9;217594;4391,9;22,45;21,33
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2026;Ist;1493,4;752,8;247042;5144,8;23,12;20,70
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2027;Ist Jan–Jun + Forecast;1217,7;596,4;270841;5741,1;24,59;20,26
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2028;Plan;1120,3;569,0;294240;6310,2;;
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2029;Plan;1030,6;523,5;315766;6833,7;;
+Ersatzteile und Nachrüstung;SE22;Nachrüstsatz Öffner;Rückgang;15,0;2012,5;446,0;2030;Plan;948,2;481,6;335570;7315,3;;
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2015;Ist (Anlaufkurve);18,7;5,3;149;-239,0;211,08;211,08
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2016;Ist (Anlaufkurve);78,1;22,1;770;-216,9;143,59;143,59
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2017;Ist (Anlaufkurve);151,8;64,4;1977;-152,5;115,11;115,11
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2018;Ist (Anlaufkurve);235,1;99,8;3847;-52,7;98,48;98,48
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2019;Ist (Anlaufkurve);325,9;138,3;6438;85,6;87,28;87,28
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2020;Ist (Anlaufkurve);423,0;179,5;9802;265,1;79,09;79,09
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2021;Ist (Anlaufkurve);525,6;223,1;13982;488,2;72,77;72,77
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2022;Ist (Anlaufkurve);633,1;268,7;19017;756,8;67,71;67,71
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2023;Ist (Anlaufkurve);745,0;316,1;24942;1073,0;63,54;63,54
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2024;Ist;860,9;405,9;31882;1478,9;59,98;59,98
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2025;Ist;929,7;445,1;39332;1924,0;60,63;57,10
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2026;Ist;1066,1;507,4;47346;2431,4;62,40;54,67
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2027;Ist Jan–Jun + Forecast;752,9;346,4;52938;2777,9;66,41;53,26
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2028;Plan;692,6;334,2;58446;3112,1;;
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2029;Plan;637,2;307,5;63513;3419,6;;
+Ersatzteile und Nachrüstung;SE23;Nachrüstsatz Bett;Rückgang;12,5;2015,0;244,3;2030;Plan;586,2;282,9;68176;3702,5;;
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2022;Ist (Anlaufkurve);95,3;28,4;1215;-159,0;68,09;68,09
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2023;Ist (Anlaufkurve);397,5;118,7;6284;-40,4;46,32;46,32
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2024;Ist;772,2;384,2;16246;343,9;37,07;37,07
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2025;Ist;808,3;408,9;26440;752,8;37,46;33,07
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2026;Ist;878,6;442,2;37264;1195,0;38,52;30,51
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2027;Ist Jan–Jun + Forecast;986,3;484,2;49119;1679,2;41,05;28,60
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2028;Plan;1084,9;548,2;62954;2227,5;;
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2029;Plan;1193,4;603,0;78172;2830,5;;
+Ersatzteile und Nachrüstung;SE24;Nachrüstsatz Sessel;Wachstum;5,5;2022,0;187,5;2030;Plan;1312,7;663,4;94913;3493,9;;
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2021;Ist (Anlaufkurve);217,7;63,0;2073;-541,5;106,59;106,59
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2022;Ist (Anlaufkurve);908,0;262,6;10717;-278,9;72,51;72,51
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2023;Ist (Anlaufkurve);1763,9;765,3;27511;486,4;58,13;58,13
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2024;Ist;2731,8;1316,9;53683;1803,2;49,70;49,70
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2025;Ist;2753,1;1351,3;79633;3154,6;50,18;45,31
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2026;Ist;3111,1;1521,5;108088;4676,1;51,59;42,18
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2027;Ist Jan–Jun + Forecast;3124,5;1481,1;136036;6157,1;54,98;39,96
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2028;Plan;3436,9;1687,6;168759;7844,7;;
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2029;Plan;3780,6;1856,3;204754;9701,0;;
+Ersatzteile und Nachrüstung;SE25;Nachrüstsatz Waschtisch;Wachstum;6,5;2021,0;604,5;2030;Plan;4158,7;2042,0;244348;11743,0;;

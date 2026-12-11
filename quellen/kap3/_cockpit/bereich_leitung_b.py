@@ -46,7 +46,7 @@ def _summe(M, bereich, sz, zeile, monate):
 # =====================================================================================================
 # Abgestimmtes Runden: Summen im Bild folgen aus den Zeilen
 # =====================================================================================================
-def abstimmen(werte, relationen, nk=1, fest=()):
+def abstimmen(werte, relationen, nk=1, fest=(), abgeleitet=()):
     """Rundet alle Werte auf nk Nachkommastellen so, dass jede Relation Summe = Σ Vorzeichen × Teil in den gerundeten
     Zahlen exakt aufgeht. Summenzeilen behalten ihren kaufmännisch gerundeten Wert (sie stehen auch auf anderen
     Seiten); die Rundungsdifferenz trägt der freie Teil mit dem größten Rundungsrest (größter-Rest-Verfahren).
@@ -58,6 +58,13 @@ def abstimmen(werte, relationen, nk=1, fest=()):
     gesperrt = set(fest)
     anp = {}
     for summe, teile in relationen:
+        if summe in abgeleitet:          # Zwischensumme: folgt aus den bereits gerundeten Teilen
+            neu = sum(vz * r[k] for k, vz in teile)
+            if neu != r[summe]:
+                anp[summe] = anp.get(summe, 0) + neu - r[summe]
+                r[summe] = neu
+            gesperrt.add(summe)
+            continue
         gesperrt.add(summe)
         diff = r[summe] - sum(vz * r[k] for k, vz in teile)
         while diff:
@@ -112,10 +119,11 @@ GUV_REL = [
     ("materialaufwand", [("materialaufwand_rhb", 1), ("bezogene_leistungen", 1)]),
     ("betriebsergebnis", [("rohergebnis", 1), ("personalaufwand", 1), ("abschreibungen", 1), ("sonstige_aufwendungen", 1)]),
     ("ergebnis_vor_steuern", [("betriebsergebnis", 1), ("finanzergebnis", 1)]),
+    ("jahresueberschuss", [("ergebnis_vor_steuern", 1), ("steuern_ee", 1), ("sonstige_steuern", 1)]),
     ("ergebnis_nach_steuern", [("ergebnis_vor_steuern", 1), ("steuern_ee", 1)]),
-    ("jahresueberschuss", [("ergebnis_nach_steuern", 1), ("sonstige_steuern", 1)]),
 ]
-GUV_FEST = ("umsatz", "abschreibungen", "personalaufwand")
+GUV_FEST = ("umsatz", "abschreibungen", "personalaufwand", "sonstige_steuern")
+GUV_ABGELEITET = ("ergebnis_nach_steuern",)    # Zwischensumme aus den gerundeten Zeilen (nicht auf anderen Seiten)
 
 
 def guv_werte(M, sz, monate):
@@ -146,7 +154,7 @@ def guv(M, G, nk=1):
         out["zeitraum"][zk] = {}
         for sk, sz, ms in _szenarien(monate):
             w = {k: v / 1000 for k, v in guv_werte(M, sz, ms).items()}
-            r, anp = abstimmen(w, GUV_REL, nk, GUV_FEST)
+            r, anp = abstimmen(w, GUV_REL, nk, GUV_FEST, GUV_ABGELEITET)
             _pruefe(r, GUV_REL, nk)
             out["zeitraum"][zk][sk] = r
             if anp:
@@ -299,9 +307,15 @@ def kapitalfluss(M, G, nk=1):
             out["zeitraum"][zk][sk] = r
             if anp:
                 out["anpassungen"][f"{zk}/{sk}"] = anp
+    out["monate"] = {}
     for sk, sz, ms in _szenarien(list(range(36, 48))):
         reihe = [cf_werte(M, sz, [m]) for m in ms]
         out["reihen"][sk] = {k: [round(x[k] / 1000, 3) for x in reihe] for k, _, _, _ in CF_SCHEMA}
+        out["monate"][sk] = []
+        for x in reihe:                  # je Monat abgestimmt gerundet (Monatsauswahl auf der Seite)
+            r, _ = abstimmen({k: v / 1000 for k, v in x.items()}, CF_REL, nk, CF_FEST)
+            _pruefe(r, CF_REL, nk)
+            out["monate"][sk].append(r)
     return out
 
 

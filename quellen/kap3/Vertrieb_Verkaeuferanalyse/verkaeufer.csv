@@ -1,0 +1,1189 @@
+﻿Verkaeufer;Verkaeufergruppe;Kunde;Region;Kundengruppe;Monat;Umsatz_VJ_2026_TEUR;Umsatz_Plan_2027_TEUR;Umsatz_Ist_FC_2027_TEUR;DB1_VJ_2026_TEUR;DB1_Plan_2027_TEUR;DB1_Ist_FC_2027_TEUR;Art_2027
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;1;2114,1;2214,5;2169,0;369,5;376,6;324,9;Ist
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;2;2160,2;2385,5;2254,9;431,9;461,0;389,2;Ist
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;3;2618,4;2717,4;2581,6;469,4;498,4;383,2;Ist
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;4;2235,1;2588,9;2395,7;413,3;467,2;345,5;Ist
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;5;2475,9;2584,7;2313,2;499,9;506,8;381,8;Ist
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;6;2544,5;2642,5;2662,2;297,9;342,1;183,0;Ist
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;7;2288,4;2575,9;2284,4;340,1;419,4;264,7;Forecast
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;8;2030,5;2198,1;1963,6;382,5;426,8;340,0;Forecast
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;9;2449,3;2678,9;2499,9;425,1;516,8;409,2;Forecast
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;10;2277,2;2752,3;2411,2;389,8;529,5;374,7;Forecast
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;11;2495,8;2715,2;2415,9;283,6;345,2;184,0;Forecast
+Herr Seidel;Key Account;Kunde 101;West;Möbelindustrie;12;2242,1;2456,1;2177,5;333,5;442,2;302,2;Forecast
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;1;1390,6;1465,1;1382,1;156,8;152,7;108,7;Ist
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;2;1359,2;1554,1;1490,7;184,2;200,4;145,5;Ist
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;3;1681,8;1730,1;1604,7;197,0;204,6;114,3;Ist
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;4;1604,2;1621,5;1528,0;198,1;187,9;92,9;Ist
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;5;1579,4;1666,8;1625,7;214,9;217,5;131,7;Ist
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;6;1616,4;1767,7;1712,4;84,0;110,6;-32,9;Ist
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;7;1514,1;1618,6;1463,0;119,9;155,5;44,9;Forecast
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;8;1283,2;1388,0;1258,3;158,3;178,2;117,8;Forecast
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;9;1680,9;1747,5;1567,4;186,7;224,6;126,8;Forecast
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;10;1504,1;1757,6;1599,0;160,5;226,3;124,4;Forecast
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;11;1552,7;1713,5;1538,9;63,9;96,4;-8,8;Forecast
+Herr Seidel;Key Account;Kunde 102;West;Küchenindustrie;12;1467,0;1584,0;1436,1;117,6;182,0;85,5;Forecast
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;1;810,1;900,1;854,0;111,3;121,6;98,5;Ist
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;2;907,4;987,3;945,7;150,1;157,0;129,5;Ist
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;3;969,0;1082,6;1030,7;141,3;160,7;115,6;Ist
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;4;954,9;1019,6;938,0;145,9;146,5;99,5;Ist
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;5;896,5;1026,8;986,9;147,3;164,9;118,4;Ist
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;6;989,2;1081,4;993,9;80,2;98,9;22,6;Ist
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;7;911,6;1014,3;914,0;99,4;127,0;68,8;Forecast
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;8;783,7;867,3;782,9;121,3;138,7;104,6;Forecast
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;9;979,2;1076,1;995,1;138,5;170,1;125,0;Forecast
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;10;996,9;1110,3;1007,7;136,4;175,2;118,4;Forecast
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;11;959,1;1081,9;989,9;69,2;93,6;34,1;Forecast
+Herr Moser;Key Account;Kunde 103;Österreich;Möbelindustrie;12;907,6;1003,1;890,8;98,9;143,9;88,4;Forecast
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;1;635,5;658,6;678,5;105,2;106,9;95,9;Ist
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;2;708,2;703,2;650,7;136,8;132,0;103,4;Ist
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;3;725,1;796,7;738,0;125,8;140,7;100,6;Ist
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;4;697,4;755,3;706,2;127,9;131,5;88,8;Ist
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;5;731,8;797,7;735,2;143,3;151,9;104,8;Ist
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;6;779,7;812,9;792,8;85,1;97,3;39,6;Ist
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;7;668,5;750,9;677,0;92,4;116,8;61,7;Forecast
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;8;588,5;668,7;577,0;108,8;127,0;88,4;Forecast
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;9;771,1;798,4;706,8;129,7;149,1;102,4;Forecast
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;10;759,8;823,3;745,3;125,0;155,7;102,7;Forecast
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;11;733,8;806,7;724,9;70,5;93,5;39,3;Forecast
+Herr Lang;Key Account;Kunde 104;Ost;Möbelindustrie;12;690,5;765,7;659,4;91,8;134,0;80,7;Forecast
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;1;469,6;491,7;463,4;44,5;45,3;31,0;Ist
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;2;480,8;525,4;500,7;62,6;63,1;40,8;Ist
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;3;567,9;592,1;613,3;59,6;63,2;35,1;Ist
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;4;500,9;545,9;542,4;53,8;55,0;28,0;Ist
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;5;562,9;561,3;522,9;71,4;66,9;32,0;Ist
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;6;558,7;589,2;557,5;18,7;25,7;-28,8;Ist
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;7;506,7;556,9;496,4;33,9;44,9;2,7;Forecast
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;8;431,1;479,4;441,2;48,4;56,6;29,9;Forecast
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;9;536,3;579,5;524,1;53,2;66,7;32,0;Forecast
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;10;563,1;593,9;539,6;49,8;69,1;27,7;Forecast
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;11;531,8;599,8;541,1;11,1;23,0;-19,0;Forecast
+Frau Roth;Key Account;Kunde 105;Mitte;Möbelindustrie;12;472,7;530,9;486,7;28,5;54,5;17,1;Forecast
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;1;525,9;573,3;513,5;57,6;60,7;41,8;Ist
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;2;585,9;601,0;566,4;80,1;77,8;57,1;Ist
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;3;651,7;678,7;645,1;77,4;81,7;51,0;Ist
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;4;614,0;650,6;614,9;75,7;75,8;40,3;Ist
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;5;609,5;654,7;611,8;85,7;86,6;53,5;Ist
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;6;622,8;677,1;640,0;32,2;42,3;-10,2;Ist
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;7;575,3;633,4;568,8;46,2;61,6;22,9;Forecast
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;8;490,0;556,0;500,9;61,2;72,9;48,8;Forecast
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;9;619,4;669,3;615,4;69,1;87,8;54,2;Forecast
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;10;623,0;703,5;615,5;66,7;91,3;49,2;Forecast
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;11;597,7;673,0;598,2;24,1;38,8;-1,5;Forecast
+Frau Keller;Key Account;Kunde 106;Schweiz;Küchenindustrie;12;570,5;611,9;554,1;47,9;69,8;35,8;Forecast
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;1;395,6;454,0;425,0;42,5;48,4;35,7;Ist
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;2;482,6;481,4;472,8;66,7;63,6;53,3;Ist
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;3;533,9;553,6;527,1;61,8;67,1;42,3;Ist
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;4;501,1;516,1;508,2;63,4;60,4;38,0;Ist
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;5;483,7;527,0;513,8;67,2;70,4;45,5;Ist
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;6;499,7;550,6;526,2;24,4;34,0;-5,6;Ist
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;7;458,0;514,7;461,9;36,7;50,9;18,1;Forecast
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;8;389,6;451,0;411,4;50,7;60,3;42,0;Forecast
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;9;522,0;557,6;492,3;59,8;74,0;45,4;Forecast
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;10;509,6;566,7;525,1;56,2;75,4;45,7;Forecast
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;11;524,7;553,0;491,2;21,9;30,7;-0,6;Forecast
+Frau Brandt;Key Account;Kunde 107;Nord;Möbelindustrie;12;462,7;505,5;444,8;36,7;59,3;30,0;Forecast
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;1;374,9;398,1;376,4;46,3;47,8;36,9;Ist
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;2;401,2;423,3;408,0;60,8;61,9;47,5;Ist
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;3;445,4;478,8;462,3;57,8;64,1;42,6;Ist
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;4;406,4;454,4;433,1;55,8;59,1;35,2;Ist
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;5;426,6;453,1;435,2;65,3;66,3;42,6;Ist
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;6;476,8;477,3;460,5;30,3;36,0;-2,6;Ist
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;7;415,7;445,5;396,7;39,7;49,2;20,3;Forecast
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;8;345,1;392,0;349,8;49,4;57,5;39,3;Forecast
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;9;439,4;475,2;429,3;53,8;68,8;43,3;Forecast
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;10;435,6;480,2;430,4;52,0;69,2;39,3;Forecast
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;11;433,5;472,5;426,9;22,7;33,5;4,8;Forecast
+Frau Roth;Key Account;Kunde 108;Mitte;Küchenindustrie;12;396,1;432,4;382,2;38,2;56,2;28,0;Forecast
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;1;398,1;408,7;422,7;55,1;56,4;52,3;Ist
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;2;415,3;437,1;396,3;70,4;70,8;56,2;Ist
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;3;485,1;496,5;483,4;72,4;75,2;58,1;Ist
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;4;427,4;466,3;439,0;66,3;69,0;49,8;Ist
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;5;461,9;477,7;448,2;78,4;78,4;60,0;Ist
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;6;447,9;504,7;468,7;37,8;47,7;15,2;Ist
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;7;410,5;471,0;422,0;46,6;60,6;36,4;Forecast
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;8;367,3;408,6;366,3;58,8;66,6;53,0;Forecast
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;9;440,8;507,0;454,2;64,8;82,0;61,3;Forecast
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;10;465,2;503,0;459,0;65,0;81,6;58,5;Forecast
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;11;454,9;511,3;458,7;35,6;46,8;20,6;Forecast
+Frau Keller;Key Account;Kunde 109;Schweiz;Möbelindustrie;12;415,1;464,6;406,9;48,0;68,7;44,5;Forecast
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;1;312,6;340,6;328,8;39,3;42,1;32,6;Ist
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;2;329,8;357,5;348,4;50,9;52,6;39,6;Ist
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;3;374,1;411,6;391,7;48,9;56,9;38,5;Ist
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;4;351,4;382,6;353,3;50,3;51,3;31,0;Ist
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;5;363,9;389,5;363,1;56,3;58,0;37,5;Ist
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;6;371,5;412,5;382,8;23,8;32,1;-1,6;Ist
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;7;342,0;380,1;342,5;32,3;43,1;18,3;Forecast
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;8;293,9;327,4;290,0;42,5;48,9;33,0;Forecast
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;9;366,8;412,0;381,0;48,0;61,0;40,7;Forecast
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;10;373,0;414,0;376,8;47,4;61,8;38,1;Forecast
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;11;371,5;406,2;370,5;21,2;29,9;5,0;Forecast
+Herr Seidel;Key Account;Kunde 110;West;Möbelindustrie;12;328,4;366,6;333,0;31,8;49,1;27,0;Forecast
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;1;276,9;278,8;247,6;32,7;31,2;20,5;Ist
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;2;304,0;299,9;276,6;45,5;41,2;28,8;Ist
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;3;331,0;334,2;322,6;40,9;41,8;22,8;Ist
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;4;310,7;315,1;304,3;40,3;38,3;18,8;Ist
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;5;308,9;318,1;279,3;44,9;43,8;22,4;Ist
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;6;343,1;334,0;319,2;19,7;22,8;-6,0;Ist
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;7;297,2;308,7;275,4;25,9;31,7;8,4;Forecast
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;8;257,9;271,2;239,3;36,0;37,4;22,2;Forecast
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;9;302,2;328,9;303,6;35,8;44,8;25,9;Forecast
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;10;310,3;338,5;303,7;35,5;46,0;23,0;Forecast
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;11;328,9;326,2;294,2;14,0;20,2;-1,9;Forecast
+Frau Berger;Key Account;Kunde 111;Süd;Küchenindustrie;12;304,8;299,4;264,4;25,3;36,7;15,1;Forecast
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;1;228,8;247,6;235,2;27,2;28,0;21,2;Ist
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;2;253,1;259,9;251,4;37,0;35,8;26,9;Ist
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;3;293,1;288,0;277,5;37,9;36,2;23,7;Ist
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;4;266,7;280,4;268,6;33,9;34,9;18,2;Ist
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;5;256,1;288,6;265,0;38,0;40,1;23,6;Ist
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;6;272,6;291,8;286,0;14,9;20,0;-4,7;Ist
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;7;245,0;270,9;255,4;21,9;28,1;10,0;Forecast
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;8;219,7;236,1;218,5;29,2;32,8;21,7;Forecast
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;9;269,2;296,6;264,6;30,4;40,9;23,5;Forecast
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;10;272,6;297,5;272,9;30,3;40,9;23,2;Forecast
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;11;256,9;294,1;266,6;12,4;19,1;0,4;Forecast
+Frau Brandt;Key Account;Kunde 112;Nord;Möbelindustrie;12;254,8;263,5;242,0;21,2;32,6;16,1;Forecast
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;1;220,6;223,6;217,4;24,1;23,5;17,8;Ist
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;2;229,1;233,1;226,2;31,7;30,3;22,3;Ist
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;3;257,0;270,7;270,2;30,7;32,6;17,8;Ist
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;4;243,2;254,1;239,7;30,5;28,9;13,0;Ist
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;5;234,6;251,6;252,4;31,6;32,8;20,4;Ist
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;6;272,9;270,5;241,5;13,4;16,8;-6,1;Ist
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;7;225,8;250,1;224,2;18,4;23,8;6,0;Forecast
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;8;204,4;218,5;198,5;26,0;28,3;16,8;Forecast
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;9;243,1;266,2;243,7;26,4;34,4;18,9;Forecast
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;10;244,6;274,9;248,9;24,9;35,2;17,6;Forecast
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;11;257,2;268,5;235,5;10,5;16,0;-3,0;Forecast
+Frau Keller;Key Account;Kunde 113;Schweiz;Küchenindustrie;12;220,7;247,1;215,3;17,8;27,8;11,8;Forecast
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;1;201,2;210,7;206,3;25,6;26,4;20,8;Ist
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;2;207,5;223,0;215,2;32,9;33,3;25,7;Ist
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;3;241,7;252,4;229,8;33,3;34,9;20,8;Ist
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;4;222,8;238,1;224,3;31,4;32,0;17,5;Ist
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;5;235,5;239,5;258,7;37,8;36,2;25,7;Ist
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;6;257,5;253,3;232,7;18,9;20,4;-1,1;Ist
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;7;213,5;232,3;208,1;20,4;26,8;10,0;Forecast
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;8;181,0;209,0;193,9;26,6;31,2;21,3;Forecast
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;9;235,1;253,3;227,1;30,3;37,5;23,5;Forecast
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;10;246,5;254,1;233,1;30,6;37,8;22,1;Forecast
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;11;237,7;247,8;232,4;15,0;18,6;2,0;Forecast
+Frau Keller;Key Account;Kunde 114;Schweiz;Möbelindustrie;12;214,7;228,9;202,9;20,7;30,6;16,4;Forecast
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;1;225,1;239,9;233,3;29,5;30,6;26,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;2;249,5;255,7;230,9;40,1;38,6;29,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;3;296,2;287,2;272,7;41,9;40,2;27,3;Ist
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;4;251,7;276,2;276,1;36,4;38,1;25,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;5;253,6;272,6;260,7;39,8;41,7;29,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;6;262,8;287,6;297,6;18,1;23,3;-0,1;Ist
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;7;258,2;266,6;237,6;24,8;31,5;9,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;8;197,1;230,9;208,4;29,1;35,0;22,4;Forecast
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;9;276,3;277,1;256,8;36,6;41,7;25,3;Forecast
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;10;271,4;292,5;263,8;33,3;44,4;25,0;Forecast
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;11;275,8;288,7;264,4;17,1;22,8;3,1;Forecast
+Frau Kern;Gebietsverkauf;Kunde 115;Ost;Küchenindustrie;12;250,0;261,1;231,9;24,9;35,5;17,7;Forecast
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;1;167,3;176,8;167,5;16,2;15,5;10,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;2;184,3;181,4;183,5;22,4;20,6;13,7;Ist
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;3;197,6;208,6;200,2;20,5;20,8;9,3;Ist
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;4;178,9;194,1;161,3;19,1;18,8;5,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;5;198,0;195,7;177,1;23,4;22,2;8,7;Ist
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;6;208,9;206,7;223,9;6,7;8,2;-14,6;Ist
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;7;176,8;196,7;167,1;10,5;15,0;-2,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;8;161,4;168,1;155,4;18,4;19,1;7,7;Forecast
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;9;195,3;205,6;187,1;18,1;22,8;7,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;10;204,4;209,4;182,2;17,6;22,9;5,8;Forecast
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;11;185,5;202,3;189,1;1,8;6,3;-9,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 116;Nord;Küchenindustrie;12;185,6;186,8;166,6;11,2;17,2;3,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;1;191,7;208,0;179,2;31,0;33,1;26,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;2;217,7;215,1;199,1;41,2;39,6;33,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;3;228,3;248,6;213,4;39,1;43,2;31,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;4;226,1;233,7;212,0;39,3;39,6;29,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;5;235,8;227,0;215,7;45,5;41,9;33,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;6;209,8;247,0;238,2;21,3;28,8;14,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;7;200,5;227,8;209,4;26,6;34,3;21,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;8;180,3;202,9;175,2;32,2;37,5;27,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;9;237,8;244,9;224,7;38,9;44,5;33,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;10;244,3;250,3;227,5;40,0;45,9;32,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;11;226,0;252,0;222,7;21,9;28,2;13,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 117;Süd;Möbelindustrie;12;197,9;228,3;196,6;25,8;38,7;24,6;Forecast
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;1;220,5;245,9;243,6;33,3;36,6;33,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;2;263,8;273,9;236,6;48,8;47,8;35,4;Ist
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;3;294,4;302,7;298,2;48,3;49,3;38,9;Ist
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;4;260,5;276,8;258,0;43,9;43,6;32,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;5;256,7;290,5;264,0;46,5;51,1;37,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;6;282,1;299,0;286,6;27,5;31,9;12,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;7;247,3;271,8;250,1;31,1;37,8;22,4;Forecast
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;8;220,9;234,6;218,4;37,8;40,9;31,8;Forecast
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;9;277,2;303,4;268,0;42,8;52,6;36,8;Forecast
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;10;294,3;300,2;273,8;45,1;52,0;35,1;Forecast
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;11;274,2;289,1;264,4;24,9;29,4;12,2;Forecast
+Frau Kern;Gebietsverkauf;Kunde 118;Ost;Küchenindustrie;12;240,3;266,7;244,5;28,7;42,2;27,5;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;1;200,0;195,1;188,2;40,6;38,8;34,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;2;199,8;204,1;195,6;46,0;45,4;39,9;Ist
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;3;207,7;236,2;229,2;43,1;50,0;41,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;4;221,4;221,5;206,4;48,8;46,2;35,7;Ist
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;5;215,3;223,5;200,0;50,0;50,1;38,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;6;229,0;231,3;226,7;33,5;36,4;21,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;7;191,6;220,1;204,3;33,3;41,6;28,1;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;8;165,9;189,6;177,9;36,9;42,5;34,5;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;9;199,2;230,6;209,5;40,2;51,3;39,3;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;10;210,4;240,4;215,6;42,3;53,5;39,7;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;11;218,1;229,9;198,4;29,9;35,2;20,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 119;Österreich;Möbelindustrie;12;191,7;213,7;197,1;33,2;44,7;32,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;1;172,1;185,9;181,9;35,0;37,4;34,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;2;174,9;199,4;187,2;40,2;44,7;39,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;3;190,5;224,3;199,2;40,3;48,4;37,6;Ist
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;4;200,2;204,8;206,8;43,4;43,2;38,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;5;201,6;205,1;196,5;46,8;46,4;39,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;6;189,5;220,0;216,8;27,9;35,1;23,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;7;179,9;198,5;181,5;31,7;38,0;26,6;Forecast
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;8;141,5;179,0;164,8;31,0;40,4;33,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;9;200,7;212,5;197,8;42,0;47,6;38,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;10;225,3;222,2;201,5;45,2;49,8;37,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;11;198,8;220,4;193,3;28,4;34,4;20,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 120;Süd;Möbelindustrie;12;187,2;202,8;179,4;33,2;42,7;30,5;Forecast
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;1;163,8;176,7;163,1;25,3;26,8;21,6;Ist
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;2;186,2;192,1;172,8;34,7;33,5;26,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;3;198,7;208,7;196,4;31,3;34,3;25,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;4;178,9;201,3;198,1;30,4;32,7;25,5;Ist
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;5;180,1;199,4;200,8;33,6;36,0;27,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;6;211,9;211,1;223,7;21,7;22,7;8,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;7;188,6;201,7;181,1;24,0;29,2;13,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;8;159,4;176,1;161,8;28,6;31,3;22,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;9;188,1;207,9;196,8;29,5;36,4;25,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;10;192,2;217,5;192,6;29,6;38,6;24,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;11;195,0;215,5;189,5;16,5;22,5;8,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 121;West;Möbelindustrie;12;174,6;193,9;172,9;21,0;30,9;18,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;1;137,9;140,6;133,3;22,9;23,4;20,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;2;149,9;149,1;128,4;30,0;28,3;21,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;3;162,7;167,8;167,8;28,6;30,0;23,9;Ist
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;4;143,0;164,0;154,5;26,7;28,8;21,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;5;151,6;155,3;130,6;29,2;29,6;20,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;6;165,3;166,0;161,1;18,6;20,0;9,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;7;132,0;153,7;145,6;18,8;23,8;14,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;8;119,4;138,2;118,5;22,0;26,5;18,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;9;158,3;169,6;149,1;27,6;32,4;22,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;10;156,4;167,5;156,9;26,7;31,9;21,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;11;156,0;168,8;149,7;16,2;20,4;9,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 122;Schweiz;Möbelindustrie;12;132,5;151,2;141,1;18,0;26,6;18,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;1;276,1;295,8;282,5;78,8;84,2;77,9;Ist
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;2;305,5;329,8;328,2;95,3;100,8;96,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;3;325,1;358,5;333,4;98,4;107,2;93,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;4;321,4;335,6;303,8;94,9;98,6;81,9;Ist
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;5;334,4;339,0;325,3;103,9;104,0;93,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;6;329,4;360,8;343,5;78,8;89,8;66,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;7;305,9;324,9;294,7;81,1;89,5;70,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;8;257,2;290,9;259,5;78,4;89,0;75,3;Forecast
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;9;330,2;338,9;321,7;96,0;103,7;90,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;10;316,7;362,3;322,3;91,5;109,9;89,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;11;299,4;355,0;313,3;72,2;86,3;64,7;Forecast
+Herr Tal;Gebietsverkauf;Kunde 123;Nord;Fachhandel;12;306,6;320,9;288,3;82,0;94,1;74,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;1;149,3;162,7;151,6;31,0;33,6;28,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;2;158,5;171,4;172,2;37,2;39,5;36,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;3;177,1;194,3;190,9;37,8;42,9;36,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;4;165,6;176,6;174,2;37,0;38,3;31,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;5;171,0;184,0;171,1;41,1;42,6;34,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;6;172,5;194,0;192,4;26,6;31,9;19,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;7;159,1;184,8;165,4;28,3;36,6;22,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;8;144,8;161,0;143,7;32,5;37,5;28,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;9;174,8;195,0;172,6;36,8;45,3;32,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;10;174,4;198,3;179,5;36,2;45,9;33,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;11;175,4;201,5;172,2;25,4;32,3;18,6;Forecast
+Herr Krause;Gebietsverkauf;Kunde 124;Süd;Fachhandel;12;156,0;180,4;162,3;28,6;39,5;27,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;1;161,7;159,7;148,0;23,8;22,7;18,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;2;158,0;171,6;167,8;27,3;28,5;25,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;3;176,3;192,4;191,4;25,5;30,2;20,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;4;167,9;187,3;160,6;26,9;28,6;17,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;5;180,2;186,9;173,3;31,9;31,3;23,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;6;183,9;193,5;183,2;16,0;18,4;5,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;7;166,4;179,0;171,1;18,6;23,7;12,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;8;148,3;160,1;141,6;23,9;27,1;19,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;9;169,3;196,1;173,0;25,0;32,6;22,2;Forecast
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;10;184,0;199,9;186,3;26,2;33,5;22,2;Forecast
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;11;165,8;201,2;178,6;13,1;18,6;6,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 125;Süd;Möbelindustrie;12;156,5;178,2;165,1;18,4;27,2;17,2;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;1;137,5;151,5;141,6;25,6;27,5;23,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;2;153,3;164,0;150,9;32,8;33,6;27,7;Ist
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;3;167,6;183,8;178,9;32,6;36,1;28,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;4;164,7;177,4;170,8;32,7;34,0;26,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;5;163,7;178,3;172,0;35,0;36,8;28,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;6;162,8;183,2;171,1;21,0;25,4;12,7;Ist
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;7;148,9;170,3;155,9;22,9;29,5;17,6;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;8;135,6;150,4;133,7;27,9;31,0;23,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;9;166,6;183,1;160,5;31,3;37,8;26,2;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;10;167,4;188,6;171,3;30,1;38,7;27,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;11;156,1;180,3;163,4;18,9;24,4;12,7;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 126;Mitte;Möbelindustrie;12;150,1;168,1;152,5;22,7;32,2;21,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;1;176,1;171,1;159,0;46,0;45,5;41,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;2;183,2;190,6;173,4;54,6;54,2;47,5;Ist
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;3;188,3;216,9;194,8;51,9;60,3;48,6;Ist
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;4;189,4;201,9;205,3;53,2;55,3;49,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;5;179,6;204,2;201,0;52,6;58,9;52,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;6;190,8;207,6;197,3;42,2;47,4;34,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;7;180,8;198,5;185,1;44,8;51,2;39,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;8;154,9;169,6;153,2;44,3;48,5;40,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;9;198,7;211,5;193,3;53,6;60,7;49,2;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;10;181,6;218,5;196,8;49,1;62,4;49,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;11;182,8;208,6;189,0;39,1;47,0;33,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 127;Mitte;Fachhandel;12;190,3;199,2;171,6;45,8;54,8;40,4;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;1;154,5;161,4;167,4;32,7;33,7;32,3;Ist
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;2;141,6;171,0;149,1;33,4;39,0;31,8;Ist
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;3;159,7;193,7;179,6;34,8;42,9;33,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;4;168,4;179,4;165,9;37,7;38,8;28,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;5;175,2;183,3;171,5;41,6;42,6;33,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;6;186,8;197,1;181,1;28,4;33,4;18,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;7;157,9;178,9;168,3;29,4;35,7;23,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;8;148,1;157,0;139,0;33,1;36,2;27,2;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;9;159,8;188,4;168,2;33,8;43,1;31,9;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;10;204,2;196,4;186,3;43,1;45,2;33,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;11;167,1;191,1;169,3;24,6;31,2;18,9;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 128;Österreich;Fachhandel;12;163,2;169,5;166,8;29,5;37,1;27,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;1;144,9;159,9;148,0;26,4;29,4;25,7;Ist
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;2;159,4;170,2;153,0;34,0;34,8;28,4;Ist
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;3;186,2;187,7;179,5;36,3;36,6;29,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;4;177,4;180,6;168,5;35,5;34,7;26,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;5;171,0;184,3;168,1;36,3;38,1;29,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;6;179,6;189,4;186,0;24,5;27,1;14,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;7;160,3;177,8;157,5;26,2;31,0;19,1;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;8;130,4;156,7;139,9;26,4;32,8;24,9;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;9;163,3;185,9;173,6;30,7;38,2;29,2;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;10;171,0;195,5;172,7;31,8;40,5;27,3;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;11;167,9;190,5;172,5;21,1;26,6;14,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 129;Österreich;Küchenindustrie;12;151,4;172,4;155,7;23,9;32,9;22,3;Forecast
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;1;165,0;188,6;166,8;38,1;43,5;37,6;Ist
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;2;182,3;195,2;198,0;47,6;49,5;48,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;3;223,2;231,9;220,0;53,8;56,5;48,7;Ist
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;4;203,7;211,0;206,3;50,2;50,7;45,3;Ist
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;5;172,6;224,6;204,5;45,0;57,3;47,8;Ist
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;6;200,1;219,4;213,0;36,1;41,5;30,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;7;175,2;215,5;196,9;36,7;47,8;36,8;Forecast
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;8;157,4;176,7;167,8;39,8;45,0;40,6;Forecast
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;9;208,4;228,6;207,7;50,0;58,0;48,3;Forecast
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;10;216,6;238,2;201,4;51,3;60,3;45,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;11;195,0;224,8;205,0;34,7;42,0;30,4;Forecast
+Frau Kern;Gebietsverkauf;Kunde 130;Ost;Fachhandel;12;194,1;208,9;188,9;40,9;50,1;38,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;1;141,0;149,9;147,4;29,4;30,9;29,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;2;147,6;158,3;149,9;34,7;36,3;32,5;Ist
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;3;167,1;179,9;186,0;36,7;39,6;35,5;Ist
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;4;162,7;167,4;156,7;36,1;36,2;28,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;5;173,8;170,7;164,5;41,1;39,3;32,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;6;179,8;181,6;164,7;28,4;30,0;18,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;7;151,6;167,6;146,5;28,3;33,2;21,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;8;120,4;145,6;135,5;27,2;33,4;27,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;9;158,5;182,3;165,0;34,3;41,7;32,8;Forecast
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;10;170,5;187,6;163,6;36,3;42,7;31,3;Forecast
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;11;171,7;182,8;163,6;26,1;29,5;18,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 131;West;Fachhandel;12;143,9;164,8;146,5;26,2;35,5;25,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;1;101,1;107,2;102,3;26,6;27,6;24,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;2;108,8;112,1;109,1;31,7;31,3;28,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;3;120,7;128,6;132,8;32,3;34,5;31,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;4;111,0;124,2;109,9;30,2;33,1;25,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;5;113,2;125,2;118,2;31,5;34,9;28,7;Ist
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;6;124,3;129,4;116,8;26,7;28,1;19,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;7;111,3;118,2;104,7;27,0;29,3;19,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;8;88,3;102,8;95,3;23,5;28,6;23,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;9;119,9;129,8;115,5;31,1;36,0;27,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;10;121,3;133,8;119,9;31,4;37,4;27,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;11;127,8;127,5;115,0;25,4;27,2;18,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 132;Mitte;Fachhandel;12;113,1;121,3;102,5;26,0;32,5;22,4;Forecast
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;1;156,5;0,0;0,0;54,6;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;2;152,5;0,0;0,0;56,2;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;3;167,5;0,0;0,0;58,4;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;4;153,0;0,0;0,0;55,3;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;5;172,6;0,0;0,0;62,0;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;6;174,8;0,0;0,0;50,3;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;7;150,8;0,0;0,0;48,8;0,0;0,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;8;130,9;0,0;0,0;47,9;0,0;0,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;9;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;10;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;11;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 133;West;Fachhandel;12;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;1;118,3;131,2;120,7;27,0;29,4;26,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;2;126,7;140,6;126,1;31,8;34,3;29,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;3;135,4;157,6;148,2;31,4;37,2;30,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;4;141,5;147,7;131,8;33,9;34,4;26,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;5;142,8;152,3;147,9;36,0;37,6;32,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;6;142,1;156,8;161,2;25,1;28,8;20,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;7;146,2;147,2;131,4;29,3;31,9;22,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;8;123,4;128,4;114,9;30,2;31,7;25,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;9;135,8;157,9;141,2;31,4;38,7;30,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;10;144,9;164,0;147,9;32,9;40,4;30,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;11;144,2;160,2;148,1;24,5;28,7;20,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 134;Süd;Fachhandel;12;136,3;147,7;131,4;27,3;34,4;24,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;1;138,5;149,7;144,1;33,8;35,4;31,7;Ist
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;2;149,4;157,2;154,5;39,5;40,9;38,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;3;183,0;182,5;172,9;45,8;45,9;37,8;Ist
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;4;167,7;166,6;170,8;42,5;40,8;37,3;Ist
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;5;157,9;174,7;166,2;42,0;45,8;38,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;6;164,2;180,4;170,7;30,9;35,9;22,7;Ist
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;7;140,1;167,9;152,7;30,8;38,5;26,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;8;133,6;149,7;134,1;34,6;39,0;31,1;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;9;159,4;181,1;160,0;38,7;47,0;35,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;10;163,9;184,5;166,9;39,6;48,0;36,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;11;162,9;182,9;156,6;29,7;35,8;22,9;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 135;Österreich;Fachhandel;12;143,3;166,6;154,3;30,8;41,0;31,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;1;105,1;106,2;91,1;25,5;25,6;21,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;2;105,6;110,2;115,9;28,4;28,8;29,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;3;125,0;129,8;117,3;31,4;32,8;26,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;4;107,1;119,2;113,6;27,5;29,7;25,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;5;111,0;120,0;108,5;29,7;31,6;25,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;6;114,7;132,3;123,7;22,3;26,8;18,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;7;103,3;116,4;107,4;22,7;27,1;20,7;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;8;95,1;105,8;94,6;24,5;27,7;23,1;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;9;126,8;128,8;119,4;31,4;33,6;28,2;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;10;108,6;130,8;117,8;26,3;34,1;26,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;11;116,1;127,6;114,6;21,7;25,4;17,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 136;Mitte;Fachhandel;12;107,8;117,3;103,1;23,4;29,2;21,9;Forecast
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;1;116,0;123,2;116,7;22,6;23,6;21,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;2;124,3;130,1;127,6;27,7;27,6;25,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;3;132,2;148,4;144,2;26,9;30,4;25,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;4;129,2;141,1;129,7;26,7;28,4;21,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;5;134,7;140,9;133,8;29,6;30,3;24,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;6;134,9;147,5;135,5;18,3;22,2;12,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;7;134,7;135,9;124,2;23,2;24,9;15,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;8;104,8;122,3;108,1;22,0;26,2;19,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;9;130,0;146,1;126,8;25,7;31,4;22,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;10;136,9;147,4;137,7;25,9;31,5;23,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;11;141,0;149,5;131,5;19,0;22,0;12,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 137;Schweiz;Fachhandel;12;131,2;134,1;123,3;22,3;27,1;19,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;1;88,4;91,2;87,5;13,8;13,8;11,8;Ist
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;2;96,8;99,0;86,3;17,9;17,3;13,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;3;99,3;111,9;107,7;15,9;18,4;13,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;4;98,2;105,1;102,9;16,6;16,9;12,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;5;105,9;104,2;98,5;19,9;18,5;13,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;6;98,7;111,6;101,6;9,8;11,8;3,8;Ist
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;7;96,3;103,0;94,3;11,7;14,6;7,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;8;75,9;87,8;80,6;12,9;15,5;11,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;9;102,7;110,1;94,7;15,9;19,3;12,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;10;105,6;112,6;101,7;16,0;19,7;12,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;11;103,0;111,7;95,7;8,6;11,3;3,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 138;West;Möbelindustrie;12;91,5;98,0;91,4;11,4;15,5;9,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;1;93,4;100,9;96,5;22,6;24,1;21,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;2;106,7;107,3;103,8;28,4;27,7;25,3;Ist
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;3;112,0;119,3;123,5;27,2;29,5;26,7;Ist
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;4;109,9;111,7;112,9;28,0;27,5;23,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;5;104,7;117,2;112,7;27,5;30,4;26,6;Ist
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;6;119,8;120,5;119,7;23,1;23,8;16,7;Ist
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;7;108,6;114,4;102,0;23,6;26,1;17,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;8;88,3;99,1;90,5;22,7;25,4;20,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;9;98,6;122,9;103,8;23,7;31,6;23,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;10;111,4;123,8;112,6;26,4;31,7;24,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;11;115,0;115,8;110,7;21,2;22,6;16,5;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 139;Mitte;Fachhandel;12;100,3;111,0;101,6;21,2;27,1;20,3;Forecast
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;1;108,3;112,2;96,3;24,2;25,0;20,6;Ist
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;2;117,7;122,5;128,3;29,6;30,1;30,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;3;141,4;137,5;137,0;33,0;32,3;29,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;4;108,3;130,5;125,3;25,9;30,2;25,7;Ist
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;5;119,0;129,6;133,3;30,2;31,9;29,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;6;137,7;141,7;130,4;24,0;26,0;17,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;7;123,6;126,5;115,2;24,9;27,1;19,9;Forecast
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;8;106,4;114,6;104,0;25,9;28,2;23,6;Forecast
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;9;116,6;137,1;125,3;27,0;33,5;27,2;Forecast
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;10;129,7;141,2;129,4;29,9;34,6;27,1;Forecast
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;11;121,6;141,8;121,9;20,5;25,5;16,7;Forecast
+Frau Kern;Gebietsverkauf;Kunde 140;Ost;Fachhandel;12;108,2;125,4;111,8;21,9;29,0;21,9;Forecast
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;1;113,6;122,0;120,8;18,9;20,6;19,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;2;135,0;127,6;120,7;27,8;24,5;21,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;3;130,2;147,9;130,4;23,2;27,1;20,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;4;131,2;134,3;126,3;25,0;24,0;18,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;5;126,0;141,9;134,5;24,7;27,6;22,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;6;137,7;142,8;143,1;15,4;18,0;10,6;Ist
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;7;122,6;135,0;117,8;17,6;21,6;12,8;Forecast
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;8;106,9;118,3;106,0;20,6;23,0;17,7;Forecast
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;9;118,5;145,5;131,3;21,0;27,9;20,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;10;131,2;148,6;130,2;22,0;28,8;19,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;11;126,2;141,7;132,3;13,8;17,4;9,7;Forecast
+Herr Tal;Gebietsverkauf;Kunde 141;Nord;Küchenindustrie;12;130,0;132,7;115,6;19,1;23,6;15,6;Forecast
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;1;101,9;103,9;98,8;27,7;25,9;22,1;Ist
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;2;99,8;113,5;113,9;28,8;31,0;30,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;3;120,2;128,3;121,9;32,4;33,8;29,8;Ist
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;4;109,5;119,5;120,9;28,4;31,1;27,3;Ist
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;5;118,6;122,7;114,5;32,9;33,9;27,6;Ist
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;6;118,7;129,3;121,2;25,4;27,2;17,9;Ist
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;7;113,7;117,8;106,3;28,1;28,5;20,7;Forecast
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;8;90,0;103,4;97,8;24,3;28,4;23,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;9;112,3;124,8;115,0;29,1;34,6;27,2;Forecast
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;10;130,3;128,5;115,8;34,3;35,2;25,6;Forecast
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;11;123,2;128,7;110,4;23,4;27,0;17,1;Forecast
+Frau Kern;Gebietsverkauf;Kunde 142;Ost;Fachhandel;12;112,6;117,6;101,0;25,8;31,0;21,4;Forecast
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;1;104,3;111,3;104,9;24,1;25,5;22,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;2;116,0;124,2;114,4;29,8;30,7;26,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;3;130,0;141,2;148,2;31,2;34,0;32,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;4;110,7;129,0;119,0;26,6;30,5;23,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;5;121,4;135,0;129,1;31,5;34,0;28,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;6;128,2;141,5;139,9;23,0;26,6;17,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;7;116,6;132,4;117,0;24,2;28,9;20,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;8;103,3;115,3;102,9;25,3;29,0;23,3;Forecast
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;9;123,7;139,2;128,3;29,7;34,6;27,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;10;126,6;143,0;126,7;29,2;35,6;26,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;11;122,4;139,6;130,2;20,7;25,9;17,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 143;West;Fachhandel;12;108,9;128,1;115,4;22,3;30,4;22,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;1;174,2;180,6;183,9;55,7;56,3;57,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;2;169,7;190,6;171,7;58,0;62,7;54,3;Ist
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;3;230,6;213,5;207,2;73,3;68,5;62,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;4;197,3;213,0;204,6;64,4;67,8;60,6;Ist
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;5;198,8;213,7;214,3;66,4;70,1;66,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;6;205,0;221,2;216,3;57,1;60,6;47,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;7;204,8;202,2;177,5;59,8;61,6;47,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;8;155,2;175,4;156,3;51,2;57,5;48,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;9;177,6;225,4;205,4;55,4;73,8;64,5;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;10;185,2;224,1;207,1;58,0;73,3;62,7;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;11;206,3;214,7;207,5;55,7;58,3;48,6;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 144;Mitte;Fachhandel;12;180,0;206,2;176,6;51,8;65,3;50,1;Forecast
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;1;81,3;87,1;80,6;17,1;17,7;15,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;2;79,7;89,5;82,1;18,4;20,2;17,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;3;92,5;101,9;99,1;19,3;21,9;18,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;4;88,7;94,0;91,2;19,4;19,9;16,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;5;95,6;97,1;89,5;21,7;22,0;17,9;Ist
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;6;105,6;103,2;96,2;16,5;16,9;9,7;Ist
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;7;86,2;96,1;85,5;15,3;18,7;11,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;8;73,0;83,4;74,9;16,4;18,9;14,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;9;90,4;104,0;89,1;18,8;23,4;16,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;10;97,5;104,8;91,7;19,7;23,5;16,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;11;88,3;102,8;89,3;12,4;16,4;9,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 145;Schweiz;Fachhandel;12;87,0;94,0;81,8;15,6;19,8;13,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;1;0,0;0,0;31,8;0,0;0,0;5,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;2;0,0;0,0;46,5;0,0;0,0;8,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;3;0,0;0,0;67,7;0,0;0,0;11,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;4;0,0;0,0;69,7;0,0;0,0;11,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;5;0,0;0,0;92,5;0,0;0,0;16,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;6;0,0;0,0;95,0;0,0;0,0;7,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;7;0,0;0,0;91,4;0,0;0,0;11,2;Forecast
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;8;0,0;0,0;82,8;0,0;0,0;14,6;Forecast
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;9;0,0;0,0;99,9;0,0;0,0;16,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;10;0,0;0,0;100,1;0,0;0,0;16,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;11;0,0;0,0;98,4;0,0;0,0;8,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 146;Süd;Küchenindustrie;12;0,0;0,0;89,3;0,0;0,0;13,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;1;143,7;151,5;136,1;52,0;54,7;48,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;2;144,9;155,1;134,2;55,1;59,2;51,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;3;178,9;184,0;183,5;66,7;68,0;66,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;4;147,3;168,5;160,6;54,9;61,6;55,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;5;152,4;178,9;183,8;58,9;67,8;66,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;6;179,3;185,6;170,2;56,7;60,1;49,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;7;142,2;168,5;156,9;50,0;59,1;50,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;8;125,5;151,6;131,1;48,4;57,0;48,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;9;165,8;186,4;174,6;61,5;70,2;62,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;10;168,5;192,0;168,1;62,1;72,7;59,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;11;159,0;197,0;167,5;49,9;62,0;48,4;Forecast
+Frau Haas;Gebietsverkauf;Kunde 147;West;Objektkunden;12;138,1;162,0;146,2;48,2;59,7;49,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;1;114,1;120,0;109,9;35,2;36,2;31,9;Ist
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;2;114,1;134,6;131,5;37,7;43,0;40,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;3;131,9;147,6;127,8;41,8;46,6;35,7;Ist
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;4;127,8;143,9;138,1;41,0;44,6;41,3;Ist
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;5;133,4;139,1;138,1;45,1;45,0;40,7;Ist
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;6;128,0;143,0;138,6;32,3;38,5;30,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;7;141,0;139,1;121,7;40,0;41,2;30,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;8;110,9;118,3;107,9;36,0;38,3;32,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;9;142,2;148,1;133,1;44,1;47,8;38,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;10;133,9;147,8;135,8;41,4;47,3;38,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;11;137,9;146,4;132,7;34,5;38,6;28,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 148;Schweiz;Fachhandel;12;113,6;136,9;119,2;32,8;42,4;32,3;Forecast
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;1;74,5;84,0;79,9;17,0;19,1;17,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;2;80,2;87,6;90,2;20,5;21,8;21,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;3;98,1;102,0;91,7;23,2;24,4;19,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;4;85,8;98,3;94,5;20,8;23,2;19,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;5;89,6;96,6;95,5;23,0;24,2;21,8;Ist
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;6;103,0;101,2;90,4;18,1;18,9;12,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;7;84,9;94,6;88,1;17,3;20,7;15,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;8;77,0;83,0;75,6;18,9;20,7;17,5;Forecast
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;9;92,2;103,9;89,7;21,6;25,8;19,8;Forecast
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;10;95,1;103,7;92,2;21,7;25,8;19,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;11;89,6;104,4;88,6;15,2;19,1;12,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 149;West;Fachhandel;12;78,8;93,0;85,0;16,1;21,9;16,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;1;140,1;607,3;138,4;56,6;115,4;85,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;2;150,0;584,7;1223,4;63,8;118,3;89,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;3;176,5;545,7;171,0;72,3;118,6;95,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;4;166,2;456,3;164,0;68,1;105,8;86,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;5;165,7;364,9;1252,5;70,9;97,2;87,6;Ist
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;6;164,3;281,2;195,2;59,5;79,4;76,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;7;156,8;178,8;517,6;66,3;70,0;62,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;8;133,0;152,6;141,6;67,8;63,7;57,6;Forecast
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;9;165,6;188,7;169,4;86,1;78,8;67,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;10;162,5;195,1;173,7;89,8;81,7;68,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;11;1240,0;191,1;170,0;84,0;68,9;56,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 150;Süd;Objektkunden;12;162,5;178,7;156,6;92,6;72,6;59,3;Forecast
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;1;68,6;74,3;72,0;6,7;6,7;5,1;Ist
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;2;75,6;80,3;74,3;9,4;9,4;5,8;Ist
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;3;93,9;91,2;84,4;9,8;9,5;4,3;Ist
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;4;83,8;86,0;77,5;9,1;8,2;3,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;5;75,0;87,3;81,1;9,0;10,3;4,7;Ist
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;6;83,7;89,3;84,9;2,3;4,0;-4,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;7;81,3;83,3;72,3;5,8;6,6;-0,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;8;67,9;71,4;65,5;7,2;8,2;4,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;9;79,2;88,5;77,6;7,9;10,3;4,2;Forecast
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;10;80,6;93,2;82,9;7,0;10,7;3,9;Forecast
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;11;85,9;88,4;76,9;1,3;3,6;-2,9;Forecast
+Frau Kern;Gebietsverkauf;Kunde 151;Ost;Küchenindustrie;12;71,3;81,7;70,4;3,7;8,1;2,6;Forecast
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;1;115,6;123,4;110,9;39,2;41,8;36,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;2;117,1;134,4;126,8;43,0;48,2;44,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;3;131,2;152,0;156,2;45,5;52,9;52,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;4;129,8;143,8;127,6;45,6;49,6;41,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;5;125,1;141,0;143,1;45,8;50,7;49,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;6;138,5;152,6;131,6;40,4;46,0;33,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;7;128,5;144,0;126,2;41,2;47,5;37,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;8;114,3;123,3;109,0;40,4;44,1;37,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;9;134,0;149,6;132,3;46,4;53,5;44,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;10;143,2;152,2;137,8;49,5;53,8;45,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;11;142,3;149,1;135,0;41,5;44,1;35,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 152;Süd;Objektkunden;12;129,0;139,5;124,2;40,8;48,1;39,5;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;1;0,0;111,4;103,3;35,6;37,5;34,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;2;763,2;121,5;110,8;35,6;43,1;38,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;3;0,0;135,7;128,0;32,0;47,0;41,6;Ist
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;4;0,0;127,6;117,1;25,4;43,8;37,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;5;763,2;128,4;121,2;16,8;45,8;40,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;6;301,0;134,9;127,8;21,5;40,1;32,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;7;54,9;125,8;113,3;17,5;41,1;33,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;8;53,6;111,3;98,9;19,0;39,7;34,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;9;89,4;134,1;121,8;30,7;47,7;40,6;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;10;105,8;138,5;125,5;35,9;49,3;41,5;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;11;117,6;132,6;125,2;33,8;39,2;32,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 153;Mitte;Objektkunden;12;102,5;125,2;112,8;32,7;42,9;35,1;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;1;98,3;108,3;98,9;30,2;33,6;29,8;Ist
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;2;100,1;115,7;110,0;33,4;38,1;35,5;Ist
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;3;130,1;133,6;124,2;42,2;42,7;37,6;Ist
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;4;113,8;120,2;120,8;36,5;38,2;36,5;Ist
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;5;108,2;130,3;125,2;36,8;42,9;39,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;6;121,6;135,1;134,8;32,0;36,7;30,3;Ist
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;7;113,7;127,4;108,8;32,6;38,4;28,7;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;8;98,2;109,8;98,0;32,3;36,2;30,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;9;118,9;133,9;120,8;37,6;44,3;37,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;10;122,7;136,3;123,2;39,0;44,7;37,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;11;121,1;133,0;119,9;31,4;35,7;27,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 154;Österreich;Objektkunden;12;109,8;124,0;111,6;31,1;39,1;31,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;1;84,7;91,5;75,6;23,5;25,9;20,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;2;90,5;92,9;89,0;29,1;27,9;25,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;3;99,1;108,1;108,9;29,0;31,4;28,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;4;97,1;102,1;99,8;28,8;29,4;26,2;Ist
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;5;97,6;101,5;93,2;30,2;30,6;24,6;Ist
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;6;99,7;109,6;100,1;24,6;26,8;19,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;7;82,9;99,2;90,6;21,6;27,6;20,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;8;82,2;86,9;78,0;25,0;26,8;20,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;9;100,5;107,8;93,2;28,4;32,6;25,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;10;106,4;106,8;99,6;31,5;32,2;25,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;11;99,2;107,8;98,0;23,9;26,3;19,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 155;Süd;Fachhandel;12;86,2;100,1;88,8;22,5;29,1;22,2;Forecast
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;1;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;2;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;3;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;4;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;5;0,0;0,0;33,4;0,0;0,0;4,2;Ist
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;6;0,0;0,0;48,2;0,0;0,0;0,9;Ist
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;7;0,0;0,0;54,0;0,0;0,0;3,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;8;0,0;0,0;56,5;0,0;0,0;6,7;Forecast
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;9;0,0;0,0;81,6;0,0;0,0;9,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;10;0,0;0,0;98,8;0,0;0,0;10,9;Forecast
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;11;0,0;0,0;93,9;0,0;0,0;2,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 156;Nord;Küchenindustrie;12;0,0;0,0;85,8;0,0;0,0;7,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;1;68,3;75,4;80,0;16,9;18,8;18,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;2;76,7;83,6;78,9;21,1;22,4;19,9;Ist
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;3;83,9;95,3;93,4;21,3;24,6;22,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;4;81,3;89,5;74,2;21,4;22,9;16,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;5;88,3;91,1;87,0;24,1;24,7;21,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;6;86,2;93,6;87,2;17,4;19,7;14,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;7;76,1;85,3;77,9;17,1;20,4;15,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;8;72,7;77,2;68,8;19,4;20,9;17,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;9;90,5;92,1;81,9;22,7;24,8;19,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;10;92,1;94,8;88,4;23,0;25,5;20,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;11;79,8;92,7;80,5;15,2;19,2;12,9;Forecast
+Herr Frei;Gebietsverkauf;Kunde 157;Schweiz;Fachhandel;12;72,2;84,5;76,1;16,3;21,5;16,4;Forecast
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;1;121,0;131,6;117,9;47,2;50,7;44,7;Ist
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;2;129,8;137,4;142,3;53,8;55,5;56,8;Ist
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;3;145,8;156,2;0,0;57,3;61,8;0,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;4;131,7;150,1;0,0;52,3;59,3;0,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;5;134,7;150,2;0,0;56,5;61,0;0,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;6;151,5;156,3;0,0;51,8;54,8;0,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;7;127,7;144,4;0,0;47,7;54,8;0,0;Forecast
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;8;109,8;128,4;0,0;44,0;52,2;0,0;Forecast
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;9;149,4;158,9;0,0;59,4;64,4;0,0;Forecast
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;10;146,7;163,2;0,0;57,4;65,9;0,0;Forecast
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;11;137,7;162,3;0,0;47,6;56,7;0,0;Forecast
+Frau Kern;Gebietsverkauf;Kunde 159;Ost;Objektkunden;12;133,6;143,8;0,0;48,8;56,8;0,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;1;86,9;97,8;101,3;22,4;25,0;25,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;2;89,7;103,5;106,6;25,2;28,6;28,7;Ist
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;3;111,8;117,0;114,4;29,5;31,3;28,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;4;106,3;211,0;109,0;28,9;41,3;32,3;Ist
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;5;102,7;299,2;107,4;29,1;54,3;37,3;Ist
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;6;113,8;393,0;108,6;23,7;59,0;32,6;Ist
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;7;99,8;464,1;99,0;23,5;69,6;39,3;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;8;85,1;527,2;88,7;23,5;78,9;45,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;9;112,2;599,3;1701,3;29,7;90,0;53,5;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;10;112,9;640,4;111,3;29,5;95,9;55,2;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;11;109,9;650,5;109,7;22,3;89,3;48,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 160;Österreich;Objektkunden;12;104,8;630,8;100,3;24,7;91,8;51,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;1;64,8;71,1;60,6;16,4;17,8;14,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;2;68,3;73,5;70,9;18,8;19,9;18,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;3;79,8;84,0;79,0;20,9;22,1;18,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;4;75,3;78,9;76,0;19,9;20,4;17,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;5;70,1;77,5;72,2;19,6;21,1;18,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;6;74,7;83,8;75,0;15,2;17,9;12,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;7;77,7;78,0;71,2;18,0;18,9;14,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;8;63,5;68,3;62,8;16,9;18,7;15,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;9;75,8;81,6;74,6;19,4;22,2;18,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;10;79,8;85,7;79,1;20,2;23,2;18,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;11;75,9;86,4;76,4;14,9;18,1;12,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 161;Süd;Fachhandel;12;68,6;77,3;68,2;15,5;20,1;15,1;Forecast
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;1;87,3;0,0;0,0;25,2;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;2;101,0;0,0;0,0;31,8;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;3;106,5;0,0;0,0;31,7;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;4;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;5;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;6;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;7;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;8;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;9;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;10;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;11;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 162;Nord;Objektkunden;12;0,0;0,0;0,0;0,0;0,0;0,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;1;96,9;109,3;98,9;33,2;36,5;32,6;Ist
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;2;101,0;117,7;118,8;37,1;42,4;41,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;3;129,8;129,6;129,5;45,5;45,4;42,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;4;130,8;127,6;124,4;45,8;44,3;39,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;5;120,3;123,3;117,8;43,0;43,8;38,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;6;126,7;128,0;121,3;37,4;39,0;30,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;7;98,1;117,8;112,6;31,4;39,0;32,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;8;94,7;108,9;99,7;33,8;39,3;33,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;9;126,6;134,4;111,5;42,5;48,7;35,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;10;113,8;128,0;127,7;39,5;45,6;41,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;11;122,5;128,1;118,7;35,4;38,4;30,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 163;Süd;Fachhandel;12;109,3;122,4;107,4;36,4;42,9;33,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;1;144,4;593,9;146,3;59,1;115,5;67,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;2;150,2;655,2;1661,4;65,3;128,3;79,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;3;166,8;705,9;180,7;70,3;139,9;82,3;Ist
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;4;150,2;690,0;151,8;63,7;132,9;70,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;5;152,9;667,6;172,2;66,9;133,6;81,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;6;172,7;628,2;1674,0;65,4;123,9;69,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;7;144,0;538,7;153,6;57,3;111,9;66,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;8;127,0;430,9;132,3;53,7;97,1;63,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;9;162,2;370,4;1663,9;69,7;99,8;74,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;10;168,3;288,0;170,6;72,1;91,4;74,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;11;163,9;185,0;165,8;64,0;69,1;60,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 164;Schweiz;Öffentliche Auftraggeber;12;141,9;168,1;653,3;62,4;69,5;60,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;1;119,2;133,0;123,6;47,3;52,5;47,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;2;130,8;140,0;136,7;53,7;57,8;56,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;3;140,9;161,8;154,4;56,7;65,7;61,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;4;140,7;147,6;141,6;57,8;59,0;55,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;5;143,0;152,2;139,8;60,7;63,0;56,3;Ist
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;6;145,3;159,8;154,3;51,7;57,4;49,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;7;126,7;149,0;134,2;48,3;57,1;48,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;8;103,7;129,9;116,6;42,8;53,4;47,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;9;137,7;163,7;141,2;55,7;67,3;55,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;10;144,8;168,2;150,1;58,2;69,5;58,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;11;138,4;163,5;145,1;48,8;58,0;47,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 165;Mitte;Öffentliche Auftraggeber;12;132,5;153,1;135,1;50,5;61,5;50,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;1;89,5;480,8;87,7;30,2;73,4;42,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;2;94,9;396,1;104,7;35,9;66,4;46,8;Ist
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;3;105,7;315,4;2068,6;41,3;58,6;43,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;4;100,0;220,1;99,6;43,0;45,6;36,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;5;98,8;109,4;100,0;46,2;33,9;36,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;6;117,1;116,7;765,1;45,7;29,4;27,6;Ist
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;7;2050,4;108,3;98,8;44,6;30,4;24,5;Forecast
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;8;79,4;94,5;84,8;45,3;29,3;25,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;9;97,5;112,0;106,5;50,3;34,5;30,8;Forecast
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;10;107,4;114,1;106,1;53,2;35,1;29,8;Forecast
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;11;2056,6;113,2;108,9;44,5;28,3;23,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 166;West;Objektkunden;12;96,1;106,8;94,7;44,9;31,8;25,1;Forecast
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;1;112,4;110,9;100,5;42,1;41,4;36,9;Ist
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;2;112,2;116,4;106,9;44,5;45,3;41,1;Ist
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;3;116,6;135,6;136,6;44,6;51,7;50,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;4;119,4;131,1;122,4;45,6;50,1;44,3;Ist
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;5;123,8;130,4;131,2;50,5;50,7;49,0;Ist
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;6;110,6;135,6;123,5;36,1;45,2;36,4;Ist
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;7;104,7;132,9;118,6;36,5;48,0;39,2;Forecast
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;8;103,7;109,5;101,1;40,5;43,0;38,3;Forecast
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;9;116,9;139,9;125,4;45,4;54,6;46,7;Forecast
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;10;116,3;139,7;125,7;44,4;54,3;46,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;11;130,5;139,7;126,1;43,1;46,2;37,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 167;Ost;Objektkunden;12;108,5;123,6;113,2;37,5;46,7;39,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;1;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;2;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;3;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;4;0,0;0,0;30,2;0,0;0,0;6,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;5;0,0;0,0;42,0;0,0;0,0;10,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;6;0,0;0,0;57,9;0,0;0,0;8,5;Ist
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;7;0,0;0,0;63,2;0,0;0,0;11,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;8;0,0;0,0;62,1;0,0;0,0;15,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;9;0,0;0,0;91,3;0,0;0,0;21,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;10;0,0;0,0;92,9;0,0;0,0;21,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;11;0,0;0,0;88,1;0,0;0,0;13,5;Forecast
+Frau Haas;Gebietsverkauf;Kunde 168;West;Fachhandel;12;0,0;0,0;85,7;0,0;0,0;17,8;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;1;80,5;95,0;87,1;24,0;28,0;24,6;Ist
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;2;92,5;101,4;92,9;29,7;31,8;28,7;Ist
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;3;107,0;116,9;109,4;32,4;35,7;32,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;4;108,9;109,8;98,9;33,5;33,5;27,9;Ist
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;5;101,2;110,0;107,1;32,7;35,0;32,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;6;96,7;113,8;112,9;24,9;29,9;24,8;Ist
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;7;94,0;109,3;98,6;26,2;31,5;25,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;8;87,7;95,9;87,4;27,5;30,2;26,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;9;105,8;118,2;103,9;31,4;37,0;30,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;10;107,7;119,0;103,5;32,6;37,4;29,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;11;99,4;117,0;103,6;24,4;30,0;22,7;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 169;Österreich;Fachhandel;12;96,4;106,7;97,1;27,1;32,3;26,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;1;54,4;0,0;0,0;13,7;0,0;0,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;2;64,2;0,0;0,0;17,6;0,0;0,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;3;72,0;0,0;0,0;18,9;0,0;0,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;4;62,3;0,0;0,0;16,7;0,0;0,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;5;68,1;0,0;0,0;19,0;0,0;0,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;6;73,6;0,0;0,0;15,6;0,0;0,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;7;67,6;0,0;0,0;16,2;0,0;0,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;8;57,4;0,0;0,0;15,7;0,0;0,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;9;68,8;0,0;0,0;17,7;0,0;0,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;10;69,1;0,0;0,0;17,7;0,0;0,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;11;71,3;0,0;0,0;13,5;0,0;0,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 170;Mitte;Fachhandel;12;64,0;0,0;0,0;14,8;0,0;0,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;1;75,3;78,7;72,6;35,2;23,2;20,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;2;467,6;86,0;85,4;31,6;27,0;26,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;3;98,3;100,0;92,4;29,4;30,5;26,3;Ist
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;4;91,2;95,8;94,9;28,1;29,0;26,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;5;78,6;96,1;93,9;25,3;30,5;27,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;6;86,8;101,4;105,4;21,3;25,9;22,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;7;88,8;97,3;85,7;24,2;27,7;21,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;8;68,1;80,2;71,6;21,3;25,3;21,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;9;92,4;100,0;92,1;27,8;31,5;27,1;Forecast
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;10;89,8;104,9;99,3;26,6;33,0;28,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;11;90,4;97,7;90,5;22,0;24,8;19,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 171;Schweiz;Objektkunden;12;82,8;90,1;85,2;22,5;27,3;23,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;1;76,3;81,3;73,0;18,6;19,9;17,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;2;75,4;84,9;79,8;20,4;22,6;19,6;Ist
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;3;90,4;98,8;90,9;23,5;25,5;21,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;4;85,3;89,0;81,2;22,0;22,7;18,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;5;89,1;92,3;83,6;24,2;24,7;20,2;Ist
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;6;90,6;95,0;83,0;17,5;19,8;12,5;Ist
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;7;79,7;84,9;80,8;18,2;20,2;15,3;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;8;66,4;78,2;73,9;17,6;21,0;17,6;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;9;91,5;95,1;85,8;23,2;25,4;20,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;10;87,0;96,2;87,9;21,7;25,8;20,3;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;11;91,0;99,0;85,5;17,8;20,2;13,0;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 172;Österreich;Fachhandel;12;80,8;88,7;79,6;18,4;22,5;16,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;1;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;2;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;3;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;4;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;5;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;6;0,0;91,7;0,0;0,0;11,0;9,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;7;0,0;203,0;0,0;0,0;24,4;21,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;8;0,0;300,0;581,4;0,0;36,0;31,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;9;0,0;355,3;0,0;0,0;42,6;36,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;10;0,0;355,3;581,4;0,0;42,6;36,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;11;0,0;300,0;0,0;0,0;36,0;31,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 173;Süd;Objektkunden;12;0,0;203,0;581,4;0,0;24,4;21,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;1;113,3;133,1;140,1;48,0;55,5;57,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;2;145,4;143,5;136,5;65,7;62,0;57,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;3;145,8;155,3;158,2;61,5;66,5;65,6;Ist
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;4;142,9;155,1;148,6;62,2;66,3;62,6;Ist
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;5;140,9;156,2;155,2;63,4;68,1;66,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;6;175,4;163,4;168,7;68,3;63,3;61,6;Ist
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;7;129,9;155,6;145,9;53,2;64,3;56,5;Forecast
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;8;125,4;132,4;116,3;56,3;57,5;49,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;9;136,1;156,0;147,1;58,4;67,8;62,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;10;138,1;175,0;148,5;58,9;76,5;61,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;11;149,1;165,2;146,6;56,0;63,6;52,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 174;West;Öffentliche Auftraggeber;12;141,4;155,2;140,6;58,0;65,6;56,6;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;1;77,0;184,4;82,0;25,1;39,1;31,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;2;81,1;295,8;84,4;28,3;55,9;40,3;Ist
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;3;91,2;408,7;110,7;30,2;70,6;53,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;4;88,2;494,1;88,4;30,0;80,3;50,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;5;84,2;547,7;1136,8;29,7;87,2;58,5;Ist
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;6;94,7;575,9;101,9;26,4;86,3;53,6;Ist
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;7;85,3;547,7;1129,0;25,8;84,4;53,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;8;65,1;480,3;76,0;22,2;76,8;52,1;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;9;85,1;414,7;93,5;28,1;73,5;53,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;10;95,9;311,9;1136,3;31,6;61,5;48,1;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;11;101,9;205,1;96,8;27,8;41,6;35,6;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 175;Mitte;Objektkunden;12;83,5;97,3;435,8;25,4;32,3;32,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;1;70,4;79,0;73,5;21,3;23,7;21,5;Ist
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;2;69,5;86,0;79,5;22,6;27,6;25,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;3;88,0;96,4;89,3;27,1;30,1;26,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;4;85,5;92,0;87,1;26,8;28,4;25,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;5;82,4;95,7;84,6;27,0;30,9;25,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;6;85,9;97,8;84,9;21,7;25,6;18,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;7;78,5;88,9;79,6;21,9;26,0;20,4;Forecast
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;8;72,1;78,1;75,0;23,0;25,2;23,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;9;88,7;95,7;86,7;27,3;30,7;26,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;10;94,7;99,8;85,9;28,8;32,0;25,1;Forecast
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;11;81,7;99,1;83,5;20,0;25,6;18,3;Forecast
+Frau Haas;Gebietsverkauf;Kunde 176;West;Objektkunden;12;79,4;89,0;77,2;22,3;27,4;21,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;1;95,4;104,4;98,7;35,5;38,1;35,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;2;101,4;107,8;100,7;40,2;41,2;38,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;3;104,7;126,8;122,1;46,7;47,5;43,9;Ist
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;4;105,9;115,7;112,2;58,9;42,9;39,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;5;109,2;118,6;113,2;69,8;45,6;41,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;6;1015,8;126,9;125,7;69,4;41,7;36,9;Ist
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;7;100,5;118,3;104,7;72,6;42,4;34,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;8;990,2;104,6;92,4;70,6;40,1;34,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;9;114,3;125,8;111,7;76,7;48,4;40,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;10;111,9;126,5;117,0;68,4;48,6;41,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;11;1018,8;128,1;116,7;53,6;41,6;34,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 177;Schweiz;Öffentliche Auftraggeber;12;404,3;118,1;102,5;44,2;43,8;35,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;1;79,3;83,9;84,5;25,0;26,4;25,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;2;86,4;91,1;79,3;29,4;30,7;26,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;3;87,4;100,3;97,0;28,9;32,9;29,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;4;90,8;97,2;86,2;29,9;31,5;26,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;5;87,6;97,4;96,0;30,1;32,8;30,3;Ist
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;6;86,8;102,5;92,9;23,6;28,4;21,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;7;82,7;97,7;88,1;24,2;30,1;24,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;8;73,4;82,8;73,6;24,2;28,0;23,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;9;88,7;100,1;91,8;28,9;33,4;28,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;10;86,9;106,7;94,9;27,8;35,7;29,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;11;85,2;104,5;90,1;22,4;28,6;21,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 178;Schweiz;Objektkunden;12;87,2;94,4;85,4;26,0;30,2;25,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;1;109,7;118,2;111,8;45,4;48,8;45,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;2;114,5;122,3;116,6;50,1;53,0;49,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;3;132,5;143,6;140,3;55,7;60,8;57,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;4;130,2;137,8;133,8;56,6;57,8;55,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;5;113,0;137,7;129,4;50,1;59,9;54,1;Ist
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;6;137,4;144,6;141,5;52,0;55,3;49,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;7;118,1;133,3;125,9;46,7;54,2;47,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;8;104,8;119,7;105,4;44,9;52,0;44,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;9;136,9;144,5;133,8;56,9;62,4;55,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;10;131,1;150,4;138,9;55,6;65,4;56,8;Forecast
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;11;128,8;151,6;136,6;48,0;57,4;47,5;Forecast
+Frau Haas;Gebietsverkauf;Kunde 179;West;Öffentliche Auftraggeber;12;109,6;136,5;122,5;43,4;57,3;48,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;1;13,5;40,2;39,9;1,4;3,9;2,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;2;18,5;42,4;42,3;2,5;5,3;3,6;Ist
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;3;29,8;46,8;47,3;3,4;5,3;2,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;4;34,2;45,4;42,4;4,1;4,9;1,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;5;38,3;45,8;44,1;5,0;5,7;2,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;6;43,8;46,2;47,3;2,0;2,3;-2,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;7;44,5;42,7;40,7;3,0;3,8;-0,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;8;31,5;36,7;34,9;3,7;4,6;2,2;Forecast
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;9;41,1;45,6;41,4;4,0;5,5;2,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;10;45,5;47,6;42,5;4,5;5,7;1,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;11;43,9;45,1;42,1;0,7;1,9;-1,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 180;Süd;Küchenindustrie;12;38,9;42,4;36,5;2,4;4,5;1,1;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;1;87,7;94,6;90,5;33,5;36,0;34,5;Ist
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;2;91,2;101,3;95,8;36,9;40,1;37,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;3;109,3;118,6;122,6;42,6;46,3;45,5;Ist
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;4;102,8;107,7;113,7;41,3;41,7;41,4;Ist
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;5;100,0;109,2;103,7;40,4;43,6;39,1;Ist
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;6;111,8;117,3;116,3;38,3;40,4;35,0;Ist
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;7;101,9;105,1;94,6;37,4;39,1;32,3;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;8;83,3;95,3;84,3;33,4;38,1;32,4;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;9;112,6;119,3;102,9;43,7;47,8;39,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;10;108,8;119,2;106,2;43,0;47,7;39,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;11;94,2;115,1;106,4;31,8;39,6;32,8;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 181;Mitte;Objektkunden;12;99,6;109,7;99,6;36,5;41,9;35,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;1;59,4;66,2;57,3;15,6;17,5;14,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;2;60,3;70,5;66,2;17,6;20,3;17,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;3;68,3;76,7;82,6;19,0;21,0;20,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;4;75,5;74,3;71,9;21,1;20,2;18,3;Ist
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;5;68,6;76,4;76,3;20,7;22,2;19,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;6;72,3;79,1;69,4;16,4;18,4;12,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;7;65,1;72,6;65,4;15,6;18,9;14,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;8;53,5;64,3;56,5;14,8;18,6;15,1;Forecast
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;9;68,4;79,2;71,0;17,6;22,8;18,1;Forecast
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;10;77,4;78,6;69,8;21,5;22,6;17,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;11;71,8;75,7;70,5;15,8;17,1;12,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 182;Schweiz;Fachhandel;12;65,2;70,8;63,6;15,4;19,6;15,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;1;102,9;109,0;97,8;39,9;41,5;36,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;2;117,3;115,6;111,6;47,8;46,2;44,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;3;126,4;131,8;130,9;48,3;51,7;49,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;4;120,6;122,2;123,7;48,6;47,0;45,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;5;115,2;129,0;125,4;48,1;52,0;47,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;6;113,8;135,5;124,0;38,9;46,8;38,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;7;114,8;125,9;111,2;42,2;47,2;38,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;8;90,1;108,9;95,7;35,9;43,6;37,3;Forecast
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;9;117,7;135,7;121,7;46,0;54,1;46,6;Forecast
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;10;119,7;138,8;121,6;46,3;55,3;45,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;11;105,5;136,7;122,1;35,0;46,8;38,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 183;Süd;Öffentliche Auftraggeber;12;106,3;123,5;110,1;38,4;48,0;39,5;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;1;121,8;124,6;118,4;54,2;53,6;50,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;2;131,2;236,2;115,1;59,7;70,9;52,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;3;131,5;378,8;129,8;55,9;90,8;56,9;Ist
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;4;126,5;477,4;128,1;58,2;98,1;57,2;Ist
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;5;127,6;554,1;821,4;58,0;113,4;55,7;Ist
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;6;131,1;561,8;145,7;52,2;108,7;56,8;Ist
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;7;115,0;482,7;819,0;47,3;98,8;50,9;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;8;103,8;352,4;114,0;46,2;80,6;54,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;9;146,8;256,8;830,2;64,5;80,4;59,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;10;123,8;151,3;369,1;53,7;67,7;59,0;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;11;137,9;150,3;130,6;52,8;59,4;47,6;Forecast
+Herr Vogt;Gebietsverkauf;Kunde 184;Mitte;Öffentliche Auftraggeber;12;102,6;127,7;127,5;41,3;54,9;52,8;Forecast
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;1;63,7;66,8;67,1;20,7;21,0;21,1;Ist
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;2;66,9;72,9;71,5;22,4;24,4;24,1;Ist
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;3;78,6;80,4;73,9;25,4;26,0;22,5;Ist
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;4;69,1;77,0;73,3;22,7;24,7;22,2;Ist
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;5;62,8;77,3;74,8;21,6;25,9;23,7;Ist
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;6;74,0;83,1;75,3;20,4;23,4;16,9;Ist
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;7;74,3;76,9;69,0;22,2;23,4;18,4;Forecast
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;8;63,0;64,3;59,8;21,6;21,5;18,8;Forecast
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;9;86,8;75,5;71,6;29,2;24,7;21,5;Forecast
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;10;77,1;81,7;74,4;24,8;27,2;21,9;Forecast
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;11;79,3;78,8;71,8;20,8;21,8;16,8;Forecast
+Frau Kern;Gebietsverkauf;Kunde 185;Ost;Fachhandel;12;64,4;74,5;64,9;19,7;24,2;18,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;1;0,0;0,0;76,9;0,0;0,0;32,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;2;0,0;0,0;100,0;0,0;0,0;45,4;Ist
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;3;0,0;0,0;126,0;0,0;0,0;54,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;4;0,0;0,0;130,4;0,0;0,0;55,8;Ist
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;5;0,0;0,0;141,0;0,0;0,0;61,8;Ist
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;6;0,0;0,0;153,3;0,0;0,0;55,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;7;0,0;0,0;125,8;0,0;0,0;50,4;Forecast
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;8;0,0;0,0;110,2;0,0;0,0;49,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;9;0,0;0,0;135,0;0,0;0,0;59,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;10;0,0;0,0;143,0;0,0;0,0;62,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;11;48,5;0,0;138,9;19,1;0,0;51,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 186;West;Öffentliche Auftraggeber;12;60,6;0,0;126,2;26,2;0,0;52,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;1;81,4;79,5;79,4;27,2;25,5;24,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;2;82,7;85,8;78,7;28,4;29,3;25,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;3;86,9;97,5;95,4;29,2;32,6;30,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;4;78,8;85,2;73,8;26,0;27,7;22,0;Ist
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;5;78,5;92,5;90,1;27,1;31,7;28,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;6;98,7;97,6;91,9;26,9;28,1;22,1;Ist
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;7;87,2;91,1;82,0;26,0;28,4;22,8;Forecast
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;8;81,5;77,7;69,0;27,5;26,7;22,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;9;87,0;97,3;83,2;28,0;33,0;25,9;Forecast
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;10;92,7;99,2;88,7;30,0;33,6;27,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;11;81,2;95,0;85,7;22,3;26,8;21,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 187;Süd;Fachhandel;12;78,3;87,6;77,5;23,5;28,6;22,9;Forecast
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;1;75,1;66,6;62,1;20,8;18,4;16,7;Ist
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;2;69,0;71,2;64,7;20,7;21,1;17,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;3;74,0;77,9;77,2;21,2;22,5;20,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;4;81,5;74,7;73,3;24,9;21,3;19,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;5;71,5;77,1;76,3;22,2;23,1;21,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;6;75,1;80,4;81,0;17,1;19,5;14,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;7;69,1;74,7;70,5;18,7;20,1;16,1;Forecast
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;8;53,8;67,8;60,1;15,3;20,6;16,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;9;73,9;81,4;74,4;21,0;24,6;20,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;10;74,1;81,3;73,2;20,3;24,3;19,5;Forecast
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;11;74,9;78,3;72,1;17,7;18,9;13,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 188;Schweiz;Fachhandel;12;63,2;73,7;67,0;16,1;21,2;16,9;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;1;0,0;0,0;0,0;0,0;0,0;0,0;Ist
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;2;0,0;0,0;26,0;0,0;0,0;8,1;Ist
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;3;0,0;0,0;41,1;0,0;0,0;11,6;Ist
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;4;0,0;0,0;48,9;0,0;0,0;13,4;Ist
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;5;0,0;0,0;56,1;0,0;0,0;16,5;Ist
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;6;0,0;0,0;74,3;0,0;0,0;14,5;Ist
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;7;0,0;0,0;75,0;0,0;0,0;18,4;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;8;0,0;0,0;65,9;0,0;0,0;19,5;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;9;0,0;0,0;77,5;0,0;0,0;22,2;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;10;0,0;0,0;86,9;0,0;0,0;24,5;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;11;0,0;0,0;84,6;0,0;0,0;18,3;Forecast
+Frau Winkler;Gebietsverkauf;Kunde 189;Österreich;Fachhandel;12;0,0;0,0;78,3;0,0;0,0;21,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;1;0,0;171,1;763,6;0,0;37,5;32,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;2;0,0;86,5;311,4;0,0;31,1;32,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;3;0,0;97,5;91,8;0,0;34,0;30,8;Ist
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;4;28,3;93,7;85,3;10,0;32,4;27,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;5;40,6;94,8;84,8;18,6;34,2;28,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;6;52,8;98,9;89,5;23,1;29,4;23,3;Ist
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;7;57,4;89,9;81,5;29,9;29,8;24,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;8;757,8;79,5;72,7;39,3;28,4;25,1;Forecast
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;9;84,4;97,7;90,3;45,8;34,9;30,5;Forecast
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;10;779,3;101,4;93,8;47,2;36,1;31,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;11;91,4;99,3;91,9;40,7;29,4;24,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 190;Süd;Objektkunden;12;83,5;90,0;82,5;38,4;31,0;25,7;Forecast
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;1;68,3;78,2;72,9;23,2;26,7;23,9;Ist
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;2;74,5;83,8;80,9;26,8;29,9;28,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;3;91,1;93,3;84,3;32,3;32,4;27,6;Ist
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;4;84,5;91,1;81,8;30,2;31,6;26,4;Ist
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;5;79,1;92,1;86,5;29,0;33,4;29,5;Ist
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;6;83,4;97,3;86,7;24,2;29,3;22,7;Ist
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;7;84,4;88,3;79,4;26,7;29,1;23,2;Forecast
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;8;65,6;78,2;68,9;23,3;27,9;24,0;Forecast
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;9;85,3;97,0;86,1;29,3;34,8;29,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;10;93,3;98,6;88,9;32,2;35,2;29,4;Forecast
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;11;84,6;98,1;84,6;24,5;28,9;22,2;Forecast
+Herr Krause;Gebietsverkauf;Kunde 191;Süd;Objektkunden;12;74,0;89,2;83,0;23,6;30,5;26,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;1;44,0;56,5;56,4;8,6;11,0;10,6;Ist
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;2;50,0;60,7;55,8;11,2;13,2;11,4;Ist
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;3;63,4;65,9;67,6;13,1;13,7;12,3;Ist
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;4;59,3;63,2;56,2;12,7;13,0;10,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;5;61,8;65,4;66,1;13,9;14,4;13,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;6;65,1;69,8;64,3;9,5;10,9;6,6;Ist
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;7;56,2;65,1;58,0;10,0;12,2;8,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;8;52,1;54,5;49,8;11,2;11,9;9,8;Forecast
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;9;68,9;69,4;61,8;14,0;15,1;11,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;10;65,6;69,2;63,0;13,0;15,1;11,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;11;58,0;68,3;58,0;8,2;10,4;6,2;Forecast
+Herr Tal;Gebietsverkauf;Kunde 192;Nord;Küchenindustrie;12;55,2;60,8;54,4;9,7;12,4;8,9;Forecast
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;1;0,0;104,9;92,0;27,9;42,4;36,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;2;930,0;112,2;112,4;18,5;47,2;46,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;3;310,0;126,1;120,3;8,9;52,2;47,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;4;0,0;119,2;115,2;0,0;48,8;45,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;5;0,0;122,5;121,0;0,0;51,9;48,3;Ist
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;6;0,0;127,9;122,7;0,0;47,6;40,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;7;0,0;118,3;107,7;0,0;46,5;39,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;8;0,0;106,3;93,9;0,0;44,9;38,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;9;38,9;130,5;114,8;15,9;54,6;45,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;10;52,8;129,4;121,3;21,3;54,3;47,8;Forecast
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;11;70,4;132,0;116,6;25,2;48,0;38,2;Forecast
+Herr Frei;Gebietsverkauf;Kunde 193;Schweiz;Öffentliche Auftraggeber;12;76,8;116,5;107,3;29,7;47,4;40,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;1;119,8;119,6;104,3;50,6;50,4;43,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;2;112,2;124,0;110,5;50,3;54,2;47,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;3;120,3;140,9;141,5;51,6;60,3;59,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;4;129,6;131,4;135,4;56,9;55,9;55,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;5;122,3;136,1;130,0;53,9;59,5;54,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;6;128,3;146,6;131,3;48,9;56,4;46,6;Ist
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;7;116,3;128,8;117,1;47,6;53,4;45,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;8;97,4;117,1;102,7;41,8;51,3;44,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;9;126,6;141,9;131,6;54,0;61,4;55,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;10;137,9;150,6;132,2;59,2;65,5;54,4;Forecast
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;11;121,3;143,9;128,9;46,7;55,4;45,3;Forecast
+Herr Frei;Gebietsverkauf;Kunde 194;Schweiz;Öffentliche Auftraggeber;12;125,1;127,9;114,2;51,0;54,1;45,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;1;155,2;168,0;152,8;76,2;81,8;73,8;Ist
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;2;177,8;178,5;177,4;90,7;89,8;88,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;3;200,6;201,9;175,0;99,2;100,2;84,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;4;182,3;186,7;176,7;91,3;92,3;84,2;Ist
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;5;160,0;190,9;181,3;81,6;96,2;88,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;6;204,9;199,1;190,7;92,8;91,3;80,9;Ist
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;7;155,5;192,7;169,7;73,7;92,8;77,1;Forecast
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;8;136,0;159,4;145,3;68,5;80,3;71,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;9;191,1;195,6;183,4;94,3;98,3;89,1;Forecast
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;10;207,4;205,0;175,5;102,2;103,1;84,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;11;172,6;197,9;180,0;77,2;90,3;77,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 195;Nord;Öffentliche Auftraggeber;12;162,2;185,8;159,8;77,1;91,6;74,8;Forecast
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;1;58,2;57,5;56,6;13,3;13,1;12,3;Ist
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;2;57,8;64,0;57,0;14,8;16,0;13,8;Ist
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;3;67,1;71,3;65,1;16,4;17,3;13,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;4;59,7;66,8;62,8;14,7;15,9;13,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;5;62,0;68,6;62,0;16,1;17,3;14,3;Ist
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;6;65,7;75,5;65,9;12,0;14,3;9,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;7;61,4;66,8;60,4;12,7;14,8;10,2;Forecast
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;8;54,2;59,5;52,3;13,9;15,1;11,9;Forecast
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;9;58,2;72,2;64,4;13,9;18,1;14,1;Forecast
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;10;72,8;73,8;67,5;16,6;18,6;14,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;11;66,2;70,6;64,4;11,7;13,3;8,9;Forecast
+Herr Tal;Gebietsverkauf;Kunde 196;Nord;Fachhandel;12;60,7;67,6;60,8;12,8;16,2;12,2;Forecast
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;1;44,8;45,8;41,2;6,7;6,7;5,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;2;45,0;49,8;47,9;8,1;8,5;7,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;3;55,4;56,3;50,0;9,0;9,0;6,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;4;52,3;52,8;48,0;8,6;8,3;5,2;Ist
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;5;50,4;53,7;48,4;8,9;9,3;6,5;Ist
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;6;52,1;55,9;52,8;4,7;5,9;1,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;7;44,1;51,1;45,4;5,3;7,1;3,4;Forecast
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;8;41,4;43,4;40,0;6,9;7,3;5,3;Forecast
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;9;47,1;54,4;48,2;7,0;9,2;6,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;10;51,9;56,6;51,1;7,7;9,7;5,9;Forecast
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;11;46,8;55,3;47,9;3,6;5,5;1,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 197;West;Küchenindustrie;12;47,9;49,7;45,3;5,4;7,7;4,5;Forecast
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;1;85,6;92,1;91,3;33,9;36,8;35,6;Ist
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;2;89,8;102,8;92,9;38,5;42,9;38,4;Ist
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;3;107,9;202,4;106,4;43,8;57,2;50,1;Ist
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;4;94,5;291,7;102,1;39,3;65,4;57,0;Ist
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;5;89,2;390,8;110,1;37,5;80,2;69,5;Ist
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;6;107,8;468,0;932,7;38,4;84,3;65,8;Ist
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;7;96,3;501,9;90,6;37,5;90,2;68,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;8;79,1;484,6;911,6;33,5;85,5;69,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;9;97,2;466,9;106,1;38,9;90,0;74,0;Forecast
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;10;108,9;398,1;106,7;43,7;82,8;66,4;Forecast
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;11;101,3;299,6;927,9;36,3;63,0;49,6;Forecast
+Herr Tal;Gebietsverkauf;Kunde 198;Nord;Öffentliche Auftraggeber;12;95,2;193,2;368,9;36,2;52,8;42,9;Forecast
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;1;44,8;46,8;45,2;10,4;11,1;10,5;Ist
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;2;44,8;53,2;48,5;11,6;13,7;12,0;Ist
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;3;56,2;57,7;55,2;14,1;14,5;12,1;Ist
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;4;49,4;55,9;51,5;12,7;13,8;10,4;Ist
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;5;50,6;56,0;52,4;13,2;14,6;12,2;Ist
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;6;50,2;59,7;55,5;9,6;11,8;7,8;Ist
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;7;49,1;52,2;47,8;10,4;11,9;8,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;8;41,8;48,0;43,6;10,3;12,4;10,0;Forecast
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;9;54,9;56,6;52,6;13,6;14,7;11,7;Forecast
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;10;58,6;58,6;53,9;13,7;15,1;11,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;11;54,5;57,9;50,4;9,7;11,3;7,6;Forecast
+Herr Frei;Gebietsverkauf;Kunde 199;Schweiz;Fachhandel;12;48,1;51,0;48,7;10,1;12,4;9,7;Forecast
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;1;50,9;57,5;54,0;11,3;12,7;11,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;2;55,9;61,3;54,4;14,0;14,9;12,9;Ist
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;3;63,1;68,5;68,9;14,4;16,0;14,7;Ist
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;4;59,4;63,4;64,3;14,1;14,5;13,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;5;55,5;65,1;60,5;13,9;16,0;13,3;Ist
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;6;62,5;68,4;70,1;10,4;12,2;9,0;Ist
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;7;59,0;63,3;57,3;11,5;13,4;9,8;Forecast
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;8;51,7;56,6;48,3;12,3;13,8;11,0;Forecast
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;9;58,1;67,2;61,9;13,3;16,3;13,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;10;61,7;71,2;64,4;13,7;17,4;13,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;11;61,5;69,4;64,4;10,2;12,2;8,6;Forecast
+Frau Haas;Gebietsverkauf;Kunde 200;West;Möbelindustrie;12;64,8;63,9;57,1;12,9;14,7;11,0;Forecast

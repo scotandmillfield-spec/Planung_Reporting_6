@@ -226,7 +226,6 @@ ZIELE = [
 
 # Zielwachstum je Business Unit 2027–2030 (Umsatz p. a.) – Portfolio-Strategie: LT-A abschöpfen, LT-H ausbauen
 WACHSTUM_ZIEL_BU = [0.050, 0.040, 0.010, 0.105, 0.055, 0.060]
-MARKTANTEIL_ZIEL_BU = [0.195, 0.145, 0.215, 0.125, 0.350, 0.050]     # Marktanteil 2030 (Ziel)
 
 
 def _de(v, nk=1):
@@ -464,7 +463,8 @@ def strategie_a(M=None):
     ma = markt["summe"]["bu"]
     for b in range(nb):
         m27, m26 = mkt[2027][b], mkt[2026][b]
-        vol30 = m27["marktvolumen"] * (1 + m27["marktwachstum"]) ** 3
+        vol30 = m27["marktvolumen"] * (1 + MARKTWACHSTUM_2030[b]) ** 3
+        ma30 = ziel_bu_2030[b] / vol30                       # Zielmarktanteil = Zielumsatz / Marktvolumen 2030
         portfolio.append({
             "bu": b, "id": BU[b]["id"], "name": BU[b]["name"],
             "umsatz_2026": _r(u26[b], 1), "umsatz_2027": _r(u27[b], 1), "umsatz_ziel_2030": _r(ziel_bu_2030[b], 1),
@@ -472,8 +472,8 @@ def strategie_a(M=None):
             "marktwachstum_2027": m27["marktwachstum"], "marktwachstum_2026": m26["marktwachstum"],
             "marktanteil_2027": m27["marktanteil"], "relativer_marktanteil_2027": m27["relativer_marktanteil"],
             "relativer_marktanteil_2026": m26["relativer_marktanteil"],
-            "marktanteil_ziel_2030": MARKTANTEIL_ZIEL_BU[b],
-            "relativer_marktanteil_ziel_2030": _r(MARKTANTEIL_ZIEL_BU[b] / m27["anteil_staerkster_wettbewerber"], 3),
+            "marktanteil_ziel_2030": _r(ma30, 4),
+            "relativer_marktanteil_ziel_2030": _r(ma30 / m27["anteil_staerkster_wettbewerber"], 3),
             "marktvolumen_2030": _r(vol30, 1),
             "marktattraktivitaet": {"ist": ma[b]["ist"], "vj": ma[b]["vj"], "2030": ma[b]["real"],
                                     "2030_pess": ma[b]["pess"], "2030_opt": ma[b]["opt"]},
@@ -576,6 +576,289 @@ def strategie_a(M=None):
     return SA
 
 
+# =====================================================================================================================
+# Teil B (Abb. 3.103–3.107): SWOT, Portfolio-Zielwerte, Produktlebenszyklus und Erfahrungskurve, Kommentare
+# =====================================================================================================================
+# SWOT-Faktoren: key, Typ (S/W/O/T), Text, Quelle (ua = Unternehmensanalyse, kr = Kriterium der Planung, pest, markt),
+# Bezugsschlüssel, Business Unit (nur Markt je BU, sonst None)
+SWOT_FAKTOREN = [
+    ("s_technologie", "S", "Technologieführer bei LT20", "ua", "produktqualitaet", None),
+    ("s_praesenz", "S", "Internationale Präsenz", "ua", "vertriebsorganisation", None),
+    ("s_produktivitaet", "S", "Hohe Produktivität", "ua", "produktion", None),
+    ("s_kunden", "S", "Sehr gute Kundenbindung", "ua", "kundentreue", None),
+    ("s_antrieb", "S", "Eigene Antriebstechnik", "ua", "technologie", None),
+    ("s_personal", "S", "Qualifizierte Belegschaft", "ua", "personal", None),
+    ("s_ek", "S", "Solide Eigenkapitalquote", "kr", "k_ek", None),
+    ("w_online", "W", "Kaum Online-Vertrieb", "ua", "vertriebswege", None),
+    ("w_service", "W", "Schwacher After-Sales-Service", "ua", "after_sales", None),
+    ("w_beschwerde", "W", "Kein Beschwerdemanagement", "ua", "beschwerden", None),
+    ("w_rendite", "W", "Rendite zu gering", "kr", "k_rendite", None),
+    ("w_varianten", "W", "Hohe Variantenvielfalt", "kr", "k_varianten", None),
+    ("w_anlagen", "W", "Anlagen veraltet, Energie", "kr", "k_anlagen", None),
+    ("w_zahlung", "W", "Kunden zahlen später", "kr", "k_zahlung", None),
+    ("w_barrieren", "W", "Treppen und Barrieren", "kr", "k_barrieren", None),
+    ("o_innovation", "O", "Hohes Innovationspotenzial", "pest", "innovation", None),
+    ("o_automatisierung", "O", "Automatisierung, Sensorik", "pest", "automatisierung", None),
+    ("o_wohnen", "O", "Wohnen wird wichtiger", "pest", "lebensstil", None),
+    ("o_kaufkraft", "O", "Hohe Kaufkraft", "pest", "kaufkraft", None),
+    ("o_steuerung", "O", "Steuerungsmodule: Markt wächst", "markt", "wachstum", 3),
+    ("o_bindung", "O", "Dauerhafte Kundenbeziehungen", "markt", "ab_bindung", None),
+    ("t_fachkraefte", "T", "Fachkräfte knapp", "pest", "arbeitsmarkt", None),
+    ("t_zinsen", "T", "Steigende Zinsen", "pest", "zinsen", None),
+    ("t_kredite", "T", "Strengere Kreditvergabe", "pest", "kapital", None),
+    ("t_zink", "T", "Zinkpreis +35 %", "markt", "lf_preise", None),
+    ("t_abnehmer", "T", "Abnehmer verhandeln härter", "markt", "ab_macht", None),
+    ("t_lieferanten", "T", "Qualitätsmängel bei Lieferanten", "markt", "lf_stoerung", None),
+    ("t_auszug", "T", "Schrumpfender Markt Auszüge", "markt", "wachstum", 2),
+    ("t_umwelt", "T", "Höhere Umweltgrenzwerte", "pest", "umweltgesetze", None),
+]
+# Strategien: key, Typ (SO/WO/ST/WT), Text, Faktoren, Projekt (Name wie in der Projektroadmap) oder None
+SWOT_STRATEGIEN = [
+    ("so_at20", "SO", "Digitale Produktlinie AT20 einführen", ["s_technologie", "s_antrieb", "o_innovation", "o_automatisierung"], "Produktlinie AT20"),
+    ("so_at40", "SO", "Produktlinie AT40 entwickeln", ["s_technologie", "o_innovation", "o_wohnen"], "Produktlinie AT40"),
+    ("so_dach", "SO", "Vertrieb in DACH ausbauen", ["s_praesenz", "s_kunden", "o_kaufkraft"], "Vertriebsausbau DACH"),
+    ("so_ost", "SO", "In Osteuropa eintreten", ["s_praesenz", "s_produktivitaet", "o_kaufkraft"], "Markteintritt Osteuropa"),
+    ("wo_digital", "WO", "Digitalanbieter übernehmen", ["w_online", "o_innovation", "o_steuerung"], "Übernahme Digitalanbieter"),
+    ("wo_crm", "WO", "CRM einführen", ["w_online", "o_bindung"], "CRM-Einführung"),
+    ("wo_online", "WO", "Online-Akquiseplattform aufbauen", ["w_online", "o_kaufkraft"], "Online-Akquiseplattform"),
+    ("wo_modular", "WO", "Produkte modularisieren", ["w_varianten", "o_wohnen"], "Modularisierung GT1"),
+    ("wo_service", "WO", "Serviceprozess digitalisieren", ["w_service", "o_bindung"], "Digitaler Serviceprozess"),
+    ("wo_shop", "WO", "Ersatzteil-Webshop eröffnen", ["w_service", "w_online", "o_bindung"], "Ersatzteil-Webshop"),
+    ("wo_beschwerde", "WO", "Beschwerdemanagement einführen", ["w_beschwerde", "o_bindung"], None),
+    ("st_energie", "ST", "Energiesparende Anlagen kaufen", ["s_produktivitaet", "t_umwelt", "t_zink"], "Energiesparende Anlagen"),
+    ("st_recruiting", "ST", "Fachkräfte gezielt gewinnen", ["s_personal", "t_fachkraefte"], "Recruiting Fachkräfte"),
+    ("st_fuehrung", "ST", "Führungskräfte selbst entwickeln", ["s_personal", "t_fachkraefte"], "Führungskräfteentwicklung"),
+    ("st_prozesse", "ST", "Prozesse standardisieren", ["s_produktivitaet", "t_lieferanten", "t_abnehmer"], "Prozessstandardisierung"),
+    ("wt_montage", "WT", "Montage rationalisieren", ["w_rendite", "t_zink", "t_auszug"], "Rationalisierung Montage"),
+    ("wt_fixkosten", "WT", "Fixkosten der Altanlagen senken", ["w_rendite", "w_anlagen", "t_zinsen"], "Fixkosten Altanlagen"),
+    ("wt_mahnwesen", "WT", "Mahnwesen digitalisieren", ["w_zahlung", "t_kredite", "t_zinsen"], "Digitales Mahnwesen"),
+    ("wt_pmo", "WT", "Projektmanagement-Office aufbauen", ["w_rendite", "t_abnehmer"], "Projektmanagement-Office"),
+    ("wt_barrieren", "WT", "Gebäude barrierefrei sanieren", ["w_barrieren", "t_fachkraefte"], "Gebäudesanierung Werk 2"),
+    ("wt_lieferanten", "WT", "Zweitlieferanten für Zink aufbauen", ["w_rendite", "t_zink", "t_lieferanten"], None),
+]
+# Erwartetes Marktwachstum 2027–2030 p. a. je Business Unit (für die BCG-Matrix 2030)
+MARKTWACHSTUM_2030 = [0.040, 0.025, -0.010, 0.080, 0.040, 0.050]
+# Produktlebenszyklus: Wachstum der Planjahre 2028–2030 je Phase, Lernrate der Erfahrungskurve
+PHASEN = ["Einführung", "Wachstum", "Reife", "Sättigung", "Rückgang"]
+PLAN_WACHSTUM = {"Einführung": 0.25, "Wachstum": 0.10, "Reife": 0.02, "Sättigung": -0.02, "Rückgang": -0.08}
+LERNRATE = 0.85
+ALTER_FEST = {"LT20": 5.5}                    # Markteinführung Januar 2022 (Original: Alter 3,5 Jahre im Jahr 2025)
+
+
+def _artikel_jahre(M):
+    """Umsatz, DB I (Absatz-Basis: Umsatz − Skonti − Boni − Fracht − variable Kosten) und Menge je Artikel und Jahr
+    2024–2027 (2027 = Ist Jan–Jun + Forecast) sowie Plan 2027."""
+    import collections
+    agg = collections.defaultdict(lambda: [0.0, 0.0, 0.0])
+    for z in M["vertrieb"]["zeilen"]:
+        sz, m, a = z[0], z[1], z[3]
+        if m < 0:
+            continue
+        j = 2024 + m // 12
+        key = (a, j, "plan" if sz == "plan" else "ist")
+        if sz == "plan" and j != 2027:
+            continue
+        r = agg[key]
+        r[0] += z[4]
+        r[1] += z[7]
+        r[2] += z[7] - z[8] - z[9] - z[10] - z[11] - z[12] - z[13]
+    return agg
+
+
+def strategie_b(M=None):
+    """Daten für Teil B (Abb. 3.103–3.107). Baut auf strategie_a() auf."""
+    if "SB" in _CACHE:
+        return _CACHE["SB"]
+    import random
+    M = M or _G["modell"]()
+    SA = strategie_a(M)
+    S = M["stamm"]
+    K = _G["kennzahlen"]
+    H = range(36, 42)
+    ku = {sz: K(M, sz, H) for sz in ("ist", "plan", "vj")}
+
+    # ---------------- SWOT ----------------
+    ua = {x["key"]: x for x in SA["unternehmen"]["kriterien"]}
+    kr = {x["key"]: x for x in SA["planung"]["kriterien"]}
+    pe = {x["key"]: x for x in SA["pest"]["faktoren"]}
+    mk = {x["key"]: x for x in SA["markt"]["kriterien"]}
+    faktoren = []
+    for key, typ, text, q, ref, b in SWOT_FAKTOREN:
+        if q == "ua":
+            bew, quelle, beleg = ua[ref]["unternehmen"]["ist"], "Unternehmensanalyse", f"{ua[ref]['name']}: {ua[ref]['lage'][0]}"
+        elif q == "kr":
+            bew, quelle, beleg = kr[ref]["bewertung"], "Strategische Planung", kr[ref]["beleg"] or kr[ref]["quelle"]
+        elif q == "pest":
+            bew, quelle, beleg = pe[ref]["ist"], "Umweltanalyse", f"{pe[ref]['name']}: {pe[ref]['lage']}"
+        else:
+            x = mk[ref]
+            bew = x["ist"][b] if b is not None else x["unternehmen"]["ist"]
+            quelle = "Marktanalyse" + (f" ({SA['bu'][b]['name']})" if b is not None else "")
+            beleg = f"{x['name']}: {x['lage'][b if b is not None else 0]}"
+        faktoren.append({"key": key, "typ": typ, "text": text, "bewertung": _r(bew, 2), "quelle": quelle, "beleg": beleg})
+    projekte = {p["name"]: p for p in SA["planung"]["projekte"]}
+    strategien = []
+    for key, typ, text, fs, pr in SWOT_STRATEGIEN:
+        p = projekte.get(pr) if pr else None
+        strategien.append({"key": key, "typ": typ, "text": text, "faktoren": fs, "projekt": pr,
+                           "status": p["status"] if p else None, "fertigstellung": p["fertigstellung"] if p else None,
+                           "verantwortung": p["verantwortung"] if p else None, "ziel": p["ziel"] if p else None})
+    fehlt = sorted(set(projekte) - {s["projekt"] for s in strategien if s["projekt"]})
+    if fehlt:
+        raise SystemExit(f"bereich_strategie_a: Projekte ohne Strategie: {fehlt}")
+    swot = {"faktoren": faktoren, "strategien": strategien,
+            "hinweis": "Bewertung 1–10 aus der jeweiligen Analyse (Unternehmenswert); Strategien = Projekte der Roadmap."}
+
+    # ---------------- Portfolio-Zielwerte ----------------
+    portfolio = [dict(x, marktwachstum_2030=MARKTWACHSTUM_2030[x["bu"]]) for x in SA["portfolio"]]
+    for x in portfolio:
+        b = x["bu"]
+        x["umsatz_h1_ist"] = _r(ku["ist"]["umsatz"] if False else K(M, "ist", H, b)["umsatz"], 1)
+        x["umsatz_h1_plan"] = _r(K(M, "plan", H, b)["umsatz"], 1)
+        x["anteil_staerkster_wettbewerber"] = M["strategie"]["markt"][b][2027]["anteil_staerkster_wettbewerber"]
+
+    # ---------------- Produktlebenszyklus und Erfahrungskurve ----------------
+    agg = _artikel_jahre(M)
+    sk = M["produktion"]["stueckkosten"]["ist"]
+    brutto = M["produktion"]["mengen"]["ist"]["brutto"]
+    r = random.Random(f"{SEED}/strategie/plz")
+    b_lern = -math.log(LERNRATE, 2)
+    artikel = []
+    for a, x in enumerate(S["artikel"]):
+        u = {j: agg[(a, j, "ist")][1] for j in (2024, 2025, 2026, 2027)}
+        if u[2024] <= 0:
+            continue
+        db = {j: agg[(a, j, "ist")][2] for j in (2024, 2025, 2026, 2027)}
+        cagr = (u[2027] / u[2024]) ** (1 / 3) - 1
+        alter = ALTER_FEST.get(x["id"], round(max(1.5, min(18.0, 10 - 65 * cagr + r.uniform(-1.5, 1.5))) * 2) / 2)
+        start = 2027.5 - alter                      # Markteinführung (Jahr mit Bruchteil)
+        l0 = int(math.floor(start))
+        phase = ("Einführung" if alter < 2.5 else "Wachstum" if cagr >= 0.04 else "Reife" if cagr >= 0.0
+                 else "Sättigung" if cagr >= -0.03 else "Rückgang")
+        pl = agg[(a, 2027, "plan")]
+        dbq_plan = pl[2] / pl[1] if pl[1] else db[2027] / u[2027]
+        preis = u[2024] / agg[(a, 2024, "ist")][0]
+        jahre = []
+        for j in range(l0, 2031):
+            if j < 2024:                            # vor 2024: Anlaufkurve bis zum Umsatz 2024
+                anteil = min(1.0, j + 1 - start)    # Anteil des Jahres nach Markteinführung
+                mitte = j + 1 - anteil / 2          # Mitte des verkauften Zeitraums
+                uj = u[2024] * ((mitte - start) / (2024.5 - start)) ** 1.3 * anteil
+                dj = uj * (db[2024] / u[2024]) * (0.6 if j - l0 < 2 else 0.9)
+                mj = uj / preis
+                art = "ist"
+            elif j <= 2027:
+                uj, dj = u[j], db[j]
+                mj = sum(brutto[a][(j - 2024) * 12:(j - 2023) * 12])
+                art = "ist" if j < 2027 else "hr"
+            else:
+                uj = jahre[-1]["umsatz"] * (1 + PLAN_WACHSTUM[phase])
+                dj = uj * dbq_plan
+                mj = uj / preis
+                art = "plan"
+            jahre.append({"jahr": j, "art": art, "umsatz": uj, "db": dj, "menge": mj})
+        entw = u[2027] * r.uniform(0.18, 0.40) * (1.5 if x["pg"] in (6, 7) else 1.0)
+        kum_m, kum_db = 0.0, -entw
+        c24 = sum(sum(sk[a][m]) for m in range(0, 12)) / 12
+        x24 = None
+        for jr in jahre:
+            kum_m += jr["menge"]
+            kum_db += jr["db"]
+            jr["menge_kum"] = kum_m
+            jr["ergebnis_kum"] = kum_db
+            if jr["jahr"] == 2024:
+                x24 = kum_m
+        for jr in jahre:
+            j = jr["jahr"]
+            if 2024 <= j <= 2027:
+                ms = range((j - 2024) * 12, (j - 2023) * 12)
+                jr["stueckkosten"] = sum(sum(sk[a][m]) for m in ms) / 12
+            elif j < 2024:
+                jr["stueckkosten"] = c24 * (jr["menge_kum"] / x24) ** (-b_lern)
+            else:
+                jr["stueckkosten"] = None
+        c0, x0 = jahre[0]["stueckkosten"], jahre[0]["menge_kum"]
+        for jr in jahre:
+            jr["lernkurve"] = c0 * (jr["menge_kum"] / x0) ** (-b_lern) if jr["art"] != "plan" else None
+        be = next((jr["jahr"] for jr in jahre if jr["ergebnis_kum"] >= 0), None)
+        ist_bis = [jr for jr in jahre if jr["jahr"] <= 2027]
+        artikel.append({
+            "a": a, "id": x["id"], "name": x["name"], "bu": x["bu"], "pg": x["pg"], "markteinfuehrung": round(start, 1),
+            "alter": alter, "phase": phase, "cagr_2024_2027": _r(cagr, 4), "umsatz_2027": _r(u[2027], 1),
+            "umsatz_jahre": [_r(u[j], 1) for j in (2024, 2025, 2026, 2027)], "db_2027": _r(db[2027], 1),
+            "db_quote_plan": _r(dbq_plan, 4), "entwicklungskosten": _r(entw, 1),
+            "ergebnis_kum_2027": _r(ist_bis[-1]["ergebnis_kum"], 1), "break_even_jahr": be,
+            "jahre": [{k: (_r(v, 2) if isinstance(v, float) else v) for k, v in jr.items()} for jr in jahre],
+        })
+    plz = {"artikel": artikel, "phasen": PHASEN, "lernrate": LERNRATE, "plan_wachstum": PLAN_WACHSTUM,
+           "hinweis": "2024–2027 aus dem Basismodell (2027 = Ist Jan–Jun + Forecast); Jahre vor 2024 als Anlaufkurve "
+                      "bis zum Umsatz 2024 und Stückkosten nach der Erfahrungskurve (Lernrate 85 %); 2028–2030 Plan "
+                      "nach Lebenszyklusphase mit DB-Quote des Plans 2027. Ergebnis kumuliert = DB I seit "
+                      "Markteinführung − Entwicklungskosten."}
+
+    # ---------------- Kommentare und Maßnahmen ----------------
+    ks = {x["name"]: x["verantwortlich"] for x in S["kostenstellen"]}
+    B = M["finanzen"]["bilanz"]["ist"]
+    cf = sum(M["finanzen"]["cashflow"]["ist"]["cf_laufende_geschaeftstaetigkeit"][m] for m in H)
+    kd = S["kunden"]
+    vk = {}
+    for z in M["vertrieb"]["zeilen"]:
+        if z[0] == "ist" and 24 <= z[1] < 36:
+            vk[z[2]] = vk.get(z[2], 0.0) + z[7]
+    verloren = [i for i, k in enumerate(kd) if k.get("ende") is not None and 30 <= k["ende"] <= 41]
+    kv = max(verloren, key=lambda i: vk.get(i, 0.0)) if verloren else None
+    st = SA["kennzahlen"]
+    pm = M["produktion"]["anlagen"]["ist"]["stoerzeit"]
+    an = S["anlagen"]
+    stoer = sorted(range(len(an)), key=lambda i: -sum(pm[i][m] for m in H))[:2]
+    kz = K(M, "ist", H)
+    kommentare = [
+        {"key": "fin", "feld": "Finanzen", "kennzahl": "Liquide Mittel 30.06.2027", "einheit": "Mio. €",
+         "ist": _r(B["liquide_mittel"][41] / 1000, 2), "vj": _r(B["liquide_mittel"][29] / 1000, 2), "richtung": 1,
+         "text": [f"DB-I-Quote {_de(ku['ist']['db1_quote'] * 100)} % statt {_de(ku['plan']['db1_quote'] * 100)} % im Plan "
+                  f"(Zinkpreis, Lohnbeschichtung, Leiharbeit); ROI {_de(ku['ist']['roi'] * 100)} %.",
+                  f"Operativer Cashflow Januar–Juni {_de(cf / 1000)} Mio. €, liquide Mittel "
+                  f"{_de(B['liquide_mittel'][41] / 1000)} Mio. € – Liquiditätsengpass im 2. Halbjahr erwartet."],
+         "massnahmen": [("Vertriebsaktivitäten abstimmen", ks["Geschäftsleitung"], "Juli 2027", "in Arbeit"),
+                        ("Offene Investitionen stoppen", ks["Geschäftsleitung"], "Juli 2027", "offen"),
+                        ("Kreditlinie mit Banken erweitern", ks["Finanzen und Controlling"], "Juli 2027", "offen")]},
+        {"key": "mkp", "feld": "Markt, Kunde, Produkt", "kennzahl": "Umsatzwachstum Januar–Juni", "einheit": "%",
+         "ist": _r(st["wachstum"]["ist"] * 100, 2), "vj": _r(st["wachstum"]["vj"] * 100, 2), "plan": _r(st["wachstum"]["plan"] * 100, 2), "richtung": 1,
+         "text": [f"{kd[kv]['name']} ist zum Wettbewerb gewechselt (Umsatz 2026 {_de(vk.get(kv, 0) / 1000, 2)} Mio. €)." if kv is not None else "",
+                  "Markteintritt Osteuropa verzögert sich: Billigprodukte des Wettbewerbs drücken die Preise."],
+         "massnahmen": [(f"{kd[kv]['name']} besuchen, Gründe klären" if kv is not None else "Abgewanderte Kunden besuchen",
+                         ks["Außendienst"], "Juli 2027", "offen"),
+                        ("Strategie Osteuropa erarbeiten", ks["Geschäftsleitung"], "August 2027", "offen"),
+                        ("Light-Version von LT20 entwickeln", ks["Entwicklung"], "Dezember 2027", "offen")]},
+        {"key": "pro", "feld": "Prozesse", "kennzahl": "Liefertreue Januar–Juni", "einheit": "%",
+         "ist": _r(kz["liefertreue"] * 100, 2), "vj": _r(ku["vj"]["liefertreue"] * 100, 2),
+         "plan": M["kennzahlen"]["ziele_2027"]["liefertreue"] * 100, "richtung": 1,
+         "text": ["Engpass bei Zinkdruckguss nach dem Preisanstieg; Störungen an "
+                  f"{an[stoer[0]]['name']} und {an[stoer[1]]['name']}.",
+                  f"Liefertreue {_de(kz['liefertreue'] * 100)} % (Ziel 95 %); Rückstand bei der Instandhaltung im Werk Süd."],
+         "massnahmen": [("Zink: Zweitlieferanten anfragen", ks["Einkauf"], "Juli–September 2027", "in Arbeit"),
+                        (f"Fehler an {an[stoer[0]]['name']} beheben", ks["Instandhaltung"], "Juli 2027", "in Arbeit"),
+                        ("Wartung im Werk Süd nachholen", ks["Instandhaltung"], "Juli–September 2027", "offen")]},
+        {"key": "org", "feld": "Organisation, Mitarbeiter", "kennzahl": "Fremdeinsatzquote Januar–Juni", "einheit": "%",
+         "ist": _r(ku["ist"]["fremdeinsatzquote"] * 100, 2), "vj": _r(ku["vj"]["fremdeinsatzquote"] * 100, 2),
+         "plan": _r(ku["plan"]["fremdeinsatzquote"] * 100, 2), "richtung": -1,
+         "text": ["Eine Führungskraft im Einkauf ist zum Wettbewerber gewechselt; Rückstand bei der Weiterbildung.",
+                  f"Fremdeinsatzquote {_de(ku['ist']['fremdeinsatzquote'] * 100)} %, Krankenquote {_de(ku['ist']['krankenquote'] * 100)} %."],
+         "massnahmen": [("Nachfolge Einkauf intern besetzen", ks["Personal"], "Juli–September 2027", "offen"),
+                        ("Weiterbildungsbedarf erheben", ks["Personal"], "Juli–Dezember 2027", "offen")]},
+    ]
+    n = 31
+    for k in kommentare:
+        k["text"] = [t for t in k["text"] if t]
+        k["massnahmen"] = [{"text": t, "wer": w, "termin": d, "status": s_, "ticket": f"T-2027-{(n := n + 1) - 1:03d}"}
+                           for t, w, d, s_ in k["massnahmen"]]
+    SB = {"version": "1.0", "swot": swot, "portfolio": portfolio, "plz": plz, "kommentare": kommentare,
+          "marktwachstum_mittel": {"2027": _r(sum(x["marktwachstum_2027"] * b["gewicht_2027"] for x, b in zip(portfolio, SA["bu"])), 4),
+                                   "2030": _r(sum(x["marktwachstum_2030"] * b["gewicht_2027"] for x, b in zip(portfolio, SA["bu"])), 4)}}
+    _CACHE["SB"] = SB
+    return SB
+
+
 if __name__ == "__main__":
     SA = strategie_a()
     p = SA["pest"]["summe"]
@@ -601,3 +884,8 @@ if __name__ == "__main__":
     print("Planung:", len(pl["kriterien"]), "Kriterien,", len(pl["ziele"]), "Ziele,", len(pl["projekte"]), "Projekte;",
           "Ziele ohne Projekt:", [z["text"] for z in pl["ziele"] if not z["projekte"]])
     print("SWOT-Basis:", {k: len(v) for k, v in SA["swot_basis"].items()})
+    SB = strategie_b()
+    print("Teil B: SWOT", {t: sum(1 for f in SB["swot"]["faktoren"] if f["typ"] == t) for t in "SWOT"},
+          {t: sum(1 for x in SB["swot"]["strategien"] if x["typ"] == t) for t in ("SO", "WO", "ST", "WT")},
+          "· PLZ", len(SB["plz"]["artikel"]), "Artikel · Kommentare", [len(k["massnahmen"]) for k in SB["kommentare"]],
+          "· Ø Marktwachstum", SB["marktwachstum_mittel"])

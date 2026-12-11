@@ -47,7 +47,9 @@ const LB = (() => {
        typ (leer) Zahl über fmt · "text" · "delta" Abweichung mit Balken nach Wirkung · "dtext" Abweichung als Zahl ·
        "wf" Wasserfallbalken (o.wf = {min, max}; Zeile z.wf = {von, bis, bestand})
      o.zeilen: [{key, label, art: "p" | "u" | "s" | "g" | "b" | "leer", werte, richtung, fest, id}] – richtung der Zeile
-       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett. o.gruppen: [{titel, spalten, id}] zweite Kopfzeile. */
+       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken; fmt: Format der
+       Zeile statt der Spalte; kopfzeile: nur Bezeichnung (Zwischenüberschrift). o.gruppen: [{titel, spalten, id}]
+       zweite Kopfzeile. o.spanne: {skala: {neg, pos}} gemeinsamer Maßstab der Abweichungsbalken über mehrere Tabellen. */
   function tabelle(ziel, o) {
     ziel.textContent = "";
     const zh = o.zeilenhoehe || 21, H = zh - 3;
@@ -76,6 +78,7 @@ const LB = (() => {
       const sp = spanne[k] || (spanne[k] = { neg: 0, pos: 0 });
       sp.neg = Math.max(sp.neg, ...w.map(v => -v)); sp.pos = Math.max(sp.pos, ...w);
     });
+    if (o.spanne) Object.assign(spanne, o.spanne);      // gemeinsamer Maßstab mehrerer Tabellen: {skala: {neg, pos}}
     const hoehe = `height:${zh}px`;
     o.zeilen.forEach(z => {
       if (z.art === "leer") { el("td", { colspan: o.spalten.length, style: `height:${z.hoehe || 8}px` }, el("tr", { class: "lb-leerzeile" }, tb)); return; }
@@ -87,6 +90,7 @@ const LB = (() => {
         if (j === 0) { el("td", { style: hoehe, title: z.label }, tr, z.label); return; }
         const v = z.werte ? z.werte[s.key] : null, ri = z.richtung ?? s.richtung ?? 1, nk = s.nk ?? 1;
         if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v == null ? "" : v); return; }
+        if (z.kopfzeile) { el("td", { style: hoehe }, tr, ""); return; }
         if (s.typ === "dtext") {
           const kl = v == null ? "neutral" : wirkung(v, ri, nk);
           el("td", { style: hoehe + ";color:" + farbe(kl) }, tr, v == null ? "–" : delta(v, nk, s.suffix || ""));
@@ -120,7 +124,7 @@ const LB = (() => {
           sv("line", { x1: sx(0), x2: sx(0), y1: 0, y2: H, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
           return;
         }
-        el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v));
+        el("td", { style: hoehe }, tr, v == null ? "–" : (z.fmt || s.fmt)(v));
       });
       if (klick) tr.addEventListener("click", () => o.onClick(z.key));
       if (o.tooltip) RAHMEN.tooltip(tr, () => o.tooltip(z));
@@ -159,11 +163,13 @@ const LB = (() => {
       const zeigen = alleEt || (o.etiketten || []).includes(i) || o.auswahl === i;
       if (zeigen && s.wert != null) {
         const tops = [s.wert, s.plan, s.vj].filter(v => v != null);
-        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule, damit er nicht über dem Planrahmen steht
+        // Wert über der Ist-Säule; im Paar mit dem Plan linksbündig an der Ist-Säule (nicht über dem Planrahmen). Reicht er
+        // über den eigenen Platz hinaus, rückt er nach links und steht dann über allen Marken der Spalte.
         const bt = tw(o.fmt(s.wert));
-        const y = paar ? (s.wert >= 0 ? sy(Math.max(s.wert, s.vj ?? 0)) - 5 : sy(s.wert) + 14)
-                       : (s.wert >= 0 ? sy(Math.max(...tops, 0)) - 5 : sy(Math.min(...tops, 0)) + 14);
-        const xt = paar ? Math.min(xi, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        let xt = paar ? Math.min(xi, slot * (i + 1) - bt - 1, W - bt) : Math.min(Math.max(cx - bt / 2, 0), W - bt);
+        const ueber = paar && xt < xi - 1;
+        const top = paar && !ueber ? Math.max(s.wert, s.vj ?? -Infinity) : Math.max(...tops, 0);
+        const y = s.wert >= 0 ? sy(top) - (top === s.vj ? 7 : 5) : sy(Math.min(...tops, 0)) + 14;
         sv("text", { x: xt, y, "text-anchor": "start",
                      style: "paint-order:stroke;stroke:#FFFFFF;stroke-width:3px" + (s.fett ? ";font-weight:bold" : "") }, g, o.fmt(s.wert));
       }

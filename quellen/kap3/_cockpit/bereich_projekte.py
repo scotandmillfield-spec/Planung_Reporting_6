@@ -30,20 +30,17 @@ STRATEGIEN = ["Vermeidung", "Verminderung", "Risikotransfer", "Diversifikation",
 # Risikokategorie (Index wie M["stamm"]["risikokategorien"]): Risikoart, Ausprägung, Ursache und Wirkung,
 # Maßnahme (Steuerungsinstrument), verantwortlich, Strategie bei Maßnahme
 RISIKO_TEXTE = [
-    ("Leistung", "Qualitätsrisiko", "Fehllieferungen verzögern die Montage", "Wareneingangsprüfung, Zweitlieferant",
-     "Einkauf", "Verminderung"),
-    ("Leistung", "Produktrisiko", "Neue Antriebe ohne Referenzeinbau", "Pilotmontage, Herstellerschulung",
-     "Entwicklung", "Vermeidung"),
-    ("Personal", "Koordination", "Vorgewerke verschieben Bauabschnitte", "Schnittstellenplan, Baubesprechung",
-     "Bauleitung", "Verminderung"),
-    ("Leistung", "Projektmanagement", "Langsamer Informationsfluss", "Zeitpuffer, Fortschrittskontrolle",
-     "Projektleitung", "Verminderung"),
-    ("Vertrag", "Leistungsabgrenzung", "Unklarer Leistungsumfang", "Vertragsprüfung, Nachträge anmelden",
-     "Vertragsmanagement", "Risikotransfer"),
-    ("Finanzen", "Zahlungsmoral", "Späte Zahlungen belasten Liquidität", "Bürgschaft, Mahnwesen",
-     "Finanzbuchhaltung", "Risikotransfer"),
-    ("Leistung", "Importrisiko", "Lieferketten verteuern Importteile", "Alternative Lieferanten",
-     "Einkauf", "Diversifikation"),
+    ("Leistung", "Qualitätsrisiko", "Fehllieferungen verzögern Montage", "Wareneingangsprüfung", "Einkauf", "Verminderung"),
+    ("Leistung", "Produktrisiko", "Neue Antriebe ohne Referenzeinbau", "Pilotmontage, Schulung", "Entwicklung", "Vermeidung"),
+    ("Personal", "Koordination", "Vorgewerke verschieben Abschnitte", "Schnittstellenplan", "Bauleitung", "Verminderung"),
+    ("Leistung", "Projektmanagement", "Langsamer Informationsfluss", "Zeitpuffer einplanen", "Projektleitung",
+     "Verminderung"),
+    ("Vertrag", "Leistungsabgrenzung", "Unklarer Leistungsumfang", "Vertragsprüfung, Nachträge", "Recht",
+     "Risikotransfer"),
+    ("Finanzen", "Zahlungsmoral", "Späte Zahlung belastet Liquidität", "Bürgschaft, Mahnwesen", "Finanzen",
+     "Risikotransfer"),
+    ("Leistung", "Importrisiko", "Lieferketten verteuern Importteile", "Alternative Lieferanten", "Einkauf",
+     "Diversifikation"),
 ]
 # Terminplan je Projekt: Vorgang, Ebene, Anteil Beginn, Anteil Ende (der Projektdauer)
 VORGAENGE = [("Aufmaß und Ausführungsplanung", 0, 0.00, 0.12), ("Fertigung und Beschaffung", 0, 0.08, 0.36),
@@ -201,7 +198,7 @@ def projekte(G, M):
             art, auspr, ursache, massn, verantw, strat = RISIKO_TEXTE[x["kategorie"]]
             a, e, ib, inn = x["ausmass"], x["eintritt"], x["index_brutto"], x["index_netto"]
             if not x["massnahme"]:
-                strat, massn = "Akzeptanz", "Beobachten im Risikobericht"
+                strat, massn = "Akzeptanz", "Beobachten"
             if strat == "Akzeptanz" or inn == ib:
                 an, en = float(a), float(e)
             elif strat == "Vermeidung":

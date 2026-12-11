@@ -46,7 +46,7 @@ JAHR_2027 = range(36, 48)
 ABGANG_UNPLAN_H2 = 0.034          # erwartete unplanmäßige Abgänge Juli–Dezember 2027 in % des FTE-Bestands 30.06.
 ABGANG_FAKTOR = {"FERT": 1.10, "MGK": 1.05, "PROJ": 1.10, "FGK": 0.80, "VT": 0.70, "VW": 0.60, "ZENT": 0.40}
 AZUBI_PLAN = {"3100": 1, "3200": 2, "3300": 1, "3400": 2, "3500": 2, "2200": 1, "1200": 1}   # Ausbildungsbeginn 01.09.
-PERSONEN_BIS_KOEPFE = 20          # Personenebene der Bestandsplanung nur für Kostenstellen bis 20 Köpfe
+PERSONEN_BIS_KOEPFE = 10          # Personenebene der Bestandsplanung nur für Kostenstellen bis 10 Köpfe
 MENGE_2028 = {"FERT": 1.020, "PROJ": 1.030, "MGK": 1.010, "FGK": 1.000, "VT": 1.000, "VW": 0.985, "ZENT": 1.000}
 
 # ---- Personalgewinnung ----
@@ -235,10 +235,11 @@ def _bestandsplanung(M):
         soll = sum(H["ist"]["soll"][ki][m] for m in JAHR_2027)
         mfte = sum(H["ist"]["fte"][ki][m] for m in JAHR_2027) / 12
         mehr = sum(H["ist"]["mehrarbeit"][ki][m] for m in JAHR_2027) / (soll / mfte) if mfte else 0.0
+        mehr_ist = sum(H["ist"]["mehrarbeit"][ki][m] for m in H1_2027) / (soll / mfte) if mfte else 0.0
         w = {"bestand_0101": b0, "abgang_plan_ist": -ap_i, "abgang_plan_fc": -ap_f, "abgang_unplan_ist": -au_i,
              "abgang_unplan_fc": -au_f, "zugang_plan_ist": zp_i, "zugang_plan_fc": zu_f - ze_f,
              "zugang_ersatz_ist": ze_i, "zugang_ersatz_fc": ze_f, "bestand_3006": b1, "bestand_3112": b2,
-             "mehrarbeit_fte": mehr}
+             "mehrarbeit_fte": mehr, "mehrarbeit_fte_ist": mehr_ist}
         plan.append({a: round(v, 2) for a, v in w.items()})
         koepfe = sum(1 for x in leute if aktiv(x, t1))
         if koepfe <= PERSONEN_BIS_KOEPFE:
@@ -280,7 +281,8 @@ def _bedarfsplanung(M, bestandsplan):
         w = {"plan_bestand": bestand, "bedarf_direkt": direkt, "bedarf_indirekt": leistung - direkt,
              "bedarf_fehlzeiten": brutto - leistung, "bruttobedarf": brutto, "nettobedarf": netto, "neubedarf": neu,
              "plan_neubestand": bestand + neu, "q_fremd": q_fremd, "q_mehrarbeit": q_mehr, "q_fehlzeiten": q_fehl,
-             "menge": MENGE_2028[k["db_gruppe"]]}
+             "menge": MENGE_2028[k["db_gruppe"]], "volumen": volumen,
+             "q_fremd_ist": s("ist", "fremd") / max(s("ist", "ist") + s("ist", "fremd"), 1e-9)}
         out.append({a: round(v, 4 if a.startswith("q_") or a == "menge" else 2) for a, v in w.items()})
     return out, round(h_fte, 1)
 
@@ -555,10 +557,25 @@ def seiten_basis(M, stem):
             "bereiche": BEREICHE}
 
 
+def gewinnung_daten(M, X):
+    """Kompakter Auszug der Personalgewinnung für die Seiten (Tage seit 01.01.2024):
+    stellen [kst, gruppe, qualifikation, ausschreibung, vertrag|None, start|None, status 0 offen/1 Vertrag/2 besetzt],
+    bewerbungen [stelle, kanal, eingang, d0 … d5 (Tage je Phase, None = nicht erreicht), endphase, status, kosten €];
+    status: E erfolgreich (Probezeit bestanden), A Absage, R Rückzug/Abbruch durch Bewerber, O offen zum Stichtag."""
+    sc = {"offen": 0, "Vertrag geschlossen": 1, "besetzt": 2}
+    st = [[s["kst"], s["gruppe"], s["qualifikation"], s["ausschreibung"], s["vertrag"], s["start"], sc[s["status"]]]
+          for s in X["stellen"]]
+    bw = [[b["stelle"], b["kanal"], b["eingang"], *b["tage"], b["phase"], b["status"], b["kosten"]] for b in X["bewerbungen"]]
+    return {"phasen": X["phasen"], "kanaele": X["kanaele"], "qualifikationen": X["qualifikationen"],
+            "gruppen": X["gruppen"], "stellen": st, "bewerbungen": bw, "stichtag": M["zeit"]["stichtag_tag"],
+            "perioden": {"ist": [_G["tag"](_G["monatserster"](36)), _G["tag"](_G["monatsende"](41))],
+                         "vj": [_G["tag"](_G["monatserster"](24)), _G["tag"](_G["monatsende"](29))]}}
+
+
 def rahmen_daten(stem):
     """Rahmendaten wie im Basismodell, mit gekürzten Navigationstiteln für die 200 px breite Spalte."""
     rd = _G["rahmen_daten"](stem)
-    kurz = {"Betriebszugehörigkeitsstrukturanalyse": "Betriebszugehörigkeit"}
+    kurz = {"Betriebszugehörigkeitsstrukturanalyse": "Betriebszugehörigkeit", "Berufs- und Tätigkeitsanalyse": "Berufe und Tätigkeiten"}
     for s in rd["seiten"]:
         s["titel"] = kurz.get(s["titel"], s["titel"])
     return rd

@@ -2379,6 +2379,19 @@
    ],
    "alt": "Cockpitseite Betriebswirtschaftliche Analyse der Leitung: links die BWA Januar bis Juni 2027 nach Kostenarten von der Gesamtleistung (132.000 Tsd. €) über das Rohergebnis bis zum Betriebsergebnis (4.858 Tsd. €) mit Vorjahr, Plan, Ist, Abweichungen nach Wirkung und Anteil an der Gesamtleistung; rechts das Betriebsergebnis je Monat und kumuliert mit Plan, Vorjahr und Forecast. Aussage: Das Betriebsergebnis liegt 6.147 Tsd. € unter Plan, vor allem wegen fehlender Gesamtleistung, Leiharbeit und Material."
   },
+  "3.89": {
+   "status": "pruefung",
+   "datei": "Kostenstellenanalyse",
+   "kommentare": [
+    "Kostenstelle „1508 Verkauf“ → Vertriebskostenstellen des Modells (4100 Vertriebsinnendienst, 4200 Außendienst, 4300 Marketing) mit Datenschnitt; Summe = Vertriebsgemeinkosten der DB-Rechnung (Jan–Jun 1.626,2 T€, Plan 1.496,5).",
+    "Soll = Plan, da Vertriebskosten im Modell fix sind; Spalten VJ, ΔVJ% und ΩSo% entfallen (Vorjahr im Tooltip und in den Bullet-Charts), Abweichungen als Balken nach Wirkung statt Rot-Gelb-Grün.",
+    "Sekundärkosten (bel. Energie, Instandhaltung, Fuhrpark) und kalk. Abschreibungen führt das Modell für den Vertrieb nicht – entfallen; Hilfslöhne entfallen (nur Gehälter).",
+    "„Entl. Gemeinkosten“ = verrechnete Gemeinkosten über Plan-Zuschlagssatz auf die variablen HK des Absatzes; Deckungsgrad 93,1 % (Original 95,2 %), Unterdeckung −111,8 T€.",
+    "Marketingaufwand-Diagramme → gewählte Kostenart je Monat und kumuliert (ohne Auswahl Gesamtkosten; Werbung per Klick); Kennzahlen Kosten/HK (1,6 % statt >100 % im Original), je FTE, je Auftrag.",
+    "Frage: Soll die Kostenstelle wie im Original „Verkauf“ heißen (Modell: Außendienst 4200)?"
+   ],
+   "alt": "Cockpitseite mit dem Kostenstellenbericht des Vertriebs: links Kostenarten, Gesamtkosten, verrechnete Gemeinkosten und Über-/Unterdeckung sowie Maßgrößen und Kennzahlen für Juni und Januar bis Juni 2027 mit Ist, Plan und Abweichungsbalken; rechts Deckungsgrad und Gesamtkosten als Bullet-Charts und die Gesamtkosten je Monat und kumuliert. Die Kosten liegen mit 1.626,2 T€ um 129,7 T€ über Plan, vor allem bei den Gehältern; der Deckungsgrad beträgt 93,1 %."
+  },
   "3.90": {
    "status": "pruefung",
    "datei": "Finanz-Kennzahlen-Analyse",
@@ -2416,6 +2429,18 @@
    ],
    "alt": "Cockpitseite mit neun kleinen Säulendiagrammen 2024 bis 2027 in drei Spalten: Working Capital (betriebliches Umlaufvermögen, Net Working Capital, Cash-to-Cash-Cycle), Bestände (Vorräte, Erzeugnis- und Materialumschlagszeit) sowie Forderungen (Forderungen, Debitorenziel, liquide Mittel). 2027 steht jeweils neben dem Plan; die Abweichungen sind fast durchweg rot: Forderungen und Vorräte steigen, der Cash-to-Cash-Cycle verlängert sich auf 56,6 Tage, die liquiden Mittel sinken auf 1,9 Mio. €."
   },
+  "3.93": {
+   "status": "pruefung",
+   "datei": "Cash-to-Cash-Cycle-Analyse",
+   "kommentare": [
+    "Balkendiagramm des Originals beibehalten (je Kennzahl Plan, Ist, Vorjahr), Reihenfolge nach der Formel statt umgekehrt; ΔPL/ΔVJ als Zahl nach Wirkung (längeres Kreditorenziel günstig).",
+    "Werte aus dem Modell (C2C Jan–Jun 2027 56,6 Tage, Plan 42,9, VJ 45,3; Debitorenziel 39,6) statt Original (145/132/119 Tage, Debitorenziel 89) – passend zu Start-Cockpit und 3.92.",
+    "Neu: Herleitung (Ø Bestand, Bezugsgröße, 181 Kalendertage) und Zeitreihe 2024–2027 der gewählten Kennzahl; Datenschnitt Januar–Juni/Gesamtjahr (Hochrechnung).",
+    "Schaltflächen Forderungs-, Lagerbestands- (HE/FE, RHB) und Zahlungsanalyse → Verweise auf Forderungsanalyse (3.122), Bestandsmanagement (3.134), Einkauf Lageranalyse (3.147), Einkauf Konditionenanalyse (3.145).",
+    "Frage: Erzeugnisumschlagszeit nur auf Fertigerzeugnisse zu variablen HK (Modelldefinition) – unfertige Projektleistungen nicht enthalten; so gewollt?"
+   ],
+   "alt": "Cockpitseite zum Cash-to-Cash-Cycle Januar bis Juni 2027: links je Bestandteil (Debitorenziel, Erzeugnis- und Materialumschlagszeit, Kreditorenziel) und für den Zyklus drei Balken für Plan, Ist und Vorjahr mit Abweichungen; rechts die Herleitung aus Durchschnittsbeständen und Bezugsgrößen sowie der Zyklus 2024 bis 2027. Der Zyklus liegt mit 56,6 Tagen 13,7 Tage über Plan, größter Treiber ist das kürzere Kreditorenziel."
+  },
   "3.94": {
    "status": "pruefung",
    "datei": "Bilanz",
@@ -2440,6 +2465,17 @@
     "Rechte Diagramme zeigen die per Klick gewählte Zeile (ohne Auswahl Gesamtleistung) je Monat und kumuliert; Datenschnitt Juni / Januar–Juni / Gesamtjahr (Hochrechnung). Schaltfläche „Geschäftsberichte“ entfällt."
    ],
    "alt": "Cockpitseite mit der Gewinn- und Verlustrechnung Januar bis Juni 2027 als Tabelle von Umsatz bis Jahresüberschuss mit Ist, Plan, Vorjahr und Abweichungsbalken; rechts die Gesamtleistung je Monat und kumuliert mit Plan, Vorjahr und Forecast. Das Betriebsergebnis liegt mit 4,9 Mio. € um 6,1 Mio. € unter Plan, vor allem wegen geringeren Umsatzes und höherer sonstiger Aufwendungen und Materialkosten."
+  },
+  "3.96": {
+   "status": "pruefung",
+   "datei": "Einzel-Kennzahlen-Analyse",
+   "kommentare": [
+    "Elemente des Originals beibehalten: Kennzahl mit Bullet-Chart, Entwicklung je Monat, kumuliert, Mehrjahresentwicklung; Tabelle „kum./YTE“ in zwei Bullet-Zeilen (Januar–Juni, Gesamtjahr Hochrechnung) aufgegangen.",
+    "Datenschnitte Kennzahl (Gesamtleistung, Umsatz, Rohertrag, DB I–III, Betriebsergebnis) und Business Unit; Betriebsergebnis nur Unternehmen. Gesamtleistung 132,0 Mio. € (Anker des Originals) und Hochrechnung 253,9 Mio. € statt 279 Mio. €.",
+    "Mehrjahresreihe 2024–2027 lückenlos und ab null (Original: 2014–2017, dann 2025; Achse ab 230); kumulierte Ist-Säule ab Juli als Forecast statt konstant.",
+    "Plan- und Forecast-Linien → Plan als Rahmen, Forecast grau, Vorjahr als Strich; rote Linie im Bullet und Gelb entfallen."
+   ],
+   "alt": "Cockpitseite für eine wählbare Kennzahl, hier die Gesamtleistung des Unternehmens: oben Bullet-Charts für Januar bis Juni 2027 (132,0 Mio. €, 1,5 % unter Plan, 9,7 % über Vorjahr) und für das Gesamtjahr als Hochrechnung (253,9 Mio. €), darunter Säulendiagramme je Monat 2027, kumuliert und je Jahr 2024 bis 2027 mit Plan, Vorjahr und Forecast."
   },
   "3.97": {
    "status": "pruefung",
@@ -2699,6 +2735,18 @@
     "Annahme: Marktpreise als erfundene Preisbeobachtung des Vertriebs (Wettbewerber geben Zink 2027 weiter: Zinkprodukte +7–9 %, übrige +2,5–4,5 %); Filter Firma/Organisation entfallen."
    ],
    "alt": "Cockpitseite Vertrieb mit dem Preisindex des eigenen Netto-Verkaufspreises, des Listenpreises und der Marktpreise von Januar 2026 bis Juni 2027 und der Veränderung von Verkaufspreis und Zinkpreis zum Vorjahresmonat. Darunter zerlegt eine Tabelle nach Produktgruppen die Umsatzveränderung Januar bis Juni 2027 in Preis- und Mengeneffekt; die Preise steigen um 3,3 Prozent, der Zinkpreis um bis zu 35 Prozent, und die eigenen Preise liegen unter dem Markt."
+  },
+  "3.118": {
+   "status": "pruefung",
+   "datei": "Vertrieb_Konditionen",
+   "kommentare": [
+    "Neu auf dem Cockpit-Modell, Produktgeschäft Januar–Juni 2027: Listenumsatz 132,0 Mio. €, Rabatte 15,2, Umsatz 116,7 (wie Abb. 3.117), Skonti 1,3, Boni 4,4, Netto-Erlös 111,0 Mio. €; Konditionen 15,9 % vom Listenumsatz (+0,2 %-Pkt. zum Vorjahr), Key Accounts 20,7 % nach 19,9 %.",
+    "Objektprojekte ausgenommen (Vertragspreise ohne Konditionen; mit Projekten Umsatz 128,0 Mio. €, Netto-Erlös = Umsatzerlöse der GuV 122,3 Mio. €) – Abgrenzung im Untertitel; bitte bestätigen.",
+    "Säulen „Konditionen in %“ ohne Vergleich ersetzt durch Bullet-Charts mit Plan und Vorjahr; Wasserfall beginnt bei null, Stufen umbenannt (VK-Brutto → Listenumsatz, VK-Netto → Umsatz, Netto-Netto → Netto-Erlös).",
+    "Spalte ΔNN-VKB% (durchgehend rot) ersetzt durch Konditionsquote als Balken und ΔVJ in %-Pkt. nach Wirkung (Anstieg rot); Klick auf eine Konditionsart stellt die Quote um. Je Kundengruppe die sechs größten Kunden, übrige zusammengefasst.",
+    "Filter Organisation, Produktgruppe und Datum entfallen; Verkäufer bleibt."
+   ],
+   "alt": "Cockpitseite Vertrieb zu den Konditionen im Produktgeschäft Januar bis Juni 2027: Bullet-Charts für Rabatt-, Skonto- und Boniquote in Prozent vom Listenumsatz mit Plan und Vorjahr sowie ein Wasserfall vom Listenumsatz über Rabatte zum Umsatz und über Skonti und Boni zum Netto-Erlös. Darunter eine Tabelle nach Kundengruppen und Kunden; die Konditionen steigen auf 15,9 Prozent, getrieben von höheren Rabatten der Key Accounts."
   },
   "3.123": {
    "status": "pruefung",
@@ -3171,6 +3219,18 @@
     "Kennzahl „Anzahl Bewerbungen“ bleibt (Eingang 732, wie 3.164); Filter Qualifikation entfällt hier, Kanal als Datenschnitt."
    ],
    "alt": "Cockpitseite Personalgewinnung nach Phasen: oben vier Kennzahlen (732 Bewerbungen, Ø 48 Tage vom Eingang bis zum Vertrag, Abschlussquote der Vertragsverhandlung, Abbruch in Onboarding und Probezeit) mit Vorjahresvergleich. Darunter eine Tabelle der sechs Phasen mit ausgeschiedenen und gewonnenen Bewerbern, Hit rate, offenen Verfahren und Verweildauer, unten die Durchlaufzeit je Phase als gestapelter Balken für 2027 und das Vorjahr. Aussage: Engpass ist die Pre-Selektion; die Verfahren dauern länger als im Vorjahr."
+  },
+  "3.166": {
+   "status": "pruefung",
+   "datei": "Personal_Ausleihanalyse",
+   "kommentare": [
+    "Neu auf Einzelsätzen des Bereichsmoduls Personal: 164 Ausleihen Januar–Juni 2027 (7.032 Stunden = 7,5 FTE; Vorjahr 123 / 4.813 h) zwischen Fertigungs-, Lager- und Montagekostenstellen; Köpfe aus dem Bestand (1.189 am 01.01.2027). Quote = Fälle / Köpfe 01.01. wie im Original (dort 4,4 % / 7,5 % für „Bereich 1“).",
+    "Spalte „Endbestand Mitarbeiter“ (= Anfang + Zugänge − Abgänge) entfällt: Ausleihen verändern den Bestand nicht; stattdessen Stunden zu/ab und Saldo in FTE (Stunden / Sollstunden je FTE).",
+    "Balkendiagramm mit negativer Achse (−25 bis 10) ersetzt durch Schmetterlingsdiagramm Abgänge/Zugänge mit einem Maßstab, Reihenfolge wie die Tabelle; Monatsverlauf mit Vorjahr ergänzt, Schalter Stunden/Fälle.",
+    "Gelb/Rot der Kennzahlen entfällt: Ausleihen sind neutral bewertet (Ausgleich von Engpässen); Bereiche ohne Ausleihen werden nicht gelistet.",
+    "Annahme: 2027 leihen Oberflächentechnik, Lineartechnik und Lager an die Engpässe Mechanische Bearbeitung (+2,3 FTE) und Antriebsmontage (+1,0 FTE) aus – passt zur hohen Auslastung im Produktionsteil des Modells."
+   ],
+   "alt": "Cockpitseite Ausleihanalyse: links Zu- und Abgänge durch Ausleihen (je 164 Fälle, 13,8 % der Köpfe), Saldo in FTE und Ø Dauer, rechts die Ausleihstunden je Monat 2027 mit Vorjahreswerten. Darunter eine Tabelle der beteiligten Kostenstellen mit Köpfen, Fällen, Stunden und Saldo in FTE sowie ein Schmetterlingsdiagramm mit Abgängen links und Zugängen rechts je Kostenstelle. Aussage: Die Ausleihen sind um 46 % gestiegen; Mechanische Bearbeitung und Antriebsmontage erhalten Kapazität aus Oberflächentechnik, Lineartechnik und Lager."
   },
   "3.9.8.a": {
    "status": "pruefung",

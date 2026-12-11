@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertrieb: Konditionen</title>
+<style>
+/* dashkit.css – einheitliche Buch-Dashboards (6. Auflage)
+   Seite 1024 x 646 px = 155 x 97,8 mm im Druck; 14 px entsprechen dort 6,0 pt (Untergrenze). */
+:root {
+  --ac: #3A3F44;          /* Ist (Actual) – Anthrazit wie in den Abbildungen */
+  --fc: #8F8F8F;          /* Vorschau/Forecast – Mittelgrau (Schraffur ist in Standard-Visuals nicht möglich) */
+  --py: #C9C9C9;          /* Vorjahr – Hellgrau */
+  --pl: #FFFFFF;          /* Plan – weiß mit Anthrazit-Kontur */
+  --gut: #00806B;         /* günstige Abweichung – Blaugrün */
+  --schlecht: #C62828;    /* ungünstige Abweichung – Rot der Abbildungen */
+  --text: #1A1A1A;
+  --muted: #4D4D4D;
+  --linie: #D9D9D9;       /* Haarlinien */
+  --flaeche: #F6F6F6;     /* Bandfläche der Abbildungen */
+  --schrift: Arial, "Liberation Sans", Helvetica, sans-serif;
+}
+body[data-gut="gruen"] { --gut: #2E7D32; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #ECECEC; color: var(--text); font-family: var(--schrift); }
+body.print { background: #FFFFFF; }
+
+/* ---------- Lernplattform-Leiste (nicht im Druck) ---------- */
+.dk-leiste { position: fixed; top: 0; left: 0; right: 0; height: 44px; background: #FFFFFF;
+  border-bottom: 1px solid var(--linie); display: flex; align-items: center; gap: 8px; padding: 0 16px;
+  font-size: 14px; z-index: 30; }
+.dk-leiste .dk-leiste-titel { font-weight: bold; margin-right: auto; }
+.dk-leiste button { font: inherit; font-size: 14px; color: var(--text); background: #FFFFFF;
+  border: 1px solid #9A9A9A; border-radius: 3px; padding: 6px 12px; cursor: pointer; }
+.dk-leiste button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF; }
+body.print .dk-leiste, body.print .dk-panel { display: none !important; }
+
+.dk-buehne { position: absolute; top: 44px; left: 0; right: 0; bottom: 0; overflow: auto; }
+body.print .dk-buehne { position: static; overflow: visible; }
+.dk-rahmen { margin: 16px auto; box-shadow: 0 1px 3px rgba(0,0,0,.18); background: #FFFFFF; }
+body.print .dk-rahmen { margin: 0; box-shadow: none; }
+
+/* ---------- Berichtsseite ---------- */
+.dk-seite { position: relative; width: 1024px; height: 646px; background: #FFFFFF; transform-origin: 0 0;
+  font-size: 14px; line-height: 1.2; overflow: hidden; }
+.dk-abs { position: absolute; }
+.dk-haar { position: absolute; left: 16px; right: 16px; height: 0; border-top: 1px solid var(--linie); }
+
+/* Kopf */
+.dk-titel { font-size: 22px; font-weight: bold; }
+.dk-untertitel, .dk-quelle { font-size: 14px; color: var(--muted); }
+.dk-legende { display: flex; gap: 14px; justify-content: flex-end; font-size: 14px; color: var(--muted); }
+.dk-legende span { display: inline-flex; align-items: center; gap: 5px; }
+.dk-legende i { display: inline-block; width: 12px; height: 12px; }
+
+/* Datenschnitte */
+.dk-filter { display: flex; align-items: flex-end; gap: 24px; }
+.dk-filter .dk-schnitt { display: flex; flex-direction: column; gap: 3px; }
+.dk-filter .dk-schnitt > label { font-size: 14px; color: var(--muted); }
+.dk-filter .dk-rechts { margin-left: auto; }
+.dk-knoepfe { display: flex; }
+.dk-knoepfe button { font: inherit; font-size: 14px; height: 30px; min-width: 54px; padding: 0 12px;
+  background: #FFFFFF; color: var(--text); border: 1px solid #9A9A9A; margin-left: -1px; cursor: pointer; }
+.dk-knoepfe button:first-child { margin-left: 0; border-radius: 3px 0 0 3px; }
+.dk-knoepfe button:last-child { border-radius: 0 3px 3px 0; }
+.dk-knoepfe button[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); color: #FFFFFF;
+  position: relative; z-index: 1; }
+.dk-filter select { font: inherit; font-size: 14px; height: 30px; padding: 0 8px; color: var(--text);
+  background: #FFFFFF; border: 1px solid #9A9A9A; border-radius: 3px; }
+
+/* KPI-Leiste (Karte mit Referenzbeschriftung) */
+.dk-kpis { display: flex; }
+.dk-kpi { flex: 1 1 0; padding: 0 12px; border-left: 1px solid var(--linie); }
+.dk-kpi:first-child { border-left: none; padding-left: 0; }
+.dk-kpi-label { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.dk-kpi-wert { font-size: 26px; font-weight: bold; margin: 3px 0 2px; white-space: nowrap; }
+.dk-kpi-delta { font-size: 14px; color: var(--muted); white-space: nowrap; }
+.gut { color: var(--gut); } .schlecht { color: var(--schlecht); } .neutral { color: var(--text); }
+.dk-kpi-delta b { font-weight: bold; }
+.dk-kpi-einheit { font-size: 14px; font-weight: normal; color: var(--muted); margin-left: 4px; }
+
+/* Visual */
+.dk-visual-titel { font-size: 16px; font-weight: bold; white-space: nowrap; }
+.dk-visual-titel .dk-einheit { font-weight: normal; color: var(--muted); }
+.dk-botschaft { font-size: 14px; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden;
+  text-overflow: ellipsis; }
+.dk-visual svg { display: block; overflow: visible; }
+.dk-visual svg text { font-family: var(--schrift); font-size: 14px; fill: var(--text); }
+.dk-visual svg text.muted { fill: var(--muted); }
+.dk-klick { cursor: pointer; }
+.dk-blass { opacity: .32; }
+.dk-titelzeile { display: flex; align-items: baseline; gap: 10px; }
+.dk-titelzeile .dk-knoepfe { margin-left: auto; }
+.dk-titelzeile .dk-knoepfe button { height: 24px; min-width: 0; padding: 0 8px; }
+
+/* Matrix */
+table.dk-matrix { border-collapse: collapse; width: 100%; font-size: 14px; }
+.dk-matrix th { font-weight: normal; color: var(--muted); text-align: right; padding: 0 8px 4px;
+  border-bottom: 1px solid var(--ac); white-space: nowrap; }
+.dk-matrix th:first-child, .dk-matrix td:first-child { text-align: left; padding-left: 0; }
+.dk-matrix td { text-align: right; padding: 0 8px; height: 21px; white-space: nowrap;
+  font-variant-numeric: tabular-nums; border-bottom: 1px solid #EFEFEF; }
+.dk-matrix tr.dk-summe td { font-weight: bold; border-top: 1px solid var(--ac); border-bottom: none; }
+.dk-matrix tbody tr.dk-zeile { cursor: pointer; }
+.dk-matrix tbody tr.dk-zeile:hover td { background: var(--flaeche); }
+.dk-matrix tr.dk-blass td { opacity: .32; }
+.dk-matrix tr.dk-trenner td { border-bottom-color: #9A9A9A; }
+.dk-matrix td.dk-dbalken { padding: 0 4px; }
+.dk-matrix th.dk-sortierbar { cursor: pointer; }
+.dk-matrix th.dk-sortierbar:hover { color: var(--text); text-decoration: underline; }
+
+/* Tooltip */
+.dk-tooltip { position: fixed; pointer-events: none; background: #FFFFFF; border: 1px solid #9A9A9A;
+  border-radius: 3px; padding: 6px 8px; font-size: 13px; line-height: 1.35; color: var(--text); z-index: 50;
+  box-shadow: 0 1px 4px rgba(0,0,0,.15); display: none; max-width: 280px; }
+.dk-tooltip b { font-size: 14px; display: block; margin-bottom: 2px; }
+
+/* Ebenen der Lernplattform */
+.dk-marke { position: absolute; z-index: 20; min-width: 22px; height: 22px; border-radius: 11px; padding: 0 6px;
+  background: var(--ac); color: #FFFFFF; font-size: 13px; font-weight: bold; display: flex; align-items: center;
+  justify-content: center; box-shadow: 0 0 0 2px #FFFFFF; cursor: pointer; }
+.dk-marke.nachbau { background: #FFFFFF; color: var(--ac); border: 2px solid var(--ac); }
+.dk-marke.aktiv { background: var(--schlecht); color: #FFFFFF; border-color: var(--schlecht); }
+.dk-panel { position: fixed; top: 44px; right: 0; bottom: 0; width: 380px; background: #FFFFFF;
+  border-left: 1px solid var(--linie); overflow: auto; padding: 16px 18px; font-size: 14px; line-height: 1.4;
+  z-index: 25; display: none; }
+.dk-panel h2 { font-size: 17px; margin: 0 0 4px; }
+.dk-panel .dk-panel-intro { color: var(--muted); margin-bottom: 12px; }
+.dk-panel .dk-eintrag { padding: 10px 0; border-top: 1px solid var(--linie); }
+.dk-panel .dk-eintrag.aktiv { background: var(--flaeche); margin: 0 -18px; padding: 10px 18px; }
+.dk-panel .dk-eintrag-kopf { display: flex; gap: 8px; align-items: baseline; font-weight: bold; }
+.dk-panel .dk-regel { font-size: 12px; letter-spacing: .04em; color: var(--muted); font-weight: bold; }
+.dk-panel dl { margin: 6px 0 0; display: grid; grid-template-columns: 92px 1fr; gap: 3px 8px; }
+.dk-panel dt { color: var(--muted); }
+.dk-panel dd { margin: 0; }
+.dk-panel code { font-size: 12.5px; background: var(--flaeche); padding: 0 3px; }
+.dk-tabelle-ansicht { position: absolute; inset: 44px 0 0 0; overflow: auto; background: #FFFFFF; }
+.dk-tabelle-ansicht table { border-collapse: collapse; font-size: 14px; }
+.dk-tabelle-ansicht td, .dk-tabelle-ansicht th { padding: 2px 8px; text-align: right; border-bottom: 1px solid #EFEFEF; }
+.dk-tabelle-ansicht th { font-weight: normal; color: var(--muted); border-bottom: 1px solid var(--ac); }
+.dk-tabelle-ansicht td:first-child, .dk-tabelle-ansicht th:first-child { text-align: left; }
+
+</style>
+</head>
+<body>
+<script>const DATA = {"rahmen":{"stem":"Vertrieb_Konditionen","nr":"3.118","titel":"Konditionen","caption":"Vertrieb: Konditionen","bereich":"vertrieb","ist_start":false,"stand":"30.06.2027","startmenue":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits","bereiche":[{"id":"cockpit","name":"Controlling-Cockpit","start":"Startmenue_des_BI-gestuetzten_Controlling-Cockpits"},{"id":"leitung","name":"Leitung operativ","start":"Start-Cockpit_fuer_die_Leitung_operatives_Controlling"},{"id":"strategie","name":"Leitung strategisch","start":"Strategische_Planung_-_Start-Cockpit"},{"id":"vertrieb","name":"Vertrieb","start":"Vertrieb_Start-Cockpit"},{"id":"produktion","name":"Produktion","start":"Start-Cockpit_des_operativen_Produktions-Controllings"},{"id":"einkauf","name":"Einkauf","start":"Einkauf_Start-Cockpit"},{"id":"projekte","name":"Projekte","start":"Projekte_Start-Cockpit"},{"id":"personal","name":"Personal","start":"Personal_Start_Cockpit"}],"seiten":[{"nr":"3.108","stem":"Vertrieb_Start-Cockpit","titel":"Start-Cockpit","caption":"Vertrieb: Start-Cockpit","art":"V"},{"nr":"3.109","stem":"Vertrieb_Umsatzanalyse","titel":"Umsatzanalyse","caption":"Vertrieb: Umsatzanalyse","art":"V"},{"nr":"3.110","stem":"Vertrieb_Erfolgsanalyse","titel":"Erfolgsanalyse","caption":"Vertrieb: Erfolgsanalyse","art":"V"},{"nr":"3.111","stem":"Vertrieb_Dynamische_ABC-Analyse","titel":"Dynamische ABC-Analyse","caption":"Vertrieb: Dynamische ABC-Analyse","art":"V"},{"nr":"3.112","stem":"Vertrieb_Geo-_und_Strukturanalyse","titel":"Geo- und Strukturanalyse","caption":"Vertrieb: Geo- und Strukturanalyse","art":"V"},{"nr":"3.113","stem":"Vertrieb_Neu-_und_Bestandskundenanalyse","titel":"Neu- und Bestandskundenanalyse","caption":"Vertrieb: Neu- und Bestandskundenanalyse","art":"V"},{"nr":"3.114","stem":"Vertrieb_Auftragsanalyse","titel":"Auftragsanalyse","caption":"Vertrieb: Auftragsanalyse","art":"V"},{"nr":"3.115","stem":"Vertrieb_Angebotsanalyse","titel":"Angebotsanalyse","caption":"Vertrieb: Angebotsanalyse","art":"V"},{"nr":"3.116","stem":"Vertrieb_Verkaufschancen","titel":"Verkaufschancen","caption":"Vertrieb: Verkaufschancen","art":"V"},{"nr":"3.117","stem":"Vertrieb_Verkaufspreisanalyse","titel":"Verkaufspreisanalyse","caption":"Vertrieb: Verkaufspreisanalyse","art":"V"},{"nr":"3.118","stem":"Vertrieb_Konditionen","titel":"Konditionen","caption":"Vertrieb: Konditionen","art":"V"},{"nr":"3.119","stem":"Vertrieb_Verkaeuferanalyse","titel":"Verkäuferanalyse","caption":"Vertrieb: Verkäuferanalyse","art":"V"},{"nr":"3.120","stem":"Vertrieb_Liefertreue_Versand","titel":"Liefertreue Versand","caption":"Vertrieb: Liefertreue Versand","art":"V"},{"nr":"3.121","stem":"Vertrieb_Lieferqualitaet","titel":"Lieferqualität","caption":"Vertrieb: Lieferqualität","art":"V"},{"nr":"3.122","stem":"Forderungsanalyse","titel":"Forderungsanalyse","caption":"Forderungsanalyse","art":"V"}]},"regionen":["Nord","West","Mitte","Ost","Süd","Österreich","Schweiz"],"typen":["Key Account","Standard"],"kundengruppen":["Möbelindustrie","Küchenindustrie","Fachhandel","Objektkunden","Öffentliche Auftraggeber"],"verkaeufer":["Frau Brandt","Herr Tal","Herr Seidel","Frau Haas","Frau Roth","Herr Vogt","Herr Lang","Frau Kern","Frau Berger","Herr Krause","Herr Moser","Frau Winkler","Frau Keller","Herr Frei"],"kunden":["Kunde 101","Kunde 102","Kunde 103","Kunde 104","Kunde 105","Kunde 106","Kunde 107","Kunde 108","Kunde 109","Kunde 110","Kunde 111","Kunde 112","Kunde 113","Kunde 114","Kunde 115","Kunde 116","Kunde 117","Kunde 118","Kunde 119","Kunde 120","Kunde 121","Kunde 122","Kunde 123","Kunde 124","Kunde 125","Kunde 126","Kunde 127","Kunde 128","Kunde 129","Kunde 130","Kunde 131","Kunde 132","Kunde 133","Kunde 134","Kunde 135","Kunde 136","Kunde 137","Kunde 138","Kunde 139","Kunde 140","Kunde 141","Kunde 142","Kunde 143","Kunde 144","Kunde 145","Kunde 146","Kunde 147","Kunde 148","Kunde 149","Kunde 150","Kunde 151","Kunde 152","Kunde 153","Kunde 154","Kunde 155","Kunde 156","Kunde 157","Kunde 158","Kunde 159","Kunde 160","Kunde 161","Kunde 162","Kunde 163","Kunde 164","Kunde 165","Kunde 166","Kunde 167","Kunde 168","Kunde 169","Kunde 170","Kunde 171","Kunde 172","Kunde 173","Kunde 174","Kunde 175","Kunde 176","Kunde 177","Kunde 178","Kunde 179","Kunde 180","Kunde 181","Kunde 182","Kunde 183","Kunde 184","Kunde 185","Kunde 186","Kunde 187","Kunde 188","Kunde 189","Kunde 190","Kunde 191","Kunde 192","Kunde 193","Kunde 194","Kunde 195","Kunde 196","Kunde 197","Kunde 198","Kunde 199","Kunde 200"],"zeilen":[[0,1,0,0,2,[[16337.1,1960.45,14376.65,287.53,733.21],[16004.72,1856.55,14148.18,282.96,664.96],[17119.31,1985.84,15133.47,302.67,711.27]]],[1,1,1,0,2,[[11083.65,1740.13,9343.52,186.87,597.99],[10899.29,1667.59,9231.7,184.63,553.9],[11576.59,1771.22,9805.37,196.11,588.32]]],[2,5,0,0,10,[[6860.54,1111.41,5749.13,0.0,275.96],[6564.19,1037.15,5527.05,0.0,243.19],[7241.99,1144.23,6097.75,0.0,268.3]]],[3,3,0,0,6,[[4882.6,581.03,4301.57,0.0,219.38],[4833.52,555.85,4277.67,0.0,201.05],[5112.26,587.91,4524.35,0.0,212.64]]],[4,2,0,0,4,[[3926.76,726.45,3200.31,0.0,144.01],[3834.89,694.11,3140.78,0.0,128.77],[4036.22,730.56,3305.67,0.0,135.53]]],[5,6,1,0,12,[[4353.54,761.87,3591.67,71.83,176.0],[4354.5,744.62,3609.88,72.19,162.44],[4626.54,791.14,3835.4,76.71,172.6]]],[6,0,0,0,0,[[3599.34,626.29,2973.05,59.46,142.71],[3489.91,593.28,2896.62,57.93,127.45],[3714.1,631.4,3082.7,61.66,135.64]]],[7,2,1,0,4,[[3187.75,612.05,2575.7,0.0,113.33],[3117.3,586.05,2531.25,0.0,101.25],[3306.59,621.64,2684.95,0.0,107.4]]],[8,6,0,0,12,[[3265.72,607.42,2658.3,0.0,138.23],[3222.17,586.43,2635.74,0.0,126.52],[3411.94,620.97,2790.97,0.0,133.97]]],[9,1,0,0,2,[[2657.03,488.89,2168.14,0.0,110.58],[2565.06,461.71,2103.34,0.0,98.86],[2797.89,503.62,2294.27,0.0,107.84]]],[10,4,1,0,8,[[2018.08,268.4,1749.67,34.99,111.98],[2152.19,277.63,1874.55,37.49,112.47],[2158.53,278.45,1880.08,37.6,112.8]]],[11,0,0,0,0,[[1850.21,266.43,1583.78,31.68,83.94],[1826.17,255.66,1570.5,31.41,76.95],[1926.01,269.64,1656.36,33.13,81.16]]],[12,6,1,0,12,[[1665.57,218.19,1447.38,28.95,81.05],[1669.48,212.02,1457.46,29.15,75.79],[1722.27,218.73,1503.54,30.08,78.18]]],[13,6,0,0,12,[[1613.88,246.92,1366.95,0.0,60.14],[1605.41,239.21,1366.2,0.0,54.65],[1665.23,248.12,1417.11,0.0,56.68]]],[14,3,1,1,7,[[1789.61,218.33,1571.28,31.43,73.85],[1752.77,213.84,1538.93,30.78,72.33],[1844.21,224.99,1619.22,32.38,76.11]]],[15,0,1,1,1,[[1280.06,166.41,1113.65,22.27,33.41],[1304.81,169.63,1135.18,22.7,34.06],[1337.14,173.83,1163.31,23.27,34.9]]],[16,4,0,1,9,[[1439.01,181.31,1257.69,25.15,51.56],[1498.04,188.75,1309.29,26.19,53.68],[1578.29,198.86,1379.42,27.59,56.55]]],[17,3,1,1,7,[[1873.66,286.67,1586.99,31.74,52.37],[1862.96,285.04,1577.93,31.56,52.07],[1993.87,305.06,1688.8,33.78,55.73]]],[18,5,0,1,11,[[1360.42,114.27,1246.14,0.0,47.35],[1389.97,116.76,1273.21,0.0,48.38],[1431.99,120.29,1311.7,0.0,49.85]]],[19,4,0,1,9,[[1356.68,168.23,1188.45,0.0,35.65],[1288.55,159.78,1128.77,0.0,33.86],[1414.94,175.45,1239.49,0.0,37.19]]],[20,1,0,1,3,[[1300.53,145.66,1154.87,23.1,57.74],[1260.87,141.22,1119.65,22.39,55.98],[1339.26,150.0,1189.26,23.78,59.46]]],[21,6,0,1,13,[[964.36,88.72,875.64,17.51,35.9],[1002.64,92.24,910.4,18.21,37.33],[1038.48,95.54,942.93,18.86,38.66]]],[22,0,2,1,1,[[2106.25,189.56,1916.69,38.33,46.0],[2078.92,187.11,1891.82,37.84,45.41],[2219.17,199.72,2019.45,40.39,48.47]]],[23,4,2,1,9,[[1139.03,86.57,1052.46,21.05,23.16],[1075.72,81.76,993.97,19.88,21.87],[1172.07,89.08,1082.99,21.66,23.82]]],[24,4,0,1,9,[[1152.09,127.88,1024.21,20.48,47.11],[1156.33,128.35,1027.97,20.56,47.29],[1227.74,136.28,1091.46,21.83,50.21]]],[25,2,0,1,5,[[1107.03,121.77,985.26,0.0,32.52],[1067.04,117.38,949.66,0.0,31.34],[1166.54,128.32,1038.22,0.0,34.26]]],[26,2,2,1,5,[[1219.81,89.05,1130.76,0.0,39.58],[1194.57,87.21,1107.37,0.0,38.76],[1286.22,93.9,1192.32,0.0,41.73]]],[27,5,2,1,11,[[1059.05,44.48,1014.57,20.29,37.54],[1029.38,43.23,986.15,19.72,36.49],[1133.55,47.61,1085.95,21.72,40.18]]],[28,5,1,1,11,[[1093.85,90.79,1003.06,20.06,43.13],[1110.79,92.2,1018.59,20.37,43.8],[1169.19,97.04,1072.15,21.45,46.1]]],[29,3,2,1,7,[[1334.08,125.4,1208.68,0.0,32.63],[1265.91,119.0,1146.92,0.0,30.97],[1402.64,131.85,1270.79,0.0,34.31]]],[30,1,2,1,3,[[1050.01,80.85,969.16,19.38,37.8],[1053.2,81.1,972.1,19.45,37.91],[1091.87,84.07,1007.79,20.15,39.31]]],[31,2,2,1,5,[[722.3,33.22,689.08,13.78,15.16],[711.77,32.74,679.03,13.58,14.94],[761.66,35.04,726.63,14.53,15.98]]],[32,1,2,1,3,[[0.0,0.0,0.0,0.0,0.0],[1037.07,60.15,976.92,0.0,21.5],[0.0,0.0,0.0,0.0,0.0]]],[33,4,2,1,9,[[897.87,61.95,835.91,16.72,19.23],[866.58,59.8,806.79,16.13,18.55],[951.86,65.68,886.18,17.72,20.38]]],[34,5,2,1,11,[[1066.79,87.48,979.32,19.58,20.57],[1046.36,85.8,960.56,19.21,20.18],[1101.48,90.32,1011.16,20.23,21.23]]],[35,2,2,1,5,[[701.73,31.58,670.15,13.4,20.1],[700.07,31.5,668.57,13.37,20.06],[751.51,33.82,717.7,14.35,21.53]]],[36,6,2,1,13,[[864.41,76.93,787.48,15.75,22.05],[846.59,75.35,771.25,15.42,21.6],[912.4,81.2,831.2,16.62,23.28]]],[37,1,0,1,3,[[661.27,76.71,584.56,11.69,18.7],[664.33,77.06,587.26,11.74,18.79],[704.68,81.74,622.94,12.45,19.94]]],[38,2,2,1,5,[[702.06,33.0,669.06,13.38,22.75],[678.4,31.88,646.51,12.93,21.98],[710.36,33.38,676.97,13.54,23.02]]],[39,3,2,1,7,[[824.76,74.22,750.54,15.01,18.76],[804.8,72.43,732.37,14.65,18.31],[850.63,76.56,774.07,15.48,19.35]]],[40,0,1,1,1,[[903.17,127.35,775.82,0.0,36.47],[900.65,126.99,773.66,0.0,36.36],[950.54,134.03,816.51,0.0,38.37]]],[41,3,2,1,7,[[737.81,46.48,691.33,13.83,23.5],[713.6,44.95,668.64,13.37,22.73],[765.52,48.23,717.3,14.35,24.39]]],[42,1,2,1,3,[[823.87,68.38,755.49,15.11,29.47],[774.93,64.32,710.61,14.21,27.71],[853.0,70.8,782.2,15.64,30.51]]],[43,2,2,1,5,[[1296.47,98.53,1197.94,23.96,46.72],[1272.3,96.7,1175.61,23.51,45.85],[1333.89,101.38,1232.52,24.65,48.07]]],[44,6,2,1,13,[[565.77,27.16,538.61,10.78,17.23],[570.9,27.41,543.5,10.87,17.39],[601.64,28.88,572.76,11.46,18.33]]],[45,4,1,1,9,[[458.77,55.51,403.26,8.06,13.31],[0.0,0.0,0.0,0.0,0.0],[0.0,0.0,0.0,0.0,0.0]]],[46,1,3,1,3,[[1016.12,47.76,968.36,0.0,4.84],[993.13,46.68,946.45,0.0,4.73],[1074.08,50.48,1023.6,0.0,5.12]]],[47,6,2,1,13,[[857.79,73.77,784.03,0.0,29.79],[819.75,70.5,749.25,0.0,28.47],[906.14,77.92,828.21,0.0,31.47]]],[48,1,2,1,3,[[596.43,54.27,542.15,0.0,15.18],[584.39,53.18,531.21,0.0,14.88],[626.84,57.04,569.79,0.0,15.95]]],[49,4,3,1,9,[[1020.19,35.71,984.48,0.0,3.94],[997.78,34.92,962.85,0.0,3.85],[1077.81,37.72,1040.09,0.0,4.16]]],[50,3,1,1,7,[[563.93,89.67,474.27,0.0,23.24],[571.41,90.86,480.56,0.0,23.55],[604.5,96.12,508.39,0.0,24.91]]],[51,4,3,1,9,[[857.87,61.77,796.11,0.0,0.0],[815.96,58.75,757.21,0.0,0.0],[912.95,65.73,847.22,0.0,0.0]]],[52,2,3,1,5,[[744.65,36.49,708.16,0.0,0.71],[48.98,2.4,46.58,0.0,0.05],[798.42,39.12,759.3,0.0,0.76]]],[53,5,3,1,11,[[757.11,43.16,713.96,0.0,5.71],[712.73,40.62,672.11,0.0,5.38],[788.2,44.93,743.27,0.0,5.94]]],[54,4,2,1,9,[[597.69,31.08,566.6,11.33,13.03],[599.87,31.19,568.67,11.37,13.08],[639.04,33.23,605.81,12.11,13.93]]],[55,0,1,1,1,[[96.65,15.08,81.57,1.63,3.1],[0.0,0.0,0.0,0.0,0.0],[0.0,0.0,0.0,0.0,0.0]]],[56,6,2,1,13,[[542.42,41.77,500.65,0.0,13.52],[525.12,40.43,484.69,0.0,13.09],[572.52,44.09,528.43,0.0,14.27]]],[58,3,3,1,7,[[268.57,8.32,260.24,0.0,2.86],[840.56,26.06,814.51,0.0,8.96],[909.96,28.21,881.76,0.0,9.7]]],[59,5,3,1,11,[[682.92,35.51,647.41,12.95,9.71],[644.87,33.53,611.33,12.22,9.17],[706.35,36.73,669.62,13.39,10.04]]],[60,4,2,1,9,[[474.48,40.81,433.67,0.0,10.84],[473.64,40.73,432.91,0.0,10.82],[512.96,44.11,468.85,0.0,11.72]]],[61,0,3,1,1,[[0.0,0.0,0.0,0.0,0.0],[319.07,24.25,294.83,0.0,1.18],[0.0,0.0,0.0,0.0,0.0]]],[62,4,2,1,9,[[774.22,63.48,710.73,0.0,17.77],[768.6,63.02,705.57,0.0,17.64],[800.99,65.68,735.31,0.0,18.39]]],[63,6,4,1,13,[[1020.84,29.6,991.24,0.0,0.0],[965.22,27.99,937.23,0.0,0.0],[1056.28,30.63,1025.66,0.0,0.0]]],[64,2,4,1,5,[[887.77,37.29,850.48,0.0,0.0],[855.87,35.94,819.92,0.0,0.0],[933.66,39.21,894.44,0.0,0.0]]],[65,1,3,1,3,[[666.37,51.98,614.39,12.29,7.37],[657.22,51.26,605.96,12.12,7.27],[695.56,54.25,641.31,12.83,7.7]]],[66,3,3,1,7,[[761.39,40.35,721.04,0.0,3.6],[733.86,38.89,694.96,0.0,3.48],[802.61,42.54,760.07,0.0,3.8]]],[67,1,2,1,3,[[137.57,7.43,130.14,2.6,3.65],[0.0,0.0,0.0,0.0,0.0],[0.0,0.0,0.0,0.0,0.0]]],[68,5,2,1,11,[[649.9,41.59,608.31,12.17,18.86],[626.85,40.12,586.73,11.73,18.19],[691.08,44.23,646.85,12.94,20.06]]],[69,2,2,1,5,[[0.0,0.0,0.0,0.0,0.0],[424.71,30.16,394.56,7.89,12.23],[0.0,0.0,0.0,0.0,0.0]]],[70,6,3,1,13,[[564.96,20.34,544.62,0.0,6.54],[526.73,18.96,507.77,0.0,6.09],[579.0,20.84,558.16,0.0,6.7]]],[71,5,2,1,11,[[514.09,22.62,491.47,9.83,18.18],[530.41,23.34,507.07,10.14,18.76],[566.18,24.91,541.27,10.82,20.02]]],[73,1,4,1,3,[[925.8,18.52,907.29,18.15,0.0],[881.27,17.62,863.64,17.27,0.0],[925.12,18.5,906.62,18.13,0.0]]],[74,2,3,1,5,[[584.91,21.05,563.85,0.0,6.77],[535.7,19.28,516.42,0.0,6.19],[591.58,21.3,570.28,0.0,6.84]]],[75,1,3,1,3,[[530.1,31.28,498.82,0.0,3.49],[511.95,30.2,481.74,0.0,3.37],[581.09,34.28,546.81,0.0,3.83]]],[76,6,4,1,13,[[692.72,20.09,672.63,0.0,0.0],[646.32,18.74,627.57,0.0,0.0],[720.99,20.91,700.08,0.0,0.0]]],[77,6,3,1,13,[[562.91,27.02,535.89,0.0,5.89],[544.48,26.13,518.34,0.0,5.7],[601.28,28.86,572.42,0.0,6.3]]],[78,1,4,1,3,[[799.8,26.39,773.41,0.0,0.0],[762.44,25.16,737.28,0.0,0.0],[831.56,27.44,804.12,0.0,0.0]]],[79,4,1,1,9,[[308.93,45.72,263.2,0.0,11.06],[209.07,30.94,178.12,0.0,7.48],[313.3,46.37,266.93,0.0,11.21]]],[80,2,3,1,5,[[672.8,30.28,642.53,0.0,3.86],[631.2,28.4,602.79,0.0,3.62],[679.21,30.57,648.64,0.0,3.89]]],[81,6,2,1,13,[[454.11,30.42,423.69,8.48,11.02],[433.49,29.04,404.45,8.09,10.52],[474.95,31.82,443.12,8.86,11.53]]],[82,4,4,1,9,[[740.68,27.41,713.27,14.26,0.0],[722.93,26.75,696.18,13.93,0.0],[771.57,28.55,743.02,14.86,0.0]]],[83,2,4,1,5,[[788.92,29.98,758.94,0.0,0.0],[800.27,30.41,769.85,0.0,0.0],[853.74,32.44,821.3,0.0,0.0]]],[84,3,2,1,7,[[461.89,25.87,436.03,8.72,9.59],[439.8,24.63,415.17,8.3,9.13],[484.6,27.14,457.47,9.15,10.06]]],[85,1,4,1,3,[[753.27,25.61,727.66,0.0,0.0],[0.0,0.0,0.0,0.0,0.0],[0.0,0.0,0.0,0.0,0.0]]],[86,4,2,1,9,[[540.59,31.35,509.23,10.19,14.26],[538.33,31.23,507.11,10.14,14.2],[571.41,33.14,538.27,10.77,15.07]]],[87,6,2,1,13,[[482.91,48.29,434.63,0.0,14.78],[495.73,49.57,446.15,0.0,15.17],[497.66,49.77,447.89,0.0,15.23]]],[88,5,2,1,11,[[258.02,11.61,246.41,0.0,6.9],[0.0,0.0,0.0,0.0,0.0],[0.0,0.0,0.0,0.0,0.0]]],[89,4,3,1,9,[[542.14,35.78,506.36,0.0,3.04],[130.25,8.6,121.65,0.0,0.73],[588.83,38.86,549.97,0.0,3.3]]],[90,4,3,1,9,[[525.09,32.03,493.06,0.0,5.42],[512.06,31.24,480.83,0.0,5.29],[570.57,34.81,535.76,0.0,5.89]]],[91,0,1,1,1,[[422.68,56.22,366.46,0.0,14.29],[396.31,52.71,343.6,0.0,13.4],[440.14,58.54,381.6,0.0,14.89]]],[92,6,4,1,13,[[704.78,21.14,683.63,0.0,0.0],[0.0,0.0,0.0,0.0,0.0],[734.78,22.04,712.74,0.0,0.0]]],[93,6,4,1,13,[[779.48,26.5,752.97,0.0,0.0],[758.19,25.78,732.42,0.0,0.0],[826.65,28.1,798.55,0.0,0.0]]],[94,0,4,1,1,[[1107.1,53.14,1053.96,21.08,0.0],[1135.22,54.49,1080.72,21.61,0.0],[1181.8,56.72,1125.07,22.5,0.0]]],[95,0,2,1,1,[[407.82,38.34,369.49,7.39,14.04],[408.97,38.44,370.52,7.41,14.08],[445.64,41.89,403.75,8.07,15.34]]],[96,1,1,1,3,[[342.72,54.49,288.23,0.0,11.53],[356.74,56.72,300.02,0.0,12.0],[373.86,59.44,314.41,0.0,12.58]]],[97,0,4,1,1,[[639.98,31.36,608.62,0.0,0.0],[604.39,29.61,574.77,0.0,0.0],[673.17,32.98,640.19,0.0,0.0]]],[98,6,2,1,13,[[322.93,14.54,308.39,6.17,11.41],[309.85,13.95,295.91,5.92,10.95],[344.78,15.51,329.27,6.58,12.18]]],[99,1,0,1,3,[[412.58,40.44,372.15,0.0,11.54],[384.95,37.73,347.23,0.0,10.76],[425.99,41.75,384.24,0.0,11.91]]]]};</script>
+<script>
+/* dashkit.js – Bausteine für die Buch-Dashboards (6. Auflage)
+   Jeder Baustein entspricht einem Standard-Visual von Power BI.
+   Seite: 1024 x 646 px. Parameter: ?print (Druckansicht ohne Leiste), ?gut=gruen (Farbvariante). */
+const DK = (() => {
+  "use strict";
+  const NS = "http://www.w3.org/2000/svg";
+  const Q = new URLSearchParams(location.search);
+  const PRINT = Q.has("print");
+  let SEITE_B = 1024, SEITE_H = 646;          // Dashboard; Einzelvisual: init({breite: 727, hoehe: …})
+  if (Q.get("gut") === "gruen") document.body.dataset.gut = "gruen";
+  if (PRINT) document.body.classList.add("print");
+
+  /* ---------------- Format ---------------- */
+  const NF = {};
+  const nf = nk => NF[nk] || (NF[nk] = new Intl.NumberFormat("de-DE", { minimumFractionDigits: nk, maximumFractionDigits: nk }));
+  const MINUS = "−", NBSP = String.fromCharCode(0xA0);
+  function zahl(v, nk = 0) { return (v < 0 ? MINUS : "") + nf(nk).format(Math.abs(v)); }
+  function delta(v, nk = 0, einheit = "") {
+    const r = Number(v.toFixed(nk));
+    const vz = r > 0 ? "+" : r < 0 ? MINUS : "±";
+    return vz + nf(nk).format(Math.abs(r)) + einheit;
+  }
+  function prozent(v, nk = 1) { return zahl(v * 100, nk) + NBSP + "%"; }
+  /* Wirkung: richtung +1 = Anstieg günstig, -1 = Anstieg ungünstig, 0 = neutral */
+  function wirkung(d, richtung, nk = 1) {
+    if (!richtung || Number(d.toFixed(nk)) === 0) return "neutral";
+    return d * richtung > 0 ? "gut" : "schlecht";
+  }
+  const FARBE = { gut: "var(--gut)", schlecht: "var(--schlecht)", neutral: "var(--ac)",
+                  ist: "var(--ac)", fc: "var(--fc)", vj: "var(--py)" };
+
+  /* ---------------- Textmessung ---------------- */
+  const ctx = document.createElement("canvas").getContext("2d");
+  function tw(t, px = 14, bold = false) {
+    ctx.font = (bold ? "bold " : "") + px + "px Arial, 'Liberation Sans', Helvetica, sans-serif";
+    return ctx.measureText(String(t)).width;
+  }
+
+  /* ---------------- DOM/SVG ---------------- */
+  function el(tag, attrs = {}, parent, text) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") e.className = v; else if (k === "style") e.style.cssText = v; else e.setAttribute(k, v);
+    }
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function sv(tag, attrs = {}, parent, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+
+  /* ---------------- Tooltip ---------------- */
+  let tip;
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const zeilen = zeilenFn();
+      tip.textContent = "";
+      zeilen.forEach((z, i) => el(i === 0 ? "b" : "div", {}, tip, z));
+      tip.style.display = "block";
+      const r = tip.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      tip.style.left = x + "px"; tip.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+  }
+
+  /* ---------------- Seite, Skalierung, Leiste ---------------- */
+  let seite, rahmen, buehne, panel;
+  function init(o) {
+    document.title = o.titel;
+    if (o.breite) SEITE_B = o.breite;
+    if (o.hoehe) SEITE_H = o.hoehe;
+    if (!PRINT) {
+      const leiste = el("div", { class: "dk-leiste" }, document.body);
+      el("div", { class: "dk-leiste-titel" }, leiste, o.titel);
+      o.knoepfe = leiste;
+    }
+    buehne = el("div", { class: "dk-buehne" }, document.body);
+    rahmen = el("div", { class: "dk-rahmen" }, buehne);
+    seite = el("div", { class: "dk-seite", id: "seite", style: `width:${SEITE_B}px;height:${SEITE_H}px` }, rahmen);
+    panel = el("div", { class: "dk-panel" }, document.body);
+    tip = el("div", { class: "dk-tooltip" }, document.body);
+    const skalieren = () => {
+      if (PRINT) { rahmen.style.width = SEITE_B + "px"; rahmen.style.height = SEITE_H + "px"; return; }
+      const frei = panel.style.display === "block" ? 380 : 0;
+      const s = Math.max(0.4, Math.min((innerWidth - frei - 32) / SEITE_B, (innerHeight - 44 - 32) / SEITE_H));
+      seite.style.transform = `scale(${s})`;
+      rahmen.style.width = SEITE_B * s + "px"; rahmen.style.height = SEITE_H * s + "px";
+      rahmen.style.marginLeft = frei ? "16px" : "auto";
+    };
+    addEventListener("resize", skalieren);
+    DK._skalieren = skalieren;
+    skalieren();
+    return seite;
+  }
+  function box(id, x, y, w, h, cls = "") {
+    return el("div", { id, class: "dk-abs " + cls, style: `left:${x}px;top:${y}px;width:${w}px;height:${h}px` }, seite);
+  }
+  function haarlinie(y, links = 16, rechts = 16) {
+    el("div", { class: "dk-haar", style: `top:${y}px;left:${links}px;right:${rechts}px` }, seite);
+  }
+
+  /* ---------------- Kopf ---------------- */
+  function kopf(ziel, o) {
+    ziel.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, ziel);
+    el("div", { class: "dk-titel" }, l, o.titel);
+    el("div", { class: "dk-untertitel", style: "margin-top:3px" }, l, o.untertitel);
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, ziel);
+    el("div", { class: "dk-quelle" }, r, o.quelle);
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    o.legende.forEach(([farbe, text, rahmenFarbe]) => {
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rahmenFarbe ? "outline:1px solid " + rahmenFarbe + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+  }
+
+  /* ---------------- Datenschnitte (Slicer) ---------------- */
+  function knoepfe(ziel, o) {
+    const g = el("div", { class: "dk-knoepfe", role: "group" }, ziel);
+    const bs = o.optionen.map(([wert, text]) => {
+      const b = el("button", { type: "button", "aria-pressed": String(wert === o.wert) }, g, text);
+      b.addEventListener("click", () => { bs.forEach(x => x.setAttribute("aria-pressed", String(x === b))); o.onChange(wert); });
+      return b;
+    });
+    return g;
+  }
+  function schnitt(ziel, label, typ, o) {
+    const s = el("div", { class: "dk-schnitt" }, ziel);
+    el("label", {}, s, label);
+    if (typ === "knoepfe") return knoepfe(s, o);
+    const sel = el("select", { "aria-label": label, style: o.breite ? `width:${o.breite}px` : "" }, s);
+    o.optionen.forEach(([wert, text]) => { const op = el("option", { value: wert }, sel, text); if (wert === o.wert) op.selected = true; });
+    sel.addEventListener("change", () => o.onChange(sel.value));
+    return sel;
+  }
+
+  /* ---------------- KPI-Leiste (Karte mit Referenzbeschriftung) ---------------- */
+  function kpis(ziel, items) {
+    ziel.textContent = "";
+    const w = el("div", { class: "dk-kpis" }, ziel);
+    items.forEach(k => {
+      const c = el("div", { class: "dk-kpi" }, w);
+      el("div", { class: "dk-kpi-label" }, c, k.label);
+      const wz = el("div", { class: "dk-kpi-wert" + (k.wertKlasse ? " " + k.wertKlasse : "") }, c, k.wert);
+      if (k.einheit) el("span", { class: "dk-kpi-einheit" }, wz, k.einheit);
+      const d = el("div", { class: "dk-kpi-delta" }, c, (k.bezug ?? "ΔVJ") + " ");
+      el("b", { class: k.klasse }, d, k.delta);
+    });
+  }
+
+  /* ---------------- Visual-Rahmen: Titel + Botschaft ---------------- */
+  function visual(ziel, o) {
+    ziel.textContent = "";
+    ziel.classList.add("dk-visual");
+    const tz = el("div", { class: "dk-titelzeile" }, ziel);
+    const t = el("div", { class: "dk-visual-titel" }, tz, o.titel);
+    if (o.einheit) { t.appendChild(document.createTextNode(", ")); el("span", { class: "dk-einheit" }, t, o.einheit); }
+    if (o.schalter) knoepfe(tz, o.schalter);
+    if (o.botschaft !== undefined) el("div", { class: "dk-botschaft", title: o.botschaft }, ziel, o.botschaft);
+    const top = (o.botschaft !== undefined ? 42 : 24) + (o.abstand || 6);
+    return { flaeche: el("div", { style: `position:absolute;left:0;top:${top}px;right:0;bottom:0` }, ziel),
+             breite: ziel.clientWidth, hoehe: ziel.clientHeight - top };
+  }
+
+  /* ---------------- Balkendiagramm (gruppiertes Balkendiagramm) ---------------- */
+  function balken(ziel, o) {
+    const W = o.breite, n = o.zeilen.length;
+    const rh = o.zeilenhoehe || Math.floor(o.hoehe / n), bh = Math.round(rh * 0.7);
+    const H = rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vw = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.wert))))) + 8;
+    const max = Math.max(...o.zeilen.map(z => z.wert), 1e-9);
+    const pw = W - lw - vw;
+    o.zeilen.forEach((z, i) => {
+      const y = i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: lw - 10, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, z.label);
+      const bw = Math.max(z.wert > 0 ? 1 : 0, z.wert / max * pw);
+      if (z.kontur) sv("rect", { x: lw + 0.5, y: y + (rh - bh) / 2 + 0.5, width: Math.max(0, bw - 1), height: bh - 1,
+                                 fill: "#FFFFFF", stroke: z.kontur, "stroke-width": 1 }, g);
+      else sv("rect", { x: lw, y: y + (rh - bh) / 2, width: bw, height: bh, fill: z.farbe || FARBE.ist }, g);
+      sv("text", { x: lw + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.wert));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    return svg;
+  }
+
+  /* ---------------- Bevölkerungspyramide (gestapeltes Balkendiagramm, Männer negativ) ---------------- */
+  function pyramide(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 18;
+    const rh = o.zeilenhoehe || Math.floor((o.hoehe - kopfH) / n), bh = Math.round(rh * 0.72);
+    const H = kopfH + rh * n;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.zeilen.map(z => tw(z.label)))) + 10;
+    const vl = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.m))))) + 7;
+    const vr = Math.ceil(Math.max(...o.zeilen.map(z => tw(o.fmt(z.w))))) + 7;
+    const maxM = Math.max(...o.zeilen.map(z => z.m), 1e-9), maxW = Math.max(...o.zeilen.map(z => z.w), 1e-9);
+    const k = (W - lw - vl - vr - 2) / (maxM + maxW);      // ein Maßstab für beide Seiten
+    const x0 = lw + vl + maxM * k + 1;
+    sv("text", { x: x0 - 6, y: 12, "text-anchor": "end", class: "muted" }, svg, o.kopf[0]);
+    sv("text", { x: x0 + 6, y: 12, class: "muted" }, svg, o.kopf[1]);
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("text", { x: 0, y: y + rh / 2, dy: "0.35em" }, g, z.label);
+      const bm = z.m * k, bw = z.w * k;
+      sv("rect", { x: x0 - 1 - bm, y: y + (rh - bh) / 2, width: bm, height: bh, fill: FARBE.ist }, g);
+      sv("rect", { x: x0 + 1, y: y + (rh - bh) / 2, width: bw, height: bh, fill: FARBE.ist }, g);
+      sv("text", { x: x0 - 1 - bm - 5, y: y + rh / 2, dy: "0.35em", "text-anchor": "end" }, g, o.fmt(z.m));
+      sv("text", { x: x0 + 1 + bw + 5, y: y + rh / 2, dy: "0.35em" }, g, o.fmt(z.w));
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(z));
+    });
+    sv("line", { x1: x0, x2: x0, y1: kopfH - 2, y2: H, stroke: "#FFFFFF", "stroke-width": 2 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Gestapeltes Säulendiagramm ---------------- */
+  function saeulen(ziel, o) {
+    const W = o.breite, H = o.hoehe, n = o.spalten.length;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const lw = Math.ceil(Math.max(...o.segNamen.map(t => tw(t)))) + 10;
+    const oben = 20, unten = 20, PH = H - oben - unten;
+    const slot = (W - lw) / n, bw = Math.min(26, slot * 0.72);
+    const max = Math.max(...o.spalten.map(s => s.segs.reduce((a, b) => a + b, 0)), 1e-9);
+    const k = PH / max, basis = oben + PH;
+    o.spalten.forEach((s, i) => {
+      const cx = lw + slot * i + slot / 2, x = cx - bw / 2;
+      const g = sv("g", {}, svg);
+      let y = basis, summe = 0;
+      s.segs.forEach((v, j) => {
+        const h = v * k;
+        sv("rect", { x, y: y - h, width: bw, height: Math.max(0, h - (j < s.segs.length - 1 ? 0 : 0)),
+                     fill: FARBE[s.szenario] }, g);
+        if (j > 0) sv("line", { x1: x - 1, x2: x + bw + 1, y1: y, y2: y, stroke: "#FFFFFF", "stroke-width": 2 }, g);
+        if (i === 0 && h >= 15) sv("text", { x: lw - 10, y: y - h / 2, dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, o.segNamen[j]);
+        y -= h; summe += v;
+      });
+      sv("text", { x: cx, y: y - 5, "text-anchor": "middle" }, g, o.fmt(summe));
+      sv("text", { x: cx, y: H - 3, "text-anchor": "middle" }, g, s.label);
+      const hit = sv("rect", { x: lw + slot * i, y: 0, width: slot, height: H, fill: "transparent" }, g);
+      if (o.tooltip) tooltip(hit, () => o.tooltip(s, summe));
+    });
+    sv("line", { x1: lw - 2, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    return svg;
+  }
+
+  /* ---------------- Matrix / Tabelle mit Datenbalken ----------------
+     Spaltentypen: (leer) Zahl rechtsbündig über s.fmt · "text" linksbündig · "delta" Abweichung mit Balken
+     an einer Mittellinie, gefärbt nach Wirkung (s.richtung) · "anteil" Fortschritt 0..1 als Balken ab Null.
+     null-Werte erscheinen als „–“ ohne Balken. o.zeilenhoehe (Standard 21), o.onSort(key) macht Köpfe klickbar. */
+  function matrix(ziel, o) {
+    ziel.textContent = "";
+    const zh = o.zeilenhoehe || 21, H = zh - 3;
+    const t = el("table", { class: "dk-matrix" }, ziel);
+    const kopf = el("tr", {}, el("thead", {}, t));
+    o.spalten.forEach(s => {
+      const st = (s.breite ? `width:${s.breite}px;` : "") + (s.typ === "delta" || s.typ === "anteil" ? "text-align:center;" : "") +
+                 (s.typ === "text" ? "text-align:left;" : "");
+      const th = el("th", s.id ? { style: st, id: s.id } : { style: st }, kopf, s.titel);
+      if (o.onSort && !PRINT) {
+        th.classList.add("dk-sortierbar");
+        th.title = "Klick sortiert";
+        th.addEventListener("click", () => o.onSort(s.key));
+        if (o.sortierung && o.sortierung.key === s.key) th.appendChild(document.createTextNode(o.sortierung.ab ? " ▾" : " ▴"));
+      }
+    });
+    const tb = el("tbody", {}, t);
+    // Achse der Abweichungsbalken proportional (wie „Achse: automatisch“ bei Datenbalken in Power BI)
+    const spanne = {};
+    o.spalten.filter(s => s.typ === "delta").forEach(s => {
+      const w = o.zeilen.filter(z => !z.summe && z.werte[s.key] != null).map(z => z.werte[s.key]);
+      spanne[s.key] = { neg: Math.max(0, ...w.map(v => -v)), pos: Math.max(0, ...w) };
+    });
+    const hoehe = o.zeilenhoehe ? `height:${zh}px` : "";
+    o.zeilen.forEach(z => {
+      const blass = !z.summe && o.auswahl != null && o.auswahl !== z.key;
+      // Trennlinie über einer neuen Gruppe: an der Vorzeile setzen (im border-collapse gewinnt die obere Zelle)
+      if (z.trenner && tb.lastChild) tb.lastChild.classList.add("dk-trenner");
+      const tr = el("tr", { class: (z.summe ? "dk-summe" : "dk-zeile") + (blass ? " dk-blass" : "") }, tb);
+      o.spalten.forEach((s, j) => {
+        if (j === 0) { el("td", { style: hoehe }, tr, z.label); return; }
+        const v = z.werte[s.key];
+        if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v); return; }
+        if (s.typ !== "delta" && s.typ !== "anteil") { el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v)); return; }
+        const td = el("td", { class: "dk-dbalken", style: hoehe }, tr);
+        const W = s.breite - 8, svg = sv("svg", { width: W, height: H, style: "display:block" }, td);
+        if (s.typ === "anteil") {
+          const txtW = s.textBreite || 48, pw = W - txtW - 2;
+          sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end", style: "font-size:14px" }, svg,
+             v == null ? "–" : zahl(v * 100, 0) + NBSP + "%");
+          if (v != null) sv("rect", { x: txtW, y: (H - 10) / 2, width: Math.max(v > 0 ? 1 : 0, Math.min(1, v) * pw), height: 10, fill: FARBE.ist }, svg);
+          sv("line", { x1: txtW, x2: txtW, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+          return;
+        }
+        const txtW = s.textBreite || 50, sp = spanne[s.key];
+        const k = (W - txtW - 4) / Math.max(sp.neg + sp.pos, 1e-9), mitte = txtW + 2 + sp.neg * k;
+        const kl = v == null ? "neutral" : wirkung(v, s.richtung, s.nk ?? 1);
+        sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end",
+                     style: `font-size:14px;fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]};font-weight:${z.summe ? "bold" : "normal"}` },
+           svg, v == null ? "–" : delta(v, s.nk ?? 1));
+        if (!z.summe && v != null) {
+          const bwid = Math.abs(v) * k;
+          sv("rect", { x: v >= 0 ? mitte : mitte - bwid, y: (H - 10) / 2, width: bwid, height: 10, fill: FARBE[kl] }, svg);
+        }
+        sv("line", { x1: mitte, x2: mitte, y1: 1, y2: H - 1, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+      });
+      if (!z.summe && o.onClick) tr.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip && !z.summe) tooltip(tr, () => o.tooltip(z));
+    });
+    return t;
+  }
+
+  /* ---------------- Streudiagramm (Punktdiagramm mit Größe) ----------------
+     o.punkte: [{key, x, y, g}] – g bestimmt die Kreisfläche. o.x / o.y: {min, max, ticks, titel, fmt}.
+     o.linien: {x, y} Konstantenlinien; o.felder: [{ecke: "ol"|"or"|"ul"|"ur", text}] Beschriftung der Quadranten. */
+  function streuung(ziel, o) {
+    const W = o.breite, H = o.hoehe;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "" }, ziel);
+    const fx = o.x.fmt || String, fy = o.y.fmt || String;
+    const links = Math.ceil(Math.max(...o.y.ticks.map(t => tw(fy(t))))) + 8;
+    const rechts = Math.ceil(tw(fx(o.x.ticks[o.x.ticks.length - 1])) / 2) + 2;
+    const oben = 22, unten = 38, PW = W - links - rechts, PH = H - oben - unten;
+    const sx = v => links + (v - o.x.min) / (o.x.max - o.x.min) * PW;
+    const sy = v => oben + PH - (v - o.y.min) / (o.y.max - o.y.min) * PH;
+    sv("text", { x: 0, y: 12, class: "muted" }, svg, o.y.titel);
+    sv("text", { x: links + PW, y: H - 3, "text-anchor": "end", class: "muted" }, svg, o.x.titel);
+    o.y.ticks.forEach(t => sv("text", { x: links - 6, y: sy(t), dy: "0.35em", "text-anchor": "end", class: "muted" }, svg, fy(t)));
+    o.x.ticks.forEach(t => sv("text", { x: sx(t), y: oben + PH + 16, "text-anchor": "middle", class: "muted" }, svg, fx(t)));
+    if (o.linien) {
+      const st = { stroke: "#9A9A9A", "stroke-width": 1, "stroke-dasharray": "3 3" };
+      if (o.linien.x != null) sv("line", { x1: sx(o.linien.x), x2: sx(o.linien.x), y1: oben, y2: oben + PH, ...st }, svg);
+      if (o.linien.y != null) sv("line", { x1: links, x2: links + PW, y1: sy(o.linien.y), y2: sy(o.linien.y), ...st }, svg);
+    }
+    (o.felder || []).forEach(f => {
+      const l = f.ecke[1] === "l", ob = f.ecke[0] === "o";
+      sv("text", { x: l ? links + 6 : links + PW - 6, y: ob ? oben + 13 : oben + PH - 6, "text-anchor": l ? "start" : "end",
+                   class: "muted" }, svg, f.text);
+    });
+    sv("line", { x1: links, x2: links, y1: oben, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    sv("line", { x1: links, x2: links + PW, y1: oben + PH, y2: oben + PH, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+    const gMax = Math.max(...o.punkte.map(p => p.g || 0), 1e-9), rMax = o.rMax || 13, rMin = o.rMin || 3;
+    const kreise = o.punkte.slice().sort((a, b) => (b.g || 0) - (a.g || 0))
+      .map(p => ({ p, cx: sx(p.x), cy: sy(p.y), r: Math.max(rMin, Math.sqrt((p.g || 0) / gMax) * rMax) }));
+    const gruppen = new Map();
+    kreise.forEach(({ p, cx, cy, r }) => {
+      const blass = o.auswahl && !o.auswahl(p);
+      const g = sv("g", { class: (blass ? "dk-blass " : "") + (o.onClick ? "dk-klick" : "") }, svg);
+      sv("circle", { cx, cy, r, fill: p.farbe || FARBE.ist, "fill-opacity": 0.8, stroke: "#FFFFFF", "stroke-width": 1 }, g);
+      const hit = sv("circle", { cx, cy, r: Math.max(r, 6), fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(p.key));
+      if (o.tooltip) tooltip(hit, () => o.tooltip(p));
+      gruppen.set(p, g);
+    });
+    // Beschriftungen nach allen Kreisen: rechts, links, oben, unten – erste Lage ohne Überdeckung
+    const belegt = [];
+    const schneidetKreis = (b, k) => {
+      const nx = Math.max(b.x, Math.min(k.cx, b.x + b.w)), ny = Math.max(b.y, Math.min(k.cy, b.y + b.h));
+      return (nx - k.cx) ** 2 + (ny - k.cy) ** 2 < (k.r + 1) ** 2;
+    };
+    const schneidet = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+    kreise.filter(k => k.p.label).forEach(k => {
+      const w = tw(k.p.label), h = 16, { cx, cy, r } = k;
+      const lagen = [[cx + r + 4, cy - h / 2], [cx - r - 4 - w, cy - h / 2], [cx - w / 2, cy - r - 2 - h], [cx - w / 2, cy + r + 2]];
+      const frei = b => b.x >= links && b.x + b.w <= links + PW && b.y >= oben && b.y + b.h <= oben + PH &&
+        !kreise.some(a => a !== k && schneidetKreis(b, a)) && !belegt.some(c => schneidet(b, c));
+      const b = lagen.map(([x, y]) => ({ x, y, w, h })).find(frei) || { x: lagen[0][0], y: lagen[0][1], w, h };
+      belegt.push(b);
+      sv("text", { x: b.x, y: b.y + h / 2, dy: "0.35em" }, gruppen.get(k.p), k.p.label);
+    });
+    return svg;
+  }
+
+  /* ---------------- Berichtsdesign für Power BI (Theme-JSON) ---------------- */
+  function thema() {
+    const GUT = getComputedStyle(document.body).getPropertyValue("--gut").trim() || "#00806B";
+    return { name: "6. Auflage – Buchstil", dataColors: ["#3A3F44", "#8F8F8F", "#C9C9C9", GUT, "#C62828"],
+      background: "#FFFFFF", foreground: "#1A1A1A", tableAccent: "#3A3F44", good: GUT, neutral: "#8F8F8F", bad: "#C62828",
+      maximum: "#3A3F44", center: "#C9C9C9", minimum: "#F6F6F6",
+      textClasses: { callout: { fontSize: 19.5, fontFace: "Arial", color: "#1A1A1A" },
+                     title: { fontSize: 12, fontFace: "Arial", color: "#1A1A1A" },
+                     header: { fontSize: 10.5, fontFace: "Arial", color: "#4D4D4D" },
+                     label: { fontSize: 10.5, fontFace: "Arial", color: "#1A1A1A" } },
+      visualStyles: { "*": { "*": { border: [{ show: false }], dropShadow: [{ show: false }], background: [{ show: false }] } } } };
+  }
+
+  /* ---------------- Ebenen der Lernplattform ---------------- */
+  function download(name, inhalt, typ = "text/csv;charset=utf-8") {
+    const blob = new Blob([String.fromCharCode(0xFEFF) + inhalt], { type: typ });
+    const a = el("a", { href: URL.createObjectURL(blob), download: name }, document.body);
+    a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function ebenen(o) {
+    if (PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    let modus = null;
+    const marken = [];
+    const knopf = (text, fn) => { const b = el("button", { type: "button", "aria-pressed": "false" }, leiste, text); b.addEventListener("click", fn); return b; };
+    const kRegeln = knopf("Designregeln", () => umschalten("regeln"));
+    const kNachbau = knopf("Nachbau in Power BI", () => umschalten("nachbau"));
+    const kTab = knopf("Werte als Tabelle", () => umschalten("tabelle"));
+    knopf("Daten (CSV)", () => download(o.csv.name, o.csv.text()));
+    function markenWeg() { marken.forEach(m => m.remove()); marken.length = 0; }
+    function markeSetzen(eintrag, text, cls) {
+      const z = document.getElementById(eintrag.ziel);
+      if (!z) return;
+      const [dx, dy] = eintrag.versatz || [0, 0];
+      const sr = seite.getBoundingClientRect(), r = z.getBoundingClientRect(), sk = sr.width / SEITE_B;
+      // anker "rechts" (Standard): Marke auf der rechten oberen Ecke des Ziels; "links": links neben dem Ziel
+      const x = eintrag.anker === "links" ? (r.left - sr.left) / sk - 28 : (r.right - sr.left) / sk - 22;
+      const m = el("div", { class: "dk-marke " + cls, style: `left:${x + dx}px;top:${(r.top - sr.top) / sk - 4 + dy}px` }, seite, text);
+      m.addEventListener("click", () => aktiv(text));
+      marken.push(m);
+    }
+    function aktiv(text) {
+      panel.querySelectorAll(".dk-eintrag").forEach(e => e.classList.toggle("aktiv", e.dataset.marke === text));
+      marken.forEach(m => m.classList.toggle("aktiv", m.textContent === text));
+      const e = panel.querySelector(`.dk-eintrag[data-marke="${text}"]`);
+      if (e) e.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    }
+    function umschalten(m) {
+      modus = modus === m ? null : m;
+      [kRegeln, kNachbau, kTab].forEach((b, i) => b.setAttribute("aria-pressed", String(modus === ["regeln", "nachbau", "tabelle"][i])));
+      markenWeg(); panel.textContent = "";
+      panel.style.display = modus ? "block" : "none";
+      DK._skalieren();
+      if (modus === "regeln") {
+        el("h2", {}, panel, "Designregeln (SUCCESS)");
+        el("div", { class: "dk-panel-intro" }, panel, "SUCCESS-Formel nach Hichert/Faisst (IBCS): Say, Unify, Condense, Check, Express, Simplify, Structure. Die Nummern im Dashboard zeigen, wo eine Regel angewendet ist.");
+        o.regeln.forEach(r => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": String(r.nr) }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, r.nr + "."); el("span", {}, k, r.titel);
+          el("div", { class: "dk-regel" }, e, r.regel);
+          el("div", {}, e, r.text);
+          markeSetzen(r, String(r.nr), "");
+        });
+      } else if (modus === "nachbau") {
+        el("h2", {}, panel, "Nachbau in Power BI");
+        el("div", { class: "dk-panel-intro" }, panel, o.nachbauIntro);
+        if (o.theme) { const b = el("button", { type: "button", style: "margin-bottom:10px;font:inherit;padding:5px 10px;border:1px solid #9A9A9A;background:#fff;border-radius:3px;cursor:pointer" }, panel, "Berichtsdesign (JSON) herunterladen");
+          b.addEventListener("click", () => download("berichtsdesign.json", JSON.stringify(o.theme, null, 2), "application/json")); }
+        o.nachbau.forEach(n => {
+          const e = el("div", { class: "dk-eintrag", "data-marke": n.id }, panel);
+          const k = el("div", { class: "dk-eintrag-kopf" }, e);
+          el("span", {}, k, n.id); el("span", {}, k, n.titel);
+          const dl = el("dl", {}, e);
+          [["Visual", n.visual], ["Felder", n.felder], ["Format", n.format], ["Hinweis", n.hinweis]].forEach(([a, b]) => {
+            if (!b) return; el("dt", {}, dl, a); el("dd", {}, dl, b);
+          });
+          markeSetzen(n, n.id, "nachbau");
+        });
+      } else if (modus === "tabelle") {
+        el("h2", {}, panel, "Werte als Tabelle");
+        el("div", { class: "dk-panel-intro" }, panel, "Alle Werte der Visuals in der aktuellen Filterung (entspricht „Als Tabelle anzeigen“ in Power BI).");
+        o.tabellen().forEach(tab => {
+          el("div", { style: "font-weight:bold;margin:12px 0 4px" }, panel, tab.titel);
+          const t = el("table", { class: "dk-matrix" }, panel);
+          const hr = el("tr", {}, el("thead", {}, t));
+          tab.kopf.forEach(h => el("th", {}, hr, h));
+          const tb = el("tbody", {}, t);
+          tab.zeilen.forEach(z => { const tr = el("tr", {}, tb); z.forEach(c => el("td", {}, tr, c)); });
+        });
+      }
+    }
+    DK._ebenenNeu = () => { if (modus) { const m = modus; modus = null; umschalten(m); } };
+  }
+
+  return { PRINT, NBSP, zahl, delta, prozent, wirkung, FARBE, tw, el, sv, init, box, haarlinie, kopf, schnitt, knoepfe,
+           kpis, visual, balken, pyramide, saeulen, matrix, streuung, thema, ebenen, download };
+})();
+
+</script>
+<script>
+/* RAHMEN-ANFANG */
+/* Seitenrahmen des Controlling-Cockpits (Kap. 3.9, 6. Auflage) – Version 1.0. Gemeinsamer Teil aller Cockpitseiten.
+   Quelle: quellen/kap3/_cockpit/rahmen.js; in die Seiten kopiert mit rahmen_einsetzen.py – in der Seite nicht ändern.
+   Erwartet dashkit (DK) und DATA.rahmen (im daten_*.py: G["rahmen_daten"](STEM)). Beschreibung: _cockpit/README.md.
+   RAHMEN.seite({untertitel, legende, navigation, filterLinie}) → {kopf, filter, inhalt: {x, y, b, h}, nav}
+   RAHMEN.bullet(flaeche, {...}) · RAHMEN.tooltip(ziel, fn) · RAHMEN.link(parent, text, stem) · RAHMEN.mio(v, nk) ·
+   RAHMEN.zeitraum(m0, m1) · RAHMEN.monat(m) */
+const RAHMEN = (() => {
+  "use strict";
+  const { el, sv, tw, zahl, delta, wirkung, FARBE, NBSP } = DK;
+  const R = (typeof DATA !== "undefined" && DATA.rahmen) || {};
+  const NAV_B = 200;
+  const LEGENDE = {
+    ist: ["var(--ac)", "Ist"], plan: ["#FFFFFF", "Plan", "var(--ac)"], vj: ["var(--py)", "Vorjahr"],
+    fc: ["var(--fc)", "Forecast"], gut: ["var(--gut)", "günstig"], schlecht: ["var(--schlecht)", "ungünstig"],
+  };
+  const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober",
+                  "November", "Dezember"];
+  el("style", {}, document.head, `
+    .rh-titel { font-size: 22px; font-weight: bold; white-space: nowrap; }
+    .rh-titel .rh-bereich { font-weight: normal; color: var(--muted); }
+    .rh-titel a.rh-link, .rh-titel a.rh-link:visited { color: inherit; text-decoration: none; }
+    body:not(.print) .rh-titel a.rh-link:hover { text-decoration: underline; }
+    a.rh-link, a.rh-link:visited { color: var(--text); text-decoration: underline; text-underline-offset: 2px; }
+    a.rh-link:hover { color: var(--ac); text-decoration-thickness: 2px; }
+    .rh-nav { font-size: 14px; line-height: 18px; }
+    .rh-nav .rh-kopf { font-weight: bold; margin: 0 0 4px; white-space: nowrap; }
+    .rh-nav ul { list-style: none; margin: 0 0 12px; padding: 0; }
+    .rh-nav li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rh-nav li.rh-aktiv { font-weight: bold; }
+    .rh-leiste { display: flex; align-items: center; gap: 12px; margin-right: auto; font-size: 14px; }
+    .rh-leiste select { font: inherit; font-size: 14px; height: 28px; border: 1px solid #9A9A9A; border-radius: 3px;
+      background: #FFFFFF; color: var(--text); max-width: 260px; }
+    .dk-leiste .dk-leiste-titel { margin-right: 18px; }
+    .rh-vlinie { position: absolute; width: 0; border-left: 1px solid var(--linie); }`);
+
+  /* ---------- Hilfen ---------- */
+  const mio = (v, nk = 1) => zahl(v / 1000, nk);
+  const monat = m => MONATE[((m % 12) + 12) % 12];
+  const jahr = m => 2024 + Math.floor(m / 12);
+  function zeitraum(m0, m1) {
+    if (m0 === m1) return `${monat(m0)} ${jahr(m0)}`;
+    return jahr(m0) === jahr(m1) ? `${monat(m0)}–${monat(m1)} ${jahr(m1)}` : `${monat(m0)} ${jahr(m0)} – ${monat(m1)} ${jahr(m1)}`;
+  }
+  function link(parent, text, stem, attrs = {}) {
+    if (!stem) return el("span", attrs, parent, text);
+    return el("a", { class: "rh-link", href: stem + ".html", ...attrs }, parent, text);
+  }
+  const tip = () => document.querySelector(".dk-tooltip");
+  function tooltip(ziel, zeilenFn) {
+    ziel.addEventListener("pointermove", ev => {
+      const t = tip();
+      t.textContent = "";
+      zeilenFn().filter(Boolean).forEach((z, i) => el(i === 0 ? "b" : "div", {}, t, z));
+      t.style.display = "block";
+      const r = t.getBoundingClientRect();
+      let x = ev.clientX + 14, y = ev.clientY + 14;
+      if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - 14;
+      if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - 14;
+      t.style.left = x + "px"; t.style.top = y + "px";
+    });
+    ziel.addEventListener("pointerleave", () => { tip().style.display = "none"; });
+  }
+  const bereich = id => (R.bereiche || []).find(b => b.id === id) || {};
+  const aktuellerBereich = () => bereich(R.bereich);
+
+  /* ---------- Kopf: Brotkrume „Bereich › Seite“, Untertitel, Stand, Legende ---------- */
+  function kopf(box, o) {
+    box.textContent = "";
+    const l = el("div", { id: "kopf-titel", style: "position:absolute;left:0;top:0" }, box);
+    const t = el("div", { class: "rh-titel" }, l);
+    const b = aktuellerBereich();
+    const ziel = R.ist_start ? (R.bereich === "cockpit" ? null : R.startmenue) : b.start;
+    const bs = el("span", { class: "rh-bereich" }, t);
+    link(bs, b.name || "Controlling-Cockpit", ziel, { id: "rh-krume" });
+    t.appendChild(document.createTextNode(" › "));
+    el("span", {}, t, o.titel || R.titel || "");
+    el("div", { class: "dk-untertitel", style: "margin-top:3px;white-space:nowrap" }, l, o.untertitel || "");
+    const r = el("div", { style: "position:absolute;right:0;top:2px;text-align:right" }, box);
+    el("div", { class: "dk-quelle", id: "rh-stand" }, r, "Stand " + (R.stand || ""));
+    const lg = el("div", { id: "kopf-legende", class: "dk-legende", style: "margin-top:8px" }, r);
+    (o.legende || ["ist", "plan", "vj", "fc"]).forEach(k => {
+      const [farbe, text, rand] = LEGENDE[k];
+      const s = el("span", {}, lg);
+      el("i", { style: `background:${farbe};${rand ? "outline:1px solid " + rand + ";outline-offset:-1px" : ""}` }, s);
+      s.appendChild(document.createTextNode(text));
+    });
+    // Platzprüfung: Titel und Untertitel dürfen Stand und Legende nicht berühren
+    const frei = box.clientWidth - Math.max(r.querySelector("#rh-stand").offsetWidth, lg.offsetWidth) - 16;
+    if (t.offsetWidth > frei || l.querySelector(".dk-untertitel").offsetWidth > box.clientWidth - lg.offsetWidth - 16)
+      console.error("Rahmen: Titel oder Untertitel zu lang für den Kopf");
+  }
+
+  /* ---------- Navigation ---------- */
+  function navLeiste() {
+    if (DK.PRINT) return;
+    const leiste = document.querySelector(".dk-leiste");
+    if (!leiste) return;
+    const nav = el("nav", { class: "rh-leiste", "aria-label": "Cockpit-Navigation" });
+    leiste.insertBefore(nav, leiste.children[1] || null);
+    if (R.bereich !== "cockpit") link(nav, "Startmenü", R.startmenue);
+    const b = aktuellerBereich();
+    if (!R.ist_start && b.start) link(nav, "Start-Cockpit " + b.name, b.start);
+    const sel = el("select", { "aria-label": "Seite wählen" }, nav);
+    const gruppe = (label, liste) => {
+      const g = el("optgroup", { label }, sel);
+      liste.forEach(s => { const op = el("option", { value: s.stem }, g, s.titel); if (s.stem === R.stem) op.selected = true; });
+    };
+    gruppe(b.name || "Cockpit", (R.seiten || []).filter(s => s.art === "V"));
+    gruppe("Start-Cockpits", (R.bereiche || []).filter(x => x.start && x.id !== R.bereich)
+      .map(x => ({ stem: x.start, titel: x.name })));
+    sel.addEventListener("change", () => { if (sel.value !== R.stem) location.href = sel.value + ".html"; });
+  }
+  function navSpalte(box, o = {}) {
+    box.textContent = "";
+    box.classList.add("rh-nav");
+    const b = aktuellerBereich();
+    el("div", { class: "rh-kopf", id: "rh-nav-kopf" }, box, o.titel || "Analysen " + (b.name || ""));
+    const ul = el("ul", { id: "rh-nav-liste" }, box);
+    (R.seiten || []).filter(s => s.art === "V" && s.stem !== R.stem).forEach(s => {
+      const li = el("li", { title: s.caption }, ul);
+      link(li, s.titel, s.stem);
+    });
+    el("div", { class: "rh-kopf" }, box, "Weitere Bereiche");
+    const ul2 = el("ul", { id: "rh-nav-bereiche" }, box);
+    (R.bereiche || []).filter(x => x.id !== R.bereich && x.id !== "cockpit")
+      .forEach(x => link(el("li", {}, ul2), x.name, x.start));
+    link(el("li", {}, ul2), "Startmenü", R.startmenue);
+    if (box.scrollHeight > box.clientHeight + 1) console.error("Rahmen: Navigation passt nicht in die Spalte");
+    box.querySelectorAll("li").forEach(li => { if (li.scrollWidth > li.clientWidth + 1) console.error("Rahmen: Navigationseintrag gekürzt: " + li.textContent); });
+  }
+
+  /* ---------- Seite ---------- */
+  function seite(o = {}) {
+    DK.init({ titel: R.caption || R.titel || document.title });
+    navLeiste();
+    const spalte = o.navigation === "spalte";
+    const W = spalte ? 992 - NAV_B - 20 : 992;
+    const k = DK.box("kopf", 16, 10, 992, 46);
+    kopf(k, o);
+    DK.haarlinie(62);
+    const filter = DK.box("filter", 16, 68, W, 46, "dk-filter");
+    filter.style.justifyContent = "flex-start";
+    if (o.filterLinie !== false) DK.haarlinie(122, 16, spalte ? 1024 - 16 - W : 16);
+    let nav = null;
+    if (spalte) {
+      el("div", { class: "rh-vlinie", style: `left:${16 + W + 10}px;top:68px;height:574px` }, document.getElementById("seite"));
+      nav = DK.box("navigation", 16 + W + 20, 68, NAV_B, 574);
+      navSpalte(nav, o.nav || {});
+    }
+    return { kopf: k, filter, nav, inhalt: { x: 16, y: 130, b: W, h: 512 }, kopfNeu: oo => kopf(k, { ...o, ...oo }) };
+  }
+
+  /* ---------- Bullet-Chart (Start-Cockpits): Ist anthrazit, Vorjahr grau, Plan als Strich ----------
+     o.zeilen: [{key, label, einheit, ist, plan, vj, fmt(v), richtung, prozent?, hinweis?}] – prozent: true für
+     Quoten (Δ in %-Pkt.), sonst Δ in % des Vergleichswerts. o.auswahl, o.onClick(key), o.tooltip(z) optional. */
+  function bullet(ziel, o) {
+    const W = o.breite, n = o.zeilen.length, kopfH = 20;
+    const rh = Math.floor((o.hoehe - kopfH) / n);
+    const svg = sv("svg", { width: W, height: kopfH + rh * n, role: "img", "aria-label": o.aria || "Bullet-Charts" }, ziel);
+    const lw = o.labelBreite || Math.ceil(Math.max(...o.zeilen.map(z => Math.max(tw(z.label, 14, true), tw(z.einheit || ""))))) + 14;
+    const sp = o.spalten || [["Ist", 74], ["ΔPL", 96], ["ΔVJ", 96]];
+    const rw = sp.reduce((s, x) => s + x[1], 0) + 8;
+    const bw = W - lw - rw;
+    const dTxt = (z, ref) => {
+      if (ref == null || z.ist == null) return ["–", "neutral"];
+      const d = z.prozent ? (z.ist - ref) * 100 : (z.ist - ref) / Math.abs(ref) * 100;
+      return [delta(d, 1, z.prozent ? NBSP + "%-Pkt." : NBSP + "%"), wirkung(d, z.richtung ?? 1, 1)];
+    };
+    const kopf = sv("g", { id: "bu-kopf" }, svg);
+    let x0 = W - rw + 8;
+    sp.forEach(([t, w]) => { sv("text", { x: x0 + w, y: 13, "text-anchor": "end", class: "muted" }, kopf, t); x0 += w; });
+    o.zeilen.forEach((z, i) => {
+      const y = kopfH + i * rh, yc = y + rh / 2, blass = o.auswahl != null && o.auswahl !== z.key;
+      const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (blass ? " dk-blass" : ""), id: "bu-" + z.key }, svg);
+      sv("text", { x: 0, y: yc - 8, dy: "0.35em", style: "font-weight:bold" }, g, z.label);
+      if (z.einheit) sv("text", { x: 0, y: yc + 9, dy: "0.35em", class: "muted" }, g, z.einheit);
+      const werte = [z.ist, z.plan, z.vj].filter(v => v != null);
+      const lo = Math.min(0, ...werte), hi = Math.max(...werte) * 1.08 || 1;
+      const sx = v => lw + (v - lo) / (hi - lo) * bw;
+      const bh = Math.min(24, rh * 0.62);
+      if (z.vj != null) sv("rect", { x: Math.min(sx(0), sx(z.vj)), y: yc - bh / 2, width: Math.abs(sx(z.vj) - sx(0)), height: bh, fill: FARBE.vj }, g);
+      if (z.ist != null) sv("rect", { x: Math.min(sx(0), sx(z.ist)), y: yc - bh / 6, width: Math.abs(sx(z.ist) - sx(0)), height: bh / 3, fill: FARBE.ist }, g);
+      if (z.plan != null) sv("line", { x1: sx(z.plan), x2: sx(z.plan), y1: yc - bh * 0.5 - 3, y2: yc + bh * 0.5 + 3, stroke: "#1A1A1A", "stroke-width": 2.5 }, g);
+      sv("line", { x1: sx(0), x2: sx(0), y1: yc - bh / 2 - 4, y2: yc + bh / 2 + 4, stroke: "#8C8C8C", "stroke-width": 1 }, g);
+      let x = W - rw + 8;
+      const zellen = [[z.ist == null ? "–" : z.fmt(z.ist), "font-weight:bold"]];
+      [z.plan, z.vj].forEach(ref => { const [t, kl] = dTxt(z, ref); zellen.push([t, `fill:${kl === "neutral" ? "var(--text)" : FARBE[kl]}`]); });
+      zellen.forEach(([t, st], c) => { x += sp[c][1]; sv("text", { x, y: yc, dy: "0.35em", "text-anchor": "end", style: st }, g, t); });
+      if (tw(z.fmt(z.ist ?? 0), 14, true) > sp[0][1] - 6) console.error("Bullet: Wert zu breit: " + z.label);
+      const hit = sv("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(z.key));
+      tooltip(hit, () => (o.tooltip ? o.tooltip(z) : [z.label + (z.einheit ? ", " + z.einheit : ""),
+        `Ist ${z.ist == null ? "–" : z.fmt(z.ist)} · Plan ${z.plan == null ? "–" : z.fmt(z.plan)} · Vorjahr ${z.vj == null ? "–" : z.fmt(z.vj)}`,
+        `ΔPL ${dTxt(z, z.plan)[0]} · ΔVJ ${dTxt(z, z.vj)[0]}`, z.hinweis, o.onClick ? "Klick hebt hervor" : ""]));
+    });
+    return svg;
+  }
+
+  return { seite, kopf, navSpalte, bullet, tooltip, link, mio, monat, jahr, zeitraum, daten: R, NAV_B, LEGENDE };
+})();
+/* RAHMEN-ENDE */
+/* VB-HELFER-ANFANG – gemeinsame Bausteine der Vertriebsseiten Abb. 3.115–3.122 (lokale Kopie je Seite, nicht Teil
+   des Werkzeugs): VB.tabelle (Matrix mit Hierarchie, Datenbalken, Abweichungsbalken, Sparkline, Sortierung) und
+   VB.saeulen (Säulen je Periode mit Vorjahr, Planstrich, Gegenwert nach unten und Textzeilen). */
+const VB = (() => {
+  "use strict";
+  const { el, sv, tw, wirkung, FARBE } = DK;
+  el("style", {}, document.head, `
+    table.vb { table-layout: fixed; width: auto; }
+    table.vb th, table.vb td { padding-left: 5px; padding-right: 5px; overflow: hidden; }
+    table.vb td { height: var(--zh, 19px); }
+    table.vb td.vb-label, table.vb th.vb-label { text-align: left; padding-left: 0; text-overflow: ellipsis; }
+    table.vb th.vb-links { text-align: left; }
+    table.vb th.vb-gruppe { text-align: center; color: var(--text); border-bottom: 1px solid #9A9A9A; }
+    table.vb th.vb-leer { border-bottom: none; }
+    table.vb .vb-zu { display: inline-block; width: 14px; cursor: pointer; color: var(--muted); }
+    table.vb tr.vb-gesamt td { font-weight: bold; border-bottom: 1px solid #9A9A9A; }
+    table.vb tr.vb-eltern td.vb-label { font-weight: bold; }
+    table.vb tr.vb-rest td { color: var(--muted); }
+    table.vb td.dk-dbalken { padding: 0 3px; }
+    table.vb td.vb-text { text-align: left; }`);
+
+  /* o: {breite, kopf, spalten: [{key, titel, breite, typ?: "balken" | "delta" | "dtext" | "spark" | "text", fmt, max?,
+     richtung?, nk?, textBreite?, fett?, id?}], gruppen?: [{titel, n, id?}], zeilen: [{key, label, ebene (0 = Gesamt),
+     w: {key: Wert}, auf?: true | false (Dreieck), eltern?, rest?, fest? (nicht klickbar)}], auswahl, onClick(key),
+     onAuf(key), sort: {key, ab} | null, onSort(key | null), tooltip(z), zeilenhoehe?, einzug? (px je Ebene)} */
+  function tabelle(ziel, o) {
+    const SP = o.spalten, lb = o.breite - SP.reduce((s, x) => s + x.breite, 0), ez = o.einzug ?? 14;
+    const t = el("table", { class: "dk-matrix vb", style: o.zeilenhoehe ? `--zh:${o.zeilenhoehe}px` : "" }, ziel), cg = el("colgroup", {}, t);
+    el("col", { style: `width:${lb}px` }, cg);
+    SP.forEach(s => el("col", { style: `width:${s.breite}px` }, cg));
+    const th = el("thead", {}, t);
+    if (o.gruppen) {
+      const g = el("tr", {}, th);
+      el("th", { class: "vb-leer" }, g, "");
+      o.gruppen.forEach(x => { const a = { colspan: String(x.n), class: x.titel ? "vb-gruppe" : "vb-leer" }; if (x.id) a.id = x.id; el("th", a, g, x.titel || ""); });
+    }
+    const k = el("tr", {}, th);
+    const sortKopf = (e, key) => { if (DK.PRINT || !o.onSort) return;
+      e.classList.add("dk-sortierbar"); e.title = key ? "Klick sortiert" : "Klick stellt die Ausgangsreihenfolge wieder her";
+      e.addEventListener("click", () => o.onSort(key));
+      if (o.sort && o.sort.key === key) e.appendChild(document.createTextNode(o.sort.ab ? " ▾" : " ▴")); };
+    sortKopf(el("th", { class: "vb-label", id: o.kopfId || "sp-label" }, k, o.kopf || ""), null);
+    SP.forEach(s => { const a = { class: s.typ && s.typ !== "dtext" ? "vb-links" : "" }; if (s.id) a.id = s.id; sortKopf(el("th", a, k, s.titel), s.typ === "spark" || s.typ === "text" ? undefined : s.key); });
+    const max = {};
+    SP.forEach(s => { if (s.typ === "balken" || s.typ === "delta")
+      max[s.key] = s.max || Math.max(1e-9, ...o.zeilen.map(z => Math.abs(z.w[s.key] ?? 0))); });
+    const tb = el("tbody", {}, t);
+    o.zeilen.forEach(z => {
+      const ges = z.ebene === 0, klick = !ges && !z.rest && !z.fest && o.onClick;
+      const tr = el("tr", { class: (ges ? "vb-gesamt" : (klick ? "dk-zeile " : "") + "vb-e" + z.ebene) + (z.eltern ? " vb-eltern" : "") + (z.rest ? " vb-rest" : "") +
+        (!ges && o.auswahl != null && o.auswahl !== z.key ? " dk-blass" : ""), id: "z-" + z.key }, tb);
+      const td = el("td", { class: "vb-label", title: z.label, style: `padding-left:${Math.max(0, z.ebene - 1) * ez}px` }, tr);
+      if (z.auf !== undefined) {
+        const zu = el("span", { class: "vb-zu", role: "button", "aria-label": z.auf ? "zuklappen" : "aufklappen" }, td, z.auf ? "▾" : "▸");
+        zu.addEventListener("click", ev => { ev.stopPropagation(); o.onAuf(z.key); });
+      } else if (o.onAuf && !ges) el("span", { class: "vb-zu" }, td, "");
+      td.appendChild(document.createTextNode(z.label));
+      SP.forEach(s => {
+        const v = z.w[s.key];
+        if (s.typ === "text") { el("td", { class: "vb-text" }, tr, v == null ? "" : String(v)); return; }
+        if (!s.typ) { el("td", { style: s.fett ? "font-weight:bold" : "" }, tr, v == null ? "–" : s.fmt(v)); return; }
+        if (s.typ === "dtext") { const kl = v == null ? "neutral" : wirkung(v, s.richtung ?? 1, s.nk ?? 1);
+          el("td", { class: kl === "neutral" ? "" : kl }, tr, v == null ? "–" : s.fmt(v)); return; }
+        const c = el("td", { class: "dk-dbalken" }, tr), W = s.breite - 6, H = 16, svg = sv("svg", { width: W, height: H, style: "display:block" }, c);
+        if (s.typ === "spark") {
+          const a = v || [], m = Math.max(1e-9, ...a.map(x => Math.abs(x || 0))), sw = Math.min(8, (W - 4) / Math.max(1, a.length)), x0 = (W - sw * a.length) / 2;
+          a.forEach((x, i) => { const h = Math.max(1, Math.abs(x || 0) / m * (H - 2));
+            sv("rect", { x: x0 + i * sw + 1, y: H - 1 - h, width: sw - 2, height: h, fill: i === a.length - 1 ? FARBE.ist : "#A9A9A9" }, svg); });
+          return;
+        }
+        const txtW = s.textBreite || 48;
+        sv("text", { x: txtW - 6, y: H / 2, dy: "0.35em", "text-anchor": "end", style: `font-size:14px;font-weight:${ges ? "bold" : "normal"}` }, svg, v == null ? "–" : s.fmt(v));
+        if (s.typ === "balken") {
+          if (v != null) { const voll = W - txtW - 2, b = Math.min(Math.abs(v), max[s.key]) / max[s.key] * voll;
+            sv("rect", { x: txtW, y: (H - 10) / 2, width: Math.max(1, b), height: 10, fill: s.farbe || FARBE.ist }, svg);
+            if (Math.abs(v) > max[s.key] * 1.0001) sv("rect", { x: txtW + b - 5, y: (H - 10) / 2 - 1, width: 2, height: 12, fill: "#FFFFFF" }, svg); }
+          sv("line", { x1: txtW, x2: txtW, y1: 0, y2: H, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+        } else {                                    // delta: Abweichungsbalken um die Nulllinie, Farbe nach Wirkung
+          const halb = (W - txtW - 4) / 2, x0 = txtW + 2 + halb;
+          if (v != null) { const b = Math.min(Math.abs(v), max[s.key]) / max[s.key] * halb, kl = wirkung(v, s.richtung ?? 1, s.nk ?? 1);
+            if (b >= 0.5) sv("rect", { x: v < 0 ? x0 - b : x0, y: (H - 10) / 2, width: b, height: 10, fill: FARBE[kl] }, svg);
+            if (Math.abs(v) > max[s.key] * 1.0001) sv("rect", { x: v < 0 ? x0 - b + 3 : x0 + b - 5, y: (H - 10) / 2 - 1, width: 2, height: 12, fill: "#FFFFFF" }, svg); }
+          sv("line", { x1: x0, x2: x0, y1: 0, y2: H, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+        }
+      });
+      if (klick) tr.addEventListener("click", () => o.onClick(z.key));
+      if (o.tooltip) RAHMEN.tooltip(tr, () => o.tooltip(z));
+    });
+    return t;
+  }
+
+  /* Säulen je Periode. o: {breite, hoehe, n, label(i), ist: [..], vj?, plan? (Strich), unten? (Gegenwert nach unten,
+     grau), farbe?(i), fmt, fmtUnten?, auswahl (i | null), onClick(i), tooltip(i), fett?(i), links? (px für
+     Zeilentitel), titelOben?, titelUnten?, zeilen?: [{titel, text(i)}], linie?: {wert, text}, id?, bw?, max?} */
+  function saeulen(flaeche, o) {
+    const W = o.breite, H = o.hoehe, links = o.links || 0, zl = o.zeilen || [], n = o.n;
+    const oben = 16, unten = 18 + zl.length * 17, slot = (W - links) / n, bw = Math.min(o.bw || 22, slot * 0.56);
+    const hat = a => a && a.some(v => v != null);
+    const maxO = o.max || Math.max(1e-9, ...[...o.ist, ...(o.vj || []), ...(o.plan || []), o.linie ? o.linie.wert : 0].filter(v => v != null));
+    const maxU = hat(o.unten) ? Math.max(1e-9, ...o.unten.filter(v => v != null)) : 0;
+    const PH = H - oben - unten - (maxU ? 15 : 0), ks = PH / (maxO + maxU), basis = oben + maxO * ks;
+    const svg = sv("svg", { width: W, height: H, role: "img", "aria-label": o.aria || "Säulendiagramm" }, flaeche);
+    if (o.titelOben) sv("text", { x: 0, y: basis - 6, class: "muted" }, svg, o.titelOben);
+    if (o.titelUnten) sv("text", { x: 0, y: basis + 16, class: "muted" }, svg, o.titelUnten);
+    const yAchse = H - zl.length * 17 - 3;
+    zl.forEach((z, j) => sv("text", { x: 0, y: yAchse + 17 * (j + 1), class: "muted", id: z.id || null }, svg, z.titel));
+    const gS = sv("g", o.id ? { id: o.id } : {}, svg), vjDa = hat(o.vj);
+    for (let i = 0; i < n; i++) {
+      const cx = links + slot * i + slot / 2, fett = o.fett && o.fett(i) ? "font-weight:bold" : "";
+      const g = sv("g", { class: (o.onClick ? "dk-klick" : "") + (o.auswahl != null && o.auswahl !== i ? " dk-blass" : "") }, gS);
+      const xi = cx - bw / 2 + (vjDa ? 3 : 0), v = o.ist[i], p = o.plan ? o.plan[i] : null;
+      if (vjDa && o.vj[i] != null) sv("rect", { x: cx - bw / 2 - 4, y: basis - o.vj[i] * ks, width: bw, height: o.vj[i] * ks, fill: FARBE.vj }, g);
+      if (v != null) sv("rect", { x: xi, y: basis - v * ks, width: bw, height: Math.max(0.5, v * ks), fill: o.farbe ? o.farbe(i) : FARBE.ist }, g);
+      if (p != null) sv("line", { x1: cx - bw / 2 - 6, x2: cx + bw / 2 + 6, y1: basis - p * ks, y2: basis - p * ks, stroke: "#1A1A1A", "stroke-width": 2 }, g);
+      const top = Math.max(v ?? 0, p ?? 0, vjDa && o.zahlUeberVj ? o.vj[i] ?? 0 : 0);
+      if (v != null && !o.ohneZahl) sv("text", { x: vjDa ? xi + bw / 2 : cx, y: basis - top * ks - 4, "text-anchor": "middle", style: fett }, g, o.fmt(v));
+      if (maxU && o.unten[i] != null) {
+        sv("rect", { x: xi, y: basis, width: bw, height: o.unten[i] * ks, fill: "#A9A9A9" }, g);
+        sv("text", { x: cx, y: basis + o.unten[i] * ks + 13, "text-anchor": "middle" }, g, (o.fmtUnten || o.fmt)(o.unten[i]));
+      }
+      sv("text", { x: cx, y: yAchse, "text-anchor": "middle", style: fett }, g, o.label(i));
+      zl.forEach((z, j) => sv("text", { x: cx, y: yAchse + 17 * (j + 1), "text-anchor": "middle", class: "muted", style: fett }, g, z.text(i)));
+      const hit = sv("rect", { x: links + slot * i, y: 0, width: slot, height: H, fill: "transparent" }, g);
+      if (o.onClick) hit.addEventListener("click", () => o.onClick(i));
+      if (o.tooltip) RAHMEN.tooltip(hit, () => o.tooltip(i));
+    }
+    if (o.linie) { const y = basis - o.linie.wert * ks;
+      sv("line", { x1: links, x2: W, y1: y, y2: y, stroke: "#1A1A1A", "stroke-width": 1.5, id: o.linie.id || null }, svg);
+      if (o.linie.text) sv("text", { x: 0, y: y + 5, class: "muted" }, svg, o.linie.text); }
+    sv("line", { x1: links, x2: W, y1: basis + 0.5, y2: basis + 0.5, stroke: maxU ? "#FFFFFF" : "#8C8C8C", "stroke-width": maxU ? 2 : 1 }, svg);
+    return svg;
+  }
+  const passt = (texte, b) => texte.find(t => tw(t) <= b - 2) || texte[texte.length - 1];
+  const csvZahl = x => String(x).replace(".", ",");
+  return { tabelle, saeulen, passt, csvZahl };
+})();
+/* VB-HELFER-ENDE */
+/* Abb. 3.118 „Vertrieb: Konditionen“ (6. Auflage, Kap. 3.9) – Dashboard 1024 × 646 px.
+   Konditionen in % vom Listenumsatz (Rabatte, Skonti, Boni, gesamt) als Bullet-Charts gegen Plan und Vorjahr,
+   Wasserfall vom Listenumsatz über den Umsatz zum Netto-Erlös und darunter Kundengruppe › Kunde mit Listenumsatz,
+   Konditionen und Netto-Erlös (Januar–Juni 2027, Produktgeschäft). Daten: konditionen.json aus daten_konditionen.py.
+   Datenschnitte Region, Kundentyp, Verkäufer; Klick auf eine Zeile filtert die Diagramme, Klick auf eine Konditionsart
+   hebt sie hervor und stellt die Quotenspalte der Tabelle um, Esc hebt auf. */
+(() => {
+  "use strict";
+  const { zahl, delta, NBSP, sv, el, tw, FARBE } = DK;
+  const REG = DATA.regionen, TYP = DATA.typen, KG = DATA.kundengruppen, VK = DATA.verkaeufer, KD = DATA.kunden, Z = DATA.zeilen;
+  const S = { region: "alle", typ: "alle", vk: "alle", auswahl: null, art: null, offen: "kg0", sort: null };
+  addEventListener("keydown", e => { if (e.key === "Escape" && (S.auswahl || S.art)) { S.auswahl = null; S.art = null; zeichnen(); } });
+  const waehlen = key => { S.auswahl = S.auswahl === key ? null : key; zeichnen(); };
+  const artWaehlen = key => { S.art = S.art === key ? null : key; zeichnen(); };
+  const ARTEN = { rab: ["Rabatte", 1], sk: ["Skonti", 3], bo: ["Boni", 4] };
+
+  /* ---------- Daten ---------- */
+  const leer = () => [0, 1, 2].map(() => new Float64Array(5));
+  const plus = (a, b) => a.forEach((r, j) => r.forEach((_, i) => { r[i] += b[j][i]; }));
+  const passtFilter = z => (S.region === "alle" || z[1] === +S.region) && (S.typ === "alle" || z[3] === +S.typ) && (S.vk === "alle" || z[4] === +S.vk);
+  function quoten(r) {
+    const q = j => { const x = r[j], lu = x[0]; return lu > 0 ? { rab: x[1] / lu, sk: x[3] / lu, bo: x[4] / lu, ges: (x[1] + x[3] + x[4]) / lu } : null; };
+    return { ist: q(0), vj: q(1), plan: q(2) };
+  }
+  function werte(r) {
+    const x = r[0], q = quoten(r), art = S.art && ARTEN[S.art] ? S.art : "ges";
+    return { lu: x[0], rab: x[1], u: x[2], sk: x[3], bo: x[4], nn: x[2] - x[3] - x[4], q,
+      kq: q.ist ? q.ist[art] : null, dkq: q.ist && q.vj ? (q.ist[art] - q.vj[art]) * 100 : null };
+  }
+  function baum() {
+    const kg = KG.map((n, i) => ({ key: "kg" + i, label: n, ebene: 1, r: leer(), kinder: [] })), ges = { key: "ges", label: "Gesamt", ebene: 0, r: leer(), kinder: [] };
+    const ka = leer();
+    Z.forEach(z => { if (!passtFilter(z)) return;
+      const kn = { key: "k" + z[0], label: KD[z[0]] + (z[3] === 0 ? " (KA)" : ""), ebene: 2, r: z[5].map(x => Float64Array.from(x)), kinder: [], ka: z[3] === 0 };
+      kg[z[2]].kinder.push(kn); plus(kg[z[2]].r, kn.r); plus(ges.r, kn.r); if (z[3] === 0) plus(ka, kn.r); });
+    kg.forEach(g => { if (g.kinder.length) ges.kinder.push(g); });
+    const setzen = k => { k.w = werte(k.r); k.kinder.forEach(setzen); };
+    setzen(ges);
+    return { ges, ka: werte(ka) };
+  }
+  const finde = (k, key) => (k.key === key ? k : k.kinder.map(x => finde(x, key)).find(Boolean));
+  const MAXK = 6;
+  function sichtbar(ges) {
+    const out = [ges], sortiert = ks => (S.sort ? ks.slice().sort((a, b) => { const x = a.w[S.sort.key], y = b.w[S.sort.key]; return x == null ? 1 : y == null ? -1 : S.sort.ab ? y - x : x - y; })
+      : ks.slice().sort((a, b) => b.w.lu - a.w.lu));
+    (S.sort ? sortiert(ges.kinder) : ges.kinder).forEach(g => {
+      out.push(g);
+      if (S.offen !== g.key) return;
+      const ks = sortiert(g.kinder);
+      ks.slice(0, MAXK).forEach(x => out.push(x));
+      if (ks.length > MAXK) { const r = leer(); ks.slice(MAXK).forEach(x => plus(r, x.r));
+        out.push({ key: "rest" + g.key, label: `übrige ${ks.length - MAXK} Kunden`, ebene: 2, r, kinder: [], rest: true, w: werte(r) }); }
+    });
+    return out;
+  }
+
+  /* ---------- Layout ---------- */
+  const L = RAHMEN.seite({ legende: ["ist", "plan", "vj", "gut", "schlecht"], untertitel: "Produktgeschäft (ohne Objektprojekte) · Januar–Juni 2027 kumuliert" });
+  DK.schnitt(L.filter, "Region", "dropdown", { optionen: [["alle", "Alle"], ...REG.map((n, i) => [String(i), n])], wert: S.region, breite: 150,
+    onChange: w => { S.region = w; S.auswahl = null; zeichnen(); } });
+  DK.schnitt(L.filter, "Kundentyp", "dropdown", { optionen: [["alle", "Alle"], ...TYP.map((n, i) => [String(i), n])], wert: S.typ, breite: 150,
+    onChange: w => { S.typ = w; S.auswahl = null; zeichnen(); } });
+  DK.schnitt(L.filter, "Verkäufer", "dropdown", { optionen: [["alle", "Alle"], ...VK.map((n, i) => [String(i), n])], wert: S.vk, breite: 170,
+    onChange: w => { S.vk = w; S.auswahl = null; zeichnen(); } });
+  const info = el("div", { class: "dk-schnitt", id: "f-regel", style: "color:var(--muted)" }, L.filter);
+  el("label", {}, info, "Konditionen");
+  el("div", { style: "height:30px;line-height:30px;white-space:nowrap" }, info, "Rabatte + Skonti + Boni, in % vom Listenumsatz");
+  const bQ = DK.box("v-quoten", 16, 130, 486, 176);
+  const bW = DK.box("v-wasserfall", 522, 130, 486, 176);
+  DK.haarlinie(312);
+  const bT = DK.box("v-tabelle", 16, 320, 992, 322);
+  const passt = VB.passt;
+  const t0 = v => zahl(v, 0), p2 = v => (v == null ? "–" : zahl(v * 100, 2)), p1 = v => (v == null ? "–" : zahl(v * 100, 1)), d1 = v => (v == null ? "–" : delta(v, 1)), mio = v => zahl(v / 1000, 1);
+  const wer = k => (k.ebene === 0 ? "" : k.label + ": ");
+
+  /* ---------- Wasserfall ---------- */
+  function wasserfall(flaeche, breite, hoehe, w, k) {
+    const svg = sv("svg", { width: breite, height: hoehe, role: "img", "aria-label": "Wasserfall Konditionen" }, flaeche);
+    const sch = [["lu", "Listenumsatz", w.lu, 0, true], ["rab", "Rabatte", w.rab, w.lu - w.rab, false], ["u", "Umsatz", w.u, 0, true],
+      ["sk", "Skonti", w.sk, w.u - w.sk, false], ["bo", "Boni", w.bo, w.u - w.sk - w.bo, false], ["nn", "Netto-Erlös", w.nn, 0, true]];
+    const oben = 16, unten = 20, PH = hoehe - oben - unten, slot = breite / 6, bw = Math.min(40, slot * 0.5), max = Math.max(1e-9, w.lu), ks = PH / max, basis = oben + PH;
+    const gS = sv("g", { id: "w-saeulen" }, svg), aktiv = S.art;
+    sch.forEach(([key, name, v, von, summe], i) => {
+      const cx = slot * i + slot / 2, blass = aktiv && !(aktiv === key || ((aktiv === "ges" || aktiv === "nn") && ARTEN[key]));
+      const g = sv("g", { class: "dk-klick" + (blass ? " dk-blass" : "") }, gS), h = Math.max(summe ? 0.5 : 2, v * ks), y = basis - (von + v) * ks;
+      sv("rect", { x: cx - bw / 2, y: summe ? basis - v * ks : y, width: bw, height: h, fill: summe ? FARBE.ist : "#A9A9A9" }, g);
+      sv("text", { x: cx, y: (summe ? basis - v * ks : y) - 4, "text-anchor": "middle", style: summe ? "font-weight:bold" : "" }, g, (summe ? "" : "−") + mio(v));
+      sv("text", { x: cx, y: hoehe - 2, "text-anchor": "middle" }, g, name);
+      if (i < 5) { const nxt = summe ? v : von; sv("line", { x1: cx + bw / 2, x2: cx + slot - bw / 2, y1: basis - nxt * ks + 0.5, y2: basis - nxt * ks + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg); }
+      const hit = sv("rect", { x: slot * i, y: 0, width: slot, height: hoehe, fill: "transparent" }, g);
+      hit.addEventListener("click", () => artWaehlen(key));
+      RAHMEN.tooltip(hit, () => [`${name} – ${k.label}`, `${summe ? "" : "−"}${mio(v)}${NBSP}Mio. € (${t0(v)}${NBSP}Tsd. €)`,
+        `${p2(w.lu ? v / w.lu : null)}${NBSP}% vom Listenumsatz`, ARTEN[key] ? "Klick hebt die Konditionsart hervor" : key === "nn" ? "Klick hebt alle Konditionen hervor" : "Klick hebt die Stufe hervor"]);
+    });
+    sv("line", { x1: 0, x2: breite, y1: basis + 0.5, y2: basis + 0.5, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
+  }
+
+  /* ---------- Zeichnen ---------- */
+  let AKT = null;
+  function zeichnen() {
+    const { ges, ka } = baum(), zeilen = sichtbar(ges), k = (S.auswahl && finde(ges, S.auswahl)) || ges, w = k.w, q = w.q;
+    let v = DK.visual(bQ, { titel: "Konditionen", einheit: "% vom Listenumsatz", botschaft: "" });
+    if (q.ist) {
+      RAHMEN.bullet(v.flaeche, { breite: v.breite, hoehe: v.hoehe, spalten: [["Ist", 64], ["ΔPL", 100], ["ΔVJ", 100]], labelBreite: 112,
+        zeilen: [["rab", "Rabatte"], ["sk", "Skonti"], ["bo", "Boni"], ["ges", "Konditionen"]].map(([key, label]) => ({ key, label, ist: q.ist[key], plan: q.plan ? q.plan[key] : null,
+          vj: q.vj ? q.vj[key] : null, fmt: p2, prozent: true, richtung: -1, hinweis: key === "ges" ? "Rabatte + Skonti + Boni" : "Anstieg ungünstig (Erlösschmälerung)" })),
+        auswahl: ARTEN[S.art] || S.art === "ges" ? S.art : S.art === "nn" ? "ges" : S.art ? "keine" : null, onClick: key => artWaehlen(key) });
+      const d = ["rab", "sk", "bo"].map(x => (q.vj ? q.ist[x] - q.vj[x] : 0)), im = d.indexOf(Math.max(...d)), dv = q.vj ? (q.ist.ges - q.vj.ges) * 100 : null;
+      bQ.querySelector(".dk-botschaft").textContent = passt([
+        `${wer(k)}${p1(q.ist.ges)}${NBSP}% vom Listenumsatz, ${d1(dv)}${NBSP}%-Pkt. zum Vorjahr` + (d[im] > 0.00005 ? ` – Anstieg vor allem ${ARTEN[["rab", "sk", "bo"][im]][0]}` : ""),
+        `${p1(q.ist.ges)}${NBSP}% vom Listenumsatz, ${d1(dv)}${NBSP}%-Pkt. zum Vorjahr` + (d[im] > 0.00005 ? `, vor allem ${ARTEN[["rab", "sk", "bo"][im]][0]}` : ""),
+        `${p1(q.ist.ges)}${NBSP}% vom Listenumsatz (${d1(dv)}${NBSP}%-Pkt. zum Vorjahr)`], 486);
+    } else bQ.querySelector(".dk-botschaft").textContent = "Keine Umsätze in dieser Auswahl";
+    v = DK.visual(bW, { titel: "Vom Listenumsatz zum Netto-Erlös", einheit: "Mio. €", botschaft: "" });
+    if (w.lu) wasserfall(v.flaeche, v.breite, v.hoehe, w, k);
+    bW.querySelector(".dk-botschaft").textContent = !w.lu ? "Keine Umsätze in dieser Auswahl" :
+      passt([`${wer(k)}Vom Listenumsatz ${mio(w.lu)}${NBSP}Mio. € bleiben ${mio(w.nn)}${NBSP}Mio. € Netto-Erlös (${p1(w.nn / w.lu)}${NBSP}%)`,
+             `Netto-Erlös ${mio(w.nn)}${NBSP}Mio. € = ${p1(w.nn / w.lu)}${NBSP}% vom Listenumsatz`], 486);
+    const kunden = zeilen.filter(z => z.ebene === 2 && !z.rest && z.w.kq != null), top = kunden.length ? kunden.reduce((a, b) => (a.w.kq > b.w.kq ? a : b)) : null;
+    const artName = S.art && ARTEN[S.art] ? ARTEN[S.art][0] : "Konditionen";
+    const SP = [
+      { key: "lu", titel: "Listenumsatz", breite: 98, fmt: t0 }, { key: "rab", titel: "Rabatte", breite: 80, fmt: t0, id: "sp-rab" },
+      { key: "u", titel: "Umsatz", breite: 86, fmt: t0, fett: true }, { key: "sk", titel: "Skonti", breite: 70, fmt: t0 }, { key: "bo", titel: "Boni", breite: 74, fmt: t0 },
+      { key: "nn", titel: "Netto-Erlös", breite: 94, fmt: t0, id: "sp-nn" },
+      { key: "kq", titel: artName + " %", breite: 136, typ: "balken", fmt: p1, max: S.art === "sk" ? 0.03 : S.art === "bo" ? 0.08 : S.art === "rab" ? 0.2 : 0.25, textBreite: 44, id: "sp-kq" },
+      { key: "dkq", titel: "ΔVJ %-Pkt.", breite: 136, typ: "delta", fmt: d1, richtung: -1, nk: 1, textBreite: 44, max: 1, id: "sp-dkq" },
+    ];
+    AKT = { zeilen, k, w, SP };
+    v = DK.visual(bT, { titel: "Konditionen nach Kunden Januar–Juni 2027", einheit: `Tsd. €, ${artName} in % vom Listenumsatz`,
+      botschaft: !top ? "Keine Umsätze in dieser Auswahl" :
+        passt([`Höchste Quote: ${top.label} mit ${p1(top.w.kq)}${NBSP}%` + (ka.q.ist && ka.q.vj ? `; Key Accounts ${p1(ka.q.ist[S.art && ARTEN[S.art] ? S.art : "ges"])}${NBSP}% nach ${p1(ka.q.vj[S.art && ARTEN[S.art] ? S.art : "ges"])}${NBSP}% im Vorjahr` : ""),
+               `Höchste Quote: ${top.label} mit ${p1(top.w.kq)}${NBSP}%`], 992) });
+    VB.tabelle(v.flaeche, { breite: 992, kopf: "Kundengruppe › Kunde", kopfId: "sp-kunde", spalten: SP, zeilenhoehe: 18,
+      zeilen: zeilen.map(z => ({ ...z, auf: z.ebene === 1 ? S.offen === z.key : undefined, eltern: z.ebene === 1 })),
+      auswahl: S.auswahl, onClick: key => waehlen(key), onAuf: key => { S.offen = S.offen === key ? null : key; zeichnen(); },
+      sort: S.sort, onSort: key => { S.sort = key ? { key, ab: S.sort && S.sort.key === key ? !S.sort.ab : true } : null; zeichnen(); },
+      tooltip: z => { const y = z.w, qq = y.q; return [z.label, `Listenumsatz ${t0(y.lu)} − Rabatte ${t0(y.rab)} = Umsatz ${t0(y.u)} Tsd. €`,
+        `− Skonti ${t0(y.sk)} − Boni ${t0(y.bo)} = Netto-Erlös ${t0(y.nn)} Tsd. €`,
+        qq.ist ? `Rabatte ${p2(qq.ist.rab)} · Skonti ${p2(qq.ist.sk)} · Boni ${p2(qq.ist.bo)} % vom Listenumsatz` : "",
+        qq.vj ? `Vorjahr: Konditionen ${p2(qq.vj.ges)}${NBSP}% · Plan ${qq.plan ? p2(qq.plan.ges) : "–"}${NBSP}%` : "Vorjahr: kein Umsatz",
+        z.ebene === 0 || z.rest ? "" : "Klick filtert die Diagramme" + (z.ebene === 1 ? ", Dreieck klappt auf" : "")]; } });
+    if (DK._ebenenNeu) DK._ebenenNeu();
+  }
+
+  /* ---------- Lernplattform ---------- */
+  DK.ebenen({
+    regeln: [
+      { nr: 1, ziel: "v-quoten", versatz: [0, 22], regel: "SAY – Botschaft vermitteln", titel: "Aussage über jedem Visual",
+        text: "Die Sätze nennen die Konditionsquote mit ihrer Veränderung zum Vorjahr, den Netto-Erlös als Anteil am Listenumsatz und den Kunden mit der höchsten Quote – berechnet für Region, Kundentyp, Verkäufer und Auswahl. Das Original hieß „Konditionen in %“." },
+      { nr: 2, ziel: "bu-ges", anker: "links", versatz: [110, -6], regel: "EXPRESS – Passende Darstellung", titel: "Bullet-Charts mit Plan und Vorjahr",
+        text: "Rabatt-, Skonto- und Boniquote stehen als Bullet-Chart (Ist anthrazit, Vorjahr grau, Plan als Strich) mit Abweichungen in %-Pkt. Das Original zeigte drei blaue Säulen ohne Vergleich." },
+      { nr: 3, ziel: "w-saeulen", anker: "links", versatz: [70, -20], regel: "CHECK – Visuelle Integrität", titel: "Wasserfall ab null",
+        text: "Der Wasserfall beginnt bei null und führt vom Listenumsatz über Rabatte zum Umsatz und über Skonti und Boni zum Netto-Erlös; Zwischensummen anthrazit, Abzüge grau. Das Original nannte die Stufen VK-Brutto, VK-Netto und Netto-Netto und zeigte eine Legende „Veränderung, Kundengr. 1“." },
+      { nr: 4, ziel: "sp-dkq", anker: "links", versatz: [40, -4], regel: "UNIFY – Semantische Notation", titel: "Abweichung nach Wirkung",
+        text: "Steigende Konditionen schmälern den Erlös und sind rot, sinkende blaugrün, mit einem Maßstab um die Nulllinie. Das Original füllte die Spalte ΔNN-VKB% durchgehend rot, obwohl sie nur den Abstand zum Listenumsatz zeigte." },
+      { nr: 5, ziel: "sp-kq", anker: "links", versatz: [40, -4], regel: "CONDENSE – Informationsdichte", titel: "Quote je Konditionsart",
+        text: "Ein Klick auf Rabatte, Skonti oder Boni hebt die Art in beiden Diagrammen hervor und stellt die Quotenspalte der Tabelle auf diese Art um." },
+      { nr: 6, ziel: "z-kg0", anker: "links", versatz: [230, -2], regel: "STRUCTURE – Inhalte ordnen", titel: "Kundengruppe › Kunde",
+        text: "Kundengruppen klappen auf; je Gruppe stehen die sechs umsatzstärksten Kunden, die übrigen in einer Zeile. Key Accounts sind mit (KA) gekennzeichnet." },
+      { nr: 7, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Gitternetz und Datumsfelder",
+        text: "Gitternetz, Achsen mit Nachkommastellen (0,00 %) und Rahmen entfallen. Organisation, Produktgruppe und Datum von/bis verschwinden aus den Filtern; der Zeitraum steht im Untertitel." },
+    ],
+    nachbauIntro: "Seitengröße benutzerdefiniert 1024 × 646 px. Schrift Arial: Beschriftungen 10,5 pt, Visualtitel 12 pt, Berichtstitel 16,5 pt. Datenmodell: Faktentabelle Absatz (Kunde, Artikel, Monat, Listenumsatz, Rabatt, Umsatz, Skonto, Bonus) mit Szenario (Ist, Plan) und Kalender.",
+    nachbau: [
+      { id: "A", ziel: "filter", anker: "links", versatz: [190, 14], titel: "Datenschnitte", visual: "Datenschnitt (Dropdown)", felder: "Kunde[Region]; Kunde[Kundentyp]; Verkäufer[Name]" },
+      { id: "B", ziel: "v-quoten", versatz: [-40, 0], titel: "Konditionen in %", visual: "Gruppiertes Balkendiagramm (Ist schmal vor Vorjahr breit) mit Fehlerbalken für den Plan; Tabelle für die Abweichungen",
+        felder: "Rabattquote = DIVIDE([Rabatte]; [Listenumsatz]), ebenso Skonti, Boni, gesamt; Vorjahr mit SAMEPERIODLASTYEAR", format: "Ist #3A3F44, Vorjahr #C9C9C9, Plan #1A1A1A" },
+      { id: "C", ziel: "v-wasserfall", versatz: [-40, 0], titel: "Wasserfall", visual: "Wasserfalldiagramm",
+        felder: "Kategorie: Listenumsatz, Rabatte, Skonti, Boni (Tabelle mit Sortierung); Werte negativ für Abzüge; Gesamtsumme = Netto-Erlös", format: "Zunahme #3A3F44, Abnahme #A9A9A9, Summe #3A3F44; Zwischensumme Umsatz als eigene Kategorie" },
+      { id: "D", ziel: "v-tabelle", versatz: [-40, 0], titel: "Kunden", visual: "Matrix",
+        felder: "Zeilen: Kundengruppe › Kunde (Top N 6 je Gruppe); Werte: Listenumsatz, Rabatte, Umsatz, Skonti, Boni, Netto-Erlös, Konditionsquote, ΔVJ %-Pkt.",
+        format: "Quote: Datenbalken #3A3F44; ΔVJ: Datenbalken negativ #00806B, positiv #C62828" },
+    ],
+    theme: DK.thema(),
+    csv: { name: "konditionen_daten.csv", text: () => {
+      const z = ["Kunde;Region;Kundengruppe;Kundentyp;Verkaeufer;Szenario;Zeitraum;Listenumsatz_TEUR;Rabatte_TEUR;Umsatz_TEUR;Skonti_TEUR;Boni_TEUR;Netto_Erloes_TEUR"], c = VB.csvZahl;
+      Z.forEach(([kd, r, kg, t, vk, wr]) => [["Ist", "Jan-Jun 2027"], ["Vorjahr", "Jan-Jun 2026"], ["Plan", "Jan-Jun 2027"]].forEach(([sz, zr], j) => {
+        const x = wr[j]; z.push([KD[kd], REG[r], KG[kg], TYP[t], VK[vk], sz, zr, ...x.map(c), c(Math.round((x[2] - x[3] - x[4]) * 100) / 100)].join(";")); }));
+      return z.join("\r\n"); } },
+    tabellen: () => { const { zeilen, k, w, SP } = AKT, q = w.q;
+      return [
+        { titel: `Konditionen in % vom Listenumsatz – ${k.label}`, kopf: ["Konditionsart", "Ist", "Plan", "Vorjahr"],
+          zeilen: [["rab", "Rabatte"], ["sk", "Skonti"], ["bo", "Boni"], ["ges", "Konditionen gesamt"]].map(([x, n]) => [n, q.ist ? p2(q.ist[x]) : "–", q.plan ? p2(q.plan[x]) : "–", q.vj ? p2(q.vj[x]) : "–"]) },
+        { titel: "Vom Listenumsatz zum Netto-Erlös (Mio. €)", kopf: ["Stufe", "Wert"], zeilen: [["Listenumsatz", mio(w.lu)], ["Rabatte", "−" + mio(w.rab)], ["Umsatz", mio(w.u)], ["Skonti", "−" + mio(w.sk)], ["Boni", "−" + mio(w.bo)], ["Netto-Erlös", mio(w.nn)]] },
+        { titel: "Konditionen nach Kunden Januar–Juni 2027 (Tsd. €, %)", kopf: ["Knoten", ...SP.map(s => s.titel)], zeilen: zeilen.map(z => [NBSP.repeat(2 * z.ebene) + z.label, ...SP.map(s => s.fmt(z.w[s.key]))]) },
+      ]; },
+  });
+  zeichnen();
+})();
+
+</script>
+</body>
+</html>

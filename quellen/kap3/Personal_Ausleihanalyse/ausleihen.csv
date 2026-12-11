@@ -1,0 +1,401 @@
+﻿Ausleihe;Personalnummer;Jahr;Monat;abgebende_Kostenstelle;aufnehmende_Kostenstelle;Beginn;Ende;Arbeitstage;Stunden
+A4001;M10070;2026;1;2200 Lager und Versand Werk Nord;3300 Oberflächentechnik;02.01.2026;12.01.2026;8;36,5
+A4002;M10235;2026;1;3100 Druckguss;5100 Montageservice Objektprojekte;13.01.2026;31.01.2026;14;106,4
+A4003;M11139;2026;1;5100 Montageservice Objektprojekte;3400 Montage Lineartechnik;21.01.2026;31.01.2026;8;60,8
+A4004;M10045;2026;1;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;30.01.2026;31.01.2026;1;7,6
+A4005;M10606;2026;1;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;20.01.2026;26.01.2026;5;38,0
+A4006;M11194;2026;1;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;14.01.2026;17.01.2026;3;22,8
+A4007;M10481;2026;1;3400 Montage Lineartechnik;5100 Montageservice Objektprojekte;28.01.2026;31.01.2026;3;22,8
+A4008;M10469;2026;1;3300 Oberflächentechnik;3100 Druckguss;27.01.2026;29.01.2026;2;15,2
+A4009;M10634;2026;1;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;05.01.2026;08.01.2026;3;22,8
+A4010;M10413;2026;1;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;21.01.2026;31.01.2026;8;60,8
+A4011;M11333;2026;1;3800 Instandhaltung;3200 Mechanische Bearbeitung;28.01.2026;31.01.2026;3;22,8
+A4012;M10069;2026;1;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;19.01.2026;25.01.2026;5;38,0
+A4013;M11396;2026;1;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;07.01.2026;10.01.2026;3;22,8
+A4014;M10079;2026;1;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;15.01.2026;18.01.2026;3;22,8
+A4015;M11396;2026;1;3300 Oberflächentechnik;3500 Montage Antriebstechnik;27.01.2026;31.01.2026;4;30,4
+A4016;M10072;2026;2;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;18.02.2026;24.02.2026;5;38,0
+A4017;M10097;2026;2;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;06.02.2026;19.02.2026;10;76,0
+A4018;M10398;2026;2;3200 Mechanische Bearbeitung;3100 Druckguss;24.02.2026;28.02.2026;4;30,4
+A4019;M10514;2026;2;3400 Montage Lineartechnik;2200 Lager und Versand Werk Nord;25.02.2026;28.02.2026;3;22,8
+A4020;M10083;2026;2;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;26.02.2026;28.02.2026;2;15,2
+A4021;M11288;2026;2;2200 Lager und Versand Werk Nord;3300 Oberflächentechnik;26.02.2026;28.02.2026;2;15,2
+A4022;M10640;2026;2;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;23.02.2026;28.02.2026;5;38,0
+A4023;M10466;2026;2;3300 Oberflächentechnik;3500 Montage Antriebstechnik;27.02.2026;28.02.2026;1;7,6
+A4024;M11290;2026;2;3100 Druckguss;2200 Lager und Versand Werk Nord;12.02.2026;18.02.2026;5;38,0
+A4025;M10035;2026;2;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;24.02.2026;27.02.2026;3;11,4
+A4026;M10459;2026;2;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;06.02.2026;12.02.2026;5;38,0
+A4027;M11238;2026;2;3100 Druckguss;3400 Montage Lineartechnik;09.02.2026;19.02.2026;8;60,8
+A4028;M10581;2026;2;3400 Montage Lineartechnik;3100 Druckguss;26.02.2026;28.02.2026;2;15,2
+A4029;M10382;2026;2;3200 Mechanische Bearbeitung;3100 Druckguss;10.02.2026;23.02.2026;10;76,0
+A4030;M11288;2026;2;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;04.02.2026;10.02.2026;5;38,0
+A4031;M10104;2026;2;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;11.02.2026;17.02.2026;5;38,0
+A4032;M10066;2026;2;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;06.02.2026;28.02.2026;16;121,6
+A4033;M10205;2026;2;3100 Druckguss;3300 Oberflächentechnik;26.02.2026;28.02.2026;2;15,2
+A4034;M10045;2026;2;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;13.02.2026;26.02.2026;10;76,0
+A4035;M11119;2026;2;5100 Montageservice Objektprojekte;3100 Druckguss;10.02.2026;28.02.2026;14;106,4
+A4036;M10064;2026;2;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;17.02.2026;20.02.2026;3;22,8
+A4037;M10427;2026;2;3300 Oberflächentechnik;3800 Instandhaltung;13.02.2026;15.02.2026;2;15,2
+A4038;M10225;2026;2;3100 Druckguss;3300 Oberflächentechnik;27.02.2026;28.02.2026;1;7,6
+A4039;M10581;2026;2;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;13.02.2026;19.02.2026;5;38,0
+A4040;M10573;2026;3;3400 Montage Lineartechnik;5100 Montageservice Objektprojekte;26.03.2026;31.03.2026;4;30,4
+A4041;M11303;2026;3;3700 Qualitätssicherung;3300 Oberflächentechnik;04.03.2026;17.03.2026;10;76,0
+A4042;M10425;2026;3;3300 Oberflächentechnik;3400 Montage Lineartechnik;11.03.2026;13.03.2026;2;15,2
+A4043;M11126;2026;3;5100 Montageservice Objektprojekte;2200 Lager und Versand Werk Nord;06.03.2026;09.03.2026;3;22,8
+A4044;M11295;2026;3;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;02.03.2026;22.03.2026;15;114,0
+A4045;M10985;2026;3;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;26.03.2026;31.03.2026;4;15,2
+A4046;M10044;2026;3;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;11.03.2026;17.03.2026;5;38,0
+A4047;M11027;2026;3;3800 Instandhaltung;3100 Druckguss;26.03.2026;29.03.2026;3;22,8
+A4048;M10472;2026;3;3300 Oberflächentechnik;3100 Druckguss;23.03.2026;26.03.2026;3;22,8
+A4049;M10794;2026;3;3500 Montage Antriebstechnik;3100 Druckguss;05.03.2026;11.03.2026;5;38,0
+A4050;M11393;2026;3;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;12.03.2026;22.03.2026;8;60,8
+A4051;M10612;2026;3;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;17.03.2026;31.03.2026;11;83,6
+A4052;M10452;2026;3;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;18.03.2026;21.03.2026;3;22,8
+A4053;M10477;2026;3;3300 Oberflächentechnik;3400 Montage Lineartechnik;26.03.2026;31.03.2026;4;30,4
+A4054;M10076;2026;3;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;20.03.2026;23.03.2026;3;22,8
+A4055;M10516;2026;3;3400 Montage Lineartechnik;3100 Druckguss;18.03.2026;31.03.2026;10;76,0
+A4056;M10926;2026;3;3500 Montage Antriebstechnik;3200 Mechanische Bearbeitung;20.03.2026;26.03.2026;5;38,0
+A4057;M10037;2026;3;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;30.03.2026;31.03.2026;2;15,2
+A4058;M11009;2026;3;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;12.03.2026;22.03.2026;8;48,6
+A4059;M11191;2026;3;2200 Lager und Versand Werk Nord;3100 Druckguss;26.03.2026;31.03.2026;4;30,4
+A4060;M10688;2026;3;3400 Montage Lineartechnik;2200 Lager und Versand Werk Nord;11.03.2026;14.03.2026;3;13,7
+A4061;M11123;2026;3;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;23.03.2026;31.03.2026;7;53,2
+A4062;M10505;2026;4;3400 Montage Lineartechnik;2200 Lager und Versand Werk Nord;01.04.2026;04.04.2026;3;22,8
+A4063;M10542;2026;4;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;30.04.2026;30.04.2026;1;7,6
+A4064;M10477;2026;4;3300 Oberflächentechnik;3100 Druckguss;15.04.2026;18.04.2026;3;22,8
+A4065;M10478;2026;4;3300 Oberflächentechnik;3400 Montage Lineartechnik;21.04.2026;30.04.2026;8;60,8
+A4066;M10446;2026;4;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;09.04.2026;15.04.2026;5;38,0
+A4067;M10171;2026;4;3100 Druckguss;2200 Lager und Versand Werk Nord;27.04.2026;30.04.2026;4;30,4
+A4068;M10037;2026;4;2200 Lager und Versand Werk Nord;3800 Instandhaltung;09.04.2026;12.04.2026;3;22,8
+A4069;M11183;2026;4;3400 Montage Lineartechnik;2200 Lager und Versand Werk Nord;13.04.2026;30.04.2026;14;106,4
+A4070;M11210;2026;4;3200 Mechanische Bearbeitung;2200 Lager und Versand Werk Nord;22.04.2026;30.04.2026;7;53,2
+A4071;M10389;2026;4;3200 Mechanische Bearbeitung;3100 Druckguss;17.04.2026;23.04.2026;5;38,0
+A4072;M10100;2026;4;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;21.04.2026;30.04.2026;8;60,8
+A4073;M10382;2026;4;3200 Mechanische Bearbeitung;5100 Montageservice Objektprojekte;14.04.2026;30.04.2026;13;98,8
+A4074;M11296;2026;4;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;15.04.2026;25.04.2026;8;60,8
+A4075;M10443;2026;4;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;14.04.2026;27.04.2026;10;76,0
+A4076;M10270;2026;4;3200 Mechanische Bearbeitung;3500 Montage Antriebstechnik;21.04.2026;27.04.2026;5;38,0
+A4077;M10428;2026;4;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;02.04.2026;04.04.2026;2;15,2
+A4078;M10078;2026;4;2200 Lager und Versand Werk Nord;3500 Montage Antriebstechnik;29.04.2026;30.04.2026;2;15,2
+A4079;M10503;2026;4;3400 Montage Lineartechnik;2300 Lager und Versand Werk Süd;23.04.2026;30.04.2026;6;45,6
+A4080;M11347;2026;5;5100 Montageservice Objektprojekte;3800 Instandhaltung;05.05.2026;18.05.2026;10;76,0
+A4081;M10581;2026;5;3400 Montage Lineartechnik;3100 Druckguss;04.05.2026;07.05.2026;3;22,8
+A4082;M10478;2026;5;3300 Oberflächentechnik;3100 Druckguss;29.05.2026;31.05.2026;1;7,6
+A4083;M11351;2026;5;3400 Montage Lineartechnik;3500 Montage Antriebstechnik;18.05.2026;21.05.2026;3;22,8
+A4084;M10450;2026;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;27.05.2026;31.05.2026;3;22,8
+A4085;M10053;2026;5;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;29.05.2026;31.05.2026;1;7,6
+A4086;M10470;2026;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;18.05.2026;24.05.2026;5;38,0
+A4087;M10531;2026;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;18.05.2026;24.05.2026;5;38,0
+A4088;M11235;2026;5;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;08.05.2026;21.05.2026;10;76,0
+A4089;M10776;2026;5;3500 Montage Antriebstechnik;3800 Instandhaltung;06.05.2026;12.05.2026;5;38,0
+A4090;M10988;2026;5;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;05.05.2026;08.05.2026;3;22,8
+A4091;M10535;2026;5;3400 Montage Lineartechnik;2200 Lager und Versand Werk Nord;07.05.2026;13.05.2026;5;38,0
+A4092;M11338;2026;5;2300 Lager und Versand Werk Süd;5100 Montageservice Objektprojekte;06.05.2026;12.05.2026;5;38,0
+A4093;M10990;2026;5;3700 Qualitätssicherung;2200 Lager und Versand Werk Nord;20.05.2026;22.05.2026;2;15,2
+A4094;M10612;2026;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;21.05.2026;27.05.2026;5;38,0
+A4095;M10942;2026;5;3500 Montage Antriebstechnik;3200 Mechanische Bearbeitung;12.05.2026;18.05.2026;5;38,0
+A4096;M10479;2026;5;3300 Oberflächentechnik;2200 Lager und Versand Werk Nord;12.05.2026;15.05.2026;3;22,8
+A4097;M10473;2026;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;05.05.2026;08.05.2026;3;22,8
+A4098;M10332;2026;5;3200 Mechanische Bearbeitung;2200 Lager und Versand Werk Nord;28.05.2026;31.05.2026;3;22,8
+A4099;M10987;2026;5;3700 Qualitätssicherung;3100 Druckguss;11.05.2026;14.05.2026;3;22,8
+A4100;M11281;2026;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;19.05.2026;25.05.2026;5;38,0
+A4101;M11426;2026;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;20.05.2026;23.05.2026;3;22,8
+A4102;M10471;2026;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;18.05.2026;20.05.2026;2;15,2
+A4103;M10119;2026;6;2300 Lager und Versand Werk Süd;3400 Montage Lineartechnik;18.06.2026;24.06.2026;5;38,0
+A4104;M10513;2026;6;3400 Montage Lineartechnik;3100 Druckguss;29.06.2026;30.06.2026;2;15,2
+A4105;M10940;2026;6;3500 Montage Antriebstechnik;3400 Montage Lineartechnik;29.06.2026;30.06.2026;2;15,2
+A4106;M10250;2026;6;3200 Mechanische Bearbeitung;3100 Druckguss;10.06.2026;13.06.2026;3;22,8
+A4107;M11021;2026;6;3800 Instandhaltung;3200 Mechanische Bearbeitung;29.06.2026;30.06.2026;2;15,2
+A4108;M10112;2026;6;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;01.06.2026;14.06.2026;10;76,0
+A4109;M10075;2026;6;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;19.06.2026;30.06.2026;8;45,6
+A4110;M10428;2026;6;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;04.06.2026;07.06.2026;3;22,8
+A4111;M11101;2026;6;5100 Montageservice Objektprojekte;3100 Druckguss;24.06.2026;30.06.2026;5;38,0
+A4112;M10612;2026;6;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;11.06.2026;24.06.2026;10;76,0
+A4113;M11193;2026;6;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;02.06.2026;15.06.2026;10;76,0
+A4114;M10089;2026;6;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;24.06.2026;30.06.2026;5;38,0
+A4115;M10171;2026;6;3100 Druckguss;3500 Montage Antriebstechnik;19.06.2026;21.06.2026;2;15,2
+A4116;M11293;2026;6;3100 Druckguss;3800 Instandhaltung;05.06.2026;11.06.2026;5;38,0
+A4117;M10084;2026;6;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;26.06.2026;30.06.2026;3;13,7
+A4118;M10089;2026;6;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;16.06.2026;26.06.2026;8;60,8
+A4119;M10103;2026;6;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;05.06.2026;25.06.2026;15;114,0
+A4120;M10541;2026;6;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;08.06.2026;18.06.2026;8;60,8
+A4121;M10428;2026;6;3300 Oberflächentechnik;3400 Montage Lineartechnik;24.06.2026;30.06.2026;5;38,0
+A4122;M10095;2026;6;2300 Lager und Versand Werk Süd;3400 Montage Lineartechnik;16.06.2026;29.06.2026;10;76,0
+A4123;M10433;2026;6;3300 Oberflächentechnik;3100 Druckguss;19.06.2026;21.06.2026;2;15,2
+A4124;M11274;2026;7;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;02.07.2026;05.07.2026;3;22,8
+A4125;M10457;2026;7;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;02.07.2026;05.07.2026;3;13,7
+A4126;M10457;2026;7;3300 Oberflächentechnik;3500 Montage Antriebstechnik;09.07.2026;15.07.2026;5;22,8
+A4127;M10137;2026;7;3100 Druckguss;3400 Montage Lineartechnik;08.07.2026;14.07.2026;5;38,0
+A4128;M10253;2026;7;3200 Mechanische Bearbeitung;5100 Montageservice Objektprojekte;13.07.2026;15.07.2026;2;11,4
+A4129;M10567;2026;7;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;24.07.2026;30.07.2026;5;38,0
+A4130;M10689;2026;7;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;29.07.2026;31.07.2026;2;15,2
+A4131;M10516;2026;7;3400 Montage Lineartechnik;3100 Druckguss;21.07.2026;31.07.2026;9;68,4
+A4132;M10045;2026;7;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;07.07.2026;17.07.2026;8;60,8
+A4133;M10642;2026;7;3400 Montage Lineartechnik;2300 Lager und Versand Werk Süd;06.07.2026;12.07.2026;5;38,0
+A4134;M11378;2026;7;3300 Oberflächentechnik;3400 Montage Lineartechnik;22.07.2026;28.07.2026;5;38,0
+A4135;M10420;2026;7;3300 Oberflächentechnik;3100 Druckguss;02.07.2026;15.07.2026;10;76,0
+A4136;M10642;2026;7;3400 Montage Lineartechnik;3100 Druckguss;20.07.2026;31.07.2026;10;76,0
+A4137;M10186;2026;7;3100 Druckguss;3500 Montage Antriebstechnik;24.07.2026;30.07.2026;5;38,0
+A4138;M10696;2026;7;3500 Montage Antriebstechnik;3200 Mechanische Bearbeitung;27.07.2026;31.07.2026;5;38,0
+A4139;M10988;2026;7;3700 Qualitätssicherung;3300 Oberflächentechnik;02.07.2026;08.07.2026;5;38,0
+A4140;M11206;2026;8;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;20.08.2026;22.08.2026;2;7,6
+A4141;M10053;2026;8;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;19.08.2026;25.08.2026;5;38,0
+A4142;M10923;2026;8;3500 Montage Antriebstechnik;2300 Lager und Versand Werk Süd;14.08.2026;17.08.2026;3;22,8
+A4143;M11138;2026;8;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;28.08.2026;31.08.2026;2;15,2
+A4144;M10643;2026;8;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;26.08.2026;31.08.2026;4;30,4
+A4145;M11480;2026;8;3100 Druckguss;2200 Lager und Versand Werk Nord;18.08.2026;31.08.2026;10;76,0
+A4146;M11325;2026;8;3200 Mechanische Bearbeitung;3100 Druckguss;03.08.2026;05.08.2026;2;15,2
+A4147;M10554;2026;8;3400 Montage Lineartechnik;3100 Druckguss;03.08.2026;23.08.2026;15;114,0
+A4148;M10066;2026;8;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;25.08.2026;31.08.2026;5;38,0
+A4149;M11036;2026;8;3800 Instandhaltung;3400 Montage Lineartechnik;11.08.2026;24.08.2026;10;76,0
+A4150;M11432;2026;8;3100 Druckguss;5100 Montageservice Objektprojekte;10.08.2026;23.08.2026;10;76,0
+A4151;M11026;2026;8;3800 Instandhaltung;3200 Mechanische Bearbeitung;14.08.2026;31.08.2026;12;91,2
+A4152;M10347;2026;8;3200 Mechanische Bearbeitung;3400 Montage Lineartechnik;26.08.2026;29.08.2026;3;22,8
+A4153;M11135;2026;8;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;19.08.2026;25.08.2026;5;38,0
+A4154;M11191;2026;8;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;19.08.2026;31.08.2026;9;68,4
+A4155;M11416;2026;8;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;25.08.2026;31.08.2026;5;38,0
+A4156;M10600;2026;8;3400 Montage Lineartechnik;3100 Druckguss;21.08.2026;31.08.2026;7;53,2
+A4157;M10425;2026;8;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;25.08.2026;31.08.2026;5;38,0
+A4158;M11008;2026;8;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;27.08.2026;31.08.2026;3;22,8
+A4159;M10626;2026;8;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;05.08.2026;11.08.2026;5;38,0
+A4160;M11356;2026;8;3800 Instandhaltung;3100 Druckguss;12.08.2026;25.08.2026;10;76,0
+A4161;M10229;2026;8;3100 Druckguss;3400 Montage Lineartechnik;13.08.2026;16.08.2026;3;22,8
+A4162;M10046;2026;8;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;25.08.2026;31.08.2026;5;38,0
+A4163;M10949;2026;8;3500 Montage Antriebstechnik;3100 Druckguss;26.08.2026;31.08.2026;4;22,8
+A4164;M10169;2026;8;3100 Druckguss;3200 Mechanische Bearbeitung;24.08.2026;30.08.2026;5;38,0
+A4165;M10108;2026;9;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;02.09.2026;12.09.2026;8;60,8
+A4166;M11099;2026;9;5100 Montageservice Objektprojekte;3100 Druckguss;11.09.2026;13.09.2026;2;15,2
+A4167;M10426;2026;9;3300 Oberflächentechnik;3100 Druckguss;21.09.2026;30.09.2026;8;60,8
+A4168;M11146;2026;9;5100 Montageservice Objektprojekte;3100 Druckguss;08.09.2026;10.09.2026;2;15,2
+A4169;M10217;2026;9;3100 Druckguss;3800 Instandhaltung;23.09.2026;29.09.2026;5;38,0
+A4170;M10037;2026;9;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;11.09.2026;14.09.2026;3;22,8
+A4171;M10513;2026;9;3400 Montage Lineartechnik;3800 Instandhaltung;09.09.2026;12.09.2026;3;22,8
+A4172;M10106;2026;9;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;16.09.2026;29.09.2026;10;76,0
+A4173;M11306;2026;9;3800 Instandhaltung;2200 Lager und Versand Werk Nord;22.09.2026;25.09.2026;3;22,8
+A4174;M10095;2026;9;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;10.09.2026;30.09.2026;15;114,0
+A4175;M10587;2026;9;3400 Montage Lineartechnik;3100 Druckguss;09.09.2026;29.09.2026;15;114,0
+A4176;M10093;2026;9;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;17.09.2026;30.09.2026;10;76,0
+A4177;M10079;2026;9;2200 Lager und Versand Werk Nord;3300 Oberflächentechnik;01.09.2026;07.09.2026;5;38,0
+A4178;M11444;2026;9;3200 Mechanische Bearbeitung;3300 Oberflächentechnik;10.09.2026;23.09.2026;10;76,0
+A4179;M10079;2026;9;2200 Lager und Versand Werk Nord;3800 Instandhaltung;23.09.2026;26.09.2026;3;22,8
+A4180;M11141;2026;9;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;21.09.2026;30.09.2026;8;60,8
+A4181;M10189;2026;9;3100 Druckguss;3400 Montage Lineartechnik;03.09.2026;06.09.2026;3;22,8
+A4182;M10044;2026;9;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;15.09.2026;25.09.2026;8;60,8
+A4183;M11204;2026;9;5100 Montageservice Objektprojekte;3100 Druckguss;17.09.2026;27.09.2026;8;60,8
+A4184;M10072;2026;9;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;08.09.2026;28.09.2026;15;114,0
+A4185;M10238;2026;9;3100 Druckguss;3200 Mechanische Bearbeitung;07.09.2026;13.09.2026;5;38,0
+A4186;M11001;2026;9;3700 Qualitätssicherung;3400 Montage Lineartechnik;29.09.2026;30.09.2026;2;15,2
+A4187;M11218;2026;9;3300 Oberflächentechnik;3100 Druckguss;07.09.2026;13.09.2026;5;28,5
+A4188;M10479;2026;10;3300 Oberflächentechnik;3400 Montage Lineartechnik;14.10.2026;31.10.2026;13;98,8
+A4189;M10863;2026;10;3500 Montage Antriebstechnik;2300 Lager und Versand Werk Süd;23.10.2026;26.10.2026;3;22,8
+A4190;M10594;2026;10;3400 Montage Lineartechnik;3100 Druckguss;07.10.2026;13.10.2026;5;38,0
+A4191;M10618;2026;10;3400 Montage Lineartechnik;5100 Montageservice Objektprojekte;30.10.2026;31.10.2026;1;7,6
+A4192;M10642;2026;10;3400 Montage Lineartechnik;3300 Oberflächentechnik;14.10.2026;27.10.2026;10;76,0
+A4193;M10546;2026;10;3400 Montage Lineartechnik;3100 Druckguss;15.10.2026;18.10.2026;3;22,8
+A4194;M10475;2026;10;3300 Oberflächentechnik;3100 Druckguss;09.10.2026;22.10.2026;10;76,0
+A4195;M10061;2026;10;2200 Lager und Versand Werk Nord;3100 Druckguss;23.10.2026;26.10.2026;3;22,8
+A4196;M11121;2026;10;5100 Montageservice Objektprojekte;3100 Druckguss;08.10.2026;31.10.2026;17;129,2
+A4197;M11470;2026;10;3400 Montage Lineartechnik;5100 Montageservice Objektprojekte;09.10.2026;22.10.2026;10;76,0
+A4198;M11494;2026;10;3800 Instandhaltung;3500 Montage Antriebstechnik;15.10.2026;17.10.2026;2;15,2
+A4199;M11329;2026;10;3400 Montage Lineartechnik;3800 Instandhaltung;08.10.2026;28.10.2026;15;114,0
+A4200;M11338;2026;10;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;07.10.2026;13.10.2026;5;38,0
+A4201;M11501;2026;10;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;26.10.2026;31.10.2026;5;38,0
+A4202;M10518;2026;11;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;13.11.2026;23.11.2026;8;60,8
+A4203;M10626;2026;11;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;24.11.2026;30.11.2026;5;38,0
+A4204;M10111;2026;11;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;04.11.2026;17.11.2026;10;76,0
+A4205;M10440;2026;11;3300 Oberflächentechnik;3100 Druckguss;18.11.2026;24.11.2026;5;38,0
+A4206;M10045;2026;11;2200 Lager und Versand Werk Nord;3300 Oberflächentechnik;04.11.2026;06.11.2026;2;15,2
+A4207;M10062;2026;11;2200 Lager und Versand Werk Nord;3100 Druckguss;10.11.2026;13.11.2026;3;22,8
+A4208;M10990;2026;11;3700 Qualitätssicherung;3400 Montage Lineartechnik;05.11.2026;15.11.2026;8;60,8
+A4209;M11218;2026;11;3300 Oberflächentechnik;3800 Instandhaltung;04.11.2026;17.11.2026;10;57,0
+A4210;M10096;2026;11;2300 Lager und Versand Werk Süd;3400 Montage Lineartechnik;11.11.2026;30.11.2026;14;106,4
+A4211;M10654;2026;11;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;23.11.2026;29.11.2026;5;38,0
+A4212;M10513;2026;11;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;03.11.2026;09.11.2026;5;38,0
+A4213;M10423;2026;11;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;02.11.2026;22.11.2026;15;114,0
+A4214;M11102;2026;12;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;07.12.2026;13.12.2026;5;38,0
+A4215;M10097;2026;12;2300 Lager und Versand Werk Süd;3100 Druckguss;29.12.2026;31.12.2026;3;22,8
+A4216;M11440;2026;12;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;15.12.2026;17.12.2026;2;15,2
+A4217;M10427;2026;12;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;02.12.2026;15.12.2026;10;76,0
+A4218;M11091;2026;12;5100 Montageservice Objektprojekte;3100 Druckguss;04.12.2026;10.12.2026;5;38,0
+A4219;M10461;2026;12;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;22.12.2026;31.12.2026;7;53,2
+A4220;M10596;2026;12;3400 Montage Lineartechnik;5100 Montageservice Objektprojekte;24.12.2026;30.12.2026;5;38,0
+A4221;M11002;2026;12;3700 Qualitätssicherung;3100 Druckguss;03.12.2026;09.12.2026;5;38,0
+A4222;M10637;2026;12;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;24.12.2026;31.12.2026;5;38,0
+A4223;M10089;2026;12;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;10.12.2026;23.12.2026;10;76,0
+A4224;M10450;2026;12;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;16.12.2026;29.12.2026;10;76,0
+A4225;M11440;2026;12;2200 Lager und Versand Werk Nord;3100 Druckguss;31.12.2026;31.12.2026;1;7,6
+A4226;M10806;2026;12;3500 Montage Antriebstechnik;2300 Lager und Versand Werk Süd;04.12.2026;10.12.2026;5;38,0
+A4227;M10769;2026;12;3500 Montage Antriebstechnik;3200 Mechanische Bearbeitung;24.12.2026;30.12.2026;5;38,0
+A4228;M10525;2026;12;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;04.12.2026;10.12.2026;5;38,0
+A4229;M10047;2026;12;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;23.12.2026;25.12.2026;2;15,2
+A4230;M10455;2026;12;3300 Oberflächentechnik;3100 Druckguss;10.12.2026;30.12.2026;15;85,5
+A4231;M10045;2026;12;2200 Lager und Versand Werk Nord;3100 Druckguss;01.12.2026;03.12.2026;2;15,2
+A4232;M10375;2026;12;3200 Mechanische Bearbeitung;5100 Montageservice Objektprojekte;02.12.2026;12.12.2026;8;60,8
+A4233;M11356;2026;12;3800 Instandhaltung;3100 Druckguss;29.12.2026;31.12.2026;3;22,8
+A4234;M10647;2026;12;3400 Montage Lineartechnik;3300 Oberflächentechnik;24.12.2026;31.12.2026;5;38,0
+A4235;M11119;2026;12;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;29.12.2026;31.12.2026;2;15,2
+A4236;M10264;2026;12;3200 Mechanische Bearbeitung;3100 Druckguss;16.12.2026;18.12.2026;2;15,2
+A4237;M11132;2027;1;5100 Montageservice Objektprojekte;3100 Druckguss;18.01.2027;28.01.2027;8;60,8
+A4238;M10498;2027;1;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;05.01.2027;11.01.2027;5;38,0
+A4239;M11338;2027;1;2300 Lager und Versand Werk Süd;5100 Montageservice Objektprojekte;07.01.2027;09.01.2027;2;15,2
+A4240;M10159;2027;1;3100 Druckguss;3200 Mechanische Bearbeitung;05.01.2027;31.01.2027;19;72,2
+A4241;M10216;2027;1;3100 Druckguss;3200 Mechanische Bearbeitung;05.01.2027;11.01.2027;5;38,0
+A4242;M10327;2027;1;3200 Mechanische Bearbeitung;3400 Montage Lineartechnik;11.01.2027;24.01.2027;10;76,0
+A4243;M11096;2027;1;5100 Montageservice Objektprojekte;3100 Druckguss;22.01.2027;28.01.2027;5;38,0
+A4244;M10064;2027;1;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;04.01.2027;07.01.2027;3;22,8
+A4245;M10426;2027;1;3300 Oberflächentechnik;3500 Montage Antriebstechnik;08.01.2027;28.01.2027;15;114,0
+A4246;M10113;2027;1;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;05.01.2027;15.01.2027;8;60,8
+A4247;M11169;2027;1;3400 Montage Lineartechnik;3100 Druckguss;06.01.2027;12.01.2027;5;38,0
+A4248;M10212;2027;1;3100 Druckguss;3200 Mechanische Bearbeitung;07.01.2027;13.01.2027;5;38,0
+A4249;M10138;2027;1;3100 Druckguss;3400 Montage Lineartechnik;11.01.2027;24.01.2027;10;76,0
+A4250;M10425;2027;1;3300 Oberflächentechnik;3100 Druckguss;07.01.2027;13.01.2027;5;38,0
+A4251;M10573;2027;1;3400 Montage Lineartechnik;2200 Lager und Versand Werk Nord;29.01.2027;31.01.2027;1;7,6
+A4252;M11040;2027;1;3800 Instandhaltung;3200 Mechanische Bearbeitung;22.01.2027;31.01.2027;6;45,6
+A4253;M11089;2027;1;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;25.01.2027;27.01.2027;2;15,2
+A4254;M11500;2027;1;3200 Mechanische Bearbeitung;3100 Druckguss;22.01.2027;28.01.2027;5;38,0
+A4255;M11308;2027;1;3100 Druckguss;3200 Mechanische Bearbeitung;27.01.2027;31.01.2027;3;22,8
+A4256;M10148;2027;1;3100 Druckguss;3200 Mechanische Bearbeitung;15.01.2027;25.01.2027;8;60,8
+A4257;M10188;2027;1;3100 Druckguss;3200 Mechanische Bearbeitung;11.01.2027;17.01.2027;5;38,0
+A4258;M11386;2027;1;3400 Montage Lineartechnik;3100 Druckguss;21.01.2027;31.01.2027;8;60,8
+A4259;M10662;2027;1;3400 Montage Lineartechnik;2300 Lager und Versand Werk Süd;06.01.2027;31.01.2027;18;136,8
+A4260;M10580;2027;1;3400 Montage Lineartechnik;3800 Instandhaltung;21.01.2027;27.01.2027;5;38,0
+A4261;M11537;2027;1;3400 Montage Lineartechnik;5100 Montageservice Objektprojekte;19.01.2027;22.01.2027;3;22,8
+A4262;M11440;2027;2;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;18.02.2027;28.02.2027;7;53,2
+A4263;M11360;2027;2;3100 Druckguss;3200 Mechanische Bearbeitung;16.02.2027;26.02.2027;8;60,8
+A4264;M10046;2027;2;2200 Lager und Versand Werk Nord;3400 Montage Lineartechnik;24.02.2027;28.02.2027;3;22,8
+A4265;M10414;2027;2;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;11.02.2027;28.02.2027;12;91,2
+A4266;M10204;2027;2;3100 Druckguss;3200 Mechanische Bearbeitung;03.02.2027;05.02.2027;2;15,2
+A4267;M10685;2027;2;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;16.02.2027;18.02.2027;2;15,2
+A4268;M11193;2027;2;3300 Oberflächentechnik;3400 Montage Lineartechnik;10.02.2027;13.02.2027;3;22,8
+A4269;M10648;2027;2;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;05.02.2027;11.02.2027;5;38,0
+A4270;M11394;2027;2;3100 Druckguss;3400 Montage Lineartechnik;17.02.2027;28.02.2027;8;60,8
+A4271;M10120;2027;2;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;23.02.2027;26.02.2027;3;22,8
+A4272;M10499;2027;2;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;18.02.2027;20.02.2027;2;15,2
+A4273;M10457;2027;2;3300 Oberflächentechnik;3500 Montage Antriebstechnik;12.02.2027;25.02.2027;10;45,6
+A4274;M10100;2027;2;2300 Lager und Versand Werk Süd;3400 Montage Lineartechnik;04.02.2027;06.02.2027;2;15,2
+A4275;M11535;2027;2;3400 Montage Lineartechnik;3300 Oberflächentechnik;01.02.2027;14.02.2027;10;76,0
+A4276;M10040;2027;2;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;17.02.2027;28.02.2027;8;60,8
+A4277;M10043;2027;2;2200 Lager und Versand Werk Nord;3300 Oberflächentechnik;25.02.2027;27.02.2027;2;15,2
+A4278;M10580;2027;2;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;03.02.2027;05.02.2027;2;15,2
+A4279;M11378;2027;2;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;19.02.2027;25.02.2027;5;38,0
+A4280;M11303;2027;2;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;23.02.2027;26.02.2027;3;22,8
+A4281;M11379;2027;2;3400 Montage Lineartechnik;3100 Druckguss;18.02.2027;21.02.2027;3;22,8
+A4282;M11317;2027;2;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;26.02.2027;28.02.2027;1;7,6
+A4283;M10309;2027;2;3200 Mechanische Bearbeitung;2200 Lager und Versand Werk Nord;12.02.2027;15.02.2027;3;22,8
+A4284;M10461;2027;2;3300 Oberflächentechnik;3100 Druckguss;26.02.2027;28.02.2027;1;7,6
+A4285;M10430;2027;2;3300 Oberflächentechnik;3500 Montage Antriebstechnik;17.02.2027;28.02.2027;8;60,8
+A4286;M11096;2027;2;5100 Montageservice Objektprojekte;3400 Montage Lineartechnik;15.02.2027;28.02.2027;10;76,0
+A4287;M10064;2027;2;2200 Lager und Versand Werk Nord;3800 Instandhaltung;19.02.2027;28.02.2027;6;45,6
+A4288;M10581;2027;2;3400 Montage Lineartechnik;2300 Lager und Versand Werk Süd;09.02.2027;22.02.2027;10;76,0
+A4289;M10376;2027;2;3200 Mechanische Bearbeitung;5100 Montageservice Objektprojekte;05.02.2027;11.02.2027;5;38,0
+A4290;M10428;2027;2;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;18.02.2027;20.02.2027;2;15,2
+A4291;M10072;2027;2;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;10.02.2027;23.02.2027;10;76,0
+A4292;M10038;2027;2;2200 Lager und Versand Werk Nord;3800 Instandhaltung;02.02.2027;22.02.2027;15;114,0
+A4293;M10079;2027;2;2200 Lager und Versand Werk Nord;3500 Montage Antriebstechnik;05.02.2027;08.02.2027;3;22,8
+A4294;M11411;2027;3;5100 Montageservice Objektprojekte;3100 Druckguss;02.03.2027;05.03.2027;3;22,8
+A4295;M10461;2027;3;3300 Oberflächentechnik;3500 Montage Antriebstechnik;16.03.2027;18.03.2027;2;15,2
+A4296;M11218;2027;3;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;30.03.2027;31.03.2027;2;11,4
+A4297;M11289;2027;3;2300 Lager und Versand Werk Süd;2200 Lager und Versand Werk Nord;09.03.2027;22.03.2027;10;76,0
+A4298;M10089;2027;3;2300 Lager und Versand Werk Süd;5100 Montageservice Objektprojekte;12.03.2027;31.03.2027;12;91,2
+A4299;M10685;2027;3;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;18.03.2027;24.03.2027;5;38,0
+A4300;M11387;2027;3;3400 Montage Lineartechnik;3500 Montage Antriebstechnik;12.03.2027;25.03.2027;10;76,0
+A4301;M11204;2027;3;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;17.03.2027;20.03.2027;3;22,8
+A4302;M10478;2027;3;3300 Oberflächentechnik;3800 Instandhaltung;22.03.2027;31.03.2027;6;45,6
+A4303;M11206;2027;3;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;22.03.2027;31.03.2027;6;22,8
+A4304;M10041;2027;3;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;17.03.2027;20.03.2027;3;22,8
+A4305;M10558;2027;3;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;11.03.2027;24.03.2027;10;76,0
+A4306;M11356;2027;3;3800 Instandhaltung;3200 Mechanische Bearbeitung;02.03.2027;08.03.2027;5;38,0
+A4307;M10447;2027;3;3300 Oberflächentechnik;3500 Montage Antriebstechnik;01.03.2027;03.03.2027;2;15,2
+A4308;M10516;2027;3;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;17.03.2027;20.03.2027;3;22,8
+A4309;M11121;2027;3;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;03.03.2027;06.03.2027;3;22,8
+A4310;M10508;2027;3;3400 Montage Lineartechnik;3100 Druckguss;22.03.2027;31.03.2027;6;45,6
+A4311;M10478;2027;3;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;12.03.2027;18.03.2027;5;38,0
+A4312;M10179;2027;3;3100 Druckguss;3500 Montage Antriebstechnik;15.03.2027;21.03.2027;5;28,5
+A4313;M10092;2027;3;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;01.03.2027;14.03.2027;10;76,0
+A4314;M11288;2027;3;2200 Lager und Versand Werk Nord;3100 Druckguss;31.03.2027;31.03.2027;1;7,6
+A4315;M10471;2027;3;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;11.03.2027;17.03.2027;5;38,0
+A4316;M10465;2027;3;3300 Oberflächentechnik;3100 Druckguss;10.03.2027;16.03.2027;5;38,0
+A4317;M10689;2027;3;3400 Montage Lineartechnik;3100 Druckguss;08.03.2027;14.03.2027;5;38,0
+A4318;M10467;2027;3;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;12.03.2027;15.03.2027;3;22,8
+A4319;M10455;2027;3;3300 Oberflächentechnik;3500 Montage Antriebstechnik;12.03.2027;31.03.2027;12;68,4
+A4320;M11426;2027;3;3300 Oberflächentechnik;3100 Druckguss;25.03.2027;31.03.2027;3;22,8
+A4321;M10092;2027;3;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;04.03.2027;06.03.2027;2;15,2
+A4322;M10447;2027;4;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;29.04.2027;30.04.2027;2;15,2
+A4323;M10137;2027;4;3100 Druckguss;3200 Mechanische Bearbeitung;07.04.2027;17.04.2027;8;60,8
+A4324;M11260;2027;4;2200 Lager und Versand Werk Nord;3100 Druckguss;02.04.2027;08.04.2027;5;38,0
+A4325;M11530;2027;4;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;21.04.2027;24.04.2027;3;22,8
+A4326;M11236;2027;4;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;05.04.2027;11.04.2027;5;38,0
+A4327;M10053;2027;4;2200 Lager und Versand Werk Nord;5100 Montageservice Objektprojekte;27.04.2027;30.04.2027;4;30,4
+A4328;M10190;2027;4;3100 Druckguss;3200 Mechanische Bearbeitung;08.04.2027;14.04.2027;5;38,0
+A4329;M11360;2027;4;3100 Druckguss;3500 Montage Antriebstechnik;22.04.2027;30.04.2027;7;53,2
+A4330;M10631;2027;4;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;12.04.2027;18.04.2027;5;38,0
+A4331;M10099;2027;4;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;14.04.2027;27.04.2027;10;76,0
+A4332;M10467;2027;4;3300 Oberflächentechnik;3100 Druckguss;16.04.2027;30.04.2027;11;83,6
+A4333;M10648;2027;4;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;06.04.2027;09.04.2027;3;22,8
+A4334;M11426;2027;4;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;30.04.2027;30.04.2027;1;7,6
+A4335;M11560;2027;4;3100 Druckguss;3500 Montage Antriebstechnik;27.04.2027;30.04.2027;4;30,4
+A4336;M10056;2027;4;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;21.04.2027;30.04.2027;8;30,4
+A4337;M11503;2027;4;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;09.04.2027;19.04.2027;8;60,8
+A4338;M11030;2027;4;3800 Instandhaltung;5100 Montageservice Objektprojekte;23.04.2027;30.04.2027;6;45,6
+A4339;M11552;2027;4;3200 Mechanische Bearbeitung;3100 Druckguss;21.04.2027;30.04.2027;8;60,8
+A4340;M10640;2027;4;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;12.04.2027;30.04.2027;15;114,0
+A4341;M10666;2027;4;3400 Montage Lineartechnik;3800 Instandhaltung;15.04.2027;21.04.2027;5;38,0
+A4342;M10947;2027;4;3500 Montage Antriebstechnik;2300 Lager und Versand Werk Süd;19.04.2027;30.04.2027;10;76,0
+A4343;M10122;2027;4;3100 Druckguss;3200 Mechanische Bearbeitung;28.04.2027;30.04.2027;3;22,8
+A4344;M11472;2027;4;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;08.04.2027;10.04.2027;2;15,2
+A4345;M11022;2027;4;3800 Instandhaltung;3100 Druckguss;02.04.2027;04.04.2027;2;15,2
+A4346;M10594;2027;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;11.05.2027;24.05.2027;10;76,0
+A4347;M10440;2027;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;12.05.2027;18.05.2027;5;38,0
+A4348;M10324;2027;5;3200 Mechanische Bearbeitung;2200 Lager und Versand Werk Nord;05.05.2027;08.05.2027;3;22,8
+A4349;M10479;2027;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;20.05.2027;31.05.2027;8;60,8
+A4350;M10143;2027;5;3100 Druckguss;5100 Montageservice Objektprojekte;13.05.2027;19.05.2027;5;38,0
+A4351;M10990;2027;5;3700 Qualitätssicherung;3200 Mechanische Bearbeitung;27.05.2027;30.05.2027;3;22,8
+A4352;M11111;2027;5;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;05.05.2027;11.05.2027;5;38,0
+A4353;M11244;2027;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;25.05.2027;31.05.2027;5;38,0
+A4354;M10654;2027;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;10.05.2027;16.05.2027;5;38,0
+A4355;M10109;2027;5;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;21.05.2027;27.05.2027;5;38,0
+A4356;M10471;2027;5;3300 Oberflächentechnik;2200 Lager und Versand Werk Nord;12.05.2027;22.05.2027;8;60,8
+A4357;M10592;2027;5;3400 Montage Lineartechnik;3500 Montage Antriebstechnik;05.05.2027;08.05.2027;3;22,8
+A4358;M10086;2027;5;2200 Lager und Versand Werk Nord;3500 Montage Antriebstechnik;21.05.2027;24.05.2027;3;22,8
+A4359;M10113;2027;5;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;04.05.2027;10.05.2027;5;38,0
+A4360;M10414;2027;5;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;28.05.2027;31.05.2027;2;15,2
+A4361;M10075;2027;5;2200 Lager und Versand Werk Nord;3100 Druckguss;20.05.2027;31.05.2027;8;45,6
+A4362;M10148;2027;5;3100 Druckguss;3200 Mechanische Bearbeitung;28.05.2027;31.05.2027;2;15,2
+A4363;M10072;2027;5;2200 Lager und Versand Werk Nord;3100 Druckguss;20.05.2027;31.05.2027;8;60,8
+A4364;M11087;2027;5;5100 Montageservice Objektprojekte;2200 Lager und Versand Werk Nord;27.05.2027;29.05.2027;2;15,2
+A4365;M11344;2027;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;13.05.2027;15.05.2027;2;15,2
+A4366;M11246;2027;5;3500 Montage Antriebstechnik;2200 Lager und Versand Werk Nord;05.05.2027;08.05.2027;3;22,8
+A4367;M10103;2027;5;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;24.05.2027;26.05.2027;2;15,2
+A4368;M10166;2027;5;3100 Druckguss;3200 Mechanische Bearbeitung;14.05.2027;20.05.2027;5;38,0
+A4369;M11299;2027;5;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;10.05.2027;23.05.2027;10;76,0
+A4370;M10064;2027;5;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;03.05.2027;06.05.2027;3;22,8
+A4371;M10072;2027;5;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;27.05.2027;31.05.2027;3;22,8
+A4372;M10088;2027;5;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;19.05.2027;25.05.2027;5;38,0
+A4373;M10332;2027;6;3200 Mechanische Bearbeitung;3400 Montage Lineartechnik;02.06.2027;22.06.2027;15;114,0
+A4374;M10755;2027;6;3500 Montage Antriebstechnik;3100 Druckguss;10.06.2027;23.06.2027;10;76,0
+A4375;M11347;2027;6;5100 Montageservice Objektprojekte;3200 Mechanische Bearbeitung;10.06.2027;30.06.2027;15;114,0
+A4376;M10640;2027;6;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;29.06.2027;30.06.2027;2;15,2
+A4377;M10443;2027;6;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;08.06.2027;21.06.2027;10;76,0
+A4378;M10131;2027;6;3100 Druckguss;3500 Montage Antriebstechnik;10.06.2027;23.06.2027;10;76,0
+A4379;M11441;2027;6;2300 Lager und Versand Werk Süd;3200 Mechanische Bearbeitung;18.06.2027;24.06.2027;5;38,0
+A4380;M11023;2027;6;3800 Instandhaltung;3200 Mechanische Bearbeitung;11.06.2027;24.06.2027;10;76,0
+A4381;M10427;2027;6;3300 Oberflächentechnik;3100 Druckguss;03.06.2027;05.06.2027;2;15,2
+A4382;M10745;2027;6;3500 Montage Antriebstechnik;2300 Lager und Versand Werk Süd;16.06.2027;30.06.2027;11;83,6
+A4383;M10432;2027;6;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;21.06.2027;30.06.2027;8;60,8
+A4384;M10093;2027;6;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;10.06.2027;30.06.2027;15;114,0
+A4385;M11014;2027;6;3800 Instandhaltung;3200 Mechanische Bearbeitung;22.06.2027;30.06.2027;7;53,2
+A4386;M10350;2027;6;3200 Mechanische Bearbeitung;3400 Montage Lineartechnik;24.06.2027;30.06.2027;5;38,0
+A4387;M11553;2027;6;3200 Mechanische Bearbeitung;3100 Druckguss;16.06.2027;18.06.2027;2;11,4
+A4388;M10044;2027;6;2200 Lager und Versand Werk Nord;3800 Instandhaltung;25.06.2027;27.06.2027;2;15,2
+A4389;M11555;2027;6;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;14.06.2027;30.06.2027;13;98,8
+A4390;M11441;2027;6;2300 Lager und Versand Werk Süd;3500 Montage Antriebstechnik;14.06.2027;17.06.2027;3;22,8
+A4391;M11478;2027;6;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;22.06.2027;28.06.2027;5;38,0
+A4392;M10536;2027;6;3400 Montage Lineartechnik;3500 Montage Antriebstechnik;30.06.2027;30.06.2027;1;7,6
+A4393;M11478;2027;6;2200 Lager und Versand Werk Nord;3200 Mechanische Bearbeitung;23.06.2027;30.06.2027;6;45,6
+A4394;M11555;2027;6;3400 Montage Lineartechnik;3200 Mechanische Bearbeitung;14.06.2027;27.06.2027;10;76,0
+A4395;M11564;2027;6;2200 Lager und Versand Werk Nord;3100 Druckguss;16.06.2027;22.06.2027;5;22,8
+A4396;M10449;2027;6;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;11.06.2027;24.06.2027;10;76,0
+A4397;M10465;2027;6;3300 Oberflächentechnik;3100 Druckguss;30.06.2027;30.06.2027;1;7,6
+A4398;M10336;2027;6;3200 Mechanische Bearbeitung;3500 Montage Antriebstechnik;16.06.2027;29.06.2027;10;76,0
+A4399;M10464;2027;6;3300 Oberflächentechnik;3200 Mechanische Bearbeitung;03.06.2027;06.06.2027;3;22,8
+A4400;M10477;2027;6;3300 Oberflächentechnik;5100 Montageservice Objektprojekte;30.06.2027;30.06.2027;1;7,6

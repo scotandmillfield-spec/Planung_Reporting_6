@@ -249,7 +249,8 @@ const LB = (() => {
        typ (leer) Zahl über fmt · "text" · "delta" Abweichung mit Balken nach Wirkung · "dtext" Abweichung als Zahl ·
        "wf" Wasserfallbalken (o.wf = {min, max}; Zeile z.wf = {von, bis, bestand})
      o.zeilen: [{key, label, art: "p" | "u" | "s" | "g" | "b" | "leer", werte, richtung, fest, id}] – richtung der Zeile
-       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken. o.gruppen: [{titel, spalten, id}]
+       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken; fmt: Format der
+       Zeile statt der Spalte; kopfzeile: nur Bezeichnung (Zwischenüberschrift). o.gruppen: [{titel, spalten, id}]
        zweite Kopfzeile. o.spanne: {skala: {neg, pos}} gemeinsamer Maßstab der Abweichungsbalken über mehrere Tabellen. */
   function tabelle(ziel, o) {
     ziel.textContent = "";
@@ -291,6 +292,7 @@ const LB = (() => {
         if (j === 0) { el("td", { style: hoehe, title: z.label }, tr, z.label); return; }
         const v = z.werte ? z.werte[s.key] : null, ri = z.richtung ?? s.richtung ?? 1, nk = s.nk ?? 1;
         if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v == null ? "" : v); return; }
+        if (z.kopfzeile) { el("td", { style: hoehe }, tr, ""); return; }
         if (s.typ === "dtext") {
           const kl = v == null ? "neutral" : wirkung(v, ri, nk);
           el("td", { style: hoehe + ";color:" + farbe(kl) }, tr, v == null ? "–" : delta(v, nk, s.suffix || ""));
@@ -324,7 +326,7 @@ const LB = (() => {
           sv("line", { x1: sx(0), x2: sx(0), y1: 0, y2: H, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
           return;
         }
-        el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v));
+        el("td", { style: hoehe }, tr, v == null ? "–" : (z.fmt || s.fmt)(v));
       });
       if (klick) tr.addEventListener("click", () => o.onClick(z.key));
       if (o.tooltip) RAHMEN.tooltip(tr, () => o.tooltip(z));

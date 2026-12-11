@@ -249,7 +249,8 @@ const LB = (() => {
        typ (leer) Zahl über fmt · "text" · "delta" Abweichung mit Balken nach Wirkung · "dtext" Abweichung als Zahl ·
        "wf" Wasserfallbalken (o.wf = {min, max}; Zeile z.wf = {von, bis, bestand})
      o.zeilen: [{key, label, art: "p" | "u" | "s" | "g" | "b" | "leer", werte, richtung, fest, id}] – richtung der Zeile
-       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken. o.gruppen: [{titel, spalten, id}]
+       geht vor der Spalte; "u" eingerückt, "s"/"g"/"b" fett; ohneBalken: Zahl ohne Balken; fmt: Format der
+       Zeile statt der Spalte; kopfzeile: nur Bezeichnung (Zwischenüberschrift). o.gruppen: [{titel, spalten, id}]
        zweite Kopfzeile. o.spanne: {skala: {neg, pos}} gemeinsamer Maßstab der Abweichungsbalken über mehrere Tabellen. */
   function tabelle(ziel, o) {
     ziel.textContent = "";
@@ -291,6 +292,7 @@ const LB = (() => {
         if (j === 0) { el("td", { style: hoehe, title: z.label }, tr, z.label); return; }
         const v = z.werte ? z.werte[s.key] : null, ri = z.richtung ?? s.richtung ?? 1, nk = s.nk ?? 1;
         if (s.typ === "text") { el("td", { style: "text-align:left;" + hoehe }, tr, v == null ? "" : v); return; }
+        if (z.kopfzeile) { el("td", { style: hoehe }, tr, ""); return; }
         if (s.typ === "dtext") {
           const kl = v == null ? "neutral" : wirkung(v, ri, nk);
           el("td", { style: hoehe + ";color:" + farbe(kl) }, tr, v == null ? "–" : delta(v, nk, s.suffix || ""));
@@ -324,7 +326,7 @@ const LB = (() => {
           sv("line", { x1: sx(0), x2: sx(0), y1: 0, y2: H, stroke: "#8C8C8C", "stroke-width": 1 }, svg);
           return;
         }
-        el("td", { style: hoehe }, tr, v == null ? "–" : s.fmt(v));
+        el("td", { style: hoehe }, tr, v == null ? "–" : (z.fmt || s.fmt)(v));
       });
       if (klick) tr.addEventListener("click", () => o.onClick(z.key));
       if (o.tooltip) RAHMEN.tooltip(tr, () => o.tooltip(z));
@@ -508,15 +510,15 @@ const LB = (() => {
 
   DK.ebenen({
     regeln: [
-      { nr: 1, ziel: "v-guv", versatz: [-60, 16], regel: "SAY – Botschaft vermitteln", titel: "Ergebnis und größte Abweichung im Satz",
+      { nr: 1, ziel: "v-guv", versatz: [-60, 0], regel: "SAY – Botschaft vermitteln", titel: "Ergebnis und größte Abweichung im Satz",
         text: "Über der Tabelle steht das Betriebsergebnis mit seiner Planabweichung und der Position, die am stärksten dazu beiträgt – berechnet aus den Daten und abhängig vom Zeitraum. Das Original zeigte nur Zahlen und Farbflächen." },
       { nr: 2, ziel: "sp-dpl", versatz: [0, -2], regel: "UNIFY – Semantische Notation", titel: "Abweichungen nach Wirkung",
         text: "Aufwendungen stehen mit Minus; damit ist jede negative Abweichung ungünstig (rot) und jede positive günstig (blaugrün). Im Original war weniger Aufwand rot markiert, und die Spalte „PL %“ lief als Rot-Gelb-Grün-Skala." },
-      { nr: 3, ziel: "v-guv", anker: "links", versatz: [40, 250], regel: "CHECK – Visuelle Integrität", titel: "Summen gehen auf",
+      { nr: 3, ziel: "v-guv", anker: "links", versatz: [170, 250], regel: "CHECK – Visuelle Integrität", titel: "Summen gehen auf",
         text: "Jede Summenzeile folgt aus den Zeilen darüber; gerundet wird abgestimmt (höchstens 0,1 Mio. € an einer Einzelposition). Umsatz 128,0 und Gesamtleistung 132,0 Mio. € sind die Werte des Start-Cockpits. Im Original standen 2 Mio. € Steuern einem Ergebnis von 226 Mio. € gegenüber." },
       { nr: 4, ziel: "v-monat", versatz: [-20, 0], regel: "EXPRESS – Passende Darstellung", titel: "Säulen je Monat, Plan als Rahmen",
         text: "Ist anthrazit, Forecast grau, Plan als Rahmen daneben, Vorjahr als Strich. Das Original legte Plan und Forecast als Linien über Säulen und ließ die kumulierte Ist-Säule ab Juli stehen." },
-      { nr: 5, ziel: "sp-ist", versatz: [0, -2], regel: "CONDENSE – Informationsdichte", titel: "Eine Tabelle, wählbare Zeile",
+      { nr: 5, ziel: "sp-ist", anker: "links", versatz: [0, -2], regel: "CONDENSE – Informationsdichte", titel: "Eine Tabelle, wählbare Zeile",
         text: "Die Tabelle trägt Ist, Plan, Vorjahr und beide Abweichungen. Ein Klick auf eine Zeile zeigt sie rechts je Monat und kumuliert – das Original konnte nur die Gesamtleistung zeigen. Der Anteil an der Gesamtleistung steht im Tooltip." },
       { nr: 6, ziel: "kopf-titel", versatz: [30, 0], regel: "SIMPLIFY – Überflüssiges weglassen", titel: "Ohne Stempel, Gitter und Füllfarben",
         text: "Stempel, Firmenname, Gitternetz, Achsen, Zellfüllungen und die Spalten mit doppelter Information (Abweichung absolut, in % und als Zielerreichung) entfallen." },
@@ -527,7 +529,7 @@ const LB = (() => {
     nachbau: [
       { id: "A", ziel: "filter", versatz: [-360, 8], titel: "Datenschnitt Zeitraum", visual: "Datenschnitt (Kachel, Einfachauswahl)", felder: "Zeitraum: Juni, Januar–Juni, Gesamtjahr",
         hinweis: "Über eine Berechnungsgruppe oder eine getrennte Zeitraumtabelle, die die Measures umschaltet (Monat, YTD, Ist + Forecast)." },
-      { id: "B", ziel: "v-guv", versatz: [-60, 16], titel: "GuV als Matrix", visual: "Matrix",
+      { id: "B", ziel: "v-guv", versatz: [-60, 0], titel: "GuV als Matrix", visual: "Matrix",
         felder: "Zeilen: Position (sortiert nach Folge); Werte: Ist, Plan, Vorjahr, ΔPL, ΔVJ", format: "ΔPL und ΔVJ mit Datenbalken (positiv #00806B, negativ #C62828, Achse Mitte); Summenzeilen über bedingte Formatierung fett",
         hinweis: "Zwischensummen als Measure mit SWITCH über die Position (laufende Summe bis zur Zeile) oder im Modell vorberechnet." },
       { id: "C", ziel: "v-monat", versatz: [-20, 0], titel: "Zeile je Monat", visual: "Gruppiertes Säulendiagramm mit Linie",

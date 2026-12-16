@@ -1261,6 +1261,24 @@
    "kommentar": "Keine Änderung: Laut Antwort des Autors bleiben die Ziele für Liefertreue (95 %), Lieferanten-Liefertreue (90 %) und DB-Quote Projekte (12 %) unverändert; die Abbildung geht in dieser Fassung zurück zur Prüfung.",
    "auftrag": "5726649f07de",
    "zeit": "2026-12-16T10:56"
+  },
+  {
+   "id": "2026-12-16-abb-3-31-1",
+   "schluessel": "abb-3-31",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Wie von Dietmar vorgegeben bleibt die Abbildung unverändert als Screenshot des Stadionmodells aus der 5. Auflage, mit der Unterschrift „Geo-Visualisierung eines Stadions mit Tabelle (Quelle: Cubeware Bildergalerie 2011)“. Am Bild selbst wurde nichts geändert; die Abbildung kann so freigegeben werden.",
+   "auftrag": "ce91f5fc4e13",
+   "zeit": "2026-12-16T12:20"
+  },
+  {
+   "id": "2026-12-16-abb-4-22-1",
+   "schluessel": "abb-4-22",
+   "von": "Revision",
+   "status": "Klärung nötig",
+   "kommentar": "Rückfrage: „wie sie war“ lässt sich zweifach lesen. Soll (a) der Original-Screenshot aus der 5. Auflage mit der MS-Teams-Oberfläche übernommen werden, oder (b) der bisherige softwareneutrale Nachbau bleiben (gleiches Cockpit wie Abb. 4.21 in einem schlichten Kanal-Rahmen, ohne fiktive Plattform)? Bei (b) bitte auch kurz sagen, ob die Unterschrift mit „Power BI“ und „MS Teams“ so bleiben soll.",
+   "auftrag": "23264d0e5a08",
+   "zeit": "2026-12-16T12:20"
   }
  ],
  "neue_zeilen": [

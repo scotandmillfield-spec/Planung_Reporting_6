@@ -1252,6 +1252,15 @@
    "kommentar": "Die Abbildung entspricht wieder dem Original, angepasst ist im Wesentlichen nur die Farbgebung (Grautöne statt Blau, ohne Rot). Zylinder für Datenbanken, der OLAP-Würfel und das Symbol für externe Daten sind beibehalten, ebenso die englische Beschriftung und die Schichtennamen rechts. Die Pfeile sind vollständig nach dem Original gezeichnet, u. a. je ein Pfeil zwischen Frontend und Ausgabeschicht in beide Richtungen; offen bleibt die Frage, ob mit „ODI“ der Operational Data Store (ODS) gemeint ist.",
    "auftrag": "158371090d40",
    "zeit": "2026-12-11T11:00"
+  },
+  {
+   "id": "2026-12-16-abb-3-79-1",
+   "schluessel": "abb-3-79",
+   "von": "Revision",
+   "status": "zur Prüfung",
+   "kommentar": "Keine Änderung: Laut Antwort des Autors bleiben die Ziele für Liefertreue (95 %), Lieferanten-Liefertreue (90 %) und DB-Quote Projekte (12 %) unverändert; die Abbildung geht in dieser Fassung zurück zur Prüfung.",
+   "auftrag": "5726649f07de",
+   "zeit": "2026-12-16T10:56"
   }
  ],
  "neue_zeilen": [

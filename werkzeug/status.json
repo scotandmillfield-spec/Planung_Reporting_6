@@ -2280,7 +2280,17 @@
     "Stempel „BI-Controlling“, Info-/Haussymbol, Pfeil und Verlaufsflächen entfallen; in der HTML-Fassung führen die Bereichsnamen und die Navigationsleiste zu den Start-Cockpits (relative Links).",
     "Frage an den Autor: Sollen Ziele für Liefertreue (95 %), Lieferanten-Liefertreue (90 %) und Projekt-DB-Quote (12 %) so stehen bleiben?"
    ],
-   "alt": "Startmenü des Controlling-Cockpits: links die fünf Leitlinien des Unternehmens, rechts eine Liste der sieben Bereiche (Leitung operativ und strategisch, Vertrieb, Produktion, Einkauf, Projekte, Personal) mit je einer Leitkennzahl für Januar bis Juni 2027 im Vergleich zu Plan bzw. Ziel. Darunter die kumulierte Gesamtleistung 2027 als Säulen für Ist, Forecast, Plan und Vorjahr; sechs von sieben Leitkennzahlen liegen ungünstiger als geplant, die Gesamtleistung bis Juni bei 132 Mio. €."
+   "alt": "Startmenü des Controlling-Cockpits: links die fünf Leitlinien des Unternehmens, rechts eine Liste der sieben Bereiche (Leitung operativ und strategisch, Vertrieb, Produktion, Einkauf, Projekte, Personal) mit je einer Leitkennzahl für Januar bis Juni 2027 im Vergleich zu Plan bzw. Ziel. Darunter die kumulierte Gesamtleistung 2027 als Säulen für Ist, Forecast, Plan und Vorjahr; sechs von sieben Leitkennzahlen liegen ungünstiger als geplant, die Gesamtleistung bis Juni bei 132 Mio. €.",
+   "revisionen": [
+    {
+     "datum": "16.12.2026",
+     "wunsch": [
+      "15.12.2026 DS: Frage an den Autor: Sollen Ziele für Liefertreue (95 %), Lieferanten-Liefertreue (90 %) und Projekt-DB-Quote (12 %) so stehen bleiben? Ja, warum nicht?"
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "Keine Änderung: Laut Antwort des Autors bleiben die Ziele für Liefertreue (95 %), Lieferanten-Liefertreue (90 %) und DB-Quote Projekte (12 %) unverändert; die Abbildung geht in dieser Fassung zurück zur Prüfung."
+    }
+   ]
   },
   "3.80": {
    "status": "pruefung",

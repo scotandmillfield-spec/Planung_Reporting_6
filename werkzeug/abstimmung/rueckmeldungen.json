@@ -1288,6 +1288,15 @@
    "kommentar": "Rückfrage: Die Abbildung steht wieder auf „Revision“, seit der Rückmeldung vom 16.12.2026 ist aber kein neuer Kommentar eingegangen. Sie bleibt bisher unverändert als Screenshot des Stadionmodells mit der Unterschrift „Geo-Visualisierung eines Stadions mit Tabelle (Quelle: Cubeware Bildergalerie 2011)“. Was soll noch geändert werden? Falls nichts, kann sie freigegeben werden.",
    "auftrag": "da39a3ee5e6b",
    "zeit": "2026-12-17T10:56"
+  },
+  {
+   "id": "2026-12-18-abb-4-22-1",
+   "schluessel": "abb-4-22",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Wie gewünscht bleibt die Abbildung als Screenshot der 5. Auflage mit der MS-Teams-Oberfläche erhalten; die Unterschrift mit „Power BI“ und „MS Teams“ bleibt unverändert. Der softwareneutrale Nachbau im schlichten Kanal-Rahmen entfällt (Abb. 4.21 als Power-BI-Cockpit ist davon nicht betroffen).",
+   "auftrag": "f361865e87a9",
+   "zeit": "2026-12-18T10:57"
   }
  ],
  "neue_zeilen": [

@@ -1527,16 +1527,12 @@
    ]
   },
   "4.22": {
-   "status": "pruefung",
+   "status": "screenshot",
    "datei": "Forderungs-Cockpit_mit_Power_BI_im_Kollaborationstool_MS_Teams",
    "kommentare": [
-    "Gleiches Dashboard und gleicher Datensatz wie Abb. 4.21 (Generator von 4.21, alle Zahlen identisch); Unterschied wie im Original nur die Umgebung: schlanker neutraler Rahmen mit Team- und Kanalname, Registerkarten (Beiträge, Forderungs-Cockpit, Dateien) und Unterhaltungsspalte",
-    "Programmoberfläche, App-Leiste, Logos, Symbole, Personenfoto und Menüs entfernt (softwareneutral); Beiträge mit erfundenen Namen (Frau Brandt, Herr Tal, Herr Ohm), ihre Zahlen werden aus den Berichtsdaten gerechnet",
-    "Dashboard für die Kanalspalte schmaler angeordnet (730 statt 992 px), Inhalte und Werte unverändert; interaktiv: Beiträge mit Bezug (↗) wählen Debitor bzw. Mahnstufe im Bericht aus, eigene Antworten lassen sich eingeben",
-    "Korrigiert: „Mahnstufe 1 oder höher“ wich im Original zwischen den beiden Screenshots ab (1,77 Mio. vs. 82,65 Tsd.) – jetzt in beiden 60 Tsd. €",
-    "Caption ohne Produktnamen? z. B. ‚Forderungs-Cockpit im Kanal eines Kollaborationswerkzeugs (in Anlehnung an Vortragsunterlagen des Controlling Innovations Center, Dortmund 2023)‘"
+    "Revision MD 17.12.2026: Abbildung bleibt als Screenshot aus der 5. Auflage mit der MS-Teams-Oberfläche; Unterschrift mit „Power BI“ und „MS Teams“ bleibt. Der softwareneutrale Nachbau (Kanal-Rahmen) entfällt, seine Quellen bleiben im Repository."
    ],
-   "alt": "Dasselbe Forderungs-Cockpit wie in Abb. 4.21, eingebunden als Registerkarte „Forderungs-Cockpit“ im Kanal Forderungsmanagement des Teams Finanzen. Links stehen Kennzahlen und Visuals zum Stichtag 30.06.2027, rechts eine Unterhaltung, in der Debitorenbuchhaltung, Vertrieb und Controlling die Zahlen besprechen, etwa die 69 Tsd. € überfälligen Forderungen beim Importeur in Skagen. Der Bericht wird so im Arbeitskontext diskutiert, ohne das Werkzeug zu wechseln.",
+   "alt": "Screenshot aus der 5. Auflage: das Forderungs-Cockpit aus Power BI als Registerkarte in einem Kanal von MS Teams, neben der Unterhaltung des Teams.",
    "revisionen": [
     {
      "datum": "16.12.2026",
@@ -1546,6 +1542,14 @@
      ],
      "ergebnis": "Rückfrage",
      "text": "Rückfrage: „wie sie war“ lässt sich zweifach lesen. Soll (a) der Original-Screenshot aus der 5. Auflage mit der MS-Teams-Oberfläche übernommen werden, oder (b) der bisherige softwareneutrale Nachbau bleiben (gleiches Cockpit wie Abb. 4.21 in einem schlichten Kanal-Rahmen, ohne fiktive Plattform)? Bei (b) bitte auch kurz sagen, ob die Unterschrift mit „Power BI“ und „MS Teams“ so bleiben soll."
+    },
+    {
+     "datum": "18.12.2026",
+     "wunsch": [
+      "17.12.2026 MD: Wir behalten Teams"
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "Wie gewünscht bleibt die Abbildung als Screenshot der 5. Auflage mit der MS-Teams-Oberfläche erhalten; die Unterschrift mit „Power BI“ und „MS Teams“ bleibt unverändert. Der softwareneutrale Nachbau im schlichten Kanal-Rahmen entfällt (Abb. 4.21 als Power-BI-Cockpit ist davon nicht betroffen)."
     }
    ]
   },

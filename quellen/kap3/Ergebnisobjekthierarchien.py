@@ -23,7 +23,7 @@ ZEILEN = [
     ("Skonti", 1, 7, 4, 6, -1),
     ("Boni", 1, 13, 14, 12, -1),
     ("Ausgangsfrachten", 1, 5, 5, 6, -1),
-    ("NettoNetto-Umsatz", 0, 111, 119, 108, +1),
+    ("Netto-Umsatz", 0, 111, 119, 108, +1),
     ("Materialkosten", 1, 38, 35, 39, -1),
     ("Fremdleistungen", 1, 25, 22, 28, -1),
     ("Rohertrag", 0, 48, 62, 41, +1),
@@ -67,8 +67,7 @@ def build(theme):
     GAPC = (X1 - X0 - 3 * CW - WW) / 3
     IND = 4.5                                    # Einzug je Ebene
     LW_ = CW - 2 * IND                           # Breite der Ebenenboxen
-    Y_SATZ = 0.3
-    Y_H = Y_SATZ + 3.6 + 2.0                     # Oberkante der Kopfleisten
+    Y_H = 0.3                                    # Oberkante der Kopfleisten (Aussagezeile entfällt, Revision 18.12.2026)
     HH = tmp.measure([P("Profitcenter-Hierarchie", size="head", bold=True)], CW)
     BH = tmp.measure([P("Produktgruppe")], LW_) + 0.6
     GV = 2.2                                     # senkrechter Abstand der Ebenen
@@ -84,11 +83,6 @@ def build(theme):
     H = round(Y_T + HEADH + len(ZEILEN) * RH + 0.6, 1)
     f = Fig(W, H, t, STEM)
     dunkel = t.role("header").fill
-
-    # ------------------------------------------------------------ Aussage über den Hierarchien
-    f.text(X0, Y_SATZ, X1 - X0, 3.6,
-           [P("Planung und Reporting der Kennzahlen für alle relevanten Ergebnisobjekthierarchien", bold=True)],
-           anchor="m", name="Aussage")
 
     # ------------------------------------------------------------ Hierarchien
     for k, (titel, ebenen) in enumerate(HIER):

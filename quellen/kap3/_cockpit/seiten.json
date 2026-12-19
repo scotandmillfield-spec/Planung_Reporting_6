@@ -85,11 +85,11 @@
    "nr": "3.81",
    "schluessel": "3.81",
    "folie": 1003,
-   "stem": "Kacheloptik_fuer_das_Start-Cockpit",
+   "stem": "Spitzenkennzahlen_im_Start-Cockpit",
    "art": "V",
    "bereich": "leitung",
-   "titel": "Kacheloptik",
-   "caption": "Kacheloptik für das Start-Cockpit",
+   "titel": "Spitzenkennzahlen",
+   "caption": "Spitzenkennzahlen im Start-Cockpit",
    "start": false
   },
   {

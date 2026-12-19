@@ -1,4 +1,4 @@
-"""Daten für Abb. 3.81 „Kacheloptik für das Start-Cockpit“ (Kap. 3.9, Cockpit Leitung operativ).
+"""Daten für Abb. 3.81 „Spitzenkennzahlen im Start-Cockpit“ (Kap. 3.9, Cockpit Leitung operativ).
 
 Dieselben Werte wie das Start-Cockpit (Abb. 3.80) aus dem Cockpit-Basismodell: Umsatz, Gesamtleistung, DB I und
 Fixkosten je Business Unit und Monat 2027 (Ist Januar–Juni, Forecast Juli–Dezember), Plan 2027 und Vorjahr 2026.
@@ -13,7 +13,7 @@ import os
 import runpy
 
 HIER = os.path.dirname(os.path.abspath(__file__))
-STEM = "Kacheloptik_fuer_das_Start-Cockpit"
+STEM = "Spitzenkennzahlen_im_Start-Cockpit"
 G = runpy.run_path(os.path.join(HIER, "..", "_cockpit", "cockpit_modell.py"))
 M = G["modell"]()
 D = M["finanzen"]["db"]

@@ -469,6 +469,9 @@ const LB = (() => {
   el("label", {}, info, "Jahre");
   const infoText = el("div", { style: "height:30px;line-height:30px;color:var(--text)" }, info, "");
   const BW = 317, boxen = GRUPPEN.map((g, i) => DK.box(g.id, 16 + i * (BW + 20.5), 130, BW, 512));
+  // senkrechte Haarlinien zwischen den Gruppen (wie Rentabilitäts-Kennzahlen)
+  [1, 2].forEach(i => el("div", { class: "rh-vlinie", style: `left:${16 + i * (BW + 20.5) - 10.25}px;top:130px;height:512px` }, document.getElementById("seite")));
+  const ABST = 22;                                       // Abstand zwischen den Kennzahlblöcken, Haarlinie in der Mitte
 
   function botschaft(gi) {
     const d = D(), i = jahr(), j = JAHRE[i], w = k => d.ist[k][i], p = k => d.plan[k][i];
@@ -493,11 +496,12 @@ const LB = (() => {
     GRUPPEN.forEach((g, gi) => {
       const v = DK.visual(boxen[gi], { titel: g.titel, einheit: S.per === "h1" ? "30.06." : "31.12.", botschaft: botschaft(gi) });
       LB.verweis(boxen[gi], g.ziel[0], g.ziel[1]);
-      const mh = Math.floor((v.hoehe - 2 * 8) / 3);
+      const mh = Math.floor((v.hoehe - 2 * ABST) / 3);
       g.kz.forEach(([key, titel, einheit, fmt, fak, suf, ri], ki) => {
+        if (ki > 0) el("div", { style: `position:absolute;left:0;right:0;top:${ki * (mh + ABST) - ABST / 2}px;border-top:1px solid var(--linie)` }, v.flaeche);
         const ist = d.ist[key], plan = d.plan[key];
         const dp = plan[3] == null ? null : (ist[3] - plan[3]) * fak;
-        const m = LB.mini(v.flaeche, { x: 0, y: ki * (mh + 8), b: v.breite, h: mh, titel, einheit, id: "m-" + key,
+        const m = LB.mini(v.flaeche, { x: 0, y: ki * (mh + ABST), b: v.breite, h: mh, titel, einheit, id: "m-" + key,
           rechts: dp == null ? null : { text: "ΔPL " + delta(dp, 1, suf), klasse: wirkung(dp, ri, 1) } });
         LB.jahre(m.flaeche, { breite: m.breite, hoehe: m.hoehe, labels: JAHRE.map(String), werte: ist,
           art: JAHRE.map((_, i) => art(i)), plan, fmt, auswahl: S.auswahl, saeule: 26,

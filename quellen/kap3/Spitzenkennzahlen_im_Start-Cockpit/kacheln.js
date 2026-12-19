@@ -446,7 +446,7 @@ const LH = (() => {
   return { MON, passt, kum, sum, farbe, monate, tabelle, jahre, spark, bullet, HALO };
 })();
 /* HELFER-LEITUNG-A-ENDE */
-/* Abb. 3.81 „Kacheloptik für das Start-Cockpit“ (6. Auflage, Kap. 3.9) – Dashboard 1024 × 646 px, Cockpit Leitung
+/* Abb. 3.81 „Spitzenkennzahlen im Start-Cockpit“ (6. Auflage, Kap. 3.9) – Dashboard 1024 × 646 px, Cockpit Leitung
    operativ. Alternative Darstellung des Start-Cockpits (Abb. 3.80) als Kennzahlenkacheln: sechs Kacheln in einem
    Haarlinien-Raster (Rentabilität, Deckungsbeitrag, Erfolg, Finanzen, Business Unit, Leistung), je Kachel Bereich,
    Verweis auf die Analyseseite, Kennzahl groß, Abweichung zu Plan und Vorjahr nach Wirkung und der Verlauf 2027 als
@@ -516,7 +516,7 @@ const LH = (() => {
     optionen: [["alle", "Alle (Unternehmen)"], ...BU.slice(0, 6).map((n, i) => [String(i), n])], wert: S.bu, breite: 290,
     onChange: w => { S.bu = w; zeichnen(); } });
   const info = el("div", { class: "dk-schnitt", style: "color:var(--muted)" }, L.filter);
-  el("label", {}, info, "Kacheln");
+  el("label", {}, info, "Spitzenkennzahlen");
   el("div", { style: "height:30px;line-height:30px;color:var(--text)" }, info, "Wert kumuliert ab Januar · Verlauf 2027 kumuliert, Plan als Strich · Verweis führt zur Analyse");
   const pg = document.getElementById("seite");
   const G = 20, BK = (992 - 3 * G) / 4, BW = (992 - G) / 2, Y1 = 130, H1 = 246, Y2 = 396, H2 = 246;
@@ -614,7 +614,7 @@ const LH = (() => {
         hinweis: "ROI, Cashflow und Produktivität per „Interaktionen bearbeiten“ vom Datenschnitt ausnehmen." },
     ],
     theme: DK.thema(),
-    csv: { name: "kacheloptik_daten.csv", text: () => {
+    csv: { name: "spitzenkennzahlen_daten.csv", text: () => {
       const name = { hr: "Ist/Forecast 2027", plan: "Plan 2027", vj: "Ist 2026" }, d = v => (v == null ? "" : String(v).replace(".", ","));
       const z = ["Szenario;Jahr;Monat;Art;Einheit;Umsatz_TEUR;Gesamtleistung_TEUR;DB_I_TEUR;Fixkosten_TEUR;Cashflow_operativ_TEUR;ROI_kumuliert;Produktivitaet_kumuliert"];
       ["hr", "plan", "vj"].forEach(sz => { for (let i = 0; i < 12; i++) {
@@ -626,7 +626,7 @@ const LH = (() => {
     tabellen: () => {
       const ks = kacheln(), d = deckung(), i = m();
       return [
-        { titel: `Kacheln – ${buName()}, ${zeit()}`, kopf: ["Bereich", "Kennzahl", "Ist", "Plan", "Vorjahr", "ΔPL", "ΔVJ"],
+        { titel: `Spitzenkennzahlen – ${buName()}, ${zeit()}`, kopf: ["Bereich", "Kennzahl", "Ist", "Plan", "Vorjahr", "ΔPL", "ΔVJ"],
           zeilen: ks.map(k => { const f = v => (v == null ? "–" : k.fmt(v)); return [k.bereich, k.label, f(k.r.hr[i]), f(k.r.plan[i]), f(k.r.vj[i]), dTxt(k, k.r.hr[i], k.r.plan[i])[0], dTxt(k, k.r.hr[i], k.r.vj[i])[0]]; }) },
         { titel: `Deckungsbeitrag: DB I kumuliert 2027 (Mio. €) – ${buName()}`, kopf: ["Monat", "Ist/FC", "Plan", "Vorjahr"],
           zeilen: LH.MON.map((mo, j) => [mo + (j <= IST_BIS ? "" : " (FC)"), mi(d.hr.kum[j]), mi(d.plan.kum[j]), mi(d.vj.kum[j])])

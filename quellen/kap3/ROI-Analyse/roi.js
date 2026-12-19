@@ -495,7 +495,7 @@ const LH = (() => {
     onChange: w => { S.per = w; zeichnen(); } });
   const info = el("div", { class: "dk-schnitt", style: "color:var(--muted)" }, L.filter);
   el("label", {}, info, "Lesehilfe");
-  el("div", { style: "height:30px;line-height:30px;color:var(--text)" }, info, "Knoten: Wert des Jahres, darunter Abweichung zum Plan (Stichjahr 2027) bzw. zum Vorjahr; Säulen 2024–2027");
+  el("div", { style: "height:30px;line-height:30px;color:var(--text)" }, info, "Knoten: Wert der Periode, darunter Abweichung zum Plan (Stichjahr 2027) bzw. zum Vorjahr; Säulen 2024–2027");
   const bV = DK.box("v-baum", 16, 130, 992, 512);
   el("style", {}, document.head, `#v-baum .kb-knoten { cursor: pointer; } #v-baum .kb-knoten:hover > rect.kb-flaeche { fill: #EFEFEF; }`);
   const NB = 204, NH = 68, X = [0, 262, 525, 788], SLOT = 77;
@@ -575,7 +575,7 @@ const LH = (() => {
       { nr: 2, ziel: "vb-roi", anker: "links", versatz: [44, 208], regel: "STRUCTURE – Rechenweg zeigen", titel: "Baum mit Rechenzeichen",
         text: "Die Verbindungen tragen die Rechenart in einem Kreis (×, ÷, −, +). Im Original standen „+“ und „−“ frei neben den Diagrammen – auch dort, wo multipliziert oder dividiert wird –, und zwei Linien liefen in ein gemeinsames Umsatzdiagramm. Der Umsatz steht jetzt unter beiden Ästen." },
       { nr: 3, ziel: "kopf-roi", anker: "links", versatz: [100, -10], regel: "EXPRESS – Vergleich mit Maß", titel: "Wert und Abweichung zum Plan",
-        text: "Jeder Knoten nennt den Wert des Jahres groß und darunter die Abweichung zum Plan, farbig nach Wirkung: Bei Fixkosten und Vermögen ist ein Anstieg ungünstig. Das Bullet-Chart „ROI % 10,5 %“ des Originals mit roter Linie geht im ROI-Knoten auf." },
+        text: "Jeder Knoten nennt den Wert der Periode groß und darunter die Abweichung zum Plan, farbig nach Wirkung: Bei Fixkosten und Vermögen ist ein Anstieg ungünstig. Das Bullet-Chart „ROI % 10,5 %“ des Originals mit roter Linie geht im ROI-Knoten auf." },
       { nr: 4, ziel: "kn-uv", anker: "links", versatz: [210, 4], regel: "UNIFY – Semantische Notation", titel: "Ist, Plan, Hochrechnung",
         text: "Mini-Säulen 2024–2027 in Anthrazit, der Plan 2027 als Rahmen daneben, die Hochrechnung des Gesamtjahres grau – in allen elf Knoten gleich. Das Original nutzte eine blaue Planlinie und Gelb für das laufende Jahr." },
       { nr: 5, ziel: "kn-fix", anker: "links", versatz: [210, 4], regel: "CHECK – Visuelle Integrität", titel: "Eine Zahlenbasis, Achsen ab null",

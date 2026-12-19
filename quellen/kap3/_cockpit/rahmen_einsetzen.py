@@ -34,7 +34,7 @@ BEREICHE = [  # id, Name, Folien von–bis, Start-Folie
 ]
 # Kurztitel für Brotkrume und Navigation (sonst aus der Caption)
 KURZ = {
-    1001: "Startmenü", 1002: "Start-Cockpit", 1003: "Kacheloptik", 1009: "Umsatz-, DB-, Auftragsanalyse",
+    1001: "Startmenü", 1002: "Start-Cockpit", 1003: "Spitzenkennzahlen", 1009: "Umsatz-, DB-, Auftragsanalyse",
     1012: "Finanz-Kennzahlen", 1014: "Working-Capital-Management", 1015: "Cash-to-Cash-Cycle",
     1017: "Gewinn- und Verlustrechnung", 1018: "Einzel-Kennzahlen", 1019: "Start-Cockpit",
     1020: "Sustainable Development Goals", 1022: "Umweltanalyse (PEST)", 1024: "Strategisches Management nach Wertketten",

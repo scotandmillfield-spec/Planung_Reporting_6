@@ -2337,7 +2337,8 @@
   },
   "3.81": {
    "status": "pruefung",
-   "datei": "Kacheloptik_fuer_das_Start-Cockpit",
+   "datei": "Spitzenkennzahlen_im_Start-Cockpit",
+   "caption": "Spitzenkennzahlen im Start-Cockpit",
    "kommentare": [
     "Kacheloptik im Buchstil: sechs Kennzahlenkacheln in einem Haarlinien-Raster (2 + 4 wie im Original) ohne Kachelhintergründe, Schatten, Verläufe, Piktogramme und Reiter; je Kachel Bereich, berechnete Aussage, Verweis auf die Analyseseite (›), Kennzahl groß, ΔPL und ΔVJ nach Wirkung, Sparkline 2027 (kumuliert, Plan als Strich).",
     "Zahlen wie im Start-Cockpit (Abb. 3.80): ROI 10,5 %, Umsatz 128,0 Mio. €, DB-I-Quote 15,9 %, Break-even Oktober (Fixkosten 32,0). Korrigiert: Produktivität 63,3 % → 68,3 % (Wert des Start-Cockpits); Cashflow „40 Mio.“ → operativer Cashflow Januar–Juni −17,1 Mio. € (Plan +1,8) aus dem Modell.",
@@ -2346,7 +2347,19 @@
     "Datenschnitt Business Unit wie im Start-Cockpit (wirkt auf Umsatz, DB-I-Quote, Deckungsbeitrag; ROI, Cashflow, Produktivität gelten für das Unternehmen). Klick auf einen Monat stellt alle Kacheln auf den kumulierten Stand dieses Monats.",
     "Frage an den Autor: Auslastungsgrad (Bullet im Start-Cockpit) fehlt wie im Original in den Kacheln – ergänzen?"
    ],
-   "alt": "Alternative Darstellung des Start-Cockpits der Leitung als sechs Kennzahlenkacheln, getrennt durch feine Linien: Rentabilität (ROI 10,5 %), Deckungsbeitrag (DB I kumuliert gegen Fixkosten, Break-even im Oktober), Erfolg (Umsatz 128,0 Mio. €), Finanzen (operativer Cashflow −17,1 Mio. €), Business Unit (DB-I-Quote 15,9 %) und Leistung (Produktivität 68,3 %). Jede Kachel zeigt die Kennzahl groß mit Abweichung zu Plan und Vorjahr, den Verlauf 2027 als Sparkline und einen Verweis auf die zugehörige Analyseseite."
+   "alt": "Alternative Darstellung des Start-Cockpits der Leitung als sechs Kennzahlenkacheln, getrennt durch feine Linien: Rentabilität (ROI 10,5 %), Deckungsbeitrag (DB I kumuliert gegen Fixkosten, Break-even im Oktober), Erfolg (Umsatz 128,0 Mio. €), Finanzen (operativer Cashflow −17,1 Mio. €), Business Unit (DB-I-Quote 15,9 %) und Leistung (Produktivität 68,3 %). Jede Kachel zeigt die Kennzahl groß mit Abweichung zu Plan und Vorjahr, den Verlauf 2027 als Sparkline und einen Verweis auf die zugehörige Analyseseite.",
+   "revisionen": [
+    {
+     "datum": "19.12.2026",
+     "wunsch": [
+      "18.12.2026 DS: Frage an den Autor: Auslastungsgrad (Bullet im Start-Cockpit) fehlt wie im Original in den Kacheln – ergänzen? Nein.",
+      "18.12.2026 DS: Name des Cockpits Kacheloptik bitte austauschen gegen Spitzenkennzahlen. Die Abbildungsunterschrift im Text kann den Namen Kacheloptik für die Spitzenkennzahlen im Start-Cockpit unbenannt werden.",
+      "18.12.2026 DS: Überschrift Kacheln ändern in Spitzenkennzahlen"
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "Das Cockpit heißt jetzt „Spitzenkennzahlen“: Seitentitel, Abbildungsunterschrift („Spitzenkennzahlen im Start-Cockpit“) und die Überschrift über der Erläuterungszeile (bisher „Kacheln“) sind umbenannt; auch die Navigation aller Seiten der Leitung operativ (u. a. im Start-Cockpit, Abb. 3.80) zeigt den neuen Namen. Der Auslastungsgrad wird wie entschieden nicht ergänzt."
+    }
+   ]
   },
   "3.82": {
    "status": "pruefung",
@@ -2372,7 +2385,17 @@
     "Entfallen: Achsen ab 1.450 bzw. 3.200, Rollbalken, elf Legenden, freistehende „+/−“-Zeichen; die Knoten haben wie in Abb. 5.50 eine hellgraue Fläche #F6F6F6.",
     "Frage an den Autor: Knotenflächen #F6F6F6 wie in Abb. 5.50 beibehalten (Brief verbietet Kacheln mit Hintergrund) – bitte bestätigen."
    ],
-   "alt": "Cockpitseite ROI-Analyse der Leitung als Kennzahlenbaum nach Du Pont: Der ROI (10,5 %) zerfällt in Umsatzrendite (3,8 %) mal Kapitalumschlag (2,77), die Umsatzrendite in Betriebsergebnis (DB I minus Fixkosten) durch Umsatz, der Kapitalumschlag in Umsatz durch betriebsnotwendiges Vermögen (Umlauf- plus Anlagevermögen); jeder Knoten zeigt Wert, Abweichung zum Plan und die Jahre 2024 bis 2027. Aussage: Der ROI liegt 15 Prozentpunkte unter Plan, weil der DB I fehlt und das Umlaufvermögen steigt."
+   "alt": "Cockpitseite ROI-Analyse der Leitung als Kennzahlenbaum nach Du Pont: Der ROI (10,5 %) zerfällt in Umsatzrendite (3,8 %) mal Kapitalumschlag (2,77), die Umsatzrendite in Betriebsergebnis (DB I minus Fixkosten) durch Umsatz, der Kapitalumschlag in Umsatz durch betriebsnotwendiges Vermögen (Umlauf- plus Anlagevermögen); jeder Knoten zeigt Wert, Abweichung zum Plan und die Jahre 2024 bis 2027. Aussage: Der ROI liegt 15 Prozentpunkte unter Plan, weil der DB I fehlt und das Umlaufvermögen steigt.",
+   "revisionen": [
+    {
+     "datum": "19.12.2026",
+     "wunsch": [
+      "18.12.2026 DS: Lesehilfe Knoten: Wert der Periode, darunter Abweichung zum Plan (Stichjahr 2027) bzw. zum Vorjahr; Säulen 2024–2027"
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "Die Lesehilfe lautet jetzt „Knoten: Wert der Periode, darunter Abweichung zum Plan (Stichjahr 2027) bzw. zum Vorjahr; Säulen 2024–2027“ (statt „Wert des Jahres“), die Erläuterung in den Designregeln ist angeglichen. Sonst keine Änderungen."
+    }
+   ]
   },
   "3.84": {
    "status": "pruefung",
@@ -2385,7 +2408,17 @@
     "„var. Fertigungskosten“ → „Variable Fertigungskosten“; „NettoNetto-Umsatz“ wie im Original – Schreibweise prüfen (Netto-Netto-Umsatz?).",
     "Satz „Planung und Reporting der Kennzahlen für alle relevanten Ergebnisobjekthierarchien“ als Aussage oben belassen, da er von der Caption abweicht – oder streichen?"
    ],
-   "alt": "Drei Ergebnisobjekthierarchien – Produkt-, Kunden- und Profitcenter-Hierarchie – mit je drei Ebenen (Gesamt, Gruppe, Einzelobjekt) und ein Platzhalter für weitere Hierarchien. Darunter ein Kennzahlenbericht in Mio. € von der Gesamtleistung bis zum DB 1 mit Vorjahr, Plan, Ist, absoluten Abweichungen, Vorjahresabweichung in Prozent als Balken und Planerfüllung, der für jeden Knoten jeder Hierarchie geplant und berichtet werden kann."
+   "alt": "Drei Ergebnisobjekthierarchien – Produkt-, Kunden- und Profitcenter-Hierarchie – mit je drei Ebenen (Gesamt, Gruppe, Einzelobjekt) und ein Platzhalter für weitere Hierarchien. Darunter ein Kennzahlenbericht in Mio. € von der Gesamtleistung bis zum DB 1 mit Vorjahr, Plan, Ist, absoluten Abweichungen, Vorjahresabweichung in Prozent als Balken und Planerfüllung, der für jeden Knoten jeder Hierarchie geplant und berichtet werden kann.",
+   "revisionen": [
+    {
+     "datum": "19.12.2026",
+     "wunsch": [
+      "18.12.2026 DS: „var. Fertigungskosten“ → „Variable Fertigungskosten“; „NettoNetto-Umsatz“ wie im Original – Schreibweise prüfen (Netto-Netto-Umsatz?). Netto-Umsatz reicht! Satz „Planung und Reporting der Kennzahlen für alle relevanten Ergebnisobjekthierarchien“ als Aussage oben belassen, da er von der Caption abweicht – oder streichen? streichen"
+     ],
+     "ergebnis": "umgesetzt",
+     "text": "„NettoNetto-Umsatz“ heißt jetzt „Netto-Umsatz“, die Aussagezeile „Planung und Reporting der Kennzahlen für alle relevanten Ergebnisobjekthierarchien“ ist gestrichen und die Abbildung entsprechend niedriger. „Variable Fertigungskosten“ war bereits ausgeschrieben."
+    }
+   ]
   },
   "3.85": {
    "status": "pruefung",
@@ -2463,7 +2496,17 @@
     "Achsen beginnen bei null (Original: EK-Quote ab 31 %, Anlagendeckung ab 110 %). Anlagendeckung = Anlagendeckung II nach Modelldefinition.",
     "Frage: Cashflow „überschlägig“ = Jahresüberschuss + Abschreibungen + Zuführung Pensionsrückstellungen – so im Text gemeint?"
    ],
-   "alt": "Cockpitseite mit neun kleinen Säulendiagrammen der Jahre 2024 bis 2027 in drei Spalten: Cashflow, dynamischer Verschuldungsgrad und Kapitalrückflussquote; Eigenkapitalquote, Anlagendeckung II und Working Capital; Liquidität 1. bis 3. Grades. Für 2027 steht der Plan als weißer Rahmen neben dem Ist, rechts über jedem Diagramm die Abweichung zum Plan. Die Liquidität 1. Grades bricht auf 7,3 % ein, der Cashflow liegt mit 4,7 Mio. € deutlich unter Plan."
+   "alt": "Cockpitseite mit neun kleinen Säulendiagrammen der Jahre 2024 bis 2027 in drei Spalten: Cashflow, dynamischer Verschuldungsgrad und Kapitalrückflussquote; Eigenkapitalquote, Anlagendeckung II und Working Capital; Liquidität 1. bis 3. Grades. Für 2027 steht der Plan als weißer Rahmen neben dem Ist, rechts über jedem Diagramm die Abweichung zum Plan. Die Liquidität 1. Grades bricht auf 7,3 % ein, der Cashflow liegt mit 4,7 Mio. € deutlich unter Plan.",
+   "revisionen": [
+    {
+     "datum": "19.12.2026",
+     "wunsch": [
+      "18.12.2026 DS: Die Abstände der Kennzahlenblöcke ist zu gering, ggf. ist eine Trennlinie wie in Abb. 3.82 sinnvoll. Frage: Cashflow „überschlägig“ = Jahresüberschuss + Abschreibungen + Zuführung Pensionsrückstellungen – so im Text gemeint? = Jahresüberschuss + Abschreibungen + Zuführung Rückstellungen"
+     ],
+     "ergebnis": "Rückfrage",
+     "text": "Rückfrage: Umgesetzt: Die Kennzahlenblöcke haben mehr Abstand und sind wie in Abb. 3.82 durch feine Linien getrennt (waagerecht zwischen den Kennzahlen, senkrecht zwischen den drei Gruppen). Rückfrage zum Cashflow: Mit Jahresüberschuss + Abschreibungen + Zuführung zu allen Rückstellungen sinkt der Cashflow Januar–Juni 2027 im gemeinsamen Datenmodell von 4,7 auf 0,1 Mio. € und der dynamische Verschuldungsgrad steigt auf 199 Jahre (2026: 4,9), weil Steuer- und sonstige Rückstellungen im ersten Halbjahr abgebaut werden. Soll die Definition trotzdem so gelten (dann passen wir das Datenmodell an, damit die Werte plausibel bleiben), oder genügen die langfristigen Rückstellungen (Pensionsrückstellungen) wie bisher?"
+    }
+   ]
   },
   "3.91": {
    "status": "pruefung",

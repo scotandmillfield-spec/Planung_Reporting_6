@@ -1297,6 +1297,42 @@
    "kommentar": "Wie gewünscht bleibt die Abbildung als Screenshot der 5. Auflage mit der MS-Teams-Oberfläche erhalten; die Unterschrift mit „Power BI“ und „MS Teams“ bleibt unverändert. Der softwareneutrale Nachbau im schlichten Kanal-Rahmen entfällt (Abb. 4.21 als Power-BI-Cockpit ist davon nicht betroffen).",
    "auftrag": "f361865e87a9",
    "zeit": "2026-12-18T10:57"
+  },
+  {
+   "id": "2026-12-19-abb-3-81-1",
+   "schluessel": "abb-3-81",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Das Cockpit heißt jetzt „Spitzenkennzahlen“: Seitentitel, Abbildungsunterschrift („Spitzenkennzahlen im Start-Cockpit“) und die Überschrift über der Erläuterungszeile (bisher „Kacheln“) sind umbenannt; auch die Navigation aller Seiten der Leitung operativ (u. a. im Start-Cockpit, Abb. 3.80) zeigt den neuen Namen. Der Auslastungsgrad wird wie entschieden nicht ergänzt.",
+   "auftrag": "331f8d2c01c5",
+   "zeit": "2026-12-19T11:00"
+  },
+  {
+   "id": "2026-12-19-abb-3-83-1",
+   "schluessel": "abb-3-83",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "Die Lesehilfe lautet jetzt „Knoten: Wert der Periode, darunter Abweichung zum Plan (Stichjahr 2027) bzw. zum Vorjahr; Säulen 2024–2027“ (statt „Wert des Jahres“), die Erläuterung in den Designregeln ist angeglichen. Sonst keine Änderungen.",
+   "auftrag": "0631451520c7",
+   "zeit": "2026-12-19T11:00"
+  },
+  {
+   "id": "2026-12-19-abb-3-84-1",
+   "schluessel": "abb-3-84",
+   "von": "Revision",
+   "status": "Nächste Version",
+   "kommentar": "„NettoNetto-Umsatz“ heißt jetzt „Netto-Umsatz“, die Aussagezeile „Planung und Reporting der Kennzahlen für alle relevanten Ergebnisobjekthierarchien“ ist gestrichen und die Abbildung entsprechend niedriger. „Variable Fertigungskosten“ war bereits ausgeschrieben.",
+   "auftrag": "a31e82fe1107",
+   "zeit": "2026-12-19T11:00"
+  },
+  {
+   "id": "2026-12-19-abb-3-90-1",
+   "schluessel": "abb-3-90",
+   "von": "Revision",
+   "status": "Klärung nötig",
+   "kommentar": "Rückfrage: Umgesetzt: Die Kennzahlenblöcke haben mehr Abstand und sind wie in Abb. 3.82 durch feine Linien getrennt (waagerecht zwischen den Kennzahlen, senkrecht zwischen den drei Gruppen). Rückfrage zum Cashflow: Mit Jahresüberschuss + Abschreibungen + Zuführung zu allen Rückstellungen sinkt der Cashflow Januar–Juni 2027 im gemeinsamen Datenmodell von 4,7 auf 0,1 Mio. € und der dynamische Verschuldungsgrad steigt auf 199 Jahre (2026: 4,9), weil Steuer- und sonstige Rückstellungen im ersten Halbjahr abgebaut werden. Soll die Definition trotzdem so gelten (dann passen wir das Datenmodell an, damit die Werte plausibel bleiben), oder genügen die langfristigen Rückstellungen (Pensionsrückstellungen) wie bisher?",
+   "auftrag": "d0dc0eeb22c1",
+   "zeit": "2026-12-19T11:00"
   }
  ],
  "neue_zeilen": [
